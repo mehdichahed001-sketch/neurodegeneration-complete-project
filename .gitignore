@@ -1,0 +1,12 @@
+﻿data/
+ref/
+*.h5ad
+*.zarr
+*.npz
+logs/*
+!logs/.gitkeep
+*.lock
+*.zip
+*.gz
+*.tar
+*.tar.gz
