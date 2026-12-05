@@ -59,3 +59,15 @@ for the observed package behavior.
 
 [analysis_plan.md](analysis_plan.md) was frozen in commit `13136cc800a2f834e664566b6a6bc7a252d4e2be` before
 disease data processing.
+
+## M2 acquisition checkpoint
+
+The [input manifest](config/inputs.tsv) lists the 28 Figshare tissues, the
+selected harmonised GWAS payloads, and reference inputs. Use
+`bash workflow/scripts/download_all.sh` from the repository root to fetch
+and verify all listed inputs, or pass individual manifest keys as arguments.
+The downloader retains partial files for resumption and logs verified bytes
+and MD5 values to `logs/download_all.qc.json`.
+
+See [ACCESS_LOG.md](docs/ACCESS_LOG.md) for acquisition status and
+[QUESTIONS.md](docs/QUESTIONS.md) for items that need review before advancing.

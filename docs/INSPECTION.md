@@ -147,3 +147,110 @@ three passing assertions. R emitted a stack-imbalance warning while loading
 the SingleCellExperiment namespace on its own. The example ran to
 completion, and its results matched the initial run. Recheck this warning
 when running G1.
+
+## M2 acquisition metadata
+
+Figshare article 27921984, version 1, is titled Tabula Sapiens v2. Its file
+endpoint returns 10 records at the default page size. With
+`page_size=100`, the endpoint and the article metadata agree on 28 H5AD
+files with matching supplied and computed MD5 values. The file sizes sum to
+57,136,733,314 bytes (53.21 GiB). The file names identify per-organ objects
+and include both 10x and Smart-seq in their names. The file inventory does
+not establish cell counts, count layer, annotation columns, or encodings.
+[Figshare inventory](https://api.figshare.com/v2/articles/27921984/files?page_size=100)
+
+The GWAS Catalog publishes a `.h.tsv.gz` file with `is_harmonised: true`
+and `genome_assembly: GRCh38` for each accession. Each file's checksum in
+the metadata YAML agrees with the corresponding directory's MD5 list.
+
+| Accession | Selected harmonised file | Published MD5 | Metadata sample |
+| --- | --- | --- | --- |
+| GCST90027158 | `35379992-GCST90027158-MONDO_0004975.h.tsv.gz` | `e2c8be73b5aa7698c5e8878ae607fe85` | 487,511 European. Cohort breakdown pending file inspection. |
+| GCST009325 | `GCST009325.h.tsv.gz` | `e7f2654a34931bb9996fb0927cece282` | 482,730 European. Per-SNP N and cohort breakdown pending file inspection. |
+| GCST90027164 | `34873335-GCST90027164-MONDO_0004976.h.tsv.gz` | `f3fbd125faa04ab26a6e10215472907b` | 138,086 European. Submitter notes specify a European meta-analysis and describe effective N. |
+
+The PD and ALS original releases are GRCh37. The harmonised versions are
+GRCh38. MAGMA annotation will use GRCh37 reference coordinates and GWAS
+rsIDs as planned. The target ALS cohort in the brief sums to the 138,086
+participants in the publisher's metadata. The case/control split is still
+to be verified against cohort documentation.
+
+The Zenodo bundle `all_data.zip` is 6,256,534,587 bytes and the CTG-linked
+reference archive `g1000_eur.zip` is 505,745,085 bytes. Both records publish
+MD5 values. The MAGMA author repository publishes Git blob SHA-1
+`fdbba6069a17948aecc54aa3e8a7cb4e35868a5d` for
+`NCBI37.3.gene.loc`, which is 678,086 bytes. The dated HGNC complete set
+in the archive is `hgnc_complete_set_2026-12-04.txt`. Its Google Cloud
+object metadata publishes an MD5 and pins the object generation.
+
+The three YAML sidecar files themselves differ from their separate directory
+MD5 entries. These sidecars are metadata observations. Each selected GWAS
+payload has one consistent expected MD5 quoted both by the current sidecar
+and by the directory ledger. Local payload verification is still required.
+
+### GWAS header previews
+
+The first 256 KiB of each compressed payload was readable. These
+range requests establish headers only. Full-payload checksums, row counts,
+minimum p-values, INFO and rsID completeness still need file-level QC.
+
+- GCST90027158 (26 columns) `hm_variant_id`, `hm_rsid`, `hm_chrom`, `hm_pos`, `hm_other_allele`, `hm_effect_allele`, `hm_beta`, `hm_odds_ratio`, `hm_ci_lower`, `hm_ci_upper`, `hm_effect_allele_frequency`, `hm_code`, `variant_id`, `p_value`, `chromosome`, `base_pair_location`, `effect_allele`, `other_allele`, `effect_allele_frequency`, `odds_ratio`, `ci_lower`, `ci_upper`, `beta`, `standard_error`, `n_cas`, `n_con`.
+- GCST009325 (14 columns) `chromosome`, `base_pair_location`, `effect_allele`, `other_allele`, `beta`, `standard_error`, `effect_allele_frequency`, `p_value`, `rsid`, `N_cases`, `N_controls`, `hm_coordinate_conversion`, `hm_code`, `variant_id`.
+- GCST90027164 (24 columns) `hm_variant_id`, `hm_rsid`, `hm_chrom`, `hm_pos`, `hm_other_allele`, `hm_effect_allele`, `hm_beta`, `hm_odds_ratio`, `hm_ci_lower`, `hm_ci_upper`, `hm_effect_allele_frequency`, `hm_code`, `variant_id`, `chromosome`, `base_pair_location`, `effect_allele`, `other_allele`, `effect_allele_frequency`, `beta`, `standard_error`, `p_value`, `odds_ratio`, `ci_lower`, `ci_upper`.
+
+AD and ALS expose `hm_rsid` and PD exposes `rsid`. All three
+have `effect_allele_frequency` and no INFO field. AD and PD expose
+per-variant case and control columns. The harmonised ALS header has no
+N field. A separate range request confirmed `N_effective` in the original European
+GRCh37 file header. Its published MD5 is `705fa6657d75163d313138798ce9a579`.
+The original payload still needs full verification before any join.
+
+### Reference previews
+
+The verified HGNC header includes `ensembl_gene_id`, `entrez_id`,
+`symbol`, `location`, `locus_group`, and `locus_type`. The MAGMA
+gene-location file is headerless, with six tab-delimited fields in
+each of the first two records. The published record uses Entrez IDs
+and GRCh37 gene boundaries.
+[MAGMA gene locations](https://github.com/cadeleeuw/MAGMA#gene-location-files-updated-19092018)
+
+### Ear H5AD inspection
+
+`Ear_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad` matched the
+published MD5. The HDF5 metadata gives 3,055 cells × 61,806 genes in every
+expression array. No atlas-wide matrices or UMAPs were computed.
+
+| HDF5 path | Encoding | dtype | Stored entries |
+| --- | --- | --- | ---: |
+| `X` | CSR | float32 | 11,971,103 |
+| `layers/decontXcounts` | CSR | int32 | 11,971,103 |
+| `layers/log_normalized` | CSR | float32 | 11,971,103 |
+| `layers/raw_counts` | CSR | int32 | 12,096,540 |
+| `layers/scale_data` | CSR | float32 | 11,971,103 |
+
+The consortium identifies `decontXcounts` as its ambient-corrected layer and
+`cell_ontology_class` as its ontology-based cell-type label. The Ear file
+has 16 values in `cell_ontology_class`, including macrophage, monocyte,
+and intermediate monocyte. The other grouping columns observed are
+`tissue` (Ear), `donor` (two levels), `assay`
+(`10X_3Prime_v3.1`), and `sex` (female and male). All 3,055 Ear cells
+have `ambient_removal = decontx`. These observations apply to this file.
+[Consortium H5AD schema](https://tabula-sapiens.sf.czbiohub.org/organs)
+
+The `var` fields are `ensembl_id` (versioned), `gene_symbol`,
+`genome` (`Gencode_v41`), `mt`, `ercc`, `n_cells_by_counts`,
+`mean_counts`, `pct_dropout_by_counts`, `total_counts`, `mean`,
+and `std`, with `index` as the HDF5 row index. There is no gene
+biotype field.
+
+A seeded sample of 32 cells examined 110,497 stored DecontX entries.
+All were positive integers. `obs.total_counts` matched raw-count row
+sums for 32/32 cells and DecontX row sums for 0/32. The largest
+absolute difference between the DecontX and `obs.total_counts` totals
+was 4,436. This identifies the Ear `obs.total_counts` as a raw-library
+quantity for the sampled cells. A DecontX-based global normalization
+target still needs a documented source.
+
+The Ear file settles neither the full atlas' droplet cell count nor its
+total stored nnz. Atlas-wide schema fields, exact assay values, and
+control cell types remain pending in config.

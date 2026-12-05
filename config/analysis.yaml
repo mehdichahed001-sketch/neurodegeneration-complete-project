@@ -1,0 +1,73 @@
+project: {deadline: "2026-12-09", seed: 20261205}
+atlas:
+  release: "TS2.0_figshare_27921984"
+  files:
+    - "Bladder_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Blood_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Bone_Marrow_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Ear_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Eye_TSP1_30_version2d_10X_smartseq_scvi_Nov122024_updated.h5ad"
+    - "Fat_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Heart_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Kidney_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Large_Intestine_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Liver_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Lung_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Lymph_Node_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Mammary_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Muscle_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Ovary_TSP1_30_version2d_10X_smartseq_scvi_Nov262024.h5ad"
+    - "Pancreas_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Prostate_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Salivary_Gland_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Skin_TSP1_30_version2d_10X_smartseq_scvi_Nov122024_updated.h5ad"
+    - "Small_Intestine_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Spleen_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Stomach_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Testis_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Thymus_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Tongue_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Trachea_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Uterus_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+    - "Vasculature_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
+  counts_layer: "AUTO"               # must be the DecontX-corrected counts
+  cols: {cell_type: AUTO, tissue: AUTO, donor: AUTO, assay: AUTO, sex: AUTO, gene_symbol: AUTO}
+  droplet_assays: "AUTO"             # exact obs values for 10x 3' and 5'
+  chunk_cells: 50000
+  qc: {max_pct_mito: 10, min_cells_per_group: 20, min_donors_per_group: 2,
+       gene_min_cells: 10, gene_min_mean_log: 0.01}
+  normalization: {method: library_size_log2, target_sum: global_median}   # grouping-invariant
+genes:
+  universe: protein_coding_autosomal
+  id_space: entrez
+  mapping: hgnc_complete_set         # dated file; record date and md5 in inputs.tsv
+  regions_grch37:
+    MHC:  {chr: 6,  start: 25000000, end: 34000000}
+    APOE: {chr: 19, start: 44400000, end: 46500000}
+magma:
+  version: "1.10"
+  window: "35,10"
+  reference: ref/g1000_eur
+  gene_loc: ref/NCBI37.3.gene.loc
+  p_floor: 1.0e-300
+traits:   # role: disease | control ; source: gwas | precomputed_z
+  AD_bellenguez2022:      {role: disease, source: gwas, accession: GCST90027158, ancestry: EUR}
+  PD_nalls2019:           {role: disease, source: gwas, accession: GCST009325,  ancestry: EUR}
+  ALS_vanrheenen2021_EUR: {role: disease, source: gwas, accession: GCST90027164, ancestry: EUR}
+  T2D_bundled:            {role: control, source: precomputed_z, expected_cell_type: AUTO}
+  LDL_zenodo:             {role: control, source: precomputed_z, expected_cell_type: AUTO}
+variants:
+  primary:        {group_by: [cell_type], assays: droplet, min_donors: 2}
+  paper_defaults: {group_by: [cell_type], assays: droplet, min_donors: 1}
+  fine:           {group_by: [tissue, cell_type], assays: droplet, min_donors: 2}
+  no_testis:      {from: primary, exclude_tissues: [testis]}
+  chem_3p_only:   {from: primary, assays: droplet_3p}
+  lodo:           {from: primary, leave_one_donor_out: true}   # expands to 24 variants
+analyses:  # applied on top of a specificity variant
+  primary:       {}
+  no_APOE:       {exclude_regions: [APOE]}          # AD only
+  no_MHC:        {exclude_regions: [MHC]}
+  spearman:      {method: spearman}                 # package option
+  covariate_adj: {covariates: [log_nsnps, log_nparam_per_snp, mean_log_expr]}
+  circshift_diag: {diagnostic: true, n_perm: 1000, within_chromosome: true}
+stats: {fdr: 0.05, fdr_scope: trait_x_variant_x_analysis, dfbetas: "2/sqrt(N)"}
