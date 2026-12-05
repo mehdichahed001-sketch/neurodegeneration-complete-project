@@ -1,2 +1,2 @@
-﻿rule all:
+rule all:
     input: []

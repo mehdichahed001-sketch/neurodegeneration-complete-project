@@ -1,4 +1,4 @@
-﻿data/
+data/
 ref/
 *.h5ad
 *.zarr
@@ -10,3 +10,5 @@ logs/*
 *.gz
 *.tar
 *.tar.gz
+
+.snakemake/

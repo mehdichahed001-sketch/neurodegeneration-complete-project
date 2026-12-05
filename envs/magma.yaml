@@ -1,0 +1,8 @@
+name: ts2-magma
+channels:
+  - conda-forge
+dependencies:
+  - _openmp_mutex=4.5
+  - libgcc=16.2.0
+  - libgomp=16.2.0
+  - unzip=6.0
