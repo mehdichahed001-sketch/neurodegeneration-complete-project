@@ -54,3 +54,8 @@ The intended full-workflow command is `snakemake --use-conda -j 8`. At M0,
 inputs stored outside Git under `data/` and `ref/`. See
 [AGENTS.md](AGENTS.md) for the study accessions and [the source inspection](docs/INSPECTION.md)
 for the observed package behavior.
+
+## Pre-registered analysis plan
+
+[analysis_plan.md](analysis_plan.md) was frozen in commit `13136cc800a2f834e664566b6a6bc7a252d4e2be` before
+disease data processing.
