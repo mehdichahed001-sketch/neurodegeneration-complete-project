@@ -62,6 +62,8 @@ rule validate_run:
         gate=ANCHOR_GATE, qcs=expand(f"{LOG}/{{trait}}.admission.qc.json", trait=TRAITS),
         anchor=list(ADMITTED.get("anchored_evidence_sha256", {})),
         assets=list(ADMITTED.get("analysis_assets_sha256", {})),
+        raw=sorted({f"data/raw/gwas-extension/{name}" for trait in TRAITS
+                    for name in ADMITTED["endpoints"][trait]["input_md5"]}),
     output:
         f"{DATA}/verified_admission.json"
     script:

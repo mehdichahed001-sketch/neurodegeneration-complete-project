@@ -50,7 +50,8 @@ def main():
         raise ValueError("Manifest must be created once before scoring")
     record = {
         "anchor_commit": ANCHOR, "anchored_evidence_sha256": anchored_files(),
-        "analysis_assets_sha256": {file: sha256(file) for file in ASSETS},
+        "analysis_assets_sha256": {file: sha256(file) for file in ASSETS +
+            [str(path) for path in sorted((RUNTIME / "atlas").glob("*")) if path.is_file()]},
         "extension_protocol_sha256": sha256(EXTENSION / "PROTOCOL.md"),
         "ftd_amendment_sha256": sha256(EXTENSION / "FTD_AMENDMENT.md"),
         "eligible_endpoints": [], "endpoints": {},

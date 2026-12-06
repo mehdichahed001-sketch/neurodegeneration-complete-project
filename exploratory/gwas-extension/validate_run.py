@@ -1,4 +1,5 @@
 """Verify the frozen manifest, upstream pipeline evidence and trait admission checks."""
+import hashlib
 import json
 from pathlib import Path
 
@@ -18,7 +19,12 @@ for name, path in (("extension_protocol_sha256", i.protocol), ("ftd_amendment_sh
 for path, digest in record["analysis_assets_sha256"].items():
     if sha256(path) != digest:
         raise ValueError(f"Analysis input changed: {path}")
+raw_root = Path("data/raw/gwas-extension")
 for key in record["eligible_endpoints"]:
+    for name, expected in record["endpoints"][key]["input_md5"].items():
+        with (raw_root / name).open("rb") as handle:
+            if hashlib.file_digest(handle, "md5").hexdigest() != expected:
+                raise ValueError(f"Publisher artifact changed: {name}")
     if sha256(f"logs/gwas-extension/{key}.admission.qc.json") != record["endpoints"][key]["admission_qc_sha256"]:
         raise ValueError(f"Eligibility evidence changed: {key}")
 write_json(snakemake.output[0], {"passed": True, "manifest_sha256": sha256(i.manifest),
