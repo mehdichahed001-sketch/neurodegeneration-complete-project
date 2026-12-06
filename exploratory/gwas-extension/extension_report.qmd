@@ -1,0 +1,79 @@
+---
+title: "Cell-type enrichment in Lewy body dementia, sporadic FTD and Huntington disease"
+subtitle: "Exploratory GWAS extension to the Tabula Sapiens 2.0 release"
+format:
+  typst:
+    papersize: a4
+    fontsize: 10pt
+    margin:
+      x: 17mm
+      y: 16mm
+---
+
+## 1. Data
+
+| Endpoint | European cohort and phenotype | Public release |
+| --- | --- | --- |
+| Lewy body dementia (LBD) | Chia et al., 2,591 cases and 4,027 controls. Case-control susceptibility. | GCST90001390, GRCh38, original and harmonized |
+| Sporadic frontotemporal dementia (FTD) | Manzoni et al., 3,756 cases and 11,233 controls. Discovery susceptibility after excluding known Mendelian carriers. | UCL 25600692 v1, GRCh37 |
+| Huntington disease (HD) | GeM-HD, 11,185 HTT expansion carriers. CAG-adjusted age at estimated Total Functional Capacity score 6, standardized for sex. | GCST90565350, GRCh38, original and harmonized |
+
+All three studies use endpoint-level nominal sample sizes (6,618, 14,989 and 11,185) because their public payloads omit per-SNP N. The per-SNP cohort variability and participant overlap with the original AD, PD and ALS release were unquantified. Ataxia subtypes and 5q spinal muscular atrophy remain held for lack of an eligible subtype-specific public release and contribute zero tests. [LBD study](https://pubmed.ncbi.nlm.nih.gov/33589841/) · [FTD discovery deposit](https://doi.org/10.5522/04/25600692.v1) · [HD accession](https://www.ebi.ac.uk/gwas/studies/GCST90565350)
+
+Continuous MAGMA gene z-scores represent association strength. Each endpoint uses its own uniquely mapped autosomal protein-coding genes with TS2 expression and a usable GWAS gene score. The companion `bonferroni_genes.tsv` lists descriptive gene-level hits using 0.05 divided by the primary gene count for each endpoint.
+
+## 2. TS2 setup, normalization and gates
+
+The extension reuses the checksum-pinned atlas from release `2e882f1`. TS2 supplied 1,093,048 droplet cells across 28 tissues. Corrected-library and mitochondrial QC retained 970,711 cells before grouping. The primary variant retained 954,287 cells in 147 label groups from 24 donors. The atlas uses both 10x droplet chemistries and the consortium's `cell_ontology_class` labels. It includes retinal and other ocular cells, including a consortium-labelled ocular microglial group with mixed site provenance. It lacks brain and spinal cord.
+
+DecontX-corrected counts were scaled by library size to a common target and transformed with log₂(x+1). Primary groups required ≥20 cells and ≥2 donors. Genes required detection in ≥10 retained cells and an unweighted mean of retained group means ≥0.01. Specificity weights a pooled-complement normal probability by detection fraction and normalizes across groups. G1 matched the package on the anchored 20,000-cell sample (maximum absolute difference 5.55 × 10⁻¹⁶). Both G2 controls passed among 147 cell types (T2D pancreatic beta cells, FDR 0.000120, and LDL hepatocytes, FDR 0.0000131). [TS2 release](https://doi.org/10.6084/m9.figshare.27921984) · [seismic method](https://doi.org/10.1038/s41467-025-63753-z)
+
+![Ranked primary p-values. Dashed lines show the rank-specific BH critical values at 0.05. The outlined marker reached the endpoint-specific FDR threshold.](figures/primary_ranked.png){width=90%}
+
+{{< pagebreak >}}
+
+## 3. Associations and significance
+
+The nominally European variants were matched to the GRCh37 1000 Genomes EUR panel under the frozen admission criteria. MAGMA 1.10 scored genes with a 35 kb upstream and 10 kb downstream window. The variant denominator applies the study MAF >1% criterion. For the checksum-pinned FTD deposit, the approved amendment accepts the published upstream MAF filter. The public FTD file omits per-variant frequencies, so that criterion could not be rechecked SNP by SNP. The original technical-loss ceilings remain 20% for SNPs and 10% for genes on their approved denominators. All 29 variant-specific score-coverage checks per endpoint and the 14,857-gene legacy comparison passed. [MAGMA manual](https://github.com/cadeleeuw/MAGMA/blob/main/documentation/manual_v1.10.pdf)
+
+{{< include _qc.qmd >}}
+
+The one-sided OLS t test evaluates a positive slope of MAGMA z on specificity with an intercept. The analytic null allows slopes ≤0. The primary decision uses Benjamini–Hochberg (BH) FDR <0.05 across 147 cell types per endpoint. A secondary BH calculation pools the 441 primary tests across admitted endpoints. Each sensitivity has its own family. The MAGMA gene-property model conditions on mean expression and controls FDR across 147 properties per endpoint. The 1,000 within-chromosome shifts provide diagnostic p-values outside the BH families. All planned tests returned p-values.
+
+{{< include _primary.qmd >}}
+
+LBD and FTD had zero primary discoveries. HD had one endpoint-specific discovery, type I pneumocytes (2,737 cells, four donors). Its slope explains 0.082% of the variation in gene z-scores. The secondary pooled family and the LD-aware MAGMA families returned zero discoveries. The table shows all primary hits and the three smallest primary p-values for each endpoint with zero hits.
+
+{{< pagebreak >}}
+
+### Sensitivity and locus dependence
+
+**LBD.** Myeloid and plasmacytoid dendritic cells and Langerhans cells each had primary FDR 0.053. The APOE exclusion produced two discoveries, the fine tissue-by-cell-type grouping 31, and the Spearman model nine, each within its own family. These findings depend on analysis choices and are exploratory. In the LD-aware model, Langerhans and myeloid dendritic cells were the first two properties and both had FDR 0.138.
+
+**FTD.** There were no discoveries under the primary OLS model or its OLS sensitivities, including the predefined chromosome 17 inversion exclusion. Spearman yielded 31 discoveries in its separate family. The rank-based results support checking sensitivity to the association model.
+
+**HD.** Type I pneumocytes retained FDR <0.05 in 21 of 24 estimable leave-one-donor-out fits. Its FDR was 0.041 after excluding GRCh37 chr4:2–5 Mb around HTT, 0.0062 after MHC exclusion and 0.031 after covariate adjustment. Its empirical circular-shift p was 0.0030. That diagnostic preserves local ordering within each chromosome and falls outside the significance decision. The cell type's Spearman FDR was 0.171. The fine grouping returned zero discoveries. Persistence after HTT exclusion is consistent with a signal outside the masked locus. The phenotype concerns timing of functional decline among expansion carriers, and the positive specificity slope gives no allele-level direction of timing.
+
+![Leading primary cell type for each endpoint under comparable OLS models. Intervals show one standard error. Colour indicates FDR below 0.05 within that fit's family.](figures/sensitivity.png){width=100%}
+
+### Influence and the LD-aware complement
+
+DFBETAS ≥ 2/√N identifies genes with positive influence on the fitted slope. For LBD and FTD, influence for the leading three groups is descriptive. The MAGMA column gives the LD-aware FDR for the same cell type. Gene names are the three largest flagged DFBETAS values.
+
+{{< include _influence.qmd >}}
+
+{{< pagebreak >}}
+
+## 4. Interpretation and follow-up
+
+The LBD dendritic-cell pattern warrants a test in independently sampled human brain and immune-cell datasets. Its primary FDR is borderline, its apparent breadth changes with atlas grouping and model, and tissue-specific hits have smaller donor pools. FTD provides no primary OLS evidence of enrichment in the atlas, which omits relevant cortical populations. Its rank-based associations require independent evaluation.
+
+The HD pneumocyte association is a candidate for follow-up. It is based on four contributing donors, explains little variation across genes, and lacks support at FDR <0.05 in both the LD-aware and pooled families. The atlas cannot establish whether the association reflects a shared expression program in lung and brain. Common-variant selection and incomplete CNS coverage limit all three endpoints. The fitted slopes describe associations between gene-level scores and expression specificity. They do not establish causation.
+
+**Follow-up.** Does the HD type I pneumocyte association reflect a shared transcriptional program with striatal cells? In an independent human brain atlas, compare the influential genes with striatal neuronal and glial specificity using a matched Entrez universe, the same EUR gene scores and the predeclared HTT-region exclusion.
+
+![Influence diagnostics for each endpoint's leading primary association. The dashed line marks the fixed positive DFBETAS threshold.](figures/influence.png){width=100%}
+
+### Access and reproducibility
+
+The original and harmonized GWAS file identities, source checksums, admitted endpoints, atlas assets, and gate evidence are recorded in the frozen admission manifest. The extension workflow retains all association tests, MAGMA gene-property tables, and donor-omission results. The public raw files remain available from their respective sources under the original terms.

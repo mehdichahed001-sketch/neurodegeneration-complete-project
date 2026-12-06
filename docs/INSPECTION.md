@@ -917,3 +917,20 @@ resolution were checked. Each MAGMA gene-property run tested the
 147 declared cell types using the 14,857 common genes. MAGMA retained
 its internal Z-score and covariate truncation defaults.
 [Track A–B verification](../results/qc/track_b_equivalence.json)
+
+## Extension restart at `bacbe4a`
+
+The interrupted extension had completed MAGMA gene and gene-property scoring,
+the endpoint coverage gates, Track A, Track A–B equivalence, and Spearman for
+LBD, FTD, and HD. The subsequent robustness jobs failed before writing their
+tables. The MAGMA gene tables use `GENE`, `CHR`, `START`, and `STOP`, while the
+specificity tables index the same gene IDs by `entrez`. Selecting MAGMA rows in
+specificity order leaves the selected index without the `GENE` name required
+by the diagnostic sort. The extension explicitly names that axis before
+sorting by chromosome, start, and gene ID.
+
+The Track A association tables have blank influence summaries even where
+the paired influence TSV contains flagged genes. In the shared R wrapper,
+the result's `label` column shadows the loop variable of the same name in
+the update expression. The extension collector reads the saved influence
+TSVs by endpoint and variant to populate the summary fields without refitting.

@@ -80,7 +80,7 @@ for label, interval in masks.items():
     fit_family(s.loc[~excluded], meta, "primary", label)
 covariates = np.column_stack((np.log(base.NSNPS), np.log(base.NPARAM / base.NSNPS), mean.loc[s.index]))
 fit_family(s, meta, "primary", "covariate_adj", covariates=covariates)
-order = base.reset_index().sort_values(["CHR", "START", "GENE"]).GENE
+order = base.rename_axis("GENE").reset_index().sort_values(["CHR", "START", "GENE"]).GENE
 fit_family(s.loc[order], meta, "primary", "circshift_diag", diagnostic=True)
 out = pd.concat(tables, ignore_index=True)
 out.to_csv(snakemake.output[0], sep="\t", index=False, na_rep="NA")

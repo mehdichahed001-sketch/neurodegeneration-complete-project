@@ -28,9 +28,13 @@ The one-time `freeze_manifest.py` command freezes all three completed
 admission decisions and verifies the original G1/G2 and attrition evidence.
 Use the committed manifest for a replay.
 
+For an interrupted run, continue from the existing admission files and
+Snakemake metadata. Include Quarto 1.11.9 with Typst support on `PATH` for
+the report.
+
 ```bash
 snakemake --snakefile exploratory/gwas-extension/Snakefile \
-    --cores 6 --resources mem_mb=19000 --keep-going all
+    --cores 6 --resources mem_mb=19000 --rerun-incomplete --keep-going all
 ```
 
 Shared atlas preparation may also run as `atlas_preflight` while acquiring
@@ -41,3 +45,16 @@ Track A for that endpoint. The aggregate release records separate primary
 and secondary FDR families. The runtime tables retain raw statistics and
 QC, including nulls, underneath the isolated `data/gwas-extension/`,
 `logs/gwas-extension/` and `results/gwas-extension/` directories.
+
+Run the repository and extension output checks from the root with the
+same runtime paths.
+
+```bash
+python -m pytest -q tests exploratory/gwas-extension/test_release.py
+Rscript -e 'testthat::test_dir("tests/testthat", stop_on_failure = TRUE)'
+```
+
+The extension's [report](../../results/gwas-extension/extension_report.pdf),
+[full association table](../../results/gwas-extension/associations.tsv.gz),
+[gene-level hits](../../results/gwas-extension/bonferroni_genes.tsv),
+and [restart record](RECOVERY.md) accompany the admission manifest.

@@ -47,7 +47,7 @@ def endpoint_admission(wildcards):
 rule all:
     input:
         f"{OUT}/primary.tsv", f"{OUT}/associations.tsv.gz", f"{OUT}/lodo_stability.tsv",
-        f"{OUT}/summary.json", expand(f"{OUT}/{{trait}}.gp.tsv", trait=TRAITS)
+        f"{OUT}/summary.json", f"{OUT}/extension_report.pdf", expand(f"{OUT}/{{trait}}.gp.tsv", trait=TRAITS)
 
 
 rule atlas_preflight:
@@ -263,8 +263,9 @@ rule magma_gene_property:
 
 rule collect_extension:
     input:
-        associations=expand(f"{DATA}/{{trait}}/track_a.{{variant}}.tsv", trait=TRAITS, variant=START)
-        + expand(f"{DATA}/{{trait}}/{{analysis}}.tsv", trait=TRAITS, analysis=["robustness", "spearman"]),
+        track_a=expand(f"{DATA}/{{trait}}/track_a.{{variant}}.tsv", trait=TRAITS, variant=START),
+        influence=expand(f"{DATA}/{{trait}}/influence.{{variant}}.tsv", trait=TRAITS, variant=START),
+        sensitivity=expand(f"{DATA}/{{trait}}/{{analysis}}.tsv", trait=TRAITS, analysis=["robustness", "spearman"]),
         complement=expand(f"{OUT}/{{trait}}.gp.tsv", trait=TRAITS),
     output:
         primary=f"{OUT}/primary.tsv", associations=f"{OUT}/associations.tsv.gz",
@@ -275,3 +276,41 @@ rule collect_extension:
         f"{LOG}/collect.qc.json"
     script:
         "collect_extension.py"
+
+
+rule extension_publication:
+    input:
+        primary=rules.collect_extension.output.primary, associations=rules.collect_extension.output.associations,
+        lodo=rules.collect_extension.output.lodo, summary=rules.collect_extension.output.summary,
+        complement=expand(f"{OUT}/{{trait}}.gp.tsv", trait=TRAITS),
+        annotations="data/raw/metadata/gene_annotations.parquet",
+        magma_qc=expand(f"{LOG}/{{trait}}.magma.qc.json", trait=TRAITS),
+        gene_gate=expand(f"{DATA}/{{trait}}/gene_gate.json", trait=TRAITS),
+        equivalence=expand(f"{DATA}/{{trait}}/equivalence.json", trait=TRAITS),
+        scores=expand(f"{DATA}/{{trait}}/magma.genes.out", trait=TRAITS),
+        specificities=expand(f"{DATA}/{{trait}}/specificity/primary.tsv", trait=TRAITS),
+        influence=expand(f"{DATA}/{{trait}}/influence.primary.tsv", trait=TRAITS),
+    output:
+        qc_table=f"{OUT}/_qc.qmd", primary_table=f"{OUT}/_primary.qmd", influence_table=f"{OUT}/_influence.qmd",
+        bonferroni=f"{OUT}/bonferroni_genes.tsv",
+        ranked=f"{OUT}/figures/primary_ranked.png", sensitivity=f"{OUT}/figures/sensitivity.png",
+        influence=f"{OUT}/figures/influence.png",
+    log:
+        f"{LOG}/publication.qc.json"
+    params:
+        endpoints=TRAITS
+    script:
+        "publication.py"
+
+
+rule extension_report:
+    input:
+        source=f"{DIR}/extension_report.qmd",
+        tables=[rules.extension_publication.output[name] for name in ("qc_table", "primary_table", "influence_table")],
+        figures=[rules.extension_publication.output[name] for name in ("ranked", "sensitivity", "influence")],
+    output:
+        f"{OUT}/extension_report.pdf"
+    log:
+        f"{LOG}/report.qc.json"
+    script:
+        "render_report.py"
