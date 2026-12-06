@@ -101,3 +101,14 @@ common eligible exact counts for each gene. These are positional
 coverage counts. The positional per-gene denominator for unmatched
 GRCh38 rows is unavailable. Diagnostic output paths are distinct from
 the prepared GWAS inputs and gate stamps.
+
+## Approval of the primary common-variant protocol
+
+The human approved the 6 December common-variant protocol for PD and
+directed use of the same SNP eligibility, exact matching and 20% loss
+threshold for AD and European ALS. The dated amendment in
+[analysis_plan.md](../analysis_plan.md) freezes the common primary input
+and release-specific sample-size fields. The earlier 22.77% all-variant
+PD failure stays archived. Production G1, trait QC and the verified
+reference annotation are prerequisites for definitive gene analysis.
+G1 and G2 remain prerequisites for disease enrichment.

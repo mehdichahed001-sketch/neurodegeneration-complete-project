@@ -16,6 +16,32 @@ with per-variant `N_effective`. Verify the sample-size convention for each
 release against MAGMA v1.10. Use rsIDs, MAGMA v1.10, European 1000 Genomes LD, and the reference-panel GRCh37
 coordinates with a 35 kb upstream and 10 kb downstream window.
 
+### 6 December amendment for primary MAGMA inputs
+
+The human approved the common-variant protocol for primary PD MAGMA
+and the same criteria for AD and European ALS before any definitive
+MAGMA gene analysis or disease enrichment. Use strictly MAF > 0.01
+from each checksum-verified GWAS release. Establish the common
+eligibility denominator from the release before checking LD overlap.
+Keep unique exact rsIDs with a unique same-chromosome match in the
+EUR panel. Hold a trait when more than 20% of its independently
+eligible common variants are unmatched. Record exclusions and the
+unmatched count against both the eligible and full-release totals.
+
+Use per-variant `N_cases + N_controls` for PD and `n_cas + n_con`
+for AD. Use the original European ALS file's submitter-provided
+stratum-summed `N_effective`. Check the fields against the full file
+and stop the affected trait for unresolved sample sizes. The historic
+all-variant PD audit remains archived. Under the approved protocol,
+PD lead variants `rs34637584` (LRRK2, MAF 0.005) and `rs76763715`
+(MAF 0.007) are excluded, and the other exclusions are recorded in
+[the coverage audit](docs/INSPECTION.md#common-variant-coverage-results-for-approval).
+
+Reference annotation and GWAS input preparation can proceed independently.
+Definitive MAGMA gene analysis follows production G1 and the applicable
+trait input checks. Disease cell-type enrichment still requires G1,
+G2, and the common gene universe.
+
 Use continuous MAGMA gene-level z-scores over the common protein-coding,
 autosomal Entrez universe. Use GENCODE v41 GRCh38 for gene biotype and
 autosomal status, and dated HGNC for Entrez. Audit versioned IDs, unmatched

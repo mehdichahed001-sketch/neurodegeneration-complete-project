@@ -1,6 +1,6 @@
 # Questions for human review
 
-## PD-only coverage hold
+## PD production prerequisites
 
 The completed PD Catalog payload (GCST009325) passed MD5 and gzip checks.
 Pre-shutdown Snakemake preflight found at most 13,469,708 possible EUR LD
@@ -12,10 +12,11 @@ unique reference synonyms. It still left **22.77%** of the original
 rows unmatched. The separate proposed MAF > 0.01 diagnostic left
 **1.76%** unmatched among independently eligible common variants.
 It retained 86 of the 90 published lead SNPs, with two present leads
-below the frequency cut, including `rs34637584`. The original PD
-stop remains in force. Do you approve the common-variant proposal
-for definitive PD MAGMA once the independent workflow prerequisites
-are met? See the [coverage results](INSPECTION.md#common-variant-coverage-results-for-approval).
+below the frequency cut, including LRRK2 `rs34637584`. The human
+approved the common-variant protocol for primary PD MAGMA and its
+application to AD and ALS. The original all-variant audit remains
+archived. Production G1 and trait QC still govern when MAGMA gene
+analysis can run. See the [coverage results](INSPECTION.md#common-variant-coverage-results-for-approval).
 
 The recovery authorization allows independent acquisitions,
 atlas validation and AD and European ALS preflight. The PD
