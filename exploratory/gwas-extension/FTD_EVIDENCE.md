@@ -42,10 +42,11 @@ file-specific filter manifest. The paper's approximately 18 million
 post-imputation overlapping discovery markers describe an earlier
 stage than the public file's 6,341,525 additive tests. The
 published information does not permit independent row-level MAF
-verification or a count reconciliation at the MAF step. The protocol
-therefore keeps FTD held pending study EAF or checksum-specific
-publisher confirmation of the applied threshold. Panel frequencies
-are excluded as evidence of study MAF.
+verification or a count reconciliation at the MAF step. The initial freeze held FTD for artifact-level confirmation. The project
+owner subsequently accepted documented upstream filtering for this
+exact file in the [approved amendment](FTD_AMENDMENT.md). Per-SNP study
+MAF remains unobserved, and panel frequencies are excluded as evidence
+of study MAF.
 [Study PDF, Variant-level QC and Association analyses](https://discovery.ucl.ac.uk/id/eprint/10193780/1/PIIS0002929724001800.pdf#page=6) ·
 [Versioned deposit API](https://api.figshare.com/v2/articles/25600692/versions/1)
 

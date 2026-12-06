@@ -117,8 +117,8 @@ genome-wide payload eligible for this protocol was identified.
 
 LBD and HD passed the checks on their complete harmonized files. Remaining
 source-to-harmonized checks and analysis gates are separate. FTD has
-verified discovery identity and nominal N, with artifact-level MAF confirmation
-still required. Ataxias and 5q SMA remain gated pending a named eligible dataset.
+verified discovery identity and nominal N. The [approved amendment](FTD_AMENDMENT.md)
+accepts published upstream MAF filtering for its checksum-pinned artifact. Ataxias and 5q SMA remain gated pending a named eligible dataset.
 Ancestry metadata establish a plausible LD population for the three named
 files. The frozen threshold is applied only to independently eligible variants
 over the complete release, after resolving harmonization and identifiers.
