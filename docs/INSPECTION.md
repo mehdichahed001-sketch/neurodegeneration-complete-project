@@ -943,3 +943,9 @@ the pinned EUR GRCh37 LD block catalog. The inventory records the file
 schemas, observed block and donor support, and the implementation checks
 pending for each proposed model. No enhancement fits were run.
 [Design asset review](../exploratory/scientific-enhancement/FEASIBILITY.md)
+
+The primary attrition Parquet contains `entrez` and `variant`. The frozen
+extension crosswalk `data/gwas-extension/atlas/full_map.tsv` supplies the
+unique `ensembl_id` associated with each eligible `entrez`. Its digest is
+verified against the frozen admission manifest. The enhancement uses the
+crosswalk to find cube rows without changing the mapped primary gene set.

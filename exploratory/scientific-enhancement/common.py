@@ -134,6 +134,9 @@ def verify(cfg):
     require(len(snps) == 3 and snps.loss_fraction.le(snp_limit).all(), "Anchor SNP losses")
     admission = load("exploratory/gwas-extension/admission_manifest.json")
     require(set(admission["eligible_endpoints"]) == set(EXT), "Extension admission differs")
+    mapping = "data/gwas-extension/atlas/full_map.tsv"
+    mapping_digest = sha(mapping)
+    require(mapping_digest == admission["analysis_assets_sha256"][mapping], "Frozen atlas crosswalk changed")
     for trait in EXT:
         gate = load(f"data/gwas-extension/{trait}/gene_gate.json")
         require(gate["status"] == "passed" and gate["legacy_primary_check"]["passed"]
@@ -152,6 +155,7 @@ def verify(cfg):
             "implementation_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
             "utc": datetime.now(timezone.utc).isoformat(), "verified_files_by_ledger": counts,
             "input_ledgers": {str(p): sha(p) for p in ledgers}, "models_sha256": sha(DESIGN / "models.yaml"),
+            "atlas_crosswalk_sha256": mapping_digest,
             "code_sha256": code, "software": {name: version(name) for name in
                 ("numpy", "scipy", "pandas", "pyarrow", "zarr", "snakemake", "matplotlib")},
             "magma_md5": sha("ref/bin/magma", "md5")}

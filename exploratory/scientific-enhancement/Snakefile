@@ -52,7 +52,7 @@ rule donor_track:
 
 rule verify:
     input:
-        FROZEN, PY, PINNED, "results/qc/independent_magma.tsv",
+        FROZEN, PY, PINNED, "results/qc/independent_magma.tsv", "data/gwas-extension/atlas/full_map.tsv",
         expand("logs/gwas-extension/{trait}.magma.qc.json", trait=["lbd", "ftd", "hd"])
     output:
         VERIFIED
