@@ -175,3 +175,26 @@ three R package-example assertions passed. The R example still
 emitted stack-imbalance warnings. A synthetic PD payload verified the
 GWAS preparation rule and output schema. Full GWAS sample-size audits
 and LD coverage checks remain pending. MAGMA was not run.
+
+### Duplicate-writer audit and recovery
+
+The live process audit found two curl processes with writable descriptors
+for the Heart H5AD partial. One was an orphaned legacy process using
+curl's internal retries. The other was the current lock-owning transfer.
+The orphan alone was stopped. A subsequent descriptor audit found 12
+writers for 12 distinct project partials and zero duplicate writers.
+The other running transfers continued.
+
+| Tissue | Publisher bytes | Rejected bytes | Observed MD5 |
+| --- | ---: | ---: | --- |
+| Heart | 1,375,752,255 | 1,389,662,271 | `b16b942986ff4d964aff9a297e040cee` |
+| Bone Marrow | 1,222,840,322 | 1,222,840,322 | `205f2584fd2212b5ed612588858fe2fc` |
+| Pancreas | 865,149,287 | 865,149,287 | `0b24558c3efda33ec2e8efbeb9a1e1b6` |
+
+Each rejected copy was retained with a timestamped `.rejected` suffix,
+and one fresh locked download was started for each tissue. The cause
+of the Bone Marrow and Pancreas checksum failures was unverified.
+Stomach completed and matched the publisher MD5. A partial atlas-scope
+inspection reverified Stomach, Ear, Kidney, Testis and both annotation
+files. Its four tissues contain 54,282 droplet cells and 154,629,883
+stored corrected-layer entries. Full-atlas validation remains pending.

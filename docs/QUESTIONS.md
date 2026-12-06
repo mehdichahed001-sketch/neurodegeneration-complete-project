@@ -28,7 +28,7 @@ See [ACCESS_LOG.md](ACCESS_LOG.md) for the retry outcomes.
 
 ## Independent validation still pending
 
-- Verify the remaining 25 tissue files, the full droplet count, atlas-wide
+- Verify the remaining tissue files, the full droplet count, atlas-wide
   corrected nnz, feature coverage, and exact assay and positive-control
   labels against the H5ADs. The previous GENCODE and library-size decisions
   are recorded in [DECISIONS.md](DECISIONS.md).
@@ -41,3 +41,6 @@ See [ACCESS_LOG.md](ACCESS_LOG.md) for the retry outcomes.
   recorded in [INSPECTION.md](INSPECTION.md).
 - Recheck the reproducible R stack-imbalance warning in the production
   G1 run. The package smoke test and the fixture comparison completed.
+- Heart, Bone Marrow and Pancreas copies failed publisher MD5. The
+  rejected bytes are retained beside the fresh transfers. These tissues
+  must pass verification before production atlas validation.
