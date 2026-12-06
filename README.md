@@ -86,6 +86,19 @@ and verify all listed inputs, or pass individual manifest keys as arguments.
 The downloader retains partial files for resumption and logs verified bytes
 and MD5 values to `logs/download_all.qc.json`.
 
+Run `python3 workflow/scripts/resume_open_inputs.py` to queue the public
+atlas and GWAS downloads with separate concurrency limits. While that queue
+is running, `python3 workflow/scripts/validate_completed_inputs.py --wait`
+runs each independent Snakemake preflight as its input files arrive. The
+watcher uses the `snakemake` and `Rscript` available on `PATH`. The
+downloader locks each file through all retries and passes that lock to curl
+so it survives a parent interruption.
+
+For a known checksum rejection, pass the affected manifest keys to
+`resume_open_inputs.py --restart-invalid`. It retains each complete-sized
+or oversized partial that fails the publisher MD5 and starts a fresh
+transfer. Smaller partials retain their resume offsets.
+
 Use the same downloader to resume M2. To reattempt the blocked archive
 individually, run `bash workflow/scripts/download_all.sh seismic_all_data`.
 Record verified digests and inspect the available files with the atlas

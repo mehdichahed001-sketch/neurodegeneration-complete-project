@@ -3,6 +3,7 @@ set -euo pipefail
 
 cd "$(dirname "$0")/../.."
 python3 - "$@" <<'PY'
+import argparse
 import csv
 import fcntl
 import hashlib
@@ -16,7 +17,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 
-def download(partial, row, result):
+def download(partial, row, result, lock_fd):
     """Resume at the current file length on each independent curl attempt."""
     attempts = result["attempts"] = []
     expected_size = int(row["bytes"]) if row["bytes"] else None
@@ -29,7 +30,7 @@ def download(partial, row, result):
             "--user-agent", "TS2-Enrichment-Research/1.0 (research input verification)",
             "--connect-timeout", "20", "--speed-limit", "1", "--speed-time", "60",
             "--continue-at", "-", "--output", str(partial), row["source_url"],
-        ])
+        ], pass_fds=(lock_fd,))
         end = partial.stat().st_size if partial.exists() else 0
         attempts.append({"start_bytes": start, "end_bytes": end, "curl_exit": transfer.returncode})
         if end < start:
@@ -39,6 +40,25 @@ def download(partial, row, result):
         if attempt < 3:
             time.sleep(2**attempt)
     transfer.check_returncode()
+
+
+def checksum(path):
+    with path.open("rb") as handle:
+        return hashlib.file_digest(handle, "md5").hexdigest()
+
+
+def keep_rejected_partial(partial, row, result):
+    if not partial.exists() or not row["bytes"] or partial.stat().st_size < int(row["bytes"]):
+        return
+    digest = checksum(partial)
+    if digest == row["md5_expected"]:
+        return
+    timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+    rejected = partial.with_name(f"{partial.name}.rejected.{timestamp}")
+    partial.rename(rejected)
+    result["rejected_partial"] = {"path": str(rejected), "md5": digest, "bytes": rejected.stat().st_size}
+    print(f"Retained checksum-rejected {row['key']} at {rejected}", flush=True)
+
 
 directories = {
     "atlas": "data/raw/atlas",
@@ -50,7 +70,14 @@ directories = {
 with Path("config/inputs.tsv").open(newline="") as handle:
     manifest = {row["key"]: row for row in csv.DictReader(handle, delimiter="\t")}
 
-keys = sys.argv[1:] or list(manifest)
+parser = argparse.ArgumentParser()
+parser.add_argument("--restart-invalid", action="store_true",
+                    help="retain a full-sized or oversized partial that fails MD5 and download a fresh copy")
+parser.add_argument("keys", nargs="*")
+args = parser.parse_args()
+if args.restart_invalid and not args.keys:
+    parser.error("--restart-invalid requires explicit input keys")
+keys = list(dict.fromkeys(args.keys or manifest))
 unknown = set(keys) - manifest.keys()
 if unknown:
     sys.exit("Unknown input keys: " + ", ".join(sorted(unknown)))
@@ -78,9 +105,10 @@ try:
                 fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
                 output = destination if destination.exists() else partial
                 if output == partial:
-                    download(partial, row, result)
-                with output.open("rb") as handle:
-                    result["md5"] = hashlib.file_digest(handle, "md5").hexdigest()
+                    if args.restart_invalid:
+                        keep_rejected_partial(partial, row, result)
+                    download(partial, row, result, lock.fileno())
+                result["md5"] = checksum(output)
                 result["bytes"] = output.stat().st_size
                 if result["md5"] != expected or (
                     row["bytes"] and result["bytes"] != int(row["bytes"])
@@ -92,13 +120,18 @@ try:
             result["utc"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
             qc["files_verified"] += 1
             print(f"Verified {key} ({result['bytes']} bytes)", flush=True)
+        except BlockingIOError:
+            result["status"] = "busy"
+            print(f"{key}: owned by another download; no retry started", flush=True)
         except (OSError, ValueError, subprocess.CalledProcessError) as error:
             result["status"] = "failed"
             result["error"] = str(error)
             result["partial_bytes"] = partial.stat().st_size if partial.exists() else 0
             print(result["error"], file=sys.stderr, flush=True)
 finally:
-    qc_path.write_text(json.dumps(qc, indent=2) + "\n")
+    temporary = qc_path.with_suffix(f".{os.getpid()}.tmp")
+    temporary.write_text(json.dumps(qc, indent=2) + "\n")
+    temporary.replace(qc_path)
 if qc["files_verified"] != qc["files_requested"]:
     sys.exit(1)
 PY
