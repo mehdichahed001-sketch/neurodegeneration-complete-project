@@ -56,11 +56,10 @@ See [ACCESS_LOG.md](ACCESS_LOG.md) for the retry outcomes.
   corrected nnz, feature coverage, and exact assay and positive-control
   labels against the H5ADs. The previous GENCODE and library-size decisions
   are recorded in [DECISIONS.md](DECISIONS.md).
-- Complete the open AD transfer and the biological payload audits still
-  pending. The original European ALS payload passed checksum, gzip,
-  sample-size and EUR LD preflight. The harmonised ALS companion passed
-  MD5 and gzip checks. PD passed its per-variant sample-size check and
-  failed the LD preflight. Refetched metadata
+- The full AD release passed checksum, gzip, per-variant sample-size and
+  common-variant coverage QC. European ALS and PD passed the approved
+  common-variant input checks. PD's original all-variant audit remains
+  archived. Refetched metadata
   checksums differ from the sidecar ledgers, while the biological
   payload expectations agree. See [INSPECTION.md](INSPECTION.md).
 - Recheck the reproducible R stack-imbalance warning in the production

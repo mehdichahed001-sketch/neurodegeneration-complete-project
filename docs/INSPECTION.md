@@ -612,18 +612,19 @@ The remaining reference SNPs lie outside the annotation windows.
 Reference annotation used no disease summary statistics.
 
 The approved protocol produced the following primary input tables.
-The denominator and coverage rates agree with the earlier diagnostic.
-Every retained p-value and sample size was independently compared
-with the original prepared table for its rsID and matched exactly.
+The PD and ALS denominators and coverage rates agree with the earlier
+diagnostic. Their retained p-values and sample sizes matched the
+original prepared tables for their rsIDs. AD was checked directly
+against the harmonised source by rsID.
 
 | Release | Independently eligible | Unmatched | Primary SNPs written | Exported per-variant N |
 | --- | ---: | ---: | ---: | --- |
 | PD GCST009325 | 8,286,389 | 145,797 (1.7595%) | 8,140,592 | `N_cases + N_controls`, 794–482,730 |
 | European ALS GCST90027164 | 7,143,348 | 67,905 (0.9506%) | 7,075,443 | `N_effective`, 40,949–80,713 |
-| AD GCST90027158 | Pending full payload | Pending | Pending | `n_cas + n_con`, full-release verification pending |
+| AD GCST90027158 | 8,533,294 | 612,460 (7.1773%) | 7,920,834 | `n_cas + n_con`, 42,140–487,511 |
 
 MAGMA v1.10's decision to discard SNPs with submitted N < 50
-was observed in the isolated command check. Both prepared inputs
+was observed in the isolated command check. All three prepared inputs
 have zero such rows. The production gene rule logs MAGMA's actual
 valid reference SNP count against the independently eligible
 denominator and applies the same 20% limit. A dry run showed that
@@ -655,3 +656,35 @@ columns and returns `cell_type`, `pvalue` and `FDR` computed across
 its tested cell types. Atlas metadata already shows the exact
 labels `b cell` and `t cell` for the contingency lymphocyte control.
 [Published archive](https://zenodo.org/records/15582078)
+
+## Full AD payload and input QC
+
+The open Bellenguez Stage I harmonised GRCh38 payload
+`35379992-GCST90027158-MONDO_0004975.h.tsv.gz` contains 21,101,022
+rows. It passed gzip integrity and publisher MD5
+`e2c8be73b5aa7698c5e8878ae607fe85` at 1,140,755,970 bytes.
+The audit used `hm_rsid`, `hm_chrom`, `hm_pos`, the harmonised
+allele fields, and `hm_effect_allele_frequency`. The file supplies
+`p_value`, `beta`, `standard_error`, `n_cas` and `n_con`. The
+header contains no INFO field. It reports one zero p-value, for
+`rs747519137`. That row is absent from the export, which required
+zero p-value floors. An independent full-source comparison found
+the exact per-variant N and p-values within floating-point rounding
+for all 7,920,834 exported rsIDs.
+
+The full-release bounds are 20,301–85,934 for `n_cas` and
+21,839–401,577 for `n_con`. Both fields were positive integers
+for every row. The observed maximum of 487,511 uses 85,934 cases
+and 401,577 controls in the same variant, consistent with the
+clinical plus proxy case total in the study metadata. The
+primary MAGMA table uses the sum from each variant's own row.
+
+The sequential exclusions were 105,041 unusable coordinates
+or allele pairs, 7,510 duplicate variants and 12,455,177 rows
+at or below MAF 1%. No other release-QC exclusions remained.
+Among the 8,533,294 independently eligible variants, 16 lacked
+an rsID, 6,574 had a repeated release rsID, 605,869 lacked an
+exact EUR reference rsID, and one disagreed on chromosome.
+The 612,460 unmatched variants were 7.1773% of eligible variants
+and 2.9025% of all release rows. The accepted table SHA-256 is
+`e264847735fa2a6ddc753a315900d46dbdb2c28f60165c1d3bda8ce80a83891b`.

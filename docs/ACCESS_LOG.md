@@ -442,3 +442,13 @@ and lymphocyte preparation retain the full Zenodo archive
 MD5 prerequisite. G2's fixture tested ordinary positive controls,
 an eligible beta-cell control failure, and the lymphocyte
 fallback for an ineligible beta-cell group.
+
+### AD input QC complete
+
+The staged Bellenguez download passed gzip integrity and publisher
+MD5, then was published at the recorded raw path at
+15:28:43 UTC on 6 December. The original 773,030,012-byte partial
+remains alongside the verified file. The full release passed the
+6 December common-variant input QC. The workflow issued the AD
+primary MAGMA input, and the production runner advanced to waiting
+for the full atlas. [AD audit](INSPECTION.md#full-ad-payload-and-input-qc)

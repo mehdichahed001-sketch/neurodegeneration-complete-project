@@ -9,17 +9,23 @@ We used the Tabula Sapiens 2.0 Figshare release (27921984), targeting the full d
 
 | Trait and source | GWAS Catalog accession | European cohort | Build | Variant-level N used by MAGMA |
 |:--|:--|:--|:--|:--|
-| AD, Bellenguez et al. Stage I | GCST90027158 | 39,106 clinical cases, 46,828 proxy cases, 401,577 controls | GRCh38 | `n_cas + n_con`; complete payload QC pending |
+| AD, Bellenguez et al. Stage I | GCST90027158 | 39,106 clinical cases, 46,828 proxy cases, 401,577 controls | GRCh38 | `n_cas + n_con` |
 | PD, Nalls et al. public release | GCST009325 | 15,056 diagnosed cases, 18,618 UK Biobank proxy cases, 449,056 controls | Harmonised GRCh38 | `N_cases + N_controls` |
 | ALS, van Rheenen et al. original European release | GCST90027164 | 27,205 cases, 110,881 controls | GRCh37 | Submitter's stratum-summed `N_effective` |
 
-The open PD release excludes 23andMe and the Nalls 2014 contribution. The AD counts are from the Stage I publication and accession metadata. The AD MAGMA input uses variant-level counts from the harmonised file after its checksum and biological QC pass. [AD study](https://www.nature.com/articles/s41588-022-01024-z) · [PD accession](https://www.ebi.ac.uk/gwas/studies/GCST009325) · [PD public cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC7379325/) · [ALS study](https://www.nature.com/articles/s41588-021-00973-1)
+The open PD release excludes 23andMe and the Nalls 2014 contribution. AD used the harmonised Stage I release. Its largest observed per-variant N was 487,511, from 85,934 clinical and proxy cases combined and 401,577 controls. [AD study](https://www.nature.com/articles/s41588-022-01024-z) · [PD accession](https://www.ebi.ac.uk/gwas/studies/GCST009325) · [PD public cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC7379325/) · [ALS study](https://www.nature.com/articles/s41588-021-00973-1)
 
 Risk is represented by continuous MAGMA gene-level z-scores. The planned disease universe is the intersection of autosomal, protein-coding genes with retained atlas specificity, a unique HGNC Ensembl-to-Entrez mapping, and a score for each of the three traits. The descriptive Bonferroni list uses gene-level p < 0.05 divided by the size of that universe.
 
 ## 2. Analysis setup
 
 We verify each source payload against the input manifest. Primary MAGMA inputs follow the amendment frozen in repository commit `5a49484`. We select variants with GWAS-reported MAF > 1% after checking the release's variant identity, p-value and sample-size fields. The independently eligible common variants form the denominator for reference coverage. We retain unique exact rsIDs on the same chromosome in the European 1000 Genomes LD panel. A trait stops if more than 20% are unmatched. For zero p-values with usable effect estimates and standard errors, we recompute the p-value in log space. The minimum exported p-value is $10^{-300}$. MAGMA v1.10 uses the SNP-wise mean model, per-variant N, and the same GRCh37 reference annotation for all traits, extending genes 35 kb upstream and 10 kb downstream. The common-variant cut excludes rare signals, including PD lead LRRK2 rs34637584 (MAF 0.005). [MAGMA manual](https://github.com/cadeleeuw/MAGMA/blob/main/documentation/manual_v1.10.pdf) · [Common-variant protocol precedent](https://doi.org/10.1038/s41531-025-00933-0)
+
+| Trait | Independently eligible common variants | Exact EUR matches | Unmatched |
+|:--|--:|--:|--:|
+| AD | 8,533,294 | 7,920,834 | 7.18% |
+| PD | 8,286,389 | 8,140,592 | 1.76% |
+| ALS | 7,143,348 | 7,075,443 | 0.95% |
 
 Atlas preparation uses the DecontX-corrected count layer. The first sparse pass applies the 10% mitochondrial-count limit, checks corrected library sizes, and derives one normalization target from the median of eligible positive library sizes across the full atlas. The second pass scales each library to that target, applies $\log_2(x+1)$, and accumulates cell counts, sums, sums of squares, and detection counts by donor, tissue, cell type and assay. The primary specificity groups pool tissues by cell-type label and require at least 20 cells from at least two donors. Genes require detection in at least 10 retained cells and an unweighted mean of retained group means of at least 0.01. GENCODE v41 supplies feature annotations. The dated HGNC mapping defines the Entrez join, excluding ambiguous mappings.
 
