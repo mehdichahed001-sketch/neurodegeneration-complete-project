@@ -413,8 +413,10 @@ rule audit_gene_attrition:
 
 rule audit_gene_score_overlap:
     input:
+        attrition=rules.audit_gene_attrition.output.summary,
         mapped=rules.audit_gene_attrition.output.mapped,
         magma=expand("data/magma/{trait}.genes.out", trait=disease_traits),
+        coverage=expand("data/gwas/common_coverage/{trait}.genes.tsv", trait=disease_traits),
     output:
         "results/qc/gene_attrition_score_overlap.tsv",
     params:

@@ -20,6 +20,11 @@ Report the MAGMA coverage losses under their own heading. The last row
 retains the existing M5 overlap safeguard. Such losses can reflect
 reference or GWAS coverage as well as technical omissions. The proposal
 does not reclassify missing scores as allowable exclusions.
+To distinguish coverage from possible score loss, the score audit also
+counts genes in the MAGMA gene-location file and genes with at least
+one approved common SNP in their annotated window. It reports genes
+with preflight SNP support but no score separately, using the number
+with preflight support as that diagnostic's denominator.
 
 Tabulate all GENCODE biotypes, chromosome eligibility, the ≥10-cell
 detection filter and the ≥0.01 unweighted mean of group-level log
@@ -61,3 +66,22 @@ dated HGNC file. The primary variant lost 165 of 15,260 at that step.
 [All variant counts](../results/qc/gene_attrition.tsv) ·
 [Biotype counts by variant](../results/qc/gene_attrition_by_biotype.tsv) ·
 [Original failed QC](../results/qc/original_specificity)
+
+## Independent MAGMA score coverage
+
+MAGMA scored 18,201 AD genes, 18,246 PD genes and 18,047 European ALS
+genes. The post-run SNP losses were 7.18%, 1.76% and 0.95% of
+independently eligible common variants, respectively. All submitted
+SNPs were accepted for each trait.
+[Independent MAGMA QC](../results/qc/independent_magma.tsv)
+
+Across all variants and traits, every mapped gene with preflight SNP
+support had a MAGMA score, and every scored mapped gene had preflight
+support. The common three-trait intersection lost 1.44–1.66% of
+mapped genes across variants. For primary, 14,857 of 15,095 mapped
+genes had all three scores. Of the 238 missing any score, 135 were
+absent from the reference gene-location file and 103 had no approved
+SNP in their window for at least one trait. This audit reports
+provisional counts. The current atlas stop still holds, the production
+gene universe has not been built, and enrichment has not run.
+[Per-variant score coverage](../results/qc/gene_attrition_score_overlap.tsv)

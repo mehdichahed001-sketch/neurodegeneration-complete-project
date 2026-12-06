@@ -862,3 +862,26 @@ They cannot establish exact-release MAGMA concordance.
 [seismic methods and acknowledgments](https://pmc.ncbi.nlm.nih.gov/articles/PMC12488993/)
 The archived PD file has `GENE` and `ZSTAT` columns and gene-level
 sample sizes that differ from the primary public release's per-variant N.
+
+### PD cross-input MAGMA comparison
+
+On the 18,223 shared Entrez genes, the public-cohort PD z-scores and
+the seismic archive's PD z-scores had Pearson r = 0.93765. The
+public-cohort run scored 18,246 genes, and the archive scored 18,508.
+The comparison falls below the 0.95 reference target for exact-input
+reproduction. The inputs differ in cohort coverage, MAGMA version,
+and the approved common-variant eligibility rule. The contribution
+of each difference to the correlation was not isolated.
+[seismic methods and acknowledgments](https://pmc.ncbi.nlm.nih.gov/articles/PMC12488993/)
+
+### Completed independent MAGMA gene QC
+
+MAGMA v1.10 scored 18,201 genes for Bellenguez AD, 18,246 for public
+Nalls PD and 18,047 for European van Rheenen ALS. The preflight counts
+of gene windows with common SNPs agreed with final scored gene counts.
+Among the five lowest gene-level p-values were PVRL2, BIN1 and CR1
+for AD, SNCA, NSF and GAK for PD, and MOB3B, SCFD1 and C9orf72 for ALS.
+The symbols are those from the MAGMA gene-location file. These are
+descriptive gene-model checks. The independent run finished in
+26 minutes 52 seconds on the existing pinned Python environment.
+[QC counts](../results/qc/independent_magma.tsv)

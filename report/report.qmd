@@ -37,7 +37,7 @@ We use the pinned seismicGWAS 1.0.0 implementation as the reference for the spar
 
 The primary model regresses gene-level MAGMA z-score on cell-type specificity with an intercept. The analytic null is a non-positive slope. The alternative is a positive slope, evaluated by a one-sided t test with Benjamini–Hochberg adjustment within each trait, specificity variant and analysis. The primary significance criterion is FDR < 0.05. The MAGMA gene-property model conditioned on mean expression is a complementary LD-aware analysis.
 
-Production G1 passed after correcting normal-tail underflow. All 71 cell types met the rank threshold, and the maximum absolute difference was $5.55\times10^{-16}$. The subsequent full-atlas specificity QC stopped the workflow. The primary filters retained 20,609 of 61,806 features, a loss of 66.66% against the frozen 10% limit. Definitive MAGMA gene analysis, G2 and disease enrichment remain pending.
+Production G1 passed after correcting normal-tail underflow. All 71 cell types met the rank threshold, and the maximum absolute difference was $5.55\times10^{-16}$. The subsequent full-atlas specificity QC stopped the workflow. The primary filters retained 20,609 of 61,806 features, a loss of 66.66% against the frozen 10% limit. Independent MAGMA gene scoring passed the trait-specific QC checks for AD, PD and European ALS. The primary audit found no missing cube features or nonfinite specificity vectors. Among 15,260 expression-eligible autosomal protein-coding genes, 15,095 mapped uniquely and 14,857 had scores for all three traits. These audit counts are provisional while the stage-specific loss denominators are under review. G2 and disease enrichment remain gated.
 
 ## 4. Interpretation and follow-up
 
