@@ -469,7 +469,7 @@ inspection. The staged copy became the verified release input.
 The superseded sequential transfer was stopped with its partial
 preserved. The Eye annotation discrepancy stopped the production
 runner while it was waiting for atlas inputs. Spleen, Vasculature
-and Zenodo continue independently. [Scientific review](QUESTIONS.md#eye-microglial-annotation-and-anatomical-provenance)
+and Zenodo continue independently. [Scientific review](QUESTIONS.md#eye-microglial-annotation-decision)
 
 ### All 28 atlas tissue files verified
 
@@ -489,3 +489,11 @@ members, and both passed CRC. A complete acquisition-only manifest
 check recomputed the checksum of every payload and verified all
 37 inputs. Production G2 awaits the upstream atlas review and gate.
 [Archive inspection](INSPECTION.md#positive-control-archive-and-package-input-schema)
+
+### Production restarted after the Eye decision
+
+The approved Eye protocol released the atlas hold. Full verification
+accepted the documented droplet and Smart-seq assay labels. The
+workflow calculated corrected libraries for all 28 tissues and
+constructed the sufficient-statistics cube after a string serialization
+fix for categorical gene metadata.

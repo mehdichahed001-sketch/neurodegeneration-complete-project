@@ -778,3 +778,16 @@ corrected stored entries.
 The acquisition-only watcher ran the metadata inspection with
 `--partial` and inventoried all 28 tissue files. The production
 atlas hold remains in effect pending the Eye annotation decision.
+
+### Production normalization
+
+Following approval, production input verification passed for all 28
+tissues. Cell QC retained 970,711 of 1,093,048 droplets. The global
+normalization target was 7,716 corrected counts, the median among
+eligible cells. The merged cube contains 2,606 base groups and all
+61,806 feature rows. Production Eye QC independently agrees with the
+marker audit's 331 eligible ocular-labelled droplets. The G1 draw
+contains 20,000 cells across all 28 tissues before group eligibility.
+Both streaming passes recorded per-tissue benchmarks. The peak
+single-job resident memory was 4,774 MB in cell QC and 5,240 MB in
+tissue statistics.
