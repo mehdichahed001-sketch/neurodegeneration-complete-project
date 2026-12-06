@@ -367,3 +367,26 @@ pinned package failed, so a persistent worker fetched the same pinned
 commit over Git for local installation. The fallback was receiving
 bytes at the checkpoint. The R package smoke test and full G1 were
 still pending.
+
+### Common-variant review checkpoint
+
+The resumed acquisition and validation sessions stayed active.
+Lung and Ovary completed and matched publisher MD5. The refreshed
+atlas-scope metadata inspection verified 19 tissues and both
+annotation files. These tissue files contain 505,763 droplet cells,
+1,676,111,976 stored corrected entries and the same 61,806-feature
+axis. Production atlas QC and G1 still require all 28 tissues.
+
+The pinned seismicGWAS source installation finished before use.
+The package-example smoke test passed all three assertions. The
+known R stack-imbalance warning recurred. The Python suite passed
+12 tests, including the restored R comparator fixture. The
+standardized T2D control still has 17,460 unique, usable gene rows.
+The seismic archive transfer is ongoing, so the LDL input for G2
+remains pending.
+
+The common-variant workflow completed on the full PD and original
+European ALS payloads. The independent AD diagnostic worker is
+waiting for the existing downloader's checksum-verified file.
+Coverage results and the unchanged PD hold are recorded in
+[INSPECTION.md](INSPECTION.md).

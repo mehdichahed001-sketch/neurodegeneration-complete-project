@@ -9,10 +9,13 @@ synonym candidate. The minimum loss was **22.78%**, above the brief's
 20% stop threshold. The subsequent one-to-one diagnostic added 924
 reciprocal coordinate and allele matches beyond exact rsIDs and
 unique reference synonyms. It still left **22.77%** of the original
-rows unmatched. The PD LD preflight stamp is absent. Which
-documented PD input or EUR LD matching approach should be reviewed
-before PD analysis proceeds? See the full breakdown in
-[INSPECTION.md](INSPECTION.md).
+rows unmatched. The separate proposed MAF > 0.01 diagnostic left
+**1.76%** unmatched among independently eligible common variants.
+It retained 86 of the 90 published lead SNPs, with two present leads
+below the frequency cut, including `rs34637584`. The original PD
+stop remains in force. Do you approve the common-variant proposal
+for definitive PD MAGMA once the independent workflow prerequisites
+are met? See the [coverage results](INSPECTION.md#common-variant-coverage-results-for-approval).
 
 The recovery authorization allows independent acquisitions,
 atlas validation and AD and European ALS preflight. The PD

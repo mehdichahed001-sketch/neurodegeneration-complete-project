@@ -545,3 +545,59 @@ The historical audit is archived byte-for-byte in
 `2da3d2f941b3db912efcd6f9022ff328b4780bd6df86924f5bdfffcef91e20cb`.
 The existing prepared PD input SHA-256 is
 `1b101fcf5d495bb59c38c55081aef14ca8fe3b3b3c47fb521f6fa59a036579e2`.
+
+## Common-variant coverage results for approval
+
+The predefined diagnostic used the same strict MAF > 0.01 criterion
+and 20% stop threshold for each selected release. Exact reference
+coverage was computed after establishing eligibility from the GWAS.
+The original PD all-variant stop remains recorded separately.
+
+| Selected release | Original rows | Eligible common | Exact EUR matches | Eligible unmatched |
+| --- | ---: | ---: | ---: | ---: |
+| PD GCST009325 | 17,443,094 | 8,286,389 | 8,140,592 | 145,797 (1.7595%) |
+| European ALS GCST90027164 original | 10,461,755 | 7,143,348 | 7,075,443 | 67,905 (0.9506%) |
+| AD GCST90027158 | Pending full download and MD5 | Pending | Pending | Pending |
+
+PD and ALS had zero missing or invalid GWAS allele frequencies in
+their complete inputs. PD had 42 rows in duplicate coordinate/allele
+groups and 44 rows sharing rsIDs. After excluding the variant duplicate
+rows, the frequency cut excluded a further 9,156,663 PD rows. The
+remaining common PD losses were 145,780 absent exact reference IDs,
+15 missing rsIDs and two repeated release rsIDs. ALS had no duplicate
+coordinate/allele or rsID rows. Its frequency cut excluded 3,318,407
+rows, and the eligible losses comprised 67,701 absent reference IDs
+and 204 missing rsIDs.
+
+PD coverage varied by chromosome. Eligible losses ranged from
+4,230 of 309,061 (1.37%) on chromosome 13 to 19,480 of 536,180
+(3.63%) on chromosome 5. For genome-wide significant PD variants
+(`p < 5e-8`), 260 of 3,415 eligible variants were unmatched (7.61%).
+For European ALS, 3 of 468 eligible genome-wide significant variants
+were unmatched. The per-trait diagnostic JSON retains the full
+chromosome and p-value strata.
+
+Of the 90 published PD lead signals, 88 were present by exact rsID
+in the public release, 86 met common eligibility, and all 86 of
+those matched the EUR BIM. Two leads were absent by exact rsID
+(`rs62333164` and `rs112485576`). Two present leads fell below the
+frequency cut, `rs76763715` (MAF 0.007) and `rs34637584` (MAF 0.005).
+The latter had p = 1.329e-12 in the public release. Twenty-one of the
+published leads reached p < 5e-8 in the public release, with 20 of
+them retained by the common diagnostic. This is lead-SNP coverage
+for the broader discovery study's published signals.
+
+The EUR reference populated 19,142 of 19,210 gene windows. PD
+exact matches populated 18,283 windows before the frequency cut
+and 18,246 after it. SNP–gene pairs fell from 9,283,940 to
+5,485,828. The corresponding ALS totals were 18,052 to 18,047
+windows and 6,354,167 to 4,708,530 SNP–gene pairs. These counts
+come from fixed positional windows, and each SNP may contribute
+to more than one window.
+
+Across the PD payload, observed `N_cases` was 363–33,674 and
+`N_controls` was 165–449,056. The largest observed per-variant
+sum was 482,730 with components 33,674 and 449,056 in the same
+row. Both fields were positive integers for every row. The
+release-wide maximum remains an upper bound. Each variant uses
+its own counts. No study-wide effective N was substituted.
