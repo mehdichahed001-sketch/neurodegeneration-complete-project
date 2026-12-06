@@ -1,27 +1,27 @@
 # Questions for human review
 
-## M2 stop on the mandatory Zenodo archives
+## Seismic archive access
 
-The latest 6 December retry returned HTTP 504 from the public download
-routes for the seismic and 1000 Genomes EUR LD archives. The seismic
-file API timed out after 85 seconds without supplying bytes, and the
-record's download-all route returned HTTP 403. M2 remains incomplete.
-Production M3 and the full-atlas G1 check are pending.
+The seismic archive's public download returned HTTP 504. A file API
+request timed out after 85 seconds without supplying bytes, and the
+record's download-all route returned HTTP 403. The EUR LD archive has
+since passed its publisher MD5 and ZIP CRC checks. The seismic archive
+is still required for the LDL control. Independent atlas and GWAS work
+may continue under the 6 December authorization.
 
-Can the two publisher archives be acquired from another connection or
-provided with these checksums?
+Can the seismic archive be acquired from another connection or provided
+with the publisher checksum?
 
 | Local path | Bytes | Publisher MD5 |
 | --- | ---: | --- |
 | `data/raw/zenodo/all_data.zip` | 6,256,534,587 | `cbb0b82b2ef0dfa4d7ebdfeed3930a28` |
-| `ref/g1000_eur.zip` | 505,745,085 | `b1d7683fad0b02a9b3e5c192b5e2a9c3` |
 
 From the repository root, the download helper uses the URLs and MD5
 values in the manifest. It also verifies archives already placed at the
 paths above and preserves resumable partial files.
 
 ```bash
-bash workflow/scripts/download_all.sh seismic_all_data g1000_eur_archive
+bash workflow/scripts/download_all.sh seismic_all_data
 ```
 
 See [ACCESS_LOG.md](ACCESS_LOG.md) for the retry outcomes.

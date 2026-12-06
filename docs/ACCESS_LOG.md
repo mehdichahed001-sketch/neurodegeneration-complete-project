@@ -134,3 +134,17 @@ All four Python fixture tests passed with the pinned R environment
 available, including the fixture comparison with seismicGWAS. The R
 package example passed its three assertions and reproduced the
 stack-imbalance warnings. Production M3 and G1 remain pending.
+
+### EUR LD archive verified
+
+The complete EUR LD archive is present at `ref/g1000_eur.zip`. Its
+505,745,085 bytes match the publisher MD5
+`b1d7683fad0b02a9b3e5c192b5e2a9c3`. Both `unzip -t` and Python's ZIP
+CRC check verified all five members. The extracted SNP-major PLINK BED
+header and length agree with 22,665,064 BIM records and 503 FAM records.
+Member checksums are recorded in [INSPECTION.md](INSPECTION.md).
+
+The seismic archive still returns HTTP 504. Its expected checksum and
+download URL remain in the manifest. Figshare and GWAS Catalog transfers,
+full-atlas validation, and independent MAGMA input preparation are
+authorized to continue while seismic archive access is pending.

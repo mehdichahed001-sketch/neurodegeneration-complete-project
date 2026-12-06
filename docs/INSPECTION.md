@@ -293,6 +293,22 @@ audit mapping coverage. The M2 audit retains all expression features.
 
 ### MAGMA and sample sizes
 
+The completed EUR reference archive passed its publisher MD5, ZIP CRC
+and structural PLINK checks. The archive README describes a European
+subset of the 1000 Genomes Phase 3 release. The BED is SNP-major. Its
+2,855,798,067 bytes agree with 22,665,064 SNPs and 503 samples. The
+synonym table's header specifies the `rs` prefix and dbSNP release 154.
+The archive README lists release 151, so the member header identifies
+the actual table included in this archive.
+
+| Archive member | Observed MD5 |
+| --- | --- |
+| README | `418e40f09599b5bf3383c143883cecbe` |
+| g1000_eur.bed | `543f92fba6ffe987dabf848b169c968d` |
+| g1000_eur.bim | `48fbc06e2ec736fbcc58989cb1727322` |
+| g1000_eur.fam | `6935b96c7e6f2a8f6122a049969bd0b8` |
+| g1000_eur.synonyms | `20bec936edd22cda6c76fbb7e06773d7` |
+
 The [official MAGMA v1.10 manual](https://github.com/cadeleeuw/MAGMA/blob/main/documentation/manual_v1.10.pdf)
 allows the PLINK BIM directly with `--snp-loc` (page 5). Page 8
 recommends `ncol` when per-SNP sample sizes are available and describes
