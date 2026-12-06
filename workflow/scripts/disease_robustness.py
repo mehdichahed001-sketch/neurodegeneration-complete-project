@@ -65,7 +65,7 @@ for name in ("no_APOE", "no_MHC"):
 covariates = np.column_stack((np.log(base.NSNPS), np.log(base.NPARAM / base.NSNPS),
                               mean_log_expr.loc[reference.index]))
 analyze(reference, primary_groups, "primary", "covariate_adj", covariates=covariates)
-ordered = base.reset_index().sort_values(["CHR", "START", "GENE"]).set_index("GENE")
+ordered = base.rename_axis("entrez").sort_values(["CHR", "START", "entrez"])
 s = reference.loc[ordered.index]
 options = config["analyses"]["circshift_diag"]
 if not options["within_chromosome"] or not options["diagnostic"]:
