@@ -802,3 +802,19 @@ scran comparison had a median Spearman of 0.99714 across 71 shared
 groups. The scran computation completed despite the known R warning.
 The rank failure stopped production G1.
 [Rank diagnostic and stop condition](QUESTIONS.md#production-g1-stopped-on-normal-tail-rank-ties)
+
+### G1 precision audit
+
+The verified tissue NPZ arrays and merged Zarr use float64 sums,
+squared sums and detection counts. The streaming comparison Parquet
+stores doubles, and R's reference TSV contains 875 positive subnormal
+scores read into float64. Matrix Market export uses 17 digits. No
+probability clipping, flooring or dtype downcast occurs in the
+specificity path. The observed zeros originate in SciPy 1.17.1
+`ndtr` for sufficiently negative finite scores, before the
+detection fraction and across-group normalization. The repair
+reevaluates CDF zeros at finite arguments using `exp(log_ndtr(z))`.
+Ordinary probabilities, exact zeros from non-detection or negative
+infinity, and values too small for float64 retain their existing
+semantics. The G1 TSV parser uses round-trip float conversion.
+[SciPy log-CDF reference](https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.log_ndtr.html)

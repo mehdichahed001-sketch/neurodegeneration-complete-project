@@ -9,8 +9,8 @@ from seismic_ts2.io import write_json
 
 inputs = snakemake.input
 candidate = pd.read_parquet(inputs.streaming)
-package = pd.read_csv(inputs.package_scores, sep="\t", index_col=0)
-scran = pd.read_csv(inputs.scran_scores, sep="\t", index_col=0)
+package = pd.read_csv(inputs.package_scores, sep="\t", index_col=0, float_precision="round_trip")
+scran = pd.read_csv(inputs.scran_scores, sep="\t", index_col=0, float_precision="round_trip")
 result = compare(package, candidate)
 common_genes = package.index.intersection(scran.index)
 common_types = package.columns.intersection(scran.columns)

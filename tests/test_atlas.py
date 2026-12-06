@@ -13,7 +13,7 @@ from scipy.special import ndtr
 
 from seismic_ts2.gates import compare
 from seismic_ts2.io import GROUP_COLUMNS, atlas_metadata
-from seismic_ts2.specificity import specificity
+from seismic_ts2.specificity import normal_cdf, specificity
 from seismic_ts2.stats_cube import add_chunk, library_sizes, new_stats, tissue_stats
 
 
@@ -48,6 +48,35 @@ def test_specificity_toy():
     np.testing.assert_array_equal(keep, [True, True, False])
     assert detected == 2
     np.testing.assert_allclose(actual, (expected / expected.sum(axis=1)[:, None])[:2])
+
+
+def test_normal_cdf_preserves_extreme_tail_and_true_zeros():
+    z = np.array([-np.inf, -38.5, -38.4, -38, -37.7, -37.5, 0, np.inf, np.nan])
+    result = normal_cdf(z)
+    assert result.dtype == np.float64
+    np.testing.assert_array_equal(result[:3], [0, 0, 6.4e-323])
+    # Compare at the scale of a float64 subnormal rather than a default absolute tolerance.
+    spacing = np.nextafter(0.0, 1.0)
+    expected_tail = np.array([2.8854283510039645e-316, 2.4834853102776410e-311])
+    np.testing.assert_allclose(result[3:5] / spacing, expected_tail / spacing, rtol=0, atol=1)
+    np.testing.assert_array_equal(result[5:], ndtr(z[5:]))
+
+
+def test_specificity_tail_survives_normalization_and_serialization(tmp_path):
+    counts = sparse.csr_matrix([[1, 0, 1], [3, 0, 3], [77, 1, 99], [79, 3, 101]], dtype=float)
+    stats = new_stats(2, 3)
+    add_chunk(stats, counts, np.array([0, 0, 1, 1]))
+    scores, keep, _ = specificity(*stats, min_cells_gene_exp=2)
+    assert keep.all()
+    assert scores[0, 0] == normal_cdf(np.array([-38.0]))[0]
+    np.testing.assert_array_equal(scores[1:, 0], [0, 0])
+    np.testing.assert_array_equal(scores.sum(axis=1), np.ones(3))
+    frame = pd.DataFrame(scores, columns=["a", "b"])
+    frame.to_parquet(tmp_path / "streaming.parquet")
+    frame.to_csv(tmp_path / "reference.tsv", sep="\t")
+    np.testing.assert_array_equal(pd.read_parquet(tmp_path / "streaming.parquet"), scores)
+    reference = pd.read_csv(tmp_path / "reference.tsv", sep="\t", index_col=0, float_precision="round_trip")
+    np.testing.assert_array_equal(reference, scores)
 
 
 def test_two_pass_atlas(tmp_path):

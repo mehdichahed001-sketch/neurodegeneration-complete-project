@@ -317,6 +317,7 @@ rule merge_cube:
 
 rule g1_prepare:
     input:
+        implementation="src/seismic_ts2/specificity.py",
         stats=expand("data/stats/{tissue}.npz", tissue=tissues),
         cells=expand("data/stats/g1/{tissue}.cells.parquet", tissue=tissues),
         counts=expand("data/stats/g1/{tissue}.counts.npz", tissue=tissues),
@@ -373,6 +374,7 @@ rule g1_compare:
 
 rule specificity:
     input:
+        implementation="src/seismic_ts2/specificity.py",
         cube=rules.merge_cube.output.cube,
         gate=rules.g1_compare.output[0],
     output:
