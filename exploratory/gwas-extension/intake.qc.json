@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-06",
+  "base_release": "2e882f1f4072cb839326e4d443b41cbbc8999097",
+  "reference": {
+    "path": "ref/g1000_eur.bim",
+    "build": "GRCh37",
+    "ancestry": "EUR",
+    "md5_verified": "48fbc06e2ec736fbcc58989cb1727322",
+    "rows": 22665064
+  },
+  "gate": "pending for all candidates",
+  "studies": {
+    "lbd": {
+      "accession": "GCST90001390",
+      "filename": "33589841-GCST90001390-EFO_0006792.h.tsv.gz",
+      "publisher_md5": "e04988c46ee51f7a32c7e50e9978f782",
+      "observed_full_file_md5": null,
+      "observed_full_file_bytes": null,
+      "rows": 100000,
+      "autosomal_biallelic_snv_rows": 95279,
+      "maftest": "reported study EAF; strict MAF > 0.01",
+      "overlap_denominator": 93468,
+      "valid_p_in_denominator": 93468,
+      "valid_marker_in_denominator": 93468,
+      "missing_or_invalid_eaf_autosomal_snv": 0,
+      "maf_at_most_0_01_autosomal_snv": 1811,
+      "unique_rsid_matches_same_chromosome": 91399,
+      "scope": "first 100000 data rows",
+      "usable_unique_source_keys": 93466,
+      "reference_matches_with_exact_unordered_alleles": 91398,
+      "reference_match_fraction": 0.9778533829759918
+    },
+    "ftd": {
+      "accession": "UCL 25600692 v1",
+      "filename": "SUM-STATS-Discovery-full.txt",
+      "publisher_md5": "e260aff7d3795b36cbce3e647fe36518",
+      "observed_full_file_md5": "e260aff7d3795b36cbce3e647fe36518",
+      "observed_full_file_bytes": 345185729,
+      "rows": 6341525,
+      "autosomal_biallelic_snv_rows": 6341525,
+      "maftest": "unavailable; FTD denominator uses all observed autosomal SNVs",
+      "overlap_denominator": 6341525,
+      "valid_p_in_denominator": 6341525,
+      "valid_marker_in_denominator": 6341525,
+      "scope": "full supplied file",
+      "usable_unique_source_keys": 6341525,
+      "reference_matches_with_exact_unordered_alleles": 6280184,
+      "reference_match_fraction": 0.9903270900926827
+    },
+    "hd": {
+      "accession": "GCST90565350",
+      "filename": "GCST90565350.h.tsv.gz",
+      "publisher_md5": "8a7aa92cda2b185df9c8e43cdec7cc0d",
+      "observed_full_file_md5": null,
+      "observed_full_file_bytes": null,
+      "rows": 100000,
+      "autosomal_biallelic_snv_rows": 95481,
+      "maftest": "reported study EAF; strict MAF > 0.01",
+      "overlap_denominator": 55815,
+      "valid_p_in_denominator": 55815,
+      "valid_marker_in_denominator": 55815,
+      "missing_or_invalid_eaf_autosomal_snv": 0,
+      "maf_at_most_0_01_autosomal_snv": 39666,
+      "unique_rsid_matches_same_chromosome": 54382,
+      "scope": "first 100000 data rows",
+      "usable_unique_source_keys": 55809,
+      "reference_matches_with_exact_unordered_alleles": 54373,
+      "reference_match_fraction": 0.9741646510794589
+    }
+  }
+}
