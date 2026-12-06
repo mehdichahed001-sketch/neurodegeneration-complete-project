@@ -29,10 +29,11 @@ replication combined totals of 4,685 cases and 15,308 controls describe a larger
 set than the public file. Its observed header is
 `CHR BP SNP PVALUE A1 OR SE T`. The observed marker encoding is
 `CHR:BP:ALLELE:ALLELE`, and `T` contains the additive test label in verified
-records. The reported HRC imputation filter used Rsq 0.3. Verification of a
-study MAF >1% on every released row is still pending. The cohort totals for all
-three files are release-level counts. The use of a constant MAGMA N remains
-conditional on justifying it for the exact payload.
+records. The reported HRC imputation filter used Rsq 0.3. The exact UCL file matches the published discovery estimates at two
+independent loci. Its nominal cohort N is 14,989. The published MAF >1%
+method is documented and artifact-level frequency confirmation remains
+pending. The cohort totals for all three files are release-level counts.
+See the [FTD evidence and N justification](FTD_EVIDENCE.md).
 
 | Study | Source file | Publisher MD5 | Access |
 | --- | --- | --- | --- |
@@ -92,5 +93,5 @@ Ancestry metadata establish a plausible LD population for the three named
 files. The frozen threshold is applied only to independently eligible variants
 over the complete release, after resolving harmonization and identifiers.
 
-See the [proposed pre-analysis protocol](PROTOCOL.md) for the exact gates,
+See the [frozen pre-analysis protocol](PROTOCOL.md) for the exact gates,
 denominators, models and reporting rules.

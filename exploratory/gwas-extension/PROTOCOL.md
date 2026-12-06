@@ -1,17 +1,18 @@
-# Proposed exploratory GWAS extension protocol
+# Frozen exploratory GWAS extension protocol
 
-Version 1, 6 December 2026. Anchor release **2e882f1**. The proposal is recorded
-before extension gene scoring or enrichment and requires approval before
-execution. Endpoint and file eligibility are determined from the accompanying
-[intake audit](GWAS_AUDIT.md) and the gates below. Record an approval commit and
-a checksummed input manifest before opening any extension results.
+Version 1.0, frozen by the project owner on 6 December 2026 before any
+extension gene scoring or enrichment. Anchor release **2e882f1**. Record
+a checksummed input manifest and an explicit admission list before scoring.
+This freeze fixes the protocol and error-rate families. All validation and
+admission gates remain in force. Changes require a dated amendment
+recorded before viewing extension outcomes.
 
 ## Endpoints and inference
 
 | Candidate | Frozen phenotype | Eligibility decision |
 | --- | --- | --- |
 | LBD GCST90001390 | Lewy body dementia case-control susceptibility | Candidate pending full intake, including the sample-size decision and LD gate. |
-| Sporadic FTD UCL 25600692 v1 | Discovery case-control susceptibility after excluding known Mendelian carriers | Held pending study frequency, verification of effective sample size, and the coordinate-to-reference audit. |
+| Sporadic FTD UCL 25600692 v1 | Discovery case-control susceptibility after excluding known Mendelian carriers | Held for artifact-level MAF confirmation. The discovery release, nominal N and GRCh37 overlap are documented in the [FTD evidence](FTD_EVIDENCE.md). |
 | HD GCST90565350 | CAG-adjusted age at estimated Total Functional Capacity score 6 in European-ancestry HTT expansion carriers | Separate clinical modifier endpoint, pending full intake including the sample-size decision and LD gate. |
 | Ataxias and 5q SMA | Separate molecularly defined subtypes, with susceptibility and within-disease modifiers specified separately | Held. Admission of a named dataset requires a dated, approved amendment before any scoring. |
 
@@ -40,15 +41,18 @@ bounded by tissue coverage, GWAS power, and the common SNP analysis.
    EUR reference frequencies are a matching diagnostic. Require finite valid
    p in (0, 1], floor positive p below 1e-300, and log zero or invalid values,
    technical exclusions and ambiguous or conflicting duplicate records.
-3. Prefer verified per-SNP N within the documented cohort bound. Without it,
-   require release-specific justification for a constant input. For LBD the
-   proposed constant is case-control effective N = 6,306 (nearest integer);
-   for FTD it is 11,259, calculated as `4/(1/cases + 1/controls)`; for HD the
-   proposed constant is 11,185 for the quantitative phenotype. These are
-   conditional on confirmation that the counts apply to the public file and
-   that variable per-SNP missingness or cohort coverage does not invalidate
-   the constant. Record the N basis explicitly and hold the endpoint if it
-   cannot be established.
+3. Use verified per-SNP study N when available. For these headers without
+   per-SNP N, the MAGMA v1.10 `N=` fallback is the documented nominal study
+   total for this precise endpoint, conditional on release identity and
+   evidence for a common analyzed cohort. The constants are LBD 6,618
+   (2,591 + 4,027), FTD 14,989 (3,756 + 11,233), and HD 11,185
+   (quantitative endpoint). These are cohort totals. Document unobserved
+   per-SNP missingness, and hold when there is evidence of materially
+   variable study coverage or the nominal total cannot be tied to the
+   payload. Case-control effective N values are provenance diagnostics.
+   The pre-freeze draft suggested them as constant inputs. The version 1.10
+   manual specifies cases plus controls for constant case-control N.
+   [MAGMA manual, page 8](https://github.com/cadeleeuw/MAGMA/blob/main/documentation/manual_v1.10.pdf)
 4. Use the release's 1000 Genomes EUR GRCh37 panel, MAGMA 1.10, NCBI37.3 gene
    locations and 35 kb upstream / 10 kb downstream windows. For GRCh38 input,
    require a unique rsID and matching chromosome and allele pair. Resolve
@@ -95,14 +99,30 @@ region exclusions are logged as sensitivity denominators. A >10% technical
 loss, unresolved ambiguity, missing evidence or an empty denominator blocks
 the affected enrichment.
 
+## Frozen multiple-testing families
+
+All models use one-sided positive association tests where prescribed.
+Use Benjamini–Hochberg at FDR 0.05 with the following fixed membership.
+
+| Family | Membership and use |
+| --- | --- |
+| Primary seismic | One family per admitted endpoint, primary variant × primary analysis, with all 147 released primary cell types. This controls the primary endpoint-specific decision. |
+| Sensitivity | One separate family per endpoint × specificity variant × sensitivity analysis, including one for each LODO run. It describes robustness and does not change the primary decision. |
+| Primary MAGMA gene-property | One separate family across the 147 primary cell properties per endpoint, using the mean-expression-conditioned model. This is an LD-aware complement. |
+| Cross-endpoint primary summary | One secondary BH calculation over all primary seismic tests of all endpoints admitted before scoring. Cases and modifiers keep their own endpoint labels. This summary does not replace the per-endpoint decision. |
+| Circular-shift and influence | Circular-shift empirical p-values are diagnostic, outside the BH families above. Influence uses the fixed DFBETAS diagnostic and does not contribute tests to these families. |
+
+Held endpoints contribute zero tests. Planned cell types that cannot
+be estimated retain a family slot as p=1 for BH accounting only. Report
+their estimates and raw p-values as missing, with the reason. A run with
+an unresolved gate failure is reported as held instead. Preserve the
+planned family sizes and list all unestimable cell types. Never pool
+extension p-values with the frozen AD, PD and ALS release.
+
 ## Prespecified analyses and reporting
 
-- Track A uses continuous MAGMA gene z-scores and the release's primary
-  one-sided OLS slope test with BH FDR 0.05 over the 147 primary cell types
-  within each admitted endpoint. Report tested counts and any unestimable
-  groups. Provide separate BH across all admitted primary tests as an
-  exploratory multiplicity summary. Prespecify all admitted endpoints in the
-  approval commit before opening results.
+- Track A uses continuous MAGMA gene z-scores and the released seismic
+  one-sided OLS slope test. Retain full tables including null results.
 - Reuse paper defaults and fine groups as sensitivities. Require Track B to
   reproduce Track A on each endpoint before the vectorized robustness grid.
   Run the released MHC exclusion for all admitted endpoints, the released
