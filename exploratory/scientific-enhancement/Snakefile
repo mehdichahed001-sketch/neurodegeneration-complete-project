@@ -1,0 +1,265 @@
+"""Isolated execution of the frozen scientific enhancement."""
+from pathlib import Path
+import re
+
+from common import DESIGN, DATA, LOG, OUT
+
+configfile: "exploratory/scientific-enhancement/models.yaml"
+
+TRAITS = config["endpoints"]
+DIR = str(DESIGN)
+D = str(DATA)
+L = str(LOG)
+O = str(OUT)
+QC = f"{O}/qc"
+PY = sorted(map(str, DESIGN.glob("*.py"))) + ["src/seismic_ts2/ols.py", "src/seismic_ts2/specificity.py"]
+FROZEN = [f"{DIR}/{name}" for name in ("models.yaml", "PROTOCOL.md", "inputs.sha256", "cube-manifest.sha256")]
+LEDGERS = [*FROZEN[2:], "results/gwas-extension/checksums.sha256"]
+PINNED = sorted({line.split(maxsplit=1)[1] for ledger in LEDGERS for line in Path(ledger).read_text().splitlines()})
+VERIFIED = f"{QC}/provenance.json"
+UNIT = f"{QC}/unit"
+SMOKE = f"{QC}/magma_smoke.json"
+CONTROLS = f"{QC}/donor_controls.json"
+ATLAS = f"{QC}/donor_equivalence.json"
+
+wildcard_constraints:
+    trait="|".join(map(re.escape, TRAITS)),
+    track="ld|magma|donor"
+
+
+rule all:
+    input:
+        f"{O}/REPORT.md", f"{O}/figures/ld_blocks.png", f"{O}/figures/conditional_magma.png",
+        f"{O}/figures/donor_controls.png", f"{O}/figures/donor_sensitivity.png",
+        f"{O}/checksums.sha256"
+
+
+rule ld_track:
+    input:
+        expand(f"{O}/ld/{{trait}}.parquet", trait=TRAITS)
+
+
+rule conditional_track:
+    input:
+        f"{O}/conditional_magma.tsv", f"{QC}/conditional_family.json"
+
+
+rule donor_track:
+    input:
+        f"{O}/donor/controls.tsv", CONTROLS,
+        expand(f"{O}/donor/{{trait}}.tsv", trait=TRAITS)
+
+
+rule verify:
+    input:
+        FROZEN, PY, PINNED, "results/qc/independent_magma.tsv",
+        expand("logs/gwas-extension/{trait}.magma.qc.json", trait=["lbd", "ftd", "hd"])
+    output:
+        VERIFIED
+    params:
+        action="verify"
+    log:
+        f"{L}/verify.qc.json"
+    benchmark:
+        f"{L}/benchmarks/verify.tsv"
+    script:
+        "job.py"
+
+
+rule unit_checks:
+    input:
+        tests=f"{DIR}/test_enhancement.py", code=PY
+    output:
+        f"{UNIT}/{{track}}.json"
+    params:
+        action="unit",
+        expression=lambda wc: {"ld": "block", "magma": "vif or adjustment",
+                               "donor": "donor or family or adjustment"}[wc.track]
+    log:
+        f"{L}/unit/{{track}}.qc.json"
+    benchmark:
+        f"{L}/benchmarks/unit/{{track}}.tsv"
+    script:
+        "job.py"
+
+
+rule ld_gate:
+    input:
+        VERIFIED, f"{UNIT}/ld.json"
+    output:
+        f"{QC}/ld/{{trait}}.gate.json"
+    params:
+        action="ld_gate"
+    log:
+        f"{L}/ld/{{trait}}.gate.qc.json"
+    benchmark:
+        f"{L}/benchmarks/ld/{{trait}}.gate.tsv"
+    resources:
+        mem_mb=1000
+    script:
+        "job.py"
+
+
+rule ld_fit:
+    input:
+        gate=rules.ld_gate.output[0]
+    output:
+        table=f"{O}/ld/{{trait}}.parquet", membership=f"{O}/ld/{{trait}}.genes.tsv",
+        status=f"{QC}/ld/{{trait}}.json"
+    params:
+        action="ld_fit"
+    log:
+        f"{L}/ld/{{trait}}.qc.json"
+    benchmark:
+        f"{L}/benchmarks/ld/{{trait}}.tsv"
+    resources:
+        mem_mb=1500
+    script:
+        "job.py"
+
+
+rule magma_smoke:
+    input:
+        VERIFIED, f"{UNIT}/magma.json"
+    output:
+        SMOKE
+    params:
+        action="magma_smoke"
+    log:
+        f"{L}/magma/smoke.qc.json"
+    benchmark:
+        f"{L}/benchmarks/magma/smoke.tsv"
+    resources:
+        mem_mb=1000
+    script:
+        "job.py"
+
+
+rule magma_baseline:
+    input:
+        smoke=SMOKE
+    output:
+        f"{QC}/magma/{{trait}}.baseline.json"
+    params:
+        action="magma_baseline"
+    log:
+        f"{L}/magma/{{trait}}.baseline.qc.json"
+    benchmark:
+        f"{L}/benchmarks/magma/{{trait}}.baseline.tsv"
+    resources:
+        mem_mb=2200
+    script:
+        "job.py"
+
+
+rule magma_fit:
+    input:
+        smoke=SMOKE, baseline=rules.magma_baseline.output[0]
+    output:
+        table=f"{O}/magma/{{trait}}.tsv"
+    params:
+        action="magma_fit"
+    log:
+        f"{L}/magma/{{trait}}.qc.json"
+    benchmark:
+        f"{L}/benchmarks/magma/{{trait}}.tsv"
+    resources:
+        mem_mb=2600
+    script:
+        "job.py"
+
+
+rule magma_collect:
+    input:
+        tables=expand(f"{O}/magma/{{trait}}.tsv", trait=TRAITS)
+    output:
+        table=f"{O}/conditional_magma.tsv", status=f"{QC}/conditional_family.json"
+    params:
+        action="magma_collect"
+    log:
+        f"{L}/magma/collect.qc.json"
+    benchmark:
+        f"{L}/benchmarks/magma/collect.tsv"
+    script:
+        "job.py"
+
+
+rule donor_atlas:
+    input:
+        VERIFIED, f"{UNIT}/donor.json"
+    output:
+        matrix=f"{O}/donor/specificity.parquet", groups=f"{O}/donor/groups.tsv",
+        pairs=f"{O}/donor/pairs.tsv", status=ATLAS
+    params:
+        action="donor_atlas"
+    log:
+        f"{L}/donor/atlas.qc.json"
+    benchmark:
+        f"{L}/benchmarks/donor/atlas.tsv"
+    resources:
+        mem_mb=5800
+    script:
+        "job.py"
+
+
+rule donor_controls:
+    input:
+        atlas=ATLAS, matrix=rules.donor_atlas.output.matrix, groups=rules.donor_atlas.output.groups
+    output:
+        table=f"{O}/donor/controls.tsv", status=CONTROLS
+    params:
+        action="donor_controls"
+    log:
+        f"{L}/donor/controls.qc.json"
+    benchmark:
+        f"{L}/benchmarks/donor/controls.tsv"
+    resources:
+        mem_mb=1300
+    script:
+        "job.py"
+
+
+rule donor_fit:
+    input:
+        controls=CONTROLS, matrix=rules.donor_atlas.output.matrix, groups=rules.donor_atlas.output.groups
+    output:
+        table=f"{O}/donor/{{trait}}.tsv", status=f"{QC}/donor/{{trait}}.json"
+    params:
+        action="donor_fit"
+    log:
+        f"{L}/donor/{{trait}}.qc.json"
+    benchmark:
+        f"{L}/benchmarks/donor/{{trait}}.tsv"
+    resources:
+        mem_mb=1700
+    script:
+        "job.py"
+
+
+rule publish:
+    input:
+        ld=expand(f"{O}/ld/{{trait}}.parquet", trait=TRAITS),
+        mapping=expand(f"{O}/ld/{{trait}}.genes.tsv", trait=TRAITS),
+        ld_gate=expand(f"{QC}/ld/{{trait}}.gate.json", trait=TRAITS),
+        ld_qc=expand(f"{QC}/ld/{{trait}}.json", trait=TRAITS),
+        magma=f"{O}/conditional_magma.tsv", magma_qc=f"{QC}/conditional_family.json",
+        magma_gate=expand(f"{QC}/magma/{{trait}}.baseline.json", trait=TRAITS),
+        magma_partitions=expand(f"{O}/magma/{{trait}}.tsv", trait=TRAITS),
+        donor=expand(f"{O}/donor/{{trait}}.tsv", trait=TRAITS), donor_qc=expand(f"{QC}/donor/{{trait}}.json", trait=TRAITS),
+        control=f"{O}/donor/controls.tsv", control_qc=CONTROLS,
+        atlas=[rules.donor_atlas.output[name] for name in ("matrix", "groups", "pairs", "status")],
+        common_qc=[VERIFIED, SMOKE] + expand(f"{UNIT}/{{track}}.json", track=["ld", "magma", "donor"])
+    output:
+        report=f"{O}/REPORT.md", ld=f"{O}/figures/ld_blocks.png", magma=f"{O}/figures/conditional_magma.png",
+        controls=f"{O}/figures/donor_controls.png", donor=f"{O}/figures/donor_sensitivity.png",
+        manifest=f"{O}/checksums.sha256"
+    params:
+        action="report"
+    log:
+        f"{L}/publication.qc.json"
+    benchmark:
+        f"{L}/benchmarks/publication.tsv"
+    resources:
+        mem_mb=2500
+    script:
+        "job.py"
