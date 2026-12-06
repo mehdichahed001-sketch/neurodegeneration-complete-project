@@ -1,0 +1,77 @@
+revision: 1
+state: frozen_pre_fit
+source_refs:
+  master: 2e882f1f4072cb839326e4d443b41cbbc8999097
+  extension: fc3de2484842da2ec26f2fd350a55c81d98bf9b9
+  extension_audit: 49150fcdc107f3138e5adb33402454e9da6728bd
+  enhancement_design: 3cc9a8e37e00051ed9c53b28326fdaf0ed7452d9
+  enhancement: 35ec08f68da4e8ada7117724d454e18ceb3c3d5c
+  enhancement_audit: 2b76f2515b3a696dd9f896352661c2415609e7e2
+endpoints:
+  - AD_bellenguez2022
+  - PD_nalls2019
+  - ALS_vanrheenen2021_EUR
+  - lbd
+  - ftd
+  - hd
+atlases:
+  hpa_brain:
+    release: 'HPA 26.0'
+    profile: aggregate_nCPM
+    labels: 48
+    base_transform: log2_1p_nCPM
+  ts2_body_ocular:
+    release: TS2.0_figshare_27921984
+    profile: cube_mean_of_normalized_log2_1p_per_cell
+    labels: 147
+    base_transform: S1_over_n_on_primary_retained_cell_axis
+universe:
+  join: exact_stable_ensembl_and_frozen_unique_entrez
+  primary_axis: common_genes.tsv
+  size: 14746
+  keep_observed_all_zero_profiles: true
+  expected_shared_all_zero_hpa_genes: 77
+  maximum_technical_gene_loss: 0.10
+  maximum_technical_snp_loss: 0.20
+expression_properties:
+  mean_covariate: unweighted_mean_across_all_atlas_labels
+  primary: centered_transformed_expression_within_gene_atlas
+  sensitivity: centered_fractional_midranks_within_gene_atlas
+model:
+  engine: MAGMA_gene_property
+  version: '1.10'
+  binary_md5: cd606493fbdce8c6c9e7374725b7d72d
+  model_flags: [direction-covar=greater, condition-hide=mean_expr]
+  retain_default_internal_covariates_and_truncation: true
+multiplicity:
+  alpha: 0.05
+  method: BH
+  disease_scope: endpoint_x_atlas_x_expression_property
+  primary_families: 12
+  sensitivity_families: 12
+  planned_slots_per_grid: 1170
+  unestimable_adjustment_p: 1.0
+controls:
+  association_engine: mean_expression_adjusted_one_sided_OLS_on_archived_z
+  overlap_axis: intersection_of_common_genes_with_each_control_score_file
+  marker_min_positive_target_nCPM: 1
+  marker_max_rank_for_one_of_pair: 12
+  hpa_markers:
+    microglia: [P2RY12, TMEM119]
+    astrocytes: [AQP4, ALDH1L1]
+    oligodendrocytes: [MBP, PLP1]
+    dopaminergic: [TH, SLC6A3]
+  genetic:
+    hpa_archived_scz:
+      atlas: hpa_brain
+      slots: 48
+      pass_any_target: [ca1-3 excitatory, forebrain excitatory, medium spiny neurons (msn), mge derived interneuron]
+    T2D_bundled:
+      atlas: ts2_body_ocular
+      slots: 147
+      pass_any_target: [type b pancreatic cell]
+    LDL_zenodo:
+      atlas: ts2_body_ocular
+      slots: 147
+      pass_any_target: [hepatocyte]
+output_prefixes: [data/central-peripheral/, logs/central-peripheral/, results/central-peripheral/]

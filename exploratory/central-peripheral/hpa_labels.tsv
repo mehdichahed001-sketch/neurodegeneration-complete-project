@@ -1,0 +1,49 @@
+Cell type	Cell type class	gene_rows	zero_nCPM_rows
+astrocytes	glial cells	19580	3136
+bergmann glia	glial cells	19580	3436
+brainstem vglut2+ excitatory	neuronal cells	19580	3104
+ca1-3 excitatory	neuronal cells	19580	3380
+ca4 excitatory	neuronal cells	19580	3318
+cerebellar granular cells	neuronal cells	19580	3689
+cerebellar purkinje cells	neuronal cells	19580	6902
+cge derived interneurons	neuronal cells	19580	3363
+cholinergic	neuronal cells	19580	3151
+choroid plexus epithelial cells	ciliated cells	19580	3739
+dentate gyrus excitatory	neuronal cells	19580	3471
+dopaminergic	neuronal cells	19580	3245
+ependymal cells	ciliated cells	19580	3294
+fibroblasts	mesenchymal cells	19580	3225
+forebrain excitatory	neuronal cells	19580	3152
+forebrain projection neurons	neuronal cells	19580	3167
+hypothalamic vglut2+ neurons	neuronal cells	19580	3494
+lamp5+ glycinergic inhibitory	neuronal cells	19580	3091
+lower rhombic lip-derived neurons	neuronal cells	19580	3204
+lymphocytes	blood and immune cells	19580	3531
+macrophages & monocytes	blood and immune cells	19580	3564
+medium spiny neurons (msn)	neuronal cells	19580	3387
+mge derived interneuron	neuronal cells	19580	3334
+microglia	glial cells	19580	3258
+midbrain derived inhibitory neurons	neuronal cells	19580	3708
+midbrain–hindbrain inhibitory neurons	neuronal cells	19580	3223
+monoaminergic	neuronal cells	19580	3286
+msn-like neurons	neuronal cells	19580	3222
+neurosecretory	neuronal cells	19580	3559
+noradrenergic	neuronal cells	19580	3607
+oligodendrocyte progenitor cells	glial cells	19580	3385
+oligodendrocytes	glial cells	19580	3451
+orexinergic	neuronal cells	19580	5300
+other excitatory neurons	neuronal cells	19580	3034
+other inhibitory	neuronal cells	19580	3155
+other neuron	neuronal cells	19580	3312
+pericytes	endothelial and mural cells	19580	3705
+pvalb+ excitatory neurons	neuronal cells	19580	3175
+schwann cells	glial cells	19580	9373
+serotonergic	neuronal cells	19580	3265
+spinal peptidergic excitatory neurons	neuronal cells	19580	3261
+subcortical vglut2+ excitatory	neuronal cells	19580	3000
+tfap2b+ inhibitory	neuronal cells	19580	3313
+thalamic projection neurons	neuronal cells	19580	3399
+upper rhombic lip-derived neurons	neuronal cells	19580	3661
+vascular endothelial cells	endothelial and mural cells	19580	3406
+vascular smooth muscle cells	endothelial and mural cells	19580	3846
+vglut3 neuron	neuronal cells	19580	3494

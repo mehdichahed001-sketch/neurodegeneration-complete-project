@@ -960,3 +960,12 @@ conditional matrices have `GENE`, `target_spec`, `comparator_spec`, and
 labels per endpoint and checks the donor crosswalk against cube annotations.
 The two archived Snakemake transcripts supply the job-level gate order.
 [Audit report and field definitions](../results/scientific-enhancement-audit/AUDIT.md)
+
+## Central–peripheral design inspection
+
+The separate central–peripheral branch inspected the HPA v26.0 48-label
+aggregate brain table, the exact HPA label file and the six frozen MAGMA
+axes. The HPA expression header is `Gene`, `Gene name`, `Cell type`,
+and `nCPM`. The complete HPA grid contains 939,840 rows. The stable
+Ensembl join yields 14,746 jointly scored genes. Intake checked the
+workspace inputs without fitting associations. [Full HPA intake audit](../exploratory/central-peripheral/INSPECTION.md)

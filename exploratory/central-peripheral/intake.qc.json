@@ -1,0 +1,104 @@
+{
+  "expression": {
+    "zip_bytes": 5246206,
+    "zip_sha256": "e3b09b5d8feab271eb4e82489f6d20d91ef515295bdbdd6ebb33983a4784be1c",
+    "member": "rna_single_nuclei_cell_type.tsv",
+    "member_bytes": 46044282,
+    "member_sha256": "e273b534512fd48b8341c6411740a5c750138a1aae1aff50880a9a614dc02f99",
+    "member_crc32": "8e831581",
+    "columns": [
+      "Gene",
+      "Gene name",
+      "Cell type",
+      "nCPM"
+    ]
+  },
+  "label_file": {
+    "zip_bytes": 758,
+    "zip_sha256": "cd481dc86dc055c6cc656ef643373369e6f1d5d0689c48acd1978200111c2796",
+    "member": "rna_single_nuclei_cell_type_cell_types.tsv",
+    "member_bytes": 1835,
+    "member_sha256": "f943b93614a996ab055b0ea720ce31a1d17c01a49b0b73f055339b43352b2378",
+    "member_crc32": "c763a0d9",
+    "columns": [
+      "Cell type",
+      "Cell type class"
+    ]
+  },
+  "hpa_rows": 939840,
+  "hpa_genes": 19580,
+  "hpa_labels": 48,
+  "hpa_class_counts": {
+    "neuronal cells": 34,
+    "glial cells": 6,
+    "endothelial and mural cells": 3,
+    "ciliated cells": 2,
+    "blood and immune cells": 2,
+    "mesenchymal cells": 1
+  },
+  "hpa_value_min": 0.0,
+  "hpa_value_max": 82321.7,
+  "hpa_zero_values": 172775,
+  "hpa_all_zero_genes": 1309,
+  "duplicate_gene_label_pairs": 0,
+  "missing_values": 0,
+  "nonfinite_values": 0,
+  "frozen_axis_genes": {
+    "AD_bellenguez2022": 14857,
+    "PD_nalls2019": 14857,
+    "ALS_vanrheenen2021_EUR": 14857,
+    "lbd": 14891,
+    "ftd": 14915,
+    "hd": 14891
+  },
+  "all_six_scored_ts2_genes": 14785,
+  "hpa_unmatched": 39,
+  "common_genes": 14746,
+  "common_all_zero_hpa_genes": 77,
+  "ts2_primary": {
+    "labels": 147,
+    "donors": 23,
+    "cells": 954287
+  },
+  "original_axis_losses": {
+    "AD_bellenguez2022": {
+      "n": 111,
+      "fraction": 0.007471225684862359
+    },
+    "PD_nalls2019": {
+      "n": 111,
+      "fraction": 0.007471225684862359
+    },
+    "ALS_vanrheenen2021_EUR": {
+      "n": 111,
+      "fraction": 0.007471225684862359
+    },
+    "lbd": {
+      "n": 145,
+      "fraction": 0.009737425290443857
+    },
+    "ftd": {
+      "n": 169,
+      "fraction": 0.011330874958095927
+    },
+    "hd": {
+      "n": 145,
+      "fraction": 0.009737425290443857
+    }
+  },
+  "control_overlap": {
+    "T2D_bundled": {
+      "scored": 17460,
+      "shared": 14183
+    },
+    "LDL_zenodo": {
+      "scored": 19233,
+      "shared": 14743
+    },
+    "hpa_archived_scz": {
+      "scored": 18449,
+      "shared": 14743
+    }
+  },
+  "models_fit": 0
+}
