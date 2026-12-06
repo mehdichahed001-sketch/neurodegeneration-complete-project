@@ -142,7 +142,7 @@ def audit(data, panel, gene_loc):
         "maf_at_or_below_1pct": int((candidate & valid_freq & ~eligible).sum()),
         "invalid_or_zero_p_autosomal_snv": int((candidate & ~valid_p).sum()),
         "zero_p_autosomal_snv": int((candidate & (p == 0)).sum()),
-        "min_positive_p_autosomal_snv": float(p_values.min()),
+        "min_positive_p_autosomal_snv": float(p_values.min()) if p_values.size else None,
         "eligible_p_to_floor": int((eligible & valid_p & (p < 1e-300)).sum()),
         "harmonization_code_counts": {int(k): int(v) for k, v in data.hm_code.value_counts().items()},
         "eligible_before_technical_checks": denominator, "exact_ld_matches": matched,
