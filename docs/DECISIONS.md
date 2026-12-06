@@ -130,3 +130,12 @@ of the exact eligible `b cell` and `t cell` labels. The fallback
 depends on group eligibility. A failed T2D test in an eligible beta-cell
 group remains a gate failure. Store the numeric control evidence
 before writing the separate G2 pass stamp.
+
+## Independent MAGMA and gene attrition review
+
+Following the full-atlas specificity stop, the human authorized the
+GWAS-only MAGMA model to run on each trait that passes its own checks.
+The original atlas QC results and G1 pass remain the production record.
+Specificity production, G2 and enrichment still follow their existing
+gates. The variant audits use the frozen cell and expression filters and
+produce counts for review of the [proposed gene-loss denominators](GENE_ATTRITION.md).

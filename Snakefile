@@ -388,6 +388,45 @@ rule specificity:
         "workflow/scripts/atlas.py"
 
 
+rule audit_gene_attrition:
+    input:
+        cube=rules.merge_cube.output.cube,
+        annotations=rules.verify_atlas_inputs.output.genes,
+        inspection=rules.verify_atlas_inputs.log[1],
+        hgnc=path_for("HGNC_complete_set"),
+        g1=rules.g1_compare.output[0],
+        ocular_protocol="docs/OCULAR_MICROGLIA_PROTOCOL.md",
+        specificity_code="src/seismic_ts2/specificity.py",
+    output:
+        summary="results/qc/gene_attrition.tsv",
+        biotypes="results/qc/gene_attrition_by_biotype.tsv",
+        mapped="data/stats/qc/gene_attrition_mapped.parquet",
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/audit_gene_attrition.qc.json",
+    resources:
+        mem_mb=3500,
+    script:
+        "workflow/scripts/audit_gene_attrition.py"
+
+
+rule audit_gene_score_overlap:
+    input:
+        mapped=rules.audit_gene_attrition.output.mapped,
+        magma=expand("data/magma/{trait}.genes.out", trait=disease_traits),
+    output:
+        "results/qc/gene_attrition_score_overlap.tsv",
+    params:
+        traits=disease_traits,
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/audit_gene_score_overlap.qc.json",
+    script:
+        "workflow/scripts/audit_gene_score_overlap.py"
+
+
 rule prepare_zenodo_controls:
     input:
         archive=path_for("seismic_all_data"),

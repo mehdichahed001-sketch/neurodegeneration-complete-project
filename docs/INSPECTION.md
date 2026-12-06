@@ -833,3 +833,32 @@ Full specificity applied the frozen group and gene filters after G1.
 Each variant exceeded the separate 10% atlas gene-loss limit.
 The tiered counts and downstream hold are in the
 [stop record](QUESTIONS.md#production-atlas-gene-loss-stop).
+
+### Atlas attrition audit inputs
+
+The merged statistic arrays `S1`, `S2` and `NZ` use the same 2,606
+group rows and 61,806 versioned Ensembl features as the group and gene
+Parquet files in the cube. The verified atlas annotation supplies
+`gene_type`, `chromosome`, `protein_coding_autosomal` and `entrez`.
+The HGNC TSV identifies source pairs with `ensembl_gene_id` and
+`entrez_id`. Its ambiguous pairs were excluded in both directions
+when the annotations were built.
+
+The cube group table uses `Testis` and the droplet labels
+`10X_3Prime_v3.1` and `10X_5Prime_v2`. Verified atlas obs metadata
+identifies 24 donors. The cube has 23 donors with eligible droplets.
+TSP13 contributed 461 SS2 Bone Marrow cells and zero droplet cells,
+so its leave-one-out variant is a no-op. For the audit, resolve the
+lowercase configured testis exclusion against the verified spelling and take the 3′
+assay from the verified droplet assay labels.
+
+The seismic archive contains
+`all_data/processed_gwas/brain_gwas/zscore/PD.genes.out` and a separate
+Kunkle 2019 AD table. The seismic paper cites Nalls 2019 and acknowledges
+access to the 23andMe PD summary statistics. The public GCST009325 file
+excludes that contribution, and the Bellenguez AD release differs from
+Kunkle. These archived tables therefore give cross-input comparisons.
+They cannot establish exact-release MAGMA concordance.
+[seismic methods and acknowledgments](https://pmc.ncbi.nlm.nih.gov/articles/PMC12488993/)
+The archived PD file has `GENE` and `ZSTAT` columns and gene-level
+sample sizes that differ from the primary public release's per-variant N.

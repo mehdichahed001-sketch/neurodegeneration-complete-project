@@ -163,6 +163,20 @@ snakemake --use-conda --cores 3 --resources mem_mb=16000 -- \
 
 The AD target is `data/gwas/AD_bellenguez2022.primary.pval`. It uses
 the full checksum-verified release. The `data/magma/TRAIT.genes.out`
-target requires production G1, the verified reference annotation,
-and the trait's primary input QC. Disease enrichment requires G1
-and G2.
+target runs independently of the atlas after the verified reference
+annotation and the trait's primary input QC. Each run also checks SNP
+loss in MAGMA before publishing gene scores. The atlas gene-loss
+stop, G1 and G2 govern enrichment.
+
+## Gene attrition and proposed denominators
+
+The [atlas stop record](docs/QUESTIONS.md#production-atlas-gene-loss-stop)
+and the [denominator proposal](docs/GENE_ATTRITION.md) describe the review
+checkpoint. The audit reads the verified atlas cube and writes aggregate
+counts for every prespecified specificity variant. The score-overlap
+target uses the completed independent MAGMA runs and reports counts only.
+
+```bash
+snakemake --use-conda --cores 1 -- results/qc/gene_attrition.tsv
+snakemake --use-conda --cores 3 --resources mem_mb=18000 -- results/qc/gene_attrition_score_overlap.tsv
+```

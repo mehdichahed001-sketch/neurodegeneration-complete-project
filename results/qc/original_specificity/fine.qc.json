@@ -1,0 +1,16 @@
+{
+  "genes": {
+    "input": 61806,
+    "detected": 51821,
+    "specificity": 19341,
+    "genes_with_nonfinite_scores": 0
+  },
+  "groups": {
+    "input": 655,
+    "output": 499
+  },
+  "cells": {
+    "input": 970711,
+    "output": 950292
+  }
+}

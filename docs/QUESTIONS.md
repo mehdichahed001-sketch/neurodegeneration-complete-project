@@ -15,8 +15,13 @@ gene-loss limit. All variants started with 61,806 features.
 The two filters used the frozen thresholds and eligibility rules.
 The loss calculation uses the complete feature-axis denominator,
 including features ineligible under the expression filters.
-Producing definitive MAGMA results or running G2 remains blocked.
-[Production G1 result](../results/qc/g1_passed.json)
+The human authorized independent MAGMA after trait QC and requested
+an audit for every specificity variant. G2 and enrichment remain
+blocked while the full-atlas specificity stop is under review. The
+stage-specific 10% technical-loss proposal awaits approval.
+[Production G1 result](../results/qc/g1_passed.json) ·
+[Original failed QC](../results/qc/original_specificity) ·
+[Denominator proposal](GENE_ATTRITION.md)
 
 ## Production G1 normal-tail rank ties resolved
 
@@ -71,13 +76,13 @@ It retained 86 of the 90 published lead SNPs, with two present leads
 below the frequency cut, including LRRK2 `rs34637584`. The human
 approved the common-variant protocol for primary PD MAGMA and its
 application to AD and ALS. The original all-variant audit remains
-archived. Production G1 and trait QC still govern when MAGMA gene
-analysis can run. See the [coverage results](INSPECTION.md#common-variant-coverage-results-for-approval).
+archived. Trait and reference QC govern the independent MAGMA run.
+See the [coverage results](INSPECTION.md#common-variant-coverage-results-for-approval).
 
 The recovery authorization allows independent acquisitions,
 atlas validation and AD and European ALS preflight. The PD
 coverage diagnostic leaves the PD LD preflight stamp absent.
-Production G1 and G2 remain pending. The retained inputs and
+At that recovery checkpoint, production G1 and G2 were pending. The retained inputs and
 recovery checks are recorded in [ACCESS_LOG.md](ACCESS_LOG.md).
 
 ## Seismic archive access resolved
