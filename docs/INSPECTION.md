@@ -818,3 +818,18 @@ Ordinary probabilities, exact zeros from non-detection or negative
 infinity, and values too small for float64 retain their existing
 semantics. The G1 TSV parser uses round-trip float conversion.
 [SciPy log-CDF reference](https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.log_ndtr.html)
+
+### G1 precision rerun and full specificity QC
+
+The rerun reused all 28 tissue statistics, the cube and the global
+normalization target. The corrected streaming Parquet retained 875
+positive subnormal scores, matching R, with identical exact-zero
+locations. The production check passed across 19,267 genes and all 71
+cell types. The minimum Spearman was 0.9999999999999998 and maximum
+absolute difference was `5.55e-16`. The median scran sensitivity
+Spearman was 0.99714. [Production G1 result](../results/qc/g1_passed.json)
+
+Full specificity applied the frozen group and gene filters after G1.
+Each variant exceeded the separate 10% atlas gene-loss limit.
+The tiered counts and downstream hold are in the
+[stop record](QUESTIONS.md#production-atlas-gene-loss-stop).

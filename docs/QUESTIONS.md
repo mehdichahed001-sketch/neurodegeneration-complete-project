@@ -1,8 +1,26 @@
 # Questions for human review
 
-## Production G1 stopped on normal-tail rank ties
+## Production atlas gene-loss stop
 
-The production G1 run used a 20,000-cell draw across 28 tissues.
+The precision repair passed production G1 in all 71 cell types.
+The separate full-atlas specificity QC then stopped on the frozen 10%
+gene-loss limit. All variants started with 61,806 features.
+
+| Variant | Lost at detection | Lost at mean-expression filter | Retained | Total loss |
+| --- | ---: | ---: | ---: | ---: |
+| Primary | 9,932 | 31,265 | 20,609 | 66.66% |
+| Paper defaults | 8,975 | 31,399 | 21,432 | 65.32% |
+| Fine | 9,985 | 32,480 | 19,341 | 68.71% |
+
+The two filters used the frozen thresholds and eligibility rules.
+The loss calculation uses the complete feature-axis denominator,
+including features ineligible under the expression filters.
+Producing definitive MAGMA results or running G2 remains blocked.
+[Production G1 result](../results/qc/g1_passed.json)
+
+## Production G1 normal-tail rank ties resolved
+
+The first production G1 run used a 20,000-cell draw across 28 tissues.
 The package and streaming outputs have identical gene axes, cell-type
 axes and nonfinite masks. Their maximum absolute difference is
 `5.55e-16`. Spearman falls below the frozen >0.9999 cutoff in
@@ -16,7 +34,7 @@ This changes the ranks of the tied zeros. Direct evaluation in the
 actual environments returned `2.885428351e-316` for R's
 `pnorm(-38)` and zero for SciPy's `ndtr(-38)`. The frozen gate,
 eligibility rules, and expression data are preserved.
-[G1 QC evidence](../results/qc/g1_production_failure.json)
+[Original G1 QC evidence](../results/qc/g1_production_failure.json)
 
 ## Eye microglial annotation decision
 
@@ -100,8 +118,7 @@ See [ACCESS_LOG.md](ACCESS_LOG.md) for the retry outcomes.
   archived. Refetched metadata
   checksums differ from the sidecar ledgers, while the biological
   payload expectations agree. See [INSPECTION.md](INSPECTION.md).
-- The known R stack-imbalance warning recurred in production. Package
-  and scran computations both completed and the numerical comparison
-  issued the independent stop described above.
+- The known R stack-imbalance warning recurred. Package and scran
+  computations both completed in the successful G1 rerun.
 - The fresh Heart, Bone Marrow and Pancreas transfers passed publisher
   MD5. Their earlier checksum-rejected copies remain retained.
