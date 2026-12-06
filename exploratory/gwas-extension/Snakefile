@@ -1,0 +1,274 @@
+# Run from the repository root. Existing release targets are inputs only.
+import json
+from pathlib import Path
+
+import pandas as pd
+
+configfile: "config/analysis.yaml"
+
+DIR = "exploratory/gwas-extension"
+DATA = "data/gwas-extension"
+LOG = "logs/gwas-extension"
+OUT = "results/gwas-extension"
+MANIFEST = f"{DIR}/admission_manifest.json"
+ANCHOR_GATE = "results/qc/gates_passed.flag"
+ATTRITION = "results/qc/gene_attrition.tsv"
+MAPPED = "data/stats/qc/gene_attrition_mapped.parquet"
+CUBE = "data/stats/cube.zarr"
+ANNOT = "data/magma/g1000_35_10.genes.annot"
+START = ["primary", "paper_defaults", "fine"]
+ROBUST = ["no_testis", "chem_3p_only"] + [
+    name for name in pd.read_csv(ATTRITION, sep="\t").variant if name.startswith("lodo_")
+]
+if len(ROBUST) != 26:
+    raise ValueError("The frozen analysis requires exactly 24 LODO variants")
+ADMITTED = json.loads(Path(MANIFEST).read_text()) if Path(MANIFEST).exists() else {"eligible_endpoints": []}
+TRAITS = ADMITTED["eligible_endpoints"]
+for key in TRAITS:
+    config["traits"][key] = {"accession": ADMITTED["endpoints"][key]["accession"], "role": "disease"}
+
+
+def variant_path(wildcards):
+    return (f"data/spec/{wildcards.variant}.parquet" if wildcards.variant in START
+            else f"{DATA}/atlas/{wildcards.variant}.parquet")
+
+
+def group_path(variant):
+    return (f"data/spec/{variant}.groups.tsv" if variant in START
+            else f"{DATA}/atlas/{variant}.groups.tsv")
+
+
+def endpoint_admission(wildcards):
+    if wildcards.trait not in TRAITS:
+        raise ValueError(f"Endpoint {wildcards.trait} is absent from the frozen admission list")
+    return f"{LOG}/{wildcards.trait}.admission.qc.json"
+
+
+rule all:
+    input:
+        f"{OUT}/primary.tsv", f"{OUT}/associations.tsv.gz", f"{OUT}/lodo_stability.tsv",
+        f"{OUT}/summary.json", expand(f"{OUT}/{{trait}}.gp.tsv", trait=TRAITS)
+
+
+rule atlas_preflight:
+    input:
+        f"{DATA}/atlas/full_map.tsv",
+        expand(f"{DATA}/atlas/{{robust_variant}}.parquet", robust_variant=ROBUST)
+
+
+rule validate_run:
+    input:
+        manifest=MANIFEST, protocol=f"{DIR}/PROTOCOL.md", amendment=f"{DIR}/FTD_AMENDMENT.md",
+        gate=ANCHOR_GATE, qcs=expand(f"{LOG}/{{trait}}.admission.qc.json", trait=TRAITS),
+        anchor=list(ADMITTED.get("anchored_evidence_sha256", {})),
+        assets=list(ADMITTED.get("analysis_assets_sha256", {})),
+    output:
+        f"{DATA}/verified_admission.json"
+    script:
+        "validate_run.py"
+
+
+rule atlas_inputs:
+    input:
+        gate=ANCHOR_GATE, audit=ATTRITION, mapped=MAPPED,
+        annotation="data/raw/metadata/gene_annotations.parquet",
+        groups="data/spec/primary.groups.tsv", cube=CUBE,
+    output:
+        universe=f"{DATA}/atlas/full_map.tsv", mean=f"{DATA}/atlas/mean_log_expr.tsv"
+    log:
+        f"{LOG}/atlas_inputs.qc.json"
+    resources:
+        mem_mb=3500
+    script:
+        "atlas_inputs.py"
+
+
+rule atlas_robust:
+    input:
+        gate=ANCHOR_GATE, approval="results/qc/gene_loss_passed.json",
+        equivalence="results/qc/track_b_equivalence.json", cube=CUBE,
+        audit=ATTRITION, universe=rules.atlas_inputs.output.universe,
+    output:
+        specificity=f"{DATA}/atlas/{{robust_variant}}.parquet", groups=f"{DATA}/atlas/{{robust_variant}}.groups.tsv"
+    log:
+        f"{LOG}/atlas_robust/{{robust_variant}}.qc.json"
+    wildcard_constraints:
+        robust_variant="|".join(ROBUST)
+    resources:
+        mem_mb=3800
+    script:
+        "../../workflow/scripts/robustness_specificity.py"
+
+
+rule provenance:
+    input:
+        admitted=rules.validate_run.output[0], config="config/analysis.yaml",
+        manifest=MANIFEST, protocol=f"{DIR}/PROTOCOL.md"
+    output:
+        f"{DATA}/provenance.json"
+    log:
+        f"{LOG}/provenance.qc.json"
+    script:
+        "../../workflow/scripts/association_provenance.py"
+
+
+rule magma_gene:
+    input:
+        admitted=rules.validate_run.output[0], preparation=endpoint_admission,
+        pval=f"{DATA}/{{trait}}/input.pval", annotation=ANNOT,
+        locations="ref/NCBI37.3.gene.loc", binary="ref/bin/magma",
+        reference=["ref/g1000_eur." + suffix for suffix in ("bed", "bim", "fam")],
+    output:
+        genes=f"{DATA}/{{trait}}/magma.genes.out", raw=f"{DATA}/{{trait}}/magma.genes.raw",
+        magma_log=f"{DATA}/{{trait}}/magma.log"
+    log:
+        f"{LOG}/{{trait}}.magma.qc.json"
+    resources:
+        mem_mb=8000
+    script:
+        "../../workflow/scripts/magma_gene.py"
+
+
+rule gene_gate:
+    input:
+        genes=rules.magma_gene.output.genes, magma_qc=rules.magma_gene.log[0],
+        pval=f"{DATA}/{{trait}}/input.pval", magma_annotation=ANNOT,
+        audit=ATTRITION, mapped=MAPPED, legacy_universe="data/universe.tsv"
+    output:
+        gate=f"{DATA}/{{trait}}/gene_gate.json", genes=f"{DATA}/{{trait}}/gene_universes.parquet"
+    log:
+        f"{LOG}/{{trait}}.gene_gate.qc.json"
+    params:
+        variants=START+ROBUST
+    resources:
+        mem_mb=3300
+    script:
+        "gene_gate.py"
+
+
+rule model_inputs:
+    input:
+        gate=rules.gene_gate.output.gate, genes=rules.gene_gate.output.genes,
+        map=rules.atlas_inputs.output.universe, specificity=variant_path,
+        groups=lambda wc: group_path(wc.variant),
+    output:
+        specificity=f"{DATA}/{{trait}}/specificity/{{variant}}.tsv"
+    log:
+        f"{LOG}/{{trait}}.specificity/{{variant}}.qc.json"
+    wildcard_constraints:
+        variant="|".join(START+ROBUST)
+    resources:
+        mem_mb=1800
+    script:
+        "model_inputs.py"
+
+
+rule track_a:
+    input:
+        gate=ANCHOR_GATE, extension_gate=rules.gene_gate.output.gate,
+        specificity=rules.model_inputs.output.specificity, groups=lambda wc: group_path(wc.variant),
+        magma=rules.magma_gene.output.genes, provenance=rules.provenance.output[0],
+    output:
+        associations=f"{DATA}/{{trait}}/track_a.{{variant}}.tsv",
+        influence=f"{DATA}/{{trait}}/influence.{{variant}}.tsv"
+    log:
+        f"{LOG}/{{trait}}.track_a.{{variant}}.qc.json"
+    wildcard_constraints:
+        variant="|".join(START)
+    resources:
+        mem_mb=3800
+    script:
+        "../../workflow/scripts/disease_associations.R"
+
+
+rule equivalence:
+    input:
+        specificity=f"{DATA}/{{trait}}/specificity/primary.tsv",
+        magma=rules.magma_gene.output.genes,
+        track_a=f"{DATA}/{{trait}}/track_a.primary.tsv", influence=f"{DATA}/{{trait}}/influence.primary.tsv",
+    output:
+        f"{DATA}/{{trait}}/equivalence.json"
+    log:
+        f"{LOG}/{{trait}}.equivalence.qc.json"
+    params:
+        traits=lambda wc: [wc.trait]
+    resources:
+        mem_mb=2200
+    script:
+        "../../workflow/scripts/verify_track_b.py"
+
+
+rule spearman:
+    input:
+        gate=ANCHOR_GATE, equivalence=rules.equivalence.output[0],
+        specificity=f"{DATA}/{{trait}}/specificity/primary.tsv",
+        magma=rules.magma_gene.output.genes, track_a=f"{DATA}/{{trait}}/track_a.primary.tsv",
+        provenance=rules.provenance.output[0]
+    output:
+        f"{DATA}/{{trait}}/spearman.tsv"
+    log:
+        f"{LOG}/{{trait}}.spearman.qc.json"
+    resources:
+        mem_mb=2800
+    script:
+        "../../workflow/scripts/disease_spearman.R"
+
+
+rule robustness:
+    input:
+        equivalence=rules.equivalence.output[0], primary=f"{DATA}/{{trait}}/specificity/primary.tsv",
+        primary_groups="data/spec/primary.groups.tsv", magma=rules.magma_gene.output.genes,
+        specificities=lambda wc: expand(f"{DATA}/{{trait}}/specificity/{{variant}}.tsv", trait=wc.trait, variant=ROBUST),
+        groups=[group_path(variant) for variant in ROBUST], mean=rules.atlas_inputs.output.mean,
+        provenance=rules.provenance.output[0], track_a=f"{DATA}/{{trait}}/track_a.primary.tsv",
+    output:
+        f"{DATA}/{{trait}}/robustness.tsv"
+    log:
+        f"{LOG}/{{trait}}.robustness.qc.json"
+    params:
+        variants=ROBUST
+    resources:
+        mem_mb=2100
+    script:
+        "robustness.py"
+
+
+rule gp_inputs:
+    input:
+        specificity=f"{DATA}/{{trait}}/specificity/primary.tsv", mean=rules.atlas_inputs.output.mean
+    output:
+        covar=f"{DATA}/{{trait}}/gp_covar.tsv", labels=f"{DATA}/{{trait}}/gp_labels.tsv"
+    log:
+        f"{LOG}/{{trait}}.gp_inputs.qc.json"
+    script:
+        "gp_inputs.py"
+
+
+rule magma_gene_property:
+    input:
+        gate=rules.gene_gate.output.gate, genes_raw=rules.magma_gene.output.raw,
+        binary="ref/bin/magma", covar=rules.gp_inputs.output.covar, labels=rules.gp_inputs.output.labels
+    output:
+        raw=f"{OUT}/{{trait}}.gp.gsa.out", table=f"{OUT}/{{trait}}.gp.tsv", magma_log=f"{OUT}/{{trait}}.gp.log"
+    log:
+        f"{LOG}/{{trait}}.gp.qc.json"
+    resources:
+        mem_mb=4500
+    script:
+        "../../workflow/scripts/magma_gene_property.py"
+
+
+rule collect_extension:
+    input:
+        associations=expand(f"{DATA}/{{trait}}/track_a.{{variant}}.tsv", trait=TRAITS, variant=START)
+        + expand(f"{DATA}/{{trait}}/{{analysis}}.tsv", trait=TRAITS, analysis=["robustness", "spearman"]),
+        complement=expand(f"{OUT}/{{trait}}.gp.tsv", trait=TRAITS),
+    output:
+        primary=f"{OUT}/primary.tsv", associations=f"{OUT}/associations.tsv.gz",
+        lodo=f"{OUT}/lodo_stability.tsv", summary=f"{OUT}/summary.json"
+    params:
+        endpoints=TRAITS
+    log:
+        f"{LOG}/collect.qc.json"
+    script:
+        "collect_extension.py"
