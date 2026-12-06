@@ -6,9 +6,13 @@ The completed PD Catalog payload (GCST009325) passed MD5 and gzip checks.
 Pre-shutdown Snakemake preflight found at most 13,469,708 possible EUR LD
 matches out of 17,443,094 input SNPs, even allowing every reference
 synonym candidate. The minimum loss was **22.78%**, above the brief's
-20% stop threshold. The PD LD preflight stamp is absent. Which
+20% stop threshold. The subsequent one-to-one diagnostic added 924
+reciprocal coordinate and allele matches beyond exact rsIDs and
+unique reference synonyms. It still left **22.77%** of the original
+rows unmatched. The PD LD preflight stamp is absent. Which
 documented PD input or EUR LD matching approach should be reviewed
-before PD analysis proceeds?
+before PD analysis proceeds? See the full breakdown in
+[INSPECTION.md](INSPECTION.md).
 
 The recovery authorization allows independent acquisitions,
 atlas validation and AD and European ALS preflight. The PD

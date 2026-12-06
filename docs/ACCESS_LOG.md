@@ -327,3 +327,43 @@ pending. After clearance, the locked downloader supports
 from byte zero. The ordinary queue resumes the nine shorter
 partials at their retained offsets. Restore the pinned Python and R
 environments before running the validation watcher.
+
+### Resumed independent acquisition
+
+The new authorization confines the PD coverage stop to that trait. The
+host process and lock audit found the previous acquisition and validation
+jobs inactive and Figshare, EBI and Zenodo DNS resolution restored. A
+single persistent queue restarted with five atlas workers and one AD
+worker. A separate locked worker retried the seismic archive. The
+queue verified new downloads before promotion and quarantined complete
+checksum rejects under their timestamped `.rejected` names before
+starting those transfers from zero. The first live descriptor audit
+found one writer per target across seven simultaneous downloads.
+The Bladder, Blood and Eye rejects are all retained with timestamped
+suffixes. Blood was quarantined by its locked worker. Bladder and
+Eye were rehashed and quarantined under their individual file locks
+while queued for fresh transfers.
+
+Salivary Gland and Small Intestine completed and passed their
+publisher checksums. The 17-tissue atlas metadata audit verified the
+shared GENCODE axis and all three observed assay labels. Full-atlas
+QC and G1 still require the remaining tissues. The pinned Python
+environment was restored on persistent project storage and the
+validation watcher was restarted with the PD preflight on hold and
+the separate PD audit enabled.
+
+The watcher reran European ALS harmonization, EUR LD reference
+verification and the overlap preflight. It measured 9.68% minimum
+loss against the original SNP count, below the 20% preflight
+threshold. The AD preflight remains queued behind its checksum-verified
+payload. The seismic archive is transferring and remains pending
+verification and LDL extraction for G2.
+
+At the 14:03 UTC checkpoint the AD transfer had 597,698,558 of
+1,140,755,970 bytes and the Zenodo archive had 62,513,152 of
+6,256,534,587. Both queue locks were held by their expected owners.
+The R environment was recreated. GitHub's archive request for the
+pinned package failed, so a persistent worker fetched the same pinned
+commit over Git for local installation. The fallback was receiving
+bytes at the checkpoint. The R package smoke test and full G1 were
+still pending.

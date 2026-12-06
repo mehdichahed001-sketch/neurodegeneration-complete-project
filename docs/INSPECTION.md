@@ -436,3 +436,71 @@ the lowest possible loss relative to the original payload is
 The harmonization and LD JSON logs are under `logs/harmonize/` and
 `logs/verify_ld_overlap/`. The restart audit rechecked the raw PD
 payload and reference member hashes. This is a recovered preflight result.
+
+The GWAS Catalog metadata identifies `GCST009325.h.tsv.gz` as
+1-based GRCh38 and the original `GCST009325.tsv` as 1-based GRCh37.
+The harmonised payload has `chromosome`, `base_pair_location`,
+`effect_allele` and `other_allele`. The EUR BIM has PLINK's six
+fields in chromosome, SNP ID, genetic distance, GRCh37 position and
+two allele columns order. The MAGMA synonym file specifies an `rs`
+prefix and dbSNP build 154. The audit keeps the harmonised payload as
+its denominator and uses UCSC's reciprocal assembly chains.
+[Catalog harmonisation documentation](https://www.ebi.ac.uk/gwas/docs/methods/summary-statistics/)
+· [UCSC chain and liftOver documentation](https://genome.ucsc.edu/FAQ/FAQdownloads.html)
+
+The coordinate rule reads both chain files from `ref/pd-coordinate-audit`.
+Their publisher MD5s are listed below. Install
+`bioconda::ucsc-liftover=502=ha7d8dd5_0` at
+`ref/pd-coordinate-audit/lift-env`. The Linux package MD5 is
+`36faa2f33c8f257ef2a4d8bcd3e463a0`. The rule verifies the executable
+SHA-256 `f6db0d9006f25f22b88184078526b84d74a846cf88a866282ce10df72b0dd73f`.
+Use the UCSC liftOver `-multiple` option in both directions to detect
+ambiguous coordinate projections.
+
+| Chain | Publisher MD5 | Publisher file |
+| --- | --- | --- |
+| hg38 to hg19 | `ff3031d93792f4cbb86af44055efd903` | [hg38ToHg19.over.chain.gz](https://hgdownload.soe.ucsc.edu/goldenPath/hg38/liftOver/hg38ToHg19.over.chain.gz) |
+| hg19 to hg38 | `35887f73fe5e2231656504d1f6430900` | [hg19ToHg38.over.chain.gz](https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToHg38.over.chain.gz) |
+
+The full Snakemake diagnostic completed on the selected PD payload.
+All losses use the original 17,443,094 rows as the denominator.
+
+| Stage | Retained or newly matched SNPs | Original rows still excluded or unmatched |
+| --- | ---: | ---: |
+| Harmonization | 17,443,009 retained | 85 |
+| Exact rsID | 13,456,769 matched | 3,986,325 |
+| MAGMA synonyms | 12,938 additional matches | 3,973,387 |
+| Reciprocal coordinate and allele match | 924 additional matches | 3,972,463 |
+
+One of the 12,939 synonym candidates had ambiguous reference
+targets. Of the 3,973,301 eligible coordinate candidates, 3,972,124
+had no reference variant at the projected position, 64 had no
+forward lift, 15 had no reverse lift, 161 disagreed on round trip,
+eight projected outside the target autosomes, one had a different
+allele pair and four targeted a reference row already claimed.
+The other 924 matched uniquely. As a check on the coordinate
+procedure, 13,386 of 13,403 sampled exact-rsID matches returned
+the same EUR reference row. Sixteen had allele mismatches and one
+disagreed on round trip.
+
+The accepted total is 13,470,631. The final loss is 22.7738%, above
+the 20% stop threshold, so the PD LD preflight stamp stays absent.
+The prepared PD input had the same SHA-256 before and after the
+diagnostic. The full trace is in `logs/audit_pd_coverage.qc.json`
+and `data/gwas/PD_nalls2019.coverage.json`.
+
+## Atlas metadata after acquisition resumed
+
+Atlas-scope inspection reverified the checksums of 17 tissues plus
+GENCODE and HGNC. These files contain 397,425 droplet cells and
+1,286,183,338 stored corrected-layer entries. The 17 tissues shared
+all 61,806 versioned features, each matching GENCODE v41. The verified
+assay and method pairs were `10X_3Prime_v3.1` and `10X_5Prime_v2`
+with method `10X`, and `SS2` with method `smartseq`. Both droplet
+chemistries were observed in Bone Marrow and Thymus. The configured
+labels will be checked against all 28 tissues before G1.
+
+The shared annotation axis had 19,085 protein-coding autosomal
+features, including 18,519 with an unambiguous HGNC Entrez mapping.
+This is input metadata QC. Production atlas totals, normalized
+expression statistics and G1 are pending the full atlas.

@@ -33,7 +33,8 @@ atlas:
   counts_layer: decontXcounts
   cols: {cell_type: cell_ontology_class, tissue: tissue, donor: donor, assay: assay, sex: sex,
          gene_symbol: gene_symbol, ensembl_id: ensembl_id}
-  droplet_assays: "AUTO"             # exact obs values for 10x 3' and 5'
+  droplet_assays: [10X_3Prime_v3.1, 10X_5Prime_v2]
+  other_assays: [SS2]
   expected_droplet_cells: 1093048
   g1_cells: 20000
   chunk_cells: 50000
