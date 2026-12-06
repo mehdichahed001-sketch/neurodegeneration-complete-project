@@ -1,0 +1,1764 @@
+{
+  "benchmarks": {
+    "AD_bellenguez2022.hpa_brain.primary": {
+      "cpu_time": 9.64,
+      "h:m:s": "0:00:10",
+      "io_in": 0.0,
+      "io_out": 13.75,
+      "max_pss": 274.64,
+      "max_rss": 351.24,
+      "max_uss": 257.33,
+      "max_vms": 1990.73,
+      "mean_load": 84.62,
+      "s": 10.61
+    },
+    "AD_bellenguez2022.hpa_brain.rank_sensitivity": {
+      "cpu_time": 9.18,
+      "h:m:s": "0:00:10",
+      "io_in": 0.0,
+      "io_out": 13.55,
+      "max_pss": 277.33,
+      "max_rss": 348.81,
+      "max_uss": 255.71,
+      "max_vms": 1985.3,
+      "mean_load": 83.75,
+      "s": 10.04
+    },
+    "AD_bellenguez2022.ts2_body_ocular.primary": {
+      "cpu_time": 14.08,
+      "h:m:s": "0:00:15",
+      "io_in": 0.0,
+      "io_out": 43.46,
+      "max_pss": 345.84,
+      "max_rss": 421.7,
+      "max_uss": 327.38,
+      "max_vms": 2029.92,
+      "mean_load": 88.2,
+      "s": 15.28
+    },
+    "AD_bellenguez2022.ts2_body_ocular.rank_sensitivity": {
+      "cpu_time": 12.17,
+      "h:m:s": "0:00:12",
+      "io_in": 0.0,
+      "io_out": 40.53,
+      "max_pss": 374.47,
+      "max_rss": 402.18,
+      "max_uss": 348.59,
+      "max_vms": 2012.7,
+      "mean_load": 90.5,
+      "s": 12.71
+    },
+    "ALS_vanrheenen2021_EUR.hpa_brain.primary": {
+      "cpu_time": 10.32,
+      "h:m:s": "0:00:11",
+      "io_in": 0.0,
+      "io_out": 13.75,
+      "max_pss": 272.03,
+      "max_rss": 351.46,
+      "max_uss": 257.3,
+      "max_vms": 1990.57,
+      "mean_load": 86.55,
+      "s": 11.18
+    },
+    "ALS_vanrheenen2021_EUR.hpa_brain.rank_sensitivity": {
+      "cpu_time": 9.35,
+      "h:m:s": "0:00:10",
+      "io_in": 0.0,
+      "io_out": 13.55,
+      "max_pss": 268.71,
+      "max_rss": 348.46,
+      "max_uss": 254.14,
+      "max_vms": 1985.14,
+      "mean_load": 84.61,
+      "s": 10.03
+    },
+    "ALS_vanrheenen2021_EUR.ts2_body_ocular.primary": {
+      "cpu_time": 14.69,
+      "h:m:s": "0:00:15",
+      "io_in": 0.0,
+      "io_out": 43.46,
+      "max_pss": 345.36,
+      "max_rss": 421.46,
+      "max_uss": 327.12,
+      "max_vms": 2029.73,
+      "mean_load": 89.02,
+      "s": 15.7
+    },
+    "ALS_vanrheenen2021_EUR.ts2_body_ocular.rank_sensitivity": {
+      "cpu_time": 13.4,
+      "h:m:s": "0:00:14",
+      "io_in": 0.0,
+      "io_out": 40.6,
+      "max_pss": 330.91,
+      "max_rss": 402.26,
+      "max_uss": 307.75,
+      "max_vms": 2012.51,
+      "mean_load": 88.68,
+      "s": 14.32
+    },
+    "PD_nalls2019.hpa_brain.primary": {
+      "cpu_time": 9.41,
+      "h:m:s": "0:00:10",
+      "io_in": 0.0,
+      "io_out": 13.73,
+      "max_pss": 272.04,
+      "max_rss": 351.35,
+      "max_uss": 257.43,
+      "max_vms": 1990.78,
+      "mean_load": 80.47,
+      "s": 10.66
+    },
+    "PD_nalls2019.hpa_brain.rank_sensitivity": {
+      "cpu_time": 10.79,
+      "h:m:s": "0:00:11",
+      "io_in": 0.0,
+      "io_out": 13.52,
+      "max_pss": 271.22,
+      "max_rss": 349.21,
+      "max_uss": 254.58,
+      "max_vms": 1985.34,
+      "mean_load": 86.32,
+      "s": 11.86
+    },
+    "PD_nalls2019.ts2_body_ocular.primary": {
+      "cpu_time": 14.13,
+      "h:m:s": "0:00:15",
+      "io_in": 0.0,
+      "io_out": 43.46,
+      "max_pss": 342.82,
+      "max_rss": 421.65,
+      "max_uss": 327.28,
+      "max_vms": 2029.91,
+      "mean_load": 87.19,
+      "s": 15.39
+    },
+    "PD_nalls2019.ts2_body_ocular.rank_sensitivity": {
+      "cpu_time": 13.7,
+      "h:m:s": "0:00:14",
+      "io_in": 0.0,
+      "io_out": 40.53,
+      "max_pss": 329.42,
+      "max_rss": 402.41,
+      "max_uss": 307.88,
+      "max_vms": 2012.86,
+      "mean_load": 87.79,
+      "s": 14.63
+    },
+    "ftd.hpa_brain.primary": {
+      "cpu_time": 9.45,
+      "h:m:s": "0:00:10",
+      "io_in": 0.0,
+      "io_out": 13.75,
+      "max_pss": 278.76,
+      "max_rss": 351.16,
+      "max_uss": 257.97,
+      "max_vms": 1990.72,
+      "mean_load": 84.74,
+      "s": 10.59
+    },
+    "ftd.hpa_brain.rank_sensitivity": {
+      "cpu_time": 10.01,
+      "h:m:s": "0:00:11",
+      "io_in": 0.0,
+      "io_out": 13.53,
+      "max_pss": 269.41,
+      "max_rss": 349.05,
+      "max_uss": 254.68,
+      "max_vms": 1985.29,
+      "mean_load": 82.48,
+      "s": 11.33
+    },
+    "ftd.ts2_body_ocular.primary": {
+      "cpu_time": 13.4,
+      "h:m:s": "0:00:14",
+      "io_in": 0.0,
+      "io_out": 43.4,
+      "max_pss": 351.72,
+      "max_rss": 421.53,
+      "max_uss": 332.41,
+      "max_vms": 2029.9,
+      "mean_load": 88.15,
+      "s": 14.48
+    },
+    "ftd.ts2_body_ocular.rank_sensitivity": {
+      "cpu_time": 13.59,
+      "h:m:s": "0:00:14",
+      "io_in": 0.0,
+      "io_out": 40.53,
+      "max_pss": 331.11,
+      "max_rss": 402.39,
+      "max_uss": 307.89,
+      "max_vms": 2012.68,
+      "mean_load": 88.56,
+      "s": 14.47
+    },
+    "hd.hpa_brain.primary": {
+      "cpu_time": 9.52,
+      "h:m:s": "0:00:10",
+      "io_in": 0.0,
+      "io_out": 13.75,
+      "max_pss": 278.34,
+      "max_rss": 351.57,
+      "max_uss": 257.43,
+      "max_vms": 1990.67,
+      "mean_load": 83.21,
+      "s": 10.66
+    },
+    "hd.hpa_brain.rank_sensitivity": {
+      "cpu_time": 9.66,
+      "h:m:s": "0:00:10",
+      "io_in": 0.0,
+      "io_out": 13.55,
+      "max_pss": 269.0,
+      "max_rss": 348.96,
+      "max_uss": 254.5,
+      "max_vms": 1985.24,
+      "mean_load": 83.92,
+      "s": 10.74
+    },
+    "hd.ts2_body_ocular.primary": {
+      "cpu_time": 13.73,
+      "h:m:s": "0:00:14",
+      "io_in": 0.0,
+      "io_out": 43.46,
+      "max_pss": 344.57,
+      "max_rss": 421.88,
+      "max_uss": 327.25,
+      "max_vms": 2029.91,
+      "mean_load": 90.45,
+      "s": 14.55
+    },
+    "hd.ts2_body_ocular.rank_sensitivity": {
+      "cpu_time": 13.68,
+      "h:m:s": "0:00:14",
+      "io_in": 0.0,
+      "io_out": 40.59,
+      "max_pss": 330.41,
+      "max_rss": 402.36,
+      "max_uss": 308.23,
+      "max_vms": 2012.81,
+      "mean_load": 88.84,
+      "s": 14.54
+    },
+    "lbd.hpa_brain.primary": {
+      "cpu_time": 9.48,
+      "h:m:s": "0:00:10",
+      "io_in": 0.0,
+      "io_out": 13.75,
+      "max_pss": 272.12,
+      "max_rss": 351.75,
+      "max_uss": 257.64,
+      "max_vms": 1990.66,
+      "mean_load": 80.33,
+      "s": 10.79
+    },
+    "lbd.hpa_brain.rank_sensitivity": {
+      "cpu_time": 9.44,
+      "h:m:s": "0:00:10",
+      "io_in": 0.0,
+      "io_out": 13.53,
+      "max_pss": 268.76,
+      "max_rss": 348.76,
+      "max_uss": 254.16,
+      "max_vms": 1985.23,
+      "mean_load": 79.17,
+      "s": 10.84
+    },
+    "lbd.ts2_body_ocular.primary": {
+      "cpu_time": 13.79,
+      "h:m:s": "0:00:14",
+      "io_in": 0.0,
+      "io_out": 43.46,
+      "max_pss": 345.32,
+      "max_rss": 421.66,
+      "max_uss": 327.15,
+      "max_vms": 2029.81,
+      "mean_load": 87.48,
+      "s": 14.77
+    },
+    "lbd.ts2_body_ocular.rank_sensitivity": {
+      "cpu_time": 13.41,
+      "h:m:s": "0:00:14",
+      "io_in": 0.0,
+      "io_out": 40.59,
+      "max_pss": 326.43,
+      "max_rss": 402.23,
+      "max_uss": 308.14,
+      "max_vms": 2012.75,
+      "mean_load": 91.59,
+      "s": 14.09
+    }
+  },
+  "gates": {
+    "hpa_brain.controls": {
+      "controls": [
+        {
+          "control": "hpa_archived_scz",
+          "genes": 14743,
+          "passed": true,
+          "targets": [
+            {
+              "beta": 0.065459143589315,
+              "cell_type": "ca1-3 excitatory",
+              "p": 3.408753313e-06,
+              "q": 2.0452519876e-05,
+              "target_passed": true
+            },
+            {
+              "beta": 0.105613382436602,
+              "cell_type": "forebrain excitatory",
+              "p": 2.641118e-09,
+              "q": 4.2257892e-08,
+              "target_passed": true
+            },
+            {
+              "beta": 0.060659195003395,
+              "cell_type": "medium spiny neurons (msn)",
+              "p": 1.8664731478e-05,
+              "q": 9.9545234551e-05,
+              "target_passed": true
+            },
+            {
+              "beta": 0.106781819239554,
+              "cell_type": "mge derived interneuron",
+              "p": 3.5149311e-08,
+              "q": 2.81194485e-07,
+              "target_passed": true
+            }
+          ],
+          "tests": 48
+        }
+      ],
+      "passed": true,
+      "tests": 48,
+      "wall_seconds": 0.138
+    },
+    "hpa_brain.prepare": {
+      "cells": null,
+      "constant_expression_rows": 77,
+      "genes": 14746,
+      "labels": 48,
+      "max_centered_row_sum": 9.947598300641403e-14,
+      "max_rank_row_sum": 1.1102230246251565e-15,
+      "mean_expr_max": 11.207770793175044,
+      "passed": true,
+      "wall_seconds": 1.176
+    },
+    "hpa_markers": {
+      "markers": 8,
+      "pairs": 4,
+      "passed": true,
+      "wall_seconds": 1.065
+    },
+    "magma_baseline": {
+      "cell_type": "intermediate monocyte",
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/magma/AD_bellenguez2022.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/baseline/ad.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/baseline/ad"
+      ],
+      "covariate_sha256": "8e545fa670109fa8020e0d20e5a027a5db7c0d83db35b50d4937a54437ec3193",
+      "genes": 14857,
+      "header": [
+        "# TOTAL_GENES = 14857",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)"
+      ],
+      "magma_log_sha256": "f50be4ed47b0385b6b53a64ba0ca9d58dc3f652f69e5d9714edb776a45fca235",
+      "magma_output_sha256": "92f12aa40ef5a3c90a7828c517410b19c5540f8d9130287090c0d20950efde50",
+      "numerical_replay": {
+        "BETA": {
+          "delta": "0.000",
+          "maximum": "0.001",
+          "replay": "4.001",
+          "saved": "4.001"
+        },
+        "BETA_STD": {
+          "delta": "0.000000",
+          "maximum": "0.000001",
+          "replay": "0.049021",
+          "saved": "0.049021"
+        },
+        "P": {
+          "delta": "0E-12",
+          "maximum": "1E-12",
+          "replay": "2.1448e-08",
+          "saved": "2.1448e-08"
+        },
+        "SE": {
+          "delta": "0.00000",
+          "maximum": "0.00001",
+          "replay": "0.72984",
+          "saved": "0.72984"
+        }
+      },
+      "passed": true,
+      "raw_sha256": "2184ee9966038faf4f035878f1b4dac0acacad72d3a2f7894b4e9ee41cb825c2",
+      "row": {
+        "BETA": "4.001",
+        "BETA_STD": "0.049021",
+        "NGENES": "14857",
+        "P": "2.1448e-08",
+        "SE": "0.72984",
+        "TYPE": "COVAR"
+      },
+      "tests": 1,
+      "wall_seconds": 5.806,
+      "warnings": []
+    },
+    "magma_synthetic": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/central-peripheral/magma/synthetic/fixture.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/synthetic/positive.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/synthetic/positive"
+      ],
+      "covariate_sha256": "3e1bbc7620d6fffd512d7079028d4a08dbf2fee01fee26b0f854746029d96585",
+      "genes": 160,
+      "header": [
+        "# TOTAL_GENES = 160",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, inverse mac, log(gene size), log(gene density), log(inverse mac)"
+      ],
+      "magma_log_sha256": "16d004ce7adeca495d3f4aa6c2f4ed424df2c2b747757bf98db304b6ace448f5",
+      "magma_output_sha256": "808f7ebc9ea2b9306f169548c3b684463c3764405a351352e30c37f808a881de",
+      "passed": true,
+      "raw_sha256": "2f85e7153af975453538699440996f0889b9fd8e7c048bdd560a8616602e73d2",
+      "row": {
+        "BETA": "0.70084",
+        "BETA_STD": "0.68381",
+        "NGENES": "160",
+        "P": "8.4582e-14",
+        "SE": "0.086822",
+        "TYPE": "COVAR"
+      },
+      "tests": 1,
+      "wall_seconds": 0.013,
+      "warnings": []
+    },
+    "numerical": {
+      "exit_code": 0,
+      "passed": true,
+      "test_log": "logs/central-peripheral/numerical.pytest.log",
+      "wall_seconds": 1.947
+    },
+    "schizophrenia_provenance": {
+      "archive_doi": "10.5281/zenodo.15582078",
+      "archive_genes_raw_members": 0,
+      "archive_member": "all_data/processed_gwas/tm_gwas/zscore/Scz_new.genes.out",
+      "compatibility_reason": "All three control inputs provide gene scores without matching gene correlations",
+      "fdr_genes": 4068,
+      "genes": 18449,
+      "ld_aware_compatible": false,
+      "nominal_genes": 6383,
+      "passed": true,
+      "score_gene_n_max": 161405,
+      "score_gene_n_min": 87875,
+      "scz_gene_score_sha256": "cfb22995bf3ae9fa178ec4fd4aadbf80d67c3b7042c35e62d2d931ad870b6273",
+      "snp_accession": null,
+      "snp_accession_status": "exact input and ancestry subset unverified",
+      "source": "Trubetskoy et al. (2022), Nature, 10.1038/s41586-022-04434-5",
+      "source_supplement": "41467_2025_63753_MOESM5_ESM.xlsx (Sheet1 row 13)",
+      "study_level_sample_size": 320404,
+      "supplement_sha256": "5c6f5f556b76187bb225bde3ae3a4abb029e563efe9090b9c4ee7d3454dbd4c6",
+      "wall_seconds": 0.05
+    },
+    "ts2_body_ocular.controls": {
+      "controls": [
+        {
+          "control": "T2D_bundled",
+          "genes": 14183,
+          "passed": true,
+          "targets": [
+            {
+              "beta": 0.353572736523562,
+              "cell_type": "type b pancreatic cell",
+              "p": 6.789e-12,
+              "q": 9.97921e-10,
+              "target_passed": true
+            }
+          ],
+          "tests": 147
+        },
+        {
+          "control": "LDL_zenodo",
+          "genes": 14743,
+          "passed": true,
+          "targets": [
+            {
+              "beta": 0.12365840147096,
+              "cell_type": "hepatocyte",
+              "p": 0.000156681683954,
+              "q": 0.002674365956149,
+              "target_passed": true
+            }
+          ],
+          "tests": 147
+        }
+      ],
+      "passed": true,
+      "tests": 294,
+      "wall_seconds": 0.258
+    },
+    "ts2_body_ocular.prepare": {
+      "cells": 954287,
+      "constant_expression_rows": 0,
+      "genes": 14746,
+      "labels": 147,
+      "max_centered_row_sum": 9.681144774731365e-14,
+      "max_rank_row_sum": 3.552713678800501e-15,
+      "mean_expr_max": 4.333888961919623,
+      "passed": true,
+      "wall_seconds": 2.676
+    },
+    "verify": {
+      "code_sha256": {
+        "exploratory/central-peripheral/Snakefile": "b8adf7cbde240846e0efe3fbf826904c24a91c50170806f146e6c08e3dc0c1cc",
+        "exploratory/central-peripheral/analysis.py": "8a79d329d21ae03a41f5f405ff0f93d5f33d5a44d911d81d47ec45cff2ba78e2",
+        "exploratory/central-peripheral/execution.py": "bb4234b13102b187b3aa46a7eeb6eaf9f99c21236f3220a93b7f3cb5bdd8b1a0",
+        "exploratory/central-peripheral/inspect_inputs.py": "ec6dc391a14b4bfd96b18a2388cda155f720a579f3769f62f63f08e60826549b",
+        "exploratory/central-peripheral/test_analysis.py": "0aca915d23fdfa7062135fe266839ccb89db8f97ec024d5bd66c72eeee6951a1"
+      },
+      "design_commit": "ebfebba8478b5cdc5aa2cddc901002db2282dd65",
+      "genes": 14746,
+      "implementation_commit": "c881ede650e8593027ce1bb484cadab39c1cbbd0",
+      "ledger_counts": {
+        "exploratory/central-peripheral/inputs.sha256": 59,
+        "exploratory/scientific-enhancement/cube-manifest.sha256": 3942,
+        "results/gwas-extension/checksums.sha256": 50,
+        "results/scientific-enhancement-audit/checksums.sha256": 9,
+        "results/scientific-enhancement/checksums.sha256": 66
+      },
+      "ledger_sha256": {
+        "exploratory/central-peripheral/inputs.sha256": "b603cf0b8f09567206dfff9e58eda363bd0fce91e3adfa4c45f36e7399bf7f90",
+        "exploratory/scientific-enhancement/cube-manifest.sha256": "a3a15de6fbe88bfd853599767a4a05b72e972e86f8a410ebe8c647414bf24f1b",
+        "results/gwas-extension/checksums.sha256": "0648f477cf6f99c04126c9a5dee8d86066884a91b01bc4899ce25ab2cb9c70e8",
+        "results/scientific-enhancement-audit/checksums.sha256": "812d978251691e72df5dc2ead79b98ce408023e687971b300f467e1140ef1543",
+        "results/scientific-enhancement/checksums.sha256": "bea73d16186e86f1675c4cba353f4b31e724b29187d7cb31b9c4bba2e4f9306b"
+      },
+      "magma_md5": "cd606493fbdce8c6c9e7374725b7d72d",
+      "passed": true,
+      "software": {
+        "matplotlib": "3.11.2",
+        "numpy": "2.4.6",
+        "pandas": "2.3.3",
+        "scipy": "1.17.1",
+        "snakemake": "9.27.2",
+        "zarr": "3.1.6"
+      },
+      "source_refs": {
+        "enhancement": "35ec08f68da4e8ada7117724d454e18ceb3c3d5c",
+        "enhancement_audit": "2b76f2515b3a696dd9f896352661c2415609e7e2",
+        "enhancement_design": "3cc9a8e37e00051ed9c53b28326fdaf0ed7452d9",
+        "extension": "fc3de2484842da2ec26f2fd350a55c81d98bf9b9",
+        "extension_audit": "49150fcdc107f3138e5adb33402454e9da6728bd",
+        "master": "2e882f1f4072cb839326e4d443b41cbbc8999097"
+      },
+      "utc": "2026-12-06T23:42:50.831708+00:00",
+      "wall_seconds": 3.195
+    }
+  },
+  "input_intake": {
+    "all_six_scored_ts2_genes": 14785,
+    "common_all_zero_hpa_genes": 77,
+    "common_genes": 14746,
+    "control_overlap": {
+      "LDL_zenodo": {
+        "scored": 19233,
+        "shared": 14743
+      },
+      "T2D_bundled": {
+        "scored": 17460,
+        "shared": 14183
+      },
+      "hpa_archived_scz": {
+        "scored": 18449,
+        "shared": 14743
+      }
+    },
+    "duplicate_gene_label_pairs": 0,
+    "expression": {
+      "columns": [
+        "Gene",
+        "Gene name",
+        "Cell type",
+        "nCPM"
+      ],
+      "member": "rna_single_nuclei_cell_type.tsv",
+      "member_bytes": 46044282,
+      "member_crc32": "8e831581",
+      "member_sha256": "e273b534512fd48b8341c6411740a5c750138a1aae1aff50880a9a614dc02f99",
+      "zip_bytes": 5246206,
+      "zip_sha256": "e3b09b5d8feab271eb4e82489f6d20d91ef515295bdbdd6ebb33983a4784be1c"
+    },
+    "frozen_axis_genes": {
+      "AD_bellenguez2022": 14857,
+      "ALS_vanrheenen2021_EUR": 14857,
+      "PD_nalls2019": 14857,
+      "ftd": 14915,
+      "hd": 14891,
+      "lbd": 14891
+    },
+    "hpa_all_zero_genes": 1309,
+    "hpa_class_counts": {
+      "blood and immune cells": 2,
+      "ciliated cells": 2,
+      "endothelial and mural cells": 3,
+      "glial cells": 6,
+      "mesenchymal cells": 1,
+      "neuronal cells": 34
+    },
+    "hpa_genes": 19580,
+    "hpa_labels": 48,
+    "hpa_rows": 939840,
+    "hpa_unmatched": 39,
+    "hpa_value_max": 82321.7,
+    "hpa_value_min": 0.0,
+    "hpa_zero_values": 172775,
+    "label_file": {
+      "columns": [
+        "Cell type",
+        "Cell type class"
+      ],
+      "member": "rna_single_nuclei_cell_type_cell_types.tsv",
+      "member_bytes": 1835,
+      "member_crc32": "c763a0d9",
+      "member_sha256": "f943b93614a996ab055b0ea720ce31a1d17c01a49b0b73f055339b43352b2378",
+      "zip_bytes": 758,
+      "zip_sha256": "cd481dc86dc055c6cc656ef643373369e6f1d5d0689c48acd1978200111c2796"
+    },
+    "missing_values": 0,
+    "models_fit": 0,
+    "nonfinite_values": 0,
+    "original_axis_losses": {
+      "AD_bellenguez2022": {
+        "fraction": 0.007471225684862359,
+        "n": 111
+      },
+      "ALS_vanrheenen2021_EUR": {
+        "fraction": 0.007471225684862359,
+        "n": 111
+      },
+      "PD_nalls2019": {
+        "fraction": 0.007471225684862359,
+        "n": 111
+      },
+      "ftd": {
+        "fraction": 0.011330874958095927,
+        "n": 169
+      },
+      "hd": {
+        "fraction": 0.009737425290443857,
+        "n": 145
+      },
+      "lbd": {
+        "fraction": 0.009737425290443857,
+        "n": 145
+      }
+    },
+    "ts2_primary": {
+      "cells": 954287,
+      "donors": 23,
+      "labels": 147
+    }
+  },
+  "magma_families": {
+    "AD_bellenguez2022.hpa_brain.primary": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/magma/AD_bellenguez2022.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/AD_bellenguez2022.hpa_brain.primary.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/AD_bellenguez2022.hpa_brain.primary"
+      ],
+      "covariate_sha256": "5b8b44d6bfdc7f46e1955151ad4140f93b18eae5d264f38d6a956640e2723310",
+      "discoveries": 3,
+      "family": "AD_bellenguez2022.hpa_brain.primary",
+      "gate_sha256": {
+        "logs/central-peripheral/hpa_brain.controls.qc.json": "f5e53cc99c75ba09103e587b23aafc4b8e4e085d1b67bf0f4663cbeb6018768f",
+        "logs/central-peripheral/hpa_brain.prepare.qc.json": "363baa91c2943901142e69a3f794950fd5fc6cb53c34822a38bb84fd013176c7",
+        "logs/central-peripheral/hpa_markers.qc.json": "9261f07540aaed7a532372ae61ee42932efe46f8f6371b8e6906b458c76f5d44",
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/schizophrenia_provenance.qc.json": "fc44dd96032e77cffcfc1c0e4391eb575d19f7dc9810be65d66a33822a7edfc3",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "85182f4d1ba110204de38a8c2267ddb49b074b45c8af899b3a91efeec9469b67",
+      "magma_output_sha256": "1400eaf687743e4706200dc534a92e6ce33730809671f2a100584f036209da75",
+      "passed": true,
+      "property_sha256": "301ced12319c112316e11725767f489d3a11251aec55c2f9e023701a3986eafa",
+      "raw_sha256": "2184ee9966038faf4f035878f1b4dac0acacad72d3a2f7894b4e9ee41cb825c2",
+      "slots": 48,
+      "tested": 48,
+      "tests": 48,
+      "unestimable": 0,
+      "wall_seconds": 9.009,
+      "warnings": []
+    },
+    "AD_bellenguez2022.hpa_brain.rank_sensitivity": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/magma/AD_bellenguez2022.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/AD_bellenguez2022.hpa_brain.rank_sensitivity.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/AD_bellenguez2022.hpa_brain.rank_sensitivity"
+      ],
+      "covariate_sha256": "6c8ab165c91c11745a142795bc58d6bd7715da94759e6278c09c1bf09faa79e7",
+      "discoveries": 3,
+      "family": "AD_bellenguez2022.hpa_brain.rank_sensitivity",
+      "gate_sha256": {
+        "logs/central-peripheral/hpa_brain.controls.qc.json": "f5e53cc99c75ba09103e587b23aafc4b8e4e085d1b67bf0f4663cbeb6018768f",
+        "logs/central-peripheral/hpa_brain.prepare.qc.json": "363baa91c2943901142e69a3f794950fd5fc6cb53c34822a38bb84fd013176c7",
+        "logs/central-peripheral/hpa_markers.qc.json": "9261f07540aaed7a532372ae61ee42932efe46f8f6371b8e6906b458c76f5d44",
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/schizophrenia_provenance.qc.json": "fc44dd96032e77cffcfc1c0e4391eb575d19f7dc9810be65d66a33822a7edfc3",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "392a76a2977d56fe0157cb8ff78426edd4e9b64749b2eecedcd82d7ce18ff1ac",
+      "magma_output_sha256": "24a82dd6d72c255c00265aea4aa688eb632a7035ecf273c851a9baab40a21e66",
+      "passed": true,
+      "property_sha256": "7019b450b36aefd7562e654f1413025fe0d8701bb50a3c3ac3f2fb3056647a7a",
+      "raw_sha256": "2184ee9966038faf4f035878f1b4dac0acacad72d3a2f7894b4e9ee41cb825c2",
+      "slots": 48,
+      "tested": 48,
+      "tests": 48,
+      "unestimable": 0,
+      "wall_seconds": 8.312,
+      "warnings": []
+    },
+    "AD_bellenguez2022.ts2_body_ocular.primary": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/magma/AD_bellenguez2022.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/AD_bellenguez2022.ts2_body_ocular.primary.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/AD_bellenguez2022.ts2_body_ocular.primary"
+      ],
+      "covariate_sha256": "a62e0e89a9893ee3fce609800fb69b4c6fc4ca136d28089313b38345292412fc",
+      "discoveries": 13,
+      "family": "AD_bellenguez2022.ts2_body_ocular.primary",
+      "gate_sha256": {
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/ts2_body_ocular.controls.qc.json": "0ed15d04f04247ac298ed304d576689d9c4ad7af6d45df4df5e7436674852a4d",
+        "logs/central-peripheral/ts2_body_ocular.prepare.qc.json": "7bf28f046f610d52d0c60d82428d6381ca07bf325f342dc84a25a7ab2926b3ed",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "0eb147a35c79a0cd114dfb047e65378763ebbfae19b9cdfb09a42a3a46426b87",
+      "magma_output_sha256": "d1bb02d6b90bcc1e1ddd3ead0fa6adcf8785bfc5b512e24c312315e3c6de1fb9",
+      "passed": true,
+      "property_sha256": "117ae5dd98a43acb80253a5e0faa92a6c5816d141c03dce9cc8a0bc48d1cd86a",
+      "raw_sha256": "2184ee9966038faf4f035878f1b4dac0acacad72d3a2f7894b4e9ee41cb825c2",
+      "slots": 147,
+      "tested": 147,
+      "tests": 147,
+      "unestimable": 0,
+      "wall_seconds": 13.489,
+      "warnings": []
+    },
+    "AD_bellenguez2022.ts2_body_ocular.rank_sensitivity": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/magma/AD_bellenguez2022.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/AD_bellenguez2022.ts2_body_ocular.rank_sensitivity.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/AD_bellenguez2022.ts2_body_ocular.rank_sensitivity"
+      ],
+      "covariate_sha256": "7a40dd764baebe223d4703484e681ff205f803c0cb7d45332f5e1909eee2b7fd",
+      "discoveries": 19,
+      "family": "AD_bellenguez2022.ts2_body_ocular.rank_sensitivity",
+      "gate_sha256": {
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/ts2_body_ocular.controls.qc.json": "0ed15d04f04247ac298ed304d576689d9c4ad7af6d45df4df5e7436674852a4d",
+        "logs/central-peripheral/ts2_body_ocular.prepare.qc.json": "7bf28f046f610d52d0c60d82428d6381ca07bf325f342dc84a25a7ab2926b3ed",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "da5a247bb8ea86ab2b7dd0c1c282c2972e4d8c96637e9cab332d08770dbfa153",
+      "magma_output_sha256": "e321c664998e32ddbd8bc1d2d5c39ac81bf3a5974fc909b2552ca54e88853fae",
+      "passed": true,
+      "property_sha256": "fbcacf1448c7ec5bcf037f7b77269027c09670486e2f03bcd4a28b8404a70896",
+      "raw_sha256": "2184ee9966038faf4f035878f1b4dac0acacad72d3a2f7894b4e9ee41cb825c2",
+      "slots": 147,
+      "tested": 147,
+      "tests": 147,
+      "unestimable": 0,
+      "wall_seconds": 11.166,
+      "warnings": []
+    },
+    "ALS_vanrheenen2021_EUR.hpa_brain.primary": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/magma/ALS_vanrheenen2021_EUR.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/ALS_vanrheenen2021_EUR.hpa_brain.primary.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/ALS_vanrheenen2021_EUR.hpa_brain.primary"
+      ],
+      "covariate_sha256": "5b8b44d6bfdc7f46e1955151ad4140f93b18eae5d264f38d6a956640e2723310",
+      "discoveries": 0,
+      "family": "ALS_vanrheenen2021_EUR.hpa_brain.primary",
+      "gate_sha256": {
+        "logs/central-peripheral/hpa_brain.controls.qc.json": "f5e53cc99c75ba09103e587b23aafc4b8e4e085d1b67bf0f4663cbeb6018768f",
+        "logs/central-peripheral/hpa_brain.prepare.qc.json": "363baa91c2943901142e69a3f794950fd5fc6cb53c34822a38bb84fd013176c7",
+        "logs/central-peripheral/hpa_markers.qc.json": "9261f07540aaed7a532372ae61ee42932efe46f8f6371b8e6906b458c76f5d44",
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/schizophrenia_provenance.qc.json": "fc44dd96032e77cffcfc1c0e4391eb575d19f7dc9810be65d66a33822a7edfc3",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "5894591a616257fa6d0b0f2be93812367debc9594cf28793f754e7363b27cc9a",
+      "magma_output_sha256": "f068d8d7654d7a8690f7a37507212a985a9d35d71b4cae85b8bad9ed6ee0ed1d",
+      "passed": true,
+      "property_sha256": "301ced12319c112316e11725767f489d3a11251aec55c2f9e023701a3986eafa",
+      "raw_sha256": "8057ccb2dbdcfec95502e29d0ecbacca3d0c7cac153a90d026f9ae4f4cb4ff60",
+      "slots": 48,
+      "tested": 48,
+      "tests": 48,
+      "unestimable": 0,
+      "wall_seconds": 9.212,
+      "warnings": []
+    },
+    "ALS_vanrheenen2021_EUR.hpa_brain.rank_sensitivity": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/magma/ALS_vanrheenen2021_EUR.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/ALS_vanrheenen2021_EUR.hpa_brain.rank_sensitivity.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/ALS_vanrheenen2021_EUR.hpa_brain.rank_sensitivity"
+      ],
+      "covariate_sha256": "6c8ab165c91c11745a142795bc58d6bd7715da94759e6278c09c1bf09faa79e7",
+      "discoveries": 0,
+      "family": "ALS_vanrheenen2021_EUR.hpa_brain.rank_sensitivity",
+      "gate_sha256": {
+        "logs/central-peripheral/hpa_brain.controls.qc.json": "f5e53cc99c75ba09103e587b23aafc4b8e4e085d1b67bf0f4663cbeb6018768f",
+        "logs/central-peripheral/hpa_brain.prepare.qc.json": "363baa91c2943901142e69a3f794950fd5fc6cb53c34822a38bb84fd013176c7",
+        "logs/central-peripheral/hpa_markers.qc.json": "9261f07540aaed7a532372ae61ee42932efe46f8f6371b8e6906b458c76f5d44",
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/schizophrenia_provenance.qc.json": "fc44dd96032e77cffcfc1c0e4391eb575d19f7dc9810be65d66a33822a7edfc3",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "12221447b2b3f1c7e57cf81fc2d080fa2d97367f157497d59ce5319880b271e7",
+      "magma_output_sha256": "c9f1e3021f83d890255a8c5e177161caf4763c91680fd86b477a394a3ed78d6f",
+      "passed": true,
+      "property_sha256": "7019b450b36aefd7562e654f1413025fe0d8701bb50a3c3ac3f2fb3056647a7a",
+      "raw_sha256": "8057ccb2dbdcfec95502e29d0ecbacca3d0c7cac153a90d026f9ae4f4cb4ff60",
+      "slots": 48,
+      "tested": 48,
+      "tests": 48,
+      "unestimable": 0,
+      "wall_seconds": 8.511,
+      "warnings": []
+    },
+    "ALS_vanrheenen2021_EUR.ts2_body_ocular.primary": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/magma/ALS_vanrheenen2021_EUR.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/ALS_vanrheenen2021_EUR.ts2_body_ocular.primary.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/ALS_vanrheenen2021_EUR.ts2_body_ocular.primary"
+      ],
+      "covariate_sha256": "a62e0e89a9893ee3fce609800fb69b4c6fc4ca136d28089313b38345292412fc",
+      "discoveries": 0,
+      "family": "ALS_vanrheenen2021_EUR.ts2_body_ocular.primary",
+      "gate_sha256": {
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/ts2_body_ocular.controls.qc.json": "0ed15d04f04247ac298ed304d576689d9c4ad7af6d45df4df5e7436674852a4d",
+        "logs/central-peripheral/ts2_body_ocular.prepare.qc.json": "7bf28f046f610d52d0c60d82428d6381ca07bf325f342dc84a25a7ab2926b3ed",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "c46b1240f2cc23486af85122c7603576cb38807622df7544adc1d080197505ee",
+      "magma_output_sha256": "f213ffdc63f8379253ef9d4f30ff6320addb4bf3771fab88b2de0964871e4cd5",
+      "passed": true,
+      "property_sha256": "117ae5dd98a43acb80253a5e0faa92a6c5816d141c03dce9cc8a0bc48d1cd86a",
+      "raw_sha256": "8057ccb2dbdcfec95502e29d0ecbacca3d0c7cac153a90d026f9ae4f4cb4ff60",
+      "slots": 147,
+      "tested": 147,
+      "tests": 147,
+      "unestimable": 0,
+      "wall_seconds": 13.794,
+      "warnings": []
+    },
+    "ALS_vanrheenen2021_EUR.ts2_body_ocular.rank_sensitivity": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/magma/ALS_vanrheenen2021_EUR.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/ALS_vanrheenen2021_EUR.ts2_body_ocular.rank_sensitivity.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/ALS_vanrheenen2021_EUR.ts2_body_ocular.rank_sensitivity"
+      ],
+      "covariate_sha256": "7a40dd764baebe223d4703484e681ff205f803c0cb7d45332f5e1909eee2b7fd",
+      "discoveries": 0,
+      "family": "ALS_vanrheenen2021_EUR.ts2_body_ocular.rank_sensitivity",
+      "gate_sha256": {
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/ts2_body_ocular.controls.qc.json": "0ed15d04f04247ac298ed304d576689d9c4ad7af6d45df4df5e7436674852a4d",
+        "logs/central-peripheral/ts2_body_ocular.prepare.qc.json": "7bf28f046f610d52d0c60d82428d6381ca07bf325f342dc84a25a7ab2926b3ed",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "a8b1e4c116ed883d174ed642f4d6da8e81aaeff08e59321bff5d26a738cb3997",
+      "magma_output_sha256": "483ef93e74e5b15cd3be233835b541e1afa133f51266ed18b63248f7fe3f416f",
+      "passed": true,
+      "property_sha256": "fbcacf1448c7ec5bcf037f7b77269027c09670486e2f03bcd4a28b8404a70896",
+      "raw_sha256": "8057ccb2dbdcfec95502e29d0ecbacca3d0c7cac153a90d026f9ae4f4cb4ff60",
+      "slots": 147,
+      "tested": 147,
+      "tests": 147,
+      "unestimable": 0,
+      "wall_seconds": 12.708,
+      "warnings": []
+    },
+    "PD_nalls2019.hpa_brain.primary": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/magma/PD_nalls2019.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/PD_nalls2019.hpa_brain.primary.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/PD_nalls2019.hpa_brain.primary"
+      ],
+      "covariate_sha256": "5b8b44d6bfdc7f46e1955151ad4140f93b18eae5d264f38d6a956640e2723310",
+      "discoveries": 0,
+      "family": "PD_nalls2019.hpa_brain.primary",
+      "gate_sha256": {
+        "logs/central-peripheral/hpa_brain.controls.qc.json": "f5e53cc99c75ba09103e587b23aafc4b8e4e085d1b67bf0f4663cbeb6018768f",
+        "logs/central-peripheral/hpa_brain.prepare.qc.json": "363baa91c2943901142e69a3f794950fd5fc6cb53c34822a38bb84fd013176c7",
+        "logs/central-peripheral/hpa_markers.qc.json": "9261f07540aaed7a532372ae61ee42932efe46f8f6371b8e6906b458c76f5d44",
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/schizophrenia_provenance.qc.json": "fc44dd96032e77cffcfc1c0e4391eb575d19f7dc9810be65d66a33822a7edfc3",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "8c322cb661dc24a718fbfed5a427baa5b8bb54d6c34f9902bf18ef99a7e0dc85",
+      "magma_output_sha256": "03b8239ec32e90bc4a7e4d6f3cb23b5246054adfd318fa297917a63b555536d3",
+      "passed": true,
+      "property_sha256": "301ced12319c112316e11725767f489d3a11251aec55c2f9e023701a3986eafa",
+      "raw_sha256": "0339213672088c3072ffc0f67e0058b5bbec0ce906481debdf936e7b12c25360",
+      "slots": 48,
+      "tested": 48,
+      "tests": 48,
+      "unestimable": 0,
+      "wall_seconds": 9.049,
+      "warnings": []
+    },
+    "PD_nalls2019.hpa_brain.rank_sensitivity": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/magma/PD_nalls2019.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/PD_nalls2019.hpa_brain.rank_sensitivity.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/PD_nalls2019.hpa_brain.rank_sensitivity"
+      ],
+      "covariate_sha256": "6c8ab165c91c11745a142795bc58d6bd7715da94759e6278c09c1bf09faa79e7",
+      "discoveries": 0,
+      "family": "PD_nalls2019.hpa_brain.rank_sensitivity",
+      "gate_sha256": {
+        "logs/central-peripheral/hpa_brain.controls.qc.json": "f5e53cc99c75ba09103e587b23aafc4b8e4e085d1b67bf0f4663cbeb6018768f",
+        "logs/central-peripheral/hpa_brain.prepare.qc.json": "363baa91c2943901142e69a3f794950fd5fc6cb53c34822a38bb84fd013176c7",
+        "logs/central-peripheral/hpa_markers.qc.json": "9261f07540aaed7a532372ae61ee42932efe46f8f6371b8e6906b458c76f5d44",
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/schizophrenia_provenance.qc.json": "fc44dd96032e77cffcfc1c0e4391eb575d19f7dc9810be65d66a33822a7edfc3",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "ae0dc03d4a90ad7d46aa5d1bba9faa829638c612d27d6f905fde8a6f4531d5aa",
+      "magma_output_sha256": "69acbb3fbc5de619155a8bd464f2f2a07384e43f1a51f8c333784cd4c9dcfa66",
+      "passed": true,
+      "property_sha256": "7019b450b36aefd7562e654f1413025fe0d8701bb50a3c3ac3f2fb3056647a7a",
+      "raw_sha256": "0339213672088c3072ffc0f67e0058b5bbec0ce906481debdf936e7b12c25360",
+      "slots": 48,
+      "tested": 48,
+      "tests": 48,
+      "unestimable": 0,
+      "wall_seconds": 10.269,
+      "warnings": []
+    },
+    "PD_nalls2019.ts2_body_ocular.primary": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/magma/PD_nalls2019.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/PD_nalls2019.ts2_body_ocular.primary.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/PD_nalls2019.ts2_body_ocular.primary"
+      ],
+      "covariate_sha256": "a62e0e89a9893ee3fce609800fb69b4c6fc4ca136d28089313b38345292412fc",
+      "discoveries": 15,
+      "family": "PD_nalls2019.ts2_body_ocular.primary",
+      "gate_sha256": {
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/ts2_body_ocular.controls.qc.json": "0ed15d04f04247ac298ed304d576689d9c4ad7af6d45df4df5e7436674852a4d",
+        "logs/central-peripheral/ts2_body_ocular.prepare.qc.json": "7bf28f046f610d52d0c60d82428d6381ca07bf325f342dc84a25a7ab2926b3ed",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "aba83965dda6b2091289d0ebbefb7b636a397a1b819f7daf99598d26e04a8986",
+      "magma_output_sha256": "7ae2d9db96b35944e73c4b3054313389629649d0df724581f082f3015a997636",
+      "passed": true,
+      "property_sha256": "117ae5dd98a43acb80253a5e0faa92a6c5816d141c03dce9cc8a0bc48d1cd86a",
+      "raw_sha256": "0339213672088c3072ffc0f67e0058b5bbec0ce906481debdf936e7b12c25360",
+      "slots": 147,
+      "tested": 147,
+      "tests": 147,
+      "unestimable": 0,
+      "wall_seconds": 13.347,
+      "warnings": []
+    },
+    "PD_nalls2019.ts2_body_ocular.rank_sensitivity": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/magma/PD_nalls2019.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/PD_nalls2019.ts2_body_ocular.rank_sensitivity.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/PD_nalls2019.ts2_body_ocular.rank_sensitivity"
+      ],
+      "covariate_sha256": "7a40dd764baebe223d4703484e681ff205f803c0cb7d45332f5e1909eee2b7fd",
+      "discoveries": 0,
+      "family": "PD_nalls2019.ts2_body_ocular.rank_sensitivity",
+      "gate_sha256": {
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/ts2_body_ocular.controls.qc.json": "0ed15d04f04247ac298ed304d576689d9c4ad7af6d45df4df5e7436674852a4d",
+        "logs/central-peripheral/ts2_body_ocular.prepare.qc.json": "7bf28f046f610d52d0c60d82428d6381ca07bf325f342dc84a25a7ab2926b3ed",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, sample size, inverse mac, log(gene size), log(gene density), log(sample size), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "a3041e78aa267a23164385dee33d946a80ce62d3bc32750e3c3b8ab4684fe269",
+      "magma_output_sha256": "10bc8308703a1c2172e589e9000f1e1638e04be9122a794aa7a6d51733237750",
+      "passed": true,
+      "property_sha256": "fbcacf1448c7ec5bcf037f7b77269027c09670486e2f03bcd4a28b8404a70896",
+      "raw_sha256": "0339213672088c3072ffc0f67e0058b5bbec0ce906481debdf936e7b12c25360",
+      "slots": 147,
+      "tested": 147,
+      "tests": 147,
+      "unestimable": 0,
+      "wall_seconds": 13.184,
+      "warnings": []
+    },
+    "ftd.hpa_brain.primary": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/gwas-extension/ftd/magma.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/ftd.hpa_brain.primary.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/ftd.hpa_brain.primary"
+      ],
+      "covariate_sha256": "5b8b44d6bfdc7f46e1955151ad4140f93b18eae5d264f38d6a956640e2723310",
+      "discoveries": 0,
+      "family": "ftd.hpa_brain.primary",
+      "gate_sha256": {
+        "logs/central-peripheral/hpa_brain.controls.qc.json": "f5e53cc99c75ba09103e587b23aafc4b8e4e085d1b67bf0f4663cbeb6018768f",
+        "logs/central-peripheral/hpa_brain.prepare.qc.json": "363baa91c2943901142e69a3f794950fd5fc6cb53c34822a38bb84fd013176c7",
+        "logs/central-peripheral/hpa_markers.qc.json": "9261f07540aaed7a532372ae61ee42932efe46f8f6371b8e6906b458c76f5d44",
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/schizophrenia_provenance.qc.json": "fc44dd96032e77cffcfc1c0e4391eb575d19f7dc9810be65d66a33822a7edfc3",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, inverse mac, log(gene size), log(gene density), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "f34e873f832342b648231deabff3c8a66e7669fb0f77e9bbb368fefad3d9749d",
+      "magma_output_sha256": "289d29351ed73ce2ca1cb73187ca6e3dba946549ea35f1d525882d2993e616c2",
+      "passed": true,
+      "property_sha256": "301ced12319c112316e11725767f489d3a11251aec55c2f9e023701a3986eafa",
+      "raw_sha256": "c1b504f2099742e0b982afcad3689c5394ca4b276c3b8289be74a50cedd9b955",
+      "slots": 48,
+      "tested": 48,
+      "tests": 48,
+      "unestimable": 0,
+      "wall_seconds": 8.612,
+      "warnings": []
+    },
+    "ftd.hpa_brain.rank_sensitivity": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/gwas-extension/ftd/magma.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/ftd.hpa_brain.rank_sensitivity.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/ftd.hpa_brain.rank_sensitivity"
+      ],
+      "covariate_sha256": "6c8ab165c91c11745a142795bc58d6bd7715da94759e6278c09c1bf09faa79e7",
+      "discoveries": 0,
+      "family": "ftd.hpa_brain.rank_sensitivity",
+      "gate_sha256": {
+        "logs/central-peripheral/hpa_brain.controls.qc.json": "f5e53cc99c75ba09103e587b23aafc4b8e4e085d1b67bf0f4663cbeb6018768f",
+        "logs/central-peripheral/hpa_brain.prepare.qc.json": "363baa91c2943901142e69a3f794950fd5fc6cb53c34822a38bb84fd013176c7",
+        "logs/central-peripheral/hpa_markers.qc.json": "9261f07540aaed7a532372ae61ee42932efe46f8f6371b8e6906b458c76f5d44",
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/schizophrenia_provenance.qc.json": "fc44dd96032e77cffcfc1c0e4391eb575d19f7dc9810be65d66a33822a7edfc3",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, inverse mac, log(gene size), log(gene density), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "4beb9ab15dc4ba05e72ba9ca1567ffb8f52404a44312db3ac724ca208ae358b5",
+      "magma_output_sha256": "c7fc28867db601df5932341e2cd7dfad37e04b58a9b6dc79a1d5ffeb02695238",
+      "passed": true,
+      "property_sha256": "7019b450b36aefd7562e654f1413025fe0d8701bb50a3c3ac3f2fb3056647a7a",
+      "raw_sha256": "c1b504f2099742e0b982afcad3689c5394ca4b276c3b8289be74a50cedd9b955",
+      "slots": 48,
+      "tested": 48,
+      "tests": 48,
+      "unestimable": 0,
+      "wall_seconds": 9.667,
+      "warnings": []
+    },
+    "ftd.ts2_body_ocular.primary": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/gwas-extension/ftd/magma.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/ftd.ts2_body_ocular.primary.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/ftd.ts2_body_ocular.primary"
+      ],
+      "covariate_sha256": "a62e0e89a9893ee3fce609800fb69b4c6fc4ca136d28089313b38345292412fc",
+      "discoveries": 0,
+      "family": "ftd.ts2_body_ocular.primary",
+      "gate_sha256": {
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/ts2_body_ocular.controls.qc.json": "0ed15d04f04247ac298ed304d576689d9c4ad7af6d45df4df5e7436674852a4d",
+        "logs/central-peripheral/ts2_body_ocular.prepare.qc.json": "7bf28f046f610d52d0c60d82428d6381ca07bf325f342dc84a25a7ab2926b3ed",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, inverse mac, log(gene size), log(gene density), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "5ef7afeaaa4a57a0c5ae4f193223a417bed1d8771a304f77729c4c70fe5c43d9",
+      "magma_output_sha256": "45f1422bc79c403d54bf8c4bcc79858f2d9093a766434d430018ca7fca0173e1",
+      "passed": true,
+      "property_sha256": "117ae5dd98a43acb80253a5e0faa92a6c5816d141c03dce9cc8a0bc48d1cd86a",
+      "raw_sha256": "c1b504f2099742e0b982afcad3689c5394ca4b276c3b8289be74a50cedd9b955",
+      "slots": 147,
+      "tested": 147,
+      "tests": 147,
+      "unestimable": 0,
+      "wall_seconds": 12.97,
+      "warnings": []
+    },
+    "ftd.ts2_body_ocular.rank_sensitivity": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/gwas-extension/ftd/magma.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/ftd.ts2_body_ocular.rank_sensitivity.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/ftd.ts2_body_ocular.rank_sensitivity"
+      ],
+      "covariate_sha256": "7a40dd764baebe223d4703484e681ff205f803c0cb7d45332f5e1909eee2b7fd",
+      "discoveries": 0,
+      "family": "ftd.ts2_body_ocular.rank_sensitivity",
+      "gate_sha256": {
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/ts2_body_ocular.controls.qc.json": "0ed15d04f04247ac298ed304d576689d9c4ad7af6d45df4df5e7436674852a4d",
+        "logs/central-peripheral/ts2_body_ocular.prepare.qc.json": "7bf28f046f610d52d0c60d82428d6381ca07bf325f342dc84a25a7ab2926b3ed",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, inverse mac, log(gene size), log(gene density), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "56971aa7ccbff339b47df01007b588303c714b91a0cb1295e9631050bc28b099",
+      "magma_output_sha256": "457ccb203064e1c697d2efcfbb11b433d014d32f415541eefb33394660bc8f64",
+      "passed": true,
+      "property_sha256": "fbcacf1448c7ec5bcf037f7b77269027c09670486e2f03bcd4a28b8404a70896",
+      "raw_sha256": "c1b504f2099742e0b982afcad3689c5394ca4b276c3b8289be74a50cedd9b955",
+      "slots": 147,
+      "tested": 147,
+      "tests": 147,
+      "unestimable": 0,
+      "wall_seconds": 12.891,
+      "warnings": []
+    },
+    "hd.hpa_brain.primary": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/gwas-extension/hd/magma.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/hd.hpa_brain.primary.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/hd.hpa_brain.primary"
+      ],
+      "covariate_sha256": "5b8b44d6bfdc7f46e1955151ad4140f93b18eae5d264f38d6a956640e2723310",
+      "discoveries": 0,
+      "family": "hd.hpa_brain.primary",
+      "gate_sha256": {
+        "logs/central-peripheral/hpa_brain.controls.qc.json": "f5e53cc99c75ba09103e587b23aafc4b8e4e085d1b67bf0f4663cbeb6018768f",
+        "logs/central-peripheral/hpa_brain.prepare.qc.json": "363baa91c2943901142e69a3f794950fd5fc6cb53c34822a38bb84fd013176c7",
+        "logs/central-peripheral/hpa_markers.qc.json": "9261f07540aaed7a532372ae61ee42932efe46f8f6371b8e6906b458c76f5d44",
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/schizophrenia_provenance.qc.json": "fc44dd96032e77cffcfc1c0e4391eb575d19f7dc9810be65d66a33822a7edfc3",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, inverse mac, log(gene size), log(gene density), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "0724274e27c16b30d6ecbb15f7d76166c365a460eadca6c04cb98c58565b8930",
+      "magma_output_sha256": "36aba245f02484ce96cc041e022b3ccda02b72441853902aba820ee74f968739",
+      "passed": true,
+      "property_sha256": "301ced12319c112316e11725767f489d3a11251aec55c2f9e023701a3986eafa",
+      "raw_sha256": "ed1abbc7db7546f95915085f53e8941efd55dd26d3cbf70be62e693129bf438b",
+      "slots": 48,
+      "tested": 48,
+      "tests": 48,
+      "unestimable": 0,
+      "wall_seconds": 9.043,
+      "warnings": []
+    },
+    "hd.hpa_brain.rank_sensitivity": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/gwas-extension/hd/magma.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/hd.hpa_brain.rank_sensitivity.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/hd.hpa_brain.rank_sensitivity"
+      ],
+      "covariate_sha256": "6c8ab165c91c11745a142795bc58d6bd7715da94759e6278c09c1bf09faa79e7",
+      "discoveries": 0,
+      "family": "hd.hpa_brain.rank_sensitivity",
+      "gate_sha256": {
+        "logs/central-peripheral/hpa_brain.controls.qc.json": "f5e53cc99c75ba09103e587b23aafc4b8e4e085d1b67bf0f4663cbeb6018768f",
+        "logs/central-peripheral/hpa_brain.prepare.qc.json": "363baa91c2943901142e69a3f794950fd5fc6cb53c34822a38bb84fd013176c7",
+        "logs/central-peripheral/hpa_markers.qc.json": "9261f07540aaed7a532372ae61ee42932efe46f8f6371b8e6906b458c76f5d44",
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/schizophrenia_provenance.qc.json": "fc44dd96032e77cffcfc1c0e4391eb575d19f7dc9810be65d66a33822a7edfc3",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, inverse mac, log(gene size), log(gene density), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "4810595b4df7f012135bc892f7b0b751e0cb23d5fb0b768344c35137427541cf",
+      "magma_output_sha256": "9c16360f687d8367ed57f0112b647831bfde23c4b3ba3ccd74509fa3c2c49f4c",
+      "passed": true,
+      "property_sha256": "7019b450b36aefd7562e654f1413025fe0d8701bb50a3c3ac3f2fb3056647a7a",
+      "raw_sha256": "ed1abbc7db7546f95915085f53e8941efd55dd26d3cbf70be62e693129bf438b",
+      "slots": 48,
+      "tested": 48,
+      "tests": 48,
+      "unestimable": 0,
+      "wall_seconds": 9.184,
+      "warnings": []
+    },
+    "hd.ts2_body_ocular.primary": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/gwas-extension/hd/magma.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/hd.ts2_body_ocular.primary.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/hd.ts2_body_ocular.primary"
+      ],
+      "covariate_sha256": "a62e0e89a9893ee3fce609800fb69b4c6fc4ca136d28089313b38345292412fc",
+      "discoveries": 0,
+      "family": "hd.ts2_body_ocular.primary",
+      "gate_sha256": {
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/ts2_body_ocular.controls.qc.json": "0ed15d04f04247ac298ed304d576689d9c4ad7af6d45df4df5e7436674852a4d",
+        "logs/central-peripheral/ts2_body_ocular.prepare.qc.json": "7bf28f046f610d52d0c60d82428d6381ca07bf325f342dc84a25a7ab2926b3ed",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, inverse mac, log(gene size), log(gene density), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "f77c3946ccff04c36e7f6efa3c96fec8da24af2d052b4b4c20c0315b2e244dc4",
+      "magma_output_sha256": "3a7f895a4de3642ff7d31be0d250291514f6dc77437f9040325d2d72e69b4759",
+      "passed": true,
+      "property_sha256": "117ae5dd98a43acb80253a5e0faa92a6c5816d141c03dce9cc8a0bc48d1cd86a",
+      "raw_sha256": "ed1abbc7db7546f95915085f53e8941efd55dd26d3cbf70be62e693129bf438b",
+      "slots": 147,
+      "tested": 147,
+      "tests": 147,
+      "unestimable": 0,
+      "wall_seconds": 12.422,
+      "warnings": []
+    },
+    "hd.ts2_body_ocular.rank_sensitivity": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/gwas-extension/hd/magma.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/hd.ts2_body_ocular.rank_sensitivity.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/hd.ts2_body_ocular.rank_sensitivity"
+      ],
+      "covariate_sha256": "7a40dd764baebe223d4703484e681ff205f803c0cb7d45332f5e1909eee2b7fd",
+      "discoveries": 0,
+      "family": "hd.ts2_body_ocular.rank_sensitivity",
+      "gate_sha256": {
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/ts2_body_ocular.controls.qc.json": "0ed15d04f04247ac298ed304d576689d9c4ad7af6d45df4df5e7436674852a4d",
+        "logs/central-peripheral/ts2_body_ocular.prepare.qc.json": "7bf28f046f610d52d0c60d82428d6381ca07bf325f342dc84a25a7ab2926b3ed",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, inverse mac, log(gene size), log(gene density), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "0ed3b4283f48ca78d8f23c80fe337a6bf5e7526d0961ee13ed259e6384c7e30e",
+      "magma_output_sha256": "55372c690292be6361cefa18300e29516035ef0d907050abee362699fdb78b87",
+      "passed": true,
+      "property_sha256": "fbcacf1448c7ec5bcf037f7b77269027c09670486e2f03bcd4a28b8404a70896",
+      "raw_sha256": "ed1abbc7db7546f95915085f53e8941efd55dd26d3cbf70be62e693129bf438b",
+      "slots": 147,
+      "tested": 147,
+      "tests": 147,
+      "unestimable": 0,
+      "wall_seconds": 12.743,
+      "warnings": []
+    },
+    "lbd.hpa_brain.primary": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/gwas-extension/lbd/magma.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/lbd.hpa_brain.primary.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/lbd.hpa_brain.primary"
+      ],
+      "covariate_sha256": "5b8b44d6bfdc7f46e1955151ad4140f93b18eae5d264f38d6a956640e2723310",
+      "discoveries": 0,
+      "family": "lbd.hpa_brain.primary",
+      "gate_sha256": {
+        "logs/central-peripheral/hpa_brain.controls.qc.json": "f5e53cc99c75ba09103e587b23aafc4b8e4e085d1b67bf0f4663cbeb6018768f",
+        "logs/central-peripheral/hpa_brain.prepare.qc.json": "363baa91c2943901142e69a3f794950fd5fc6cb53c34822a38bb84fd013176c7",
+        "logs/central-peripheral/hpa_markers.qc.json": "9261f07540aaed7a532372ae61ee42932efe46f8f6371b8e6906b458c76f5d44",
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/schizophrenia_provenance.qc.json": "fc44dd96032e77cffcfc1c0e4391eb575d19f7dc9810be65d66a33822a7edfc3",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, inverse mac, log(gene size), log(gene density), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "26b9aecce9bbef7f27733e3c0d4c5db76f6e7365e25b3adb041817f7210f8123",
+      "magma_output_sha256": "a6c627018caf41123891ebcde23c12e4a6b8e117a75c8c3b9eb11d1dc057a7c3",
+      "passed": true,
+      "property_sha256": "301ced12319c112316e11725767f489d3a11251aec55c2f9e023701a3986eafa",
+      "raw_sha256": "2a857cdc47c06e3eb41b6a85023862f14fc1dc52a8522027897fe482c0d975ca",
+      "slots": 48,
+      "tested": 48,
+      "tests": 48,
+      "unestimable": 0,
+      "wall_seconds": 9.3,
+      "warnings": []
+    },
+    "lbd.hpa_brain.rank_sensitivity": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/gwas-extension/lbd/magma.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/lbd.hpa_brain.rank_sensitivity.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/lbd.hpa_brain.rank_sensitivity"
+      ],
+      "covariate_sha256": "6c8ab165c91c11745a142795bc58d6bd7715da94759e6278c09c1bf09faa79e7",
+      "discoveries": 0,
+      "family": "lbd.hpa_brain.rank_sensitivity",
+      "gate_sha256": {
+        "logs/central-peripheral/hpa_brain.controls.qc.json": "f5e53cc99c75ba09103e587b23aafc4b8e4e085d1b67bf0f4663cbeb6018768f",
+        "logs/central-peripheral/hpa_brain.prepare.qc.json": "363baa91c2943901142e69a3f794950fd5fc6cb53c34822a38bb84fd013176c7",
+        "logs/central-peripheral/hpa_markers.qc.json": "9261f07540aaed7a532372ae61ee42932efe46f8f6371b8e6906b458c76f5d44",
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/schizophrenia_provenance.qc.json": "fc44dd96032e77cffcfc1c0e4391eb575d19f7dc9810be65d66a33822a7edfc3",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, inverse mac, log(gene size), log(gene density), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "c04d0a4149858f99b0050870513eec29e172ee2c06ececbf3893c96a0e3cd193",
+      "magma_output_sha256": "07a11ebc2a1bc6577258351695219c44bde5a81531b7c0a53eb4d8e7fbdbcdd1",
+      "passed": true,
+      "property_sha256": "7019b450b36aefd7562e654f1413025fe0d8701bb50a3c3ac3f2fb3056647a7a",
+      "raw_sha256": "2a857cdc47c06e3eb41b6a85023862f14fc1dc52a8522027897fe482c0d975ca",
+      "slots": 48,
+      "tested": 48,
+      "tests": 48,
+      "unestimable": 0,
+      "wall_seconds": 9.014,
+      "warnings": []
+    },
+    "lbd.ts2_body_ocular.primary": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/gwas-extension/lbd/magma.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/lbd.ts2_body_ocular.primary.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/lbd.ts2_body_ocular.primary"
+      ],
+      "covariate_sha256": "a62e0e89a9893ee3fce609800fb69b4c6fc4ca136d28089313b38345292412fc",
+      "discoveries": 0,
+      "family": "lbd.ts2_body_ocular.primary",
+      "gate_sha256": {
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/ts2_body_ocular.controls.qc.json": "0ed15d04f04247ac298ed304d576689d9c4ad7af6d45df4df5e7436674852a4d",
+        "logs/central-peripheral/ts2_body_ocular.prepare.qc.json": "7bf28f046f610d52d0c60d82428d6381ca07bf325f342dc84a25a7ab2926b3ed",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, inverse mac, log(gene size), log(gene density), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "770a4c6db47f2439fcb29429f1cd8216d5b2fb81e4feabfe58e2aa1089a52868",
+      "magma_output_sha256": "c5a576c5d2a30ec10de0594f3dea98d6b8003ad0910eb22cfc7293ffc155dca0",
+      "passed": true,
+      "property_sha256": "117ae5dd98a43acb80253a5e0faa92a6c5816d141c03dce9cc8a0bc48d1cd86a",
+      "raw_sha256": "2a857cdc47c06e3eb41b6a85023862f14fc1dc52a8522027897fe482c0d975ca",
+      "slots": 147,
+      "tested": 147,
+      "tests": 147,
+      "unestimable": 0,
+      "wall_seconds": 12.85,
+      "warnings": []
+    },
+    "lbd.ts2_body_ocular.rank_sensitivity": {
+      "command": [
+        "ref/bin/magma",
+        "--gene-results",
+        "data/gwas-extension/lbd/magma.genes.raw",
+        "--gene-covar",
+        "data/central-peripheral/magma/families/lbd.ts2_body_ocular.rank_sensitivity.covar.tsv",
+        "--model",
+        "direction-covar=greater",
+        "condition-hide=mean_expr",
+        "--out",
+        "data/central-peripheral/magma/families/lbd.ts2_body_ocular.rank_sensitivity"
+      ],
+      "covariate_sha256": "7a40dd764baebe223d4703484e681ff205f803c0cb7d45332f5e1909eee2b7fd",
+      "discoveries": 2,
+      "family": "lbd.ts2_body_ocular.rank_sensitivity",
+      "gate_sha256": {
+        "logs/central-peripheral/magma_baseline.qc.json": "211700cf1f8637e939f67bbec1955d7daab335b10c263e611150170cd96c9376",
+        "logs/central-peripheral/magma_synthetic.qc.json": "aca7e5e5b08ab3e571669a0aa7f94b28c7cce33588f8d7a244a4e47594964523",
+        "logs/central-peripheral/numerical.qc.json": "cf6773ac7e48d7442fdf6176ab014c29e1b458d94a26f4c6ef1dce1a63e1b249",
+        "logs/central-peripheral/ts2_body_ocular.controls.qc.json": "0ed15d04f04247ac298ed304d576689d9c4ad7af6d45df4df5e7436674852a4d",
+        "logs/central-peripheral/ts2_body_ocular.prepare.qc.json": "7bf28f046f610d52d0c60d82428d6381ca07bf325f342dc84a25a7ab2926b3ed",
+        "logs/central-peripheral/verify.qc.json": "969e794de63c1d82e01ad52868b5025da4f1f1638ef737f81674eafde6639b20"
+      },
+      "genes": 14746,
+      "header": [
+        "# TOTAL_GENES = 14746",
+        "# CONDITIONED_HIDDEN = mean_expr (covar)",
+        "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
+        "# CONDITIONED_INTERNAL = gene size, gene density, inverse mac, log(gene size), log(gene density), log(inverse mac)"
+      ],
+      "held_gates": [],
+      "magma_log_sha256": "7cb3345f6c77486c629be0ecac22410f47c3bd51142e6a863d32fcfc51f81fef",
+      "magma_output_sha256": "2fff962e93f2bdc780d4b9dc564a73f07e8806a289cc6dafa002afaf5b474113",
+      "passed": true,
+      "property_sha256": "fbcacf1448c7ec5bcf037f7b77269027c09670486e2f03bcd4a28b8404a70896",
+      "raw_sha256": "2a857cdc47c06e3eb41b6a85023862f14fc1dc52a8522027897fe482c0d975ca",
+      "slots": 147,
+      "tested": 147,
+      "tests": 147,
+      "unestimable": 0,
+      "wall_seconds": 12.344,
+      "warnings": []
+    }
+  },
+  "numerical_test_log": "....                                                                     [100%]\n4 passed in 1.19s\n",
+  "reporting_code_sha256": "e635e6c857286bef232df5ee598f92f70fe410ca0efd6a004e7946064db68aad"
+}
