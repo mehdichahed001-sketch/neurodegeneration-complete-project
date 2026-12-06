@@ -186,8 +186,9 @@ rule track_a:
 rule equivalence:
     input:
         specificity=f"{DATA}/{{trait}}/specificity/primary.tsv",
-        magma=rules.magma_gene.output.genes,
-        track_a=f"{DATA}/{{trait}}/track_a.primary.tsv", influence=f"{DATA}/{{trait}}/influence.primary.tsv",
+        magma=[f"{DATA}/{{trait}}/magma.genes.out"],
+        track_a=[f"{DATA}/{{trait}}/track_a.primary.tsv"],
+        influence=[f"{DATA}/{{trait}}/influence.primary.tsv"],
     output:
         f"{DATA}/{{trait}}/equivalence.json"
     log:
