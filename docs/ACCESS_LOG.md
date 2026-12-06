@@ -106,3 +106,31 @@ partial payloads below were retained without passing them to inspection.
 | `ALS_vanrheenen2021_EUR` | 14,364,672 |
 | `g1000_eur_archive` | 395,186,176 |
 | `ALS_vanrheenen2021_EUR_original` | 26,947,584 |
+
+### 6 December follow-up
+
+The workspace shell could not resolve `zenodo.org`. Approved network
+requests reached the publisher endpoints and returned the outcomes below.
+
+| Input and route | Outcome |
+| --- | --- |
+| Seismic public file download, first 1 KiB | HTTP 504. No archive bytes saved. |
+| Seismic file API, first 1 KiB | Timed out after 85 seconds with zero bytes. |
+| Seismic record download-all API | HTTP 403. |
+| EUR LD public file download, first 1 KiB | HTTP 504. The existing 395,186,176-byte partial was retained. |
+| Historical CTG EUR LD URL, first 1 KiB | Redirected to the CNCR website and served HTML. |
+
+The original manifest URLs and checksums remain in force.
+[Seismic release](https://zenodo.org/records/15582078) ·
+[EUR LD release](https://zenodo.org/records/24716621)
+
+The resumed Figshare and GWAS Catalog transfers were paused at the M2
+stop. Bladder advanced to 1,737,338,880 bytes and the AD harmonised
+payload advanced to 17,952,768 bytes. The partial inspection reverified
+6 of 37 manifest entries with zero mismatches. The other 31 entries
+remain pending. The helper passed `bash -n`.
+
+All four Python fixture tests passed with the pinned R environment
+available, including the fixture comparison with seismicGWAS. The R
+package example passed its three assertions and reproduced the
+stack-imbalance warnings. Production M3 and G1 remain pending.

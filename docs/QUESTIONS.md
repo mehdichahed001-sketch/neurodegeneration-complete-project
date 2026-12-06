@@ -1,20 +1,30 @@
 # Questions for human review
 
-## M2 stop on the mandatory seismic archive
+## M2 stop on the mandatory Zenodo archives
 
-The 6 December retry confirmed an HTTP 504 from nginx on the required
-seismic archive endpoint, after TLS completed and approximately 60 seconds
-elapsed without an archive response. The full download also returned
-HTTP 504. The separate Zenodo-hosted EUR LD archive returned HTTP 504 when
-resumed. The underlying gateway failure remains unresolved. M2 remains
-incomplete, so production M3 and G1 have not started.
+The latest 6 December retry returned HTTP 504 from the public download
+routes for the seismic and 1000 Genomes EUR LD archives. The seismic
+file API timed out after 85 seconds without supplying bytes, and the
+record's download-all route returned HTTP 403. M2 remains incomplete.
+Production M3 and the full-atlas G1 check are pending.
 
-The official archive is `all_data.zip` (6,256,534,587 bytes, MD5
-`cbb0b82b2ef0dfa4d7ebdfeed3930a28`). Can the publisher archive be
-acquired from another connection or provided with this checksum?
-The executable download helper uses the exact registered URLs and
-expected checksums, verifies retained files, and resumes partial files.
-See [ACCESS_LOG.md](ACCESS_LOG.md).
+Can the two publisher archives be acquired from another connection or
+provided with these checksums?
+
+| Local path | Bytes | Publisher MD5 |
+| --- | ---: | --- |
+| `data/raw/zenodo/all_data.zip` | 6,256,534,587 | `cbb0b82b2ef0dfa4d7ebdfeed3930a28` |
+| `ref/g1000_eur.zip` | 505,745,085 | `b1d7683fad0b02a9b3e5c192b5e2a9c3` |
+
+From the repository root, the download helper uses the URLs and MD5
+values in the manifest. It also verifies archives already placed at the
+paths above and preserves resumable partial files.
+
+```bash
+bash workflow/scripts/download_all.sh seismic_all_data g1000_eur_archive
+```
+
+See [ACCESS_LOG.md](ACCESS_LOG.md) for the retry outcomes.
 
 ## Items pending after access is restored
 
