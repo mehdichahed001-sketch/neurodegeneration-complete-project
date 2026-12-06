@@ -525,3 +525,65 @@ rule mark_gates_passed:
         "logs/mark_gates_passed.qc.json",
     script:
         "workflow/scripts/mark_gates_passed.py"
+
+
+rule disease_specificity:
+    input:
+        gate=rules.mark_gates_passed.output[0],
+        universe=rules.build_gene_universe.output.universe,
+        specificity=rules.specificity.output.specificity,
+    output:
+        "data/spec/{variant}.disease.tsv",
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/disease_specificity/{variant}.qc.json",
+    script:
+        "workflow/scripts/disease_specificity.py"
+
+
+rule association_provenance:
+    input:
+        gate=rules.mark_gates_passed.output[0],
+        config="config/analysis.yaml",
+        manifest="config/inputs.tsv",
+    output:
+        "data/associations/provenance.json",
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/association_provenance.qc.json",
+    script:
+        "workflow/scripts/association_provenance.py"
+
+
+rule disease_associations:
+    input:
+        gate=rules.mark_gates_passed.output[0],
+        specificity=rules.disease_specificity.output[0],
+        groups=rules.specificity.output.groups,
+        magma=rules.magma_gene.output.genes,
+        provenance=rules.association_provenance.output[0],
+    output:
+        associations="data/associations/track_a/{trait}.{variant}.tsv",
+        influence="data/associations/influence/{trait}.{variant}.tsv",
+        go="results/influential/{trait}.{variant}.go.tsv",
+    log:
+        "logs/disease_associations/{trait}.{variant}.qc.json",
+    resources:
+        mem_mb=3500,
+    script:
+        "workflow/scripts/disease_associations.R"
+
+
+rule collect_primary_associations:
+    input:
+        expand("data/associations/track_a/{trait}.{variant}.tsv", trait=disease_traits, variant=variants_m3),
+    output:
+        "results/associations.tsv",
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/collect_primary_associations.qc.json",
+    script:
+        "workflow/scripts/collect_associations.py"
