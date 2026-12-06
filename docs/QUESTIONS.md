@@ -74,10 +74,10 @@ See [ACCESS_LOG.md](ACCESS_LOG.md) for the retry outcomes.
 
 ## Independent validation still pending
 
-- Verify the remaining tissue files, the full droplet count, atlas-wide
-  corrected nnz, feature coverage, and exact assay and positive-control
-  labels against the H5ADs. The previous GENCODE and library-size decisions
-  are recorded in [DECISIONS.md](DECISIONS.md).
+- All 28 tissue MD5s, the full droplet count, the corrected stored-entry
+  total and the positive-control labels are recorded in the
+  [full acquisition audit](INSPECTION.md#complete-atlas-acquisition).
+  Atlas production remains on hold for the Eye review above.
 - The full AD release passed checksum, gzip, per-variant sample-size and
   common-variant coverage QC. European ALS and PD passed the approved
   common-variant input checks. PD's original all-variant audit remains

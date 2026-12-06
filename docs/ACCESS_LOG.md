@@ -470,3 +470,12 @@ The superseded sequential transfer was stopped with its partial
 preserved. The Eye annotation discrepancy stopped the production
 runner while it was waiting for atlas inputs. Spleen, Vasculature
 and Zenodo continue independently. [Scientific review](QUESTIONS.md#eye-microglial-annotation-and-anatomical-provenance)
+
+### All 28 atlas tissue files verified
+
+Spleen and Vasculature passed publisher MD5. Their superseded
+transfers stopped with the original partials retained. The
+acquisition-only watcher verified all 28 tissue files and both
+annotation inputs, and measured the expected 1,093,048 droplet
+cells. Production atlas processing remains on hold while the
+Zenodo archive transfer continues. [Full atlas inventory](INSPECTION.md#complete-atlas-acquisition)

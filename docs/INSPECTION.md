@@ -731,3 +731,25 @@ of microglia require scientific review. Counts describe the
 consortium annotations before cell QC. Production labels,
 sample eligibility and the frozen protocol remain unchanged.
 [Aggregate metadata QC](../results/qc/eye_microglia_annotation.json)
+
+## Complete atlas acquisition
+
+All 28 H5AD payloads and both annotation inputs passed publisher
+MD5 checks. The complete atlas inventory has 1,136,218 cells,
+including exactly 1,093,048 droplet cells, and 3,538,325,459
+corrected stored entries across tissue files. The corrected
+entry count exceeds the 32-bit sparse index limit. Every file
+uses the same 61,806-feature GENCODE v41 axis.
+
+The droplet assay labels are `10X_3Prime_v3.1` and
+`10X_5Prime_v2`. Smart-seq entries use `SS2` or `SS3`.
+The exact positive-control labels are `type b pancreatic cell`
+in Pancreas and `hepatocyte` in Liver. `microglial cell`
+appears among droplet metadata only in Eye. Spleen contributes
+67,601 droplets and 204,530,275 corrected stored entries.
+Vasculature contributes 40,592 droplets and 170,919,446
+corrected stored entries.
+
+The acquisition-only watcher ran the metadata inspection with
+`--partial` and inventoried all 28 tissue files. The production
+atlas hold remains in effect pending the Eye annotation decision.
