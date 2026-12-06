@@ -1,0 +1,34 @@
+---
+title: "Neurodegenerative GWAS across six phenotypes"
+subtitle: "Tabula Sapiens 2.0 · comparative summary of frozen releases"
+format:
+  typst:
+    papersize: a4
+    fontsize: 10pt
+    margin:
+      x: 16mm
+      y: 15mm
+---
+
+The anchor release studied Alzheimer's disease (AD), Parkinson's disease (PD), and amyotrophic lateral sclerosis (ALS). The exploratory extension added Lewy body dementia (LBD), sporadic frontotemporal dementia (FTD), and an age-at-functional-milestone phenotype in Huntington disease (HD). HD measures variation among HTT expansion carriers. The other endpoints measure susceptibility. The summary uses the original endpoint-specific testing families.
+
+| Phenotype | Lead primary cell type | Primary hits / 147 | Lead primary FDR | LD-aware hits / 147 |
+| --- | --- | ---: | ---: | ---: |
+| AD | Intermediate monocyte | 18 | 5.03 × 10⁻¹⁶ | 20 |
+| PD | Hematopoietic stem cell | 0 | 0.455 | 0 |
+| ALS | Erythroid progenitor cell | 0 | 0.0735 | 0 |
+| LBD | Myeloid dendritic cell | 0 | 0.0532 | 0 |
+| Sporadic FTD | Hematopoietic stem cell | 0 | 0.327 | 0 |
+| HD modifier | Type I pneumocyte | 1 | 0.0337 | 0 |
+
+Lead denotes the smallest primary one-sided p-value. Hits use BH FDR <0.05 within each endpoint. The gene-property column counts results in separate mean-expression-conditioned MAGMA families. Among the 18 AD primary hits, 15 also passed in the complement. AD and the other anchor phenotypes share 14,857 genes. The extension uses per-endpoint gene universes of 14,891 (LBD and HD) or 14,915 (FTD). The accompanying TSV gives gene counts, β, SE, p, FDR, R², donor counts and concordance with MAGMA for each phenotype. No six-phenotype pooled significance test was performed.
+
+**AD showed the strongest agreement across methods.** Intermediate monocytes led both models. The 18 primary hits survived APOE-region exclusion, and intermediate monocytes retained significance in every scheduled donor-omission analysis. TS2 samples peripheral and ocular cell populations and has no brain or spinal cord. Shared myeloid expression is a plausible follow-up, with independent brain data needed to resolve cell specificity.
+
+**PD, ALS, LBD and FTD had zero primary discoveries.** The borderline LBD myeloid result and the extra discoveries under the fine and Spearman models support model and atlas sensitivity. FTD discoveries appeared in its Spearman family. The PD file excludes 23andMe and includes UK Biobank proxy cases, the AD Stage I cohort also includes proxy cases, and the ALS study reports low common SNP heritability. The atlas lacks key dopaminergic, motor-neuron and cortical populations.
+
+**HD type I pneumocytes were an exploratory endpoint-specific hit.** β = 2.019 (SE 0.576, R² 0.000824). The association survived the separate HTT-region and MHC exclusions and 21 of 24 scheduled atlas donor omissions. The latter includes a no-op for the donor without droplet cells. Among the four donors contributing this group, three omissions retained FDR <0.05. The extension-wide secondary FDR was 0.101 and the LD-aware FDR for this same cell type was 0.585. These results support following up the gene-expression pattern in a relevant CNS atlas, with explicit attention to locus and influential-gene dependence. [HD study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13132264/)
+
+**Scope.** The primary atlas retains 954,287 cells from 23 of the 24 release donors. The six studies differ in cohort, phenotype, sample size and score coverage. Slopes describe within-phenotype association with tissue expression specificity. Those differences limit direct inference from comparisons of effect size or rank. Ataxia and 5q SMA were held and contributed zero tests.
+
+Anchor release `2e882f1` · Extension release `fc3de24` · Full audit and source-specific cohort details are in the companion archive.
