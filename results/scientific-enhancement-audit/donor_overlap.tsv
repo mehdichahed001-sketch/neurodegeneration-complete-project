@@ -1,0 +1,7 @@
+trait	primary_hits	donor_hits	sign_changes	median_signed_beta_change	donor_only	neither	primary_only	shared
+AD_bellenguez2022	18	21	12	0.0635367133945478	4	125	1	17
+PD_nalls2019	0	0	18	0.0045599501070824056	0	147	0	0
+ALS_vanrheenen2021_EUR	0	0	22	-0.015392705006273655	0	147	0	0
+lbd	0	0	16	-0.0165827413510935	0	147	0	0
+ftd	0	0	21	0.01718381461226204	0	147	0	0
+hd	1	1	14	-0.013092208623126128	0	146	0	1

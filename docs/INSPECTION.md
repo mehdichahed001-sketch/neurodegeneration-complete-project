@@ -949,3 +949,14 @@ extension crosswalk `data/gwas-extension/atlas/full_map.tsv` supplies the
 unique `ensembl_id` associated with each eligible `entrez`. Its digest is
 verified against the frozen admission manifest. The enhancement uses the
 crosswalk to find cube rows without changing the mapped primary gene set.
+
+## Post-release enhancement evidence audit
+
+The separate audit branch consumes the frozen enhancement's LD Parquet
+partitions and TSS ledgers, the 36 directed MAGMA results and raw covariate
+tables, and the donor-balanced output for each endpoint. The raw
+conditional matrices have `GENE`, `target_spec`, `comparator_spec`, and
+`mean_log_expr` columns. The audit links these outputs to the 147 frozen
+labels per endpoint and checks the donor crosswalk against cube annotations.
+The two archived Snakemake transcripts supply the job-level gate order.
+[Audit report and field definitions](../results/scientific-enhancement-audit/AUDIT.md)

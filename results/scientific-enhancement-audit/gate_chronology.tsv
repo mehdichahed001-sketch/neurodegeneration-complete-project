@@ -1,0 +1,73 @@
+run	rule	trait	source	job	start	finish	start_line	finish_line
+corrected	verify		logs/scientific-enhancement/run-corrected.out	4	2026-12-06 23:56:28+01:00	2026-12-06 23:56:37+01:00	77	95.0
+corrected	ld_gate	ftd	logs/scientific-enhancement/run-corrected.out	13	2026-12-06 23:56:37+01:00	2026-12-06 23:56:40+01:00	101	177.0
+corrected	ld_gate	AD_bellenguez2022	logs/scientific-enhancement/run-corrected.out	3	2026-12-06 23:56:37+01:00	2026-12-06 23:56:41+01:00	111	241.0
+corrected	ld_gate	ALS_vanrheenen2021_EUR	logs/scientific-enhancement/run-corrected.out	9	2026-12-06 23:56:37+01:00	2026-12-06 23:56:41+01:00	121	224.0
+corrected	magma_smoke		logs/scientific-enhancement/run-corrected.out	18	2026-12-06 23:56:37+01:00	2026-12-06 23:56:39+01:00	131	161.0
+corrected	ld_gate	hd	logs/scientific-enhancement/run-corrected.out	15	2026-12-06 23:56:37+01:00	2026-12-06 23:56:40+01:00	140	192.0
+corrected	ld_gate	lbd	logs/scientific-enhancement/run-corrected.out	11	2026-12-06 23:56:37+01:00	2026-12-06 23:56:40+01:00	150	208.0
+corrected	magma_baseline	ftd	logs/scientific-enhancement/run-corrected.out	28	2026-12-06 23:56:39+01:00	2026-12-06 23:56:55+01:00	166	305.0
+corrected	ld_gate	PD_nalls2019	logs/scientific-enhancement/run-corrected.out	7	2026-12-06 23:56:40+01:00	2026-12-06 23:56:44+01:00	182	257.0
+corrected	magma_baseline	ALS_vanrheenen2021_EUR	logs/scientific-enhancement/run-corrected.out	24	2026-12-06 23:56:40+01:00	2026-12-06 23:56:57+01:00	198	321.0
+corrected	ld_fit	hd	logs/scientific-enhancement/run-corrected.out	14	2026-12-06 23:56:41+01:00	2026-12-06 23:56:45+01:00	214	273.0
+corrected	magma_baseline	AD_bellenguez2022	logs/scientific-enhancement/run-corrected.out	20	2026-12-06 23:56:41+01:00	2026-12-06 23:56:58+01:00	230	337.0
+corrected	ld_fit	AD_bellenguez2022	logs/scientific-enhancement/run-corrected.out	2	2026-12-06 23:56:41+01:00	2026-12-06 23:56:45+01:00	246	288.0
+corrected	magma_baseline	hd	logs/scientific-enhancement/run-corrected.out	30	2026-12-06 23:56:44+01:00	2026-12-06 23:57:02+01:00	262	385.0
+corrected	magma_baseline	PD_nalls2019	logs/scientific-enhancement/run-corrected.out	22	2026-12-06 23:56:45+01:00	2026-12-06 23:57:02+01:00	278	401.0
+corrected	magma_baseline	lbd	logs/scientific-enhancement/run-corrected.out	26	2026-12-06 23:56:45+01:00	2026-12-06 23:57:00+01:00	294	353.0
+corrected	ld_fit	ALS_vanrheenen2021_EUR	logs/scientific-enhancement/run-corrected.out	8	2026-12-06 23:56:55+01:00	2026-12-06 23:57:01+01:00	310	369.0
+corrected	magma_fit	ALS_vanrheenen2021_EUR	logs/scientific-enhancement/run-corrected.out	23	2026-12-06 23:56:57+01:00	2026-12-06 23:58:23+01:00	326	468.0
+corrected	magma_fit	AD_bellenguez2022	logs/scientific-enhancement/run-corrected.out	17	2026-12-06 23:56:58+01:00	2026-12-06 23:58:24+01:00	342	471.0
+corrected	ld_fit	PD_nalls2019	logs/scientific-enhancement/run-corrected.out	6	2026-12-06 23:57:00+01:00	2026-12-06 23:57:05+01:00	358	417.0
+corrected	magma_fit	ftd	logs/scientific-enhancement/run-corrected.out	27	2026-12-06 23:57:01+01:00	2026-12-06 23:58:26+01:00	374	485.0
+corrected	magma_fit	lbd	logs/scientific-enhancement/run-corrected.out	25	2026-12-06 23:57:02+01:00	2026-12-06 23:58:09+01:00	390	452.0
+corrected	magma_fit	PD_nalls2019	logs/scientific-enhancement/run-corrected.out	21	2026-12-06 23:57:03+01:00	2026-12-06 23:58:27+01:00	406	488.0
+corrected	ld_fit	lbd	logs/scientific-enhancement/run-corrected.out	10	2026-12-06 23:57:05+01:00	2026-12-06 23:57:11+01:00	422	433.0
+corrected	ld_fit	ftd	logs/scientific-enhancement/run-corrected.out	12	2026-12-06 23:57:11+01:00	2026-12-06 23:57:18+01:00	438	449.0
+corrected	magma_fit	hd	logs/scientific-enhancement/run-corrected.out	29	2026-12-06 23:58:09+01:00	2026-12-06 23:58:58+01:00	457	593.0
+corrected	donor_atlas		logs/scientific-enhancement/run-corrected.out	33	2026-12-06 23:58:24+01:00	2026-12-06 23:58:48+01:00	476	491.0
+corrected	donor_controls		logs/scientific-enhancement/run-corrected.out	32	2026-12-06 23:58:48+01:00	2026-12-06 23:58:49+01:00	497	506.0
+corrected	donor_fit	PD_nalls2019	logs/scientific-enhancement/run-corrected.out	35	2026-12-06 23:58:49+01:00	2026-12-06 23:58:53+01:00	512	563.0
+corrected	donor_fit	lbd	logs/scientific-enhancement/run-corrected.out	37	2026-12-06 23:58:49+01:00	2026-12-06 23:58:53+01:00	522	581.0
+corrected	donor_fit	hd	logs/scientific-enhancement/run-corrected.out	39	2026-12-06 23:58:49+01:00	2026-12-06 23:58:53+01:00	532	578.0
+corrected	donor_fit	AD_bellenguez2022	logs/scientific-enhancement/run-corrected.out	31	2026-12-06 23:58:49+01:00	2026-12-06 23:58:53+01:00	542	587.0
+corrected	donor_fit	ALS_vanrheenen2021_EUR	logs/scientific-enhancement/run-corrected.out	36	2026-12-06 23:58:49+01:00	2026-12-06 23:58:53+01:00	552	584.0
+corrected	donor_fit	ftd	logs/scientific-enhancement/run-corrected.out	38	2026-12-06 23:58:53+01:00	2026-12-06 23:58:56+01:00	568	590.0
+corrected	magma_collect		logs/scientific-enhancement/run-corrected.out	16	2026-12-06 23:58:58+01:00	2026-12-06 23:58:59+01:00	599	608.0
+corrected	publish		logs/scientific-enhancement/run-corrected.out	1	2026-12-06 23:58:59+01:00	2026-12-06 23:59:03+01:00	614	623.0
+provisional	verify		logs/scientific-enhancement/run.out	4	2026-12-06 23:53:38+01:00	2026-12-06 23:53:47+01:00	77	95.0
+provisional	ld_gate	ftd	logs/scientific-enhancement/run.out	13	2026-12-06 23:53:47+01:00	2026-12-06 23:53:50+01:00	101	177.0
+provisional	ld_gate	AD_bellenguez2022	logs/scientific-enhancement/run.out	3	2026-12-06 23:53:47+01:00	2026-12-06 23:53:50+01:00	111	224.0
+provisional	ld_gate	ALS_vanrheenen2021_EUR	logs/scientific-enhancement/run.out	9	2026-12-06 23:53:47+01:00	2026-12-06 23:53:50+01:00	121	240.0
+provisional	magma_smoke		logs/scientific-enhancement/run.out	18	2026-12-06 23:53:47+01:00	2026-12-06 23:53:48+01:00	131	161.0
+provisional	ld_gate	hd	logs/scientific-enhancement/run.out	15	2026-12-06 23:53:47+01:00	2026-12-06 23:53:50+01:00	140	208.0
+provisional	ld_gate	lbd	logs/scientific-enhancement/run.out	11	2026-12-06 23:53:47+01:00	2026-12-06 23:53:50+01:00	150	192.0
+provisional	magma_baseline	ftd	logs/scientific-enhancement/run.out	28	2026-12-06 23:53:48+01:00	2026-12-06 23:54:05+01:00	166	305.0
+provisional	ld_gate	PD_nalls2019	logs/scientific-enhancement/run.out	7	2026-12-06 23:53:50+01:00	2026-12-06 23:53:54+01:00	182	257.0
+provisional	magma_baseline	ALS_vanrheenen2021_EUR	logs/scientific-enhancement/run.out	24	2026-12-06 23:53:50+01:00	2026-12-06 23:54:08+01:00	198	321.0
+provisional	ld_fit	hd	logs/scientific-enhancement/run.out	14	2026-12-06 23:53:50+01:00	2026-12-06 23:53:54+01:00	214	273.0
+provisional	ld_fit	AD_bellenguez2022	logs/scientific-enhancement/run.out	2	2026-12-06 23:53:50+01:00	2026-12-06 23:53:55+01:00	230	289.0
+provisional	magma_baseline	AD_bellenguez2022	logs/scientific-enhancement/run.out	20	2026-12-06 23:53:50+01:00	2026-12-06 23:54:08+01:00	246	337.0
+provisional	magma_baseline	hd	logs/scientific-enhancement/run.out	30	2026-12-06 23:53:54+01:00	2026-12-06 23:54:13+01:00	262	385.0
+provisional	magma_baseline	PD_nalls2019	logs/scientific-enhancement/run.out	22	2026-12-06 23:53:54+01:00	2026-12-06 23:54:13+01:00	278	401.0
+provisional	magma_baseline	lbd	logs/scientific-enhancement/run.out	26	2026-12-06 23:53:55+01:00	2026-12-06 23:54:12+01:00	294	353.0
+provisional	ld_fit	ALS_vanrheenen2021_EUR	logs/scientific-enhancement/run.out	8	2026-12-06 23:54:05+01:00	2026-12-06 23:54:12+01:00	310	369.0
+provisional	magma_fit	ALS_vanrheenen2021_EUR	logs/scientific-enhancement/run.out	23	2026-12-06 23:54:08+01:00	2026-12-06 23:55:36+01:00	326	468.0
+provisional	magma_fit	AD_bellenguez2022	logs/scientific-enhancement/run.out	17	2026-12-06 23:54:08+01:00	2026-12-06 23:55:36+01:00	342	471.0
+provisional	ld_fit	PD_nalls2019	logs/scientific-enhancement/run.out	6	2026-12-06 23:54:12+01:00	2026-12-06 23:54:17+01:00	358	417.0
+provisional	magma_fit	ftd	logs/scientific-enhancement/run.out	27	2026-12-06 23:54:12+01:00	2026-12-06 23:55:38+01:00	374	485.0
+provisional	magma_fit	lbd	logs/scientific-enhancement/run.out	25	2026-12-06 23:54:13+01:00	2026-12-06 23:55:21+01:00	390	452.0
+provisional	magma_fit	PD_nalls2019	logs/scientific-enhancement/run.out	21	2026-12-06 23:54:13+01:00	2026-12-06 23:55:40+01:00	406	503.0
+provisional	ld_fit	lbd	logs/scientific-enhancement/run.out	10	2026-12-06 23:54:17+01:00	2026-12-06 23:54:24+01:00	422	433.0
+provisional	ld_fit	ftd	logs/scientific-enhancement/run.out	12	2026-12-06 23:54:24+01:00	2026-12-06 23:54:30+01:00	438	449.0
+provisional	magma_fit	hd	logs/scientific-enhancement/run.out	29	2026-12-06 23:55:21+01:00	2026-12-06 23:56:06+01:00	457	593.0
+provisional	donor_atlas		logs/scientific-enhancement/run.out	33	2026-12-06 23:55:36+01:00	2026-12-06 23:55:39+01:00	476	488.0
+provisional	donor_controls		logs/scientific-enhancement/run.out	32	2026-12-06 23:55:39+01:00	2026-12-06 23:55:40+01:00	494	506.0
+provisional	donor_fit	PD_nalls2019	logs/scientific-enhancement/run.out	35	2026-12-06 23:55:40+01:00	2026-12-06 23:55:42+01:00	512	563.0
+provisional	donor_fit	lbd	logs/scientific-enhancement/run.out	37	2026-12-06 23:55:40+01:00	2026-12-06 23:55:43+01:00	522	578.0
+provisional	donor_fit	hd	logs/scientific-enhancement/run.out	39	2026-12-06 23:55:41+01:00	2026-12-06 23:55:43+01:00	532	584.0
+provisional	donor_fit	AD_bellenguez2022	logs/scientific-enhancement/run.out	31	2026-12-06 23:55:41+01:00	2026-12-06 23:55:43+01:00	542	587.0
+provisional	donor_fit	ALS_vanrheenen2021_EUR	logs/scientific-enhancement/run.out	36	2026-12-06 23:55:41+01:00	2026-12-06 23:55:43+01:00	552	581.0
+provisional	donor_fit	ftd	logs/scientific-enhancement/run.out	38	2026-12-06 23:55:42+01:00	2026-12-06 23:55:44+01:00	568	590.0
+provisional	magma_collect		logs/scientific-enhancement/run.out	16	2026-12-06 23:56:06+01:00	2026-12-06 23:56:08+01:00	599	608.0
+provisional	publish		logs/scientific-enhancement/run.out	1	2026-12-06 23:56:08+01:00	NA	614	NA

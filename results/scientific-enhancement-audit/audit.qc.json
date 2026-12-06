@@ -1,0 +1,32 @@
+{
+  "source_release": "35ec08f68da4e8ada7117724d454e18ceb3c3d5c",
+  "executed_implementation": "c154ee8e4dad7bd00a9d6ed337cefc177e22f6d4",
+  "verified_ledger_entries": {
+    "exploratory/scientific-enhancement/inputs.sha256": 59,
+    "exploratory/scientific-enhancement/cube-manifest.sha256": 3942,
+    "results/gwas-extension/checksums.sha256": 50,
+    "results/scientific-enhancement/checksums.sha256": 66
+  },
+  "donor_crosswalk": {
+    "crosswalk_sha256": "6fd1f296efbde6621f4b7efa360a0b88d63fb51a3929945d3ed6032edcc4fd7d",
+    "mapped_primary_genes": 15095,
+    "independent_cube_entrez_matches": 15095,
+    "cells": 954287,
+    "donors": 23,
+    "primary_cell_types": 147,
+    "paired_donor_labels": 924
+  },
+  "ld_gates_with_direct_refits": 6,
+  "output_rows": {
+    "evidence_matrix": 882,
+    "conditional_reciprocals": 36,
+    "ld_drivers": 51,
+    "ld_driver_genes": 1532,
+    "donor_overlap": 6,
+    "donor_discovery_union": 23,
+    "gate_chronology": 72
+  },
+  "old_provisional_qc_status_files": "superseded by corrected run",
+  "new_enrichment_models": 0,
+  "new_significance_tests": 0
+}
