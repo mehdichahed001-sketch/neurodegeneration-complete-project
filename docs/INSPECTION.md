@@ -737,6 +737,23 @@ consortium annotations before cell QC. Production labels,
 sample eligibility and the frozen protocol remain unchanged.
 [Aggregate metadata QC](../results/qc/eye_microglia_annotation.json)
 
+The approved follow-up audited 15 uniquely mapped markers in six Eye
+populations. Of 349 ocular microglial droplets, 331 passed the
+production mitochondrial and library-size checks. Retained donor
+counts were 10, 97, 58 and 166 for TSP3, TSP5, TSP15 and TSP21.
+Of the retained cells, 107 have site `NA`, 21 `NeuroretinaEtc`
+and 20 `Posterior`. The two latter positions come from different
+donors. Site and donor are confounded in this group.
+
+Among the 331 droplets, C1QA was detected in 304 (91.8%),
+P2RY12 in 110 (33.2%) and TMEM119 in 35 (10.6%). Among 131 Eye
+macrophages, the same markers were detected in 124 (94.7%),
+41 (31.3%) and two (1.5%). These descriptive counts show shared
+myeloid expression and heterogeneous detection of canonical markers.
+They leave anatomical provenance unresolved. [Marker results](../results/qc/eye_microglia_markers.tsv) ·
+[Donor/site counts](../results/qc/eye_microglia_donor_site.tsv) ·
+[Protocol clarification](OCULAR_MICROGLIA_PROTOCOL.md)
+
 ## Complete atlas acquisition
 
 All 28 H5AD payloads and both annotation inputs passed publisher
@@ -748,6 +765,9 @@ uses the same 61,806-feature GENCODE v41 axis.
 
 The droplet assay labels are `10X_3Prime_v3.1` and
 `10X_5Prime_v2`. Smart-seq entries use `SS2` or `SS3`.
+Ovary reports `SS3` with method `smartseq`. The full-atlas
+configuration lists both non-droplet labels so verification
+can check the exact observed assay set.
 The exact positive-control labels are `type b pancreatic cell`
 in Pancreas and `hepatocyte` in Liver. `microglial cell`
 appears among droplet metadata only in Eye. Spleen contributes

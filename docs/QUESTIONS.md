@@ -1,6 +1,6 @@
 # Questions for human review
 
-## Eye microglial annotation and anatomical provenance
+## Eye microglial annotation decision
 
 The publisher-verified TS2 Eye H5AD contains 349 droplets from four
 donors with `cell_ontology_class = microglial cell`,
@@ -14,14 +14,11 @@ an Eye ontology group. Its anatomical provenance needs review
 before the full-atlas interpretation and group definitions can
 be finalized.
 
-Confirm how the consortium's ontology label and anatomical field
-should be used for this group. Record the decision before atlas
-normalization and interpretation. Every Eye cell and original
-annotation is preserved. The production runner stopped at M2
-under the brief's data-content and ambiguous-label stop conditions.
-Independent acquisitions finished and all 37 manifest inputs
-passed checksum checks. G1 and G2 are pending.
-[Metadata audit](INSPECTION.md#eye-microglial-annotation-review)
+The human approved the consortium label with an anatomical-provenance
+caveat before atlas normalization. Production can resume using the
+original grouping and eligibility rules. The audit and sensitivity
+are documented in the [ocular protocol](OCULAR_MICROGLIA_PROTOCOL.md).
+The anatomical distribution remains a limitation on interpretation.
 
 ## PD production prerequisites
 
@@ -57,8 +54,7 @@ and GWAS work continued under the 6 December authorization.
 
 The resumed range transfer completed and the full archive passed
 its publisher MD5. The LDL and lymphocyte-count members passed
-ZIP CRC in the verified archive. G2 awaits the upstream gate and
-atlas review.
+ZIP CRC in the verified archive. G2 follows the upstream milestones.
 
 | Local path | Bytes | Publisher MD5 |
 | --- | ---: | --- |
@@ -79,7 +75,7 @@ See [ACCESS_LOG.md](ACCESS_LOG.md) for the retry outcomes.
 - All 28 tissue MD5s, the full droplet count, the corrected stored-entry
   total and the positive-control labels are recorded in the
   [full acquisition audit](INSPECTION.md#complete-atlas-acquisition).
-  Atlas production remains on hold for the Eye review above.
+  The approved Eye annotation treatment is recorded above.
 - The full AD release passed checksum, gzip, per-variant sample-size and
   common-variant coverage QC. European ALS and PD passed the approved
   common-variant input checks. PD's original all-variant audit remains
