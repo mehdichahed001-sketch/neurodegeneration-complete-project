@@ -5,7 +5,7 @@ format: pdf
 
 ## 1. Data
 
-We used the Tabula Sapiens 2.0 Figshare release (27921984), targeting the full droplet atlas across 28 tissues and both 10x chemistries. The atlas samples peripheral organs and the retina. Brain and spinal cord are outside its sampling frame. Consortium annotations identify cell types with `cell_ontology_class` and distinguish the assay, tissue and donor for each cell. The consortium flagged fat and lymph-node contamination in thymus. [Atlas publication](https://pubmed.ncbi.nlm.nih.gov/42685689/) · [Figshare release](https://doi.org/10.6084/m9.figshare.27921984)
+The checksum-verified Tabula Sapiens 2.0 Figshare release (27921984) contains 1,093,048 droplet cells across 28 tissues and both 10x chemistries before cell QC. The atlas samples peripheral organs and the retina. Brain and spinal cord are outside its sampling frame. Consortium annotations identify cell types with `cell_ontology_class` and distinguish the assay, tissue and donor for each cell. The consortium flagged fat and lymph-node contamination in thymus. [Atlas publication](https://pubmed.ncbi.nlm.nih.gov/42685689/) · [Figshare release](https://doi.org/10.6084/m9.figshare.27921984)
 
 The verified Eye input includes 349 droplet cells from four donors with ontology label `microglial cell` and free annotation `retina - microglia`. The anatomical-position field spans several eye sites and includes 111 rows marked `NA`. Production atlas processing awaits review of the anatomical provenance and its implications for group interpretation.
 

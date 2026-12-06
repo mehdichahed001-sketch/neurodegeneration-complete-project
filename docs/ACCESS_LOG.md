@@ -479,3 +479,13 @@ acquisition-only watcher verified all 28 tissue files and both
 annotation inputs, and measured the expected 1,093,048 droplet
 cells. Production atlas processing remains on hold while the
 Zenodo archive transfer continues. [Full atlas inventory](INSPECTION.md#complete-atlas-acquisition)
+
+### Zenodo control archive verified
+
+The range transfer finished and published `data/raw/zenodo/all_data.zip`
+after the publisher MD5 matched. The original partial remains
+separately retained. The complete ZIP contains both recorded control
+members, and both passed CRC. A complete acquisition-only manifest
+check recomputed the checksum of every payload and verified all
+37 inputs. Production G2 awaits the upstream atlas review and gate.
+[Archive inspection](INSPECTION.md#positive-control-archive-and-package-input-schema)

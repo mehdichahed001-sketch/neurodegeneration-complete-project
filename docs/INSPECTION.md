@@ -657,6 +657,11 @@ its tested cell types. Atlas metadata already shows the exact
 labels `b cell` and `t cell` for the contingency lymphocyte control.
 [Published archive](https://zenodo.org/records/15582078)
 
+The complete 6,256,534,587-byte ZIP passed publisher MD5
+`cbb0b82b2ef0dfa4d7ebdfeed3930a28`. Its central directory contains
+80 entries. Both control members above passed CRC again when read
+from the completed archive.
+
 ## Full AD payload and input QC
 
 The open Bellenguez Stage I harmonised GRCh38 payload

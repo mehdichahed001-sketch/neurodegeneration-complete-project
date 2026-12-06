@@ -19,8 +19,9 @@ should be used for this group. Record the decision before atlas
 normalization and interpretation. Every Eye cell and original
 annotation is preserved. The production runner stopped at M2
 under the brief's data-content and ambiguous-label stop conditions.
-Independent atlas and Zenodo acquisitions remain active. G1 and G2
-are pending. [Metadata audit](INSPECTION.md#eye-microglial-annotation-review)
+Independent acquisitions finished and all 37 manifest inputs
+passed checksum checks. G1 and G2 are pending.
+[Metadata audit](INSPECTION.md#eye-microglial-annotation-review)
 
 ## PD production prerequisites
 
@@ -46,17 +47,18 @@ coverage diagnostic leaves the PD LD preflight stamp absent.
 Production G1 and G2 remain pending. The retained inputs and
 recovery checks are recorded in [ACCESS_LOG.md](ACCESS_LOG.md).
 
-## Seismic archive access
+## Seismic archive access resolved
 
 The seismic archive's public download returned HTTP 504. A file API
 request timed out after 85 seconds without supplying bytes, and the
 record's download-all route returned HTTP 403. The EUR LD archive has
-since passed its publisher MD5 and ZIP CRC checks. The seismic archive
-is still required for the LDL control. Independent atlas and GWAS work
-may continue under the 6 December authorization.
+since passed its publisher MD5 and ZIP CRC checks. Independent atlas
+and GWAS work continued under the 6 December authorization.
 
-The resumed range transfer is now progressing. The complete archive
-remains an input to G2 and will be checked against the publisher MD5.
+The resumed range transfer completed and the full archive passed
+its publisher MD5. The LDL and lymphocyte-count members passed
+ZIP CRC in the verified archive. G2 awaits the upstream gate and
+atlas review.
 
 | Local path | Bytes | Publisher MD5 |
 | --- | ---: | --- |
