@@ -1,0 +1,176 @@
+configfile: "exploratory/central-peripheral/design.yaml"
+
+D = "exploratory/central-peripheral"
+O = "results/central-peripheral"
+L = "logs/central-peripheral"
+W = "data/central-peripheral"
+A = list(config["atlases"])
+E = config["endpoints"]
+P = ["primary", "rank_sensitivity"]
+CODE = [f"{D}/analysis.py", f"{D}/execution.py"]
+FAMILY = "{endpoint}.{atlas}.{predictor}"
+
+wildcard_constraints:
+    atlas="hpa_brain|ts2_body_ocular",
+    predictor="primary|rank_sensitivity",
+    endpoint="|".join(E)
+
+rule all:
+    input:
+        f"{O}/REPORT.md", f"{O}/effects.tsv", f"{O}/families.tsv", f"{O}/checksums.sha256",
+        f"{O}/figures/disease.png", f"{O}/figures/sensitivity.png", f"{O}/figures/controls.png",
+        f"{L}/report.qc.json"
+
+rule verify:
+    input:
+        CODE, f"{D}/design.yaml", f"{D}/inputs.sha256", f"{D}/inspect_inputs.py",
+        f"{D}/intake.qc.json", f"{D}/common_genes.tsv", f"{D}/PROTOCOL.md"
+    output:
+        qc=f"{L}/verify.qc.json"
+    params:
+        action="verify"
+    resources:
+        mem_mb=2200
+    script:
+        "execution.py"
+
+rule provenance:
+    input:
+        rules.verify.output, "data/raw/zenodo/all_data.zip", "data/raw/central-peripheral/Scz_new.genes.out"
+    output:
+        qc=f"{L}/schizophrenia_provenance.qc.json"
+    params:
+        action="provenance"
+    script:
+        "execution.py"
+
+rule numerical_checks:
+    input:
+        CODE, f"{D}/test_analysis.py"
+    output:
+        qc=f"{L}/numerical.qc.json"
+    log:
+        f"{L}/numerical.pytest.log"
+    params:
+        action="tests"
+    script:
+        "execution.py"
+
+rule prepare:
+    input:
+        rules.verify.output, rules.numerical_checks.output
+    output:
+        primary=f"{W}/{{atlas}}.primary.parquet",
+        ranks=f"{W}/{{atlas}}.rank_sensitivity.parquet",
+        labels=f"{W}/{{atlas}}.labels.tsv",
+        qc=f"{L}/{{atlas}}.prepare.qc.json"
+    params:
+        action="prepare"
+    resources:
+        mem_mb=4500
+    script:
+        "execution.py"
+
+rule markers:
+    input:
+        rules.verify.output
+    output:
+        table=f"{O}/hpa_marker_pairs.tsv",
+        qc=f"{L}/hpa_markers.qc.json"
+    params:
+        action="markers"
+    resources:
+        mem_mb=1800
+    script:
+        "execution.py"
+
+rule controls:
+    input:
+        primary=rules.prepare.output.primary,
+        labels=rules.prepare.output.labels,
+        provenance=lambda wc: [f"{L}/schizophrenia_provenance.qc.json"] if wc.atlas == "hpa_brain" else []
+    output:
+        table=f"{O}/controls/{{atlas}}.tsv",
+        qc=f"{L}/{{atlas}}.controls.qc.json"
+    params:
+        action="controls"
+    resources:
+        mem_mb=1400
+    script:
+        "execution.py"
+
+rule smoke:
+    input:
+        rules.verify.output, rules.numerical_checks.output
+    output:
+        qc=f"{L}/magma_synthetic.qc.json"
+    params:
+        action="smoke"
+    script:
+        "execution.py"
+
+rule baseline:
+    input:
+        rules.smoke.output, "data/gp/primary.tsv", "results/gp/AD_bellenguez2022.tsv"
+    output:
+        qc=f"{L}/magma_baseline.qc.json"
+    params:
+        action="baseline"
+    resources:
+        mem_mb=1700
+    script:
+        "execution.py"
+
+
+def applicable_gates(wc):
+    gates = [f"{L}/{key}.qc.json" for key in ("verify", "numerical", "magma_synthetic", "magma_baseline",
+                                             f"{wc.atlas}.prepare", f"{wc.atlas}.controls")]
+    if wc.atlas == "hpa_brain":
+        gates.extend([f"{L}/hpa_markers.qc.json", f"{L}/schizophrenia_provenance.qc.json"])
+    return gates
+
+
+rule fit:
+    input:
+        gates=applicable_gates,
+        labels=rules.prepare.output.labels,
+        properties=f"{W}/{{atlas}}.{{predictor}}.parquet",
+        raw=lambda wc: (f"data/gwas-extension/{wc.endpoint}/magma.genes.raw" if wc.endpoint in {"lbd", "hd", "ftd"}
+                        else f"data/magma/{wc.endpoint}.genes.raw")
+    output:
+        table=f"{O}/families/{FAMILY}.tsv",
+        qc=f"{L}/families/{FAMILY}.qc.json"
+    params:
+        action="fit"
+    resources:
+        mem_mb=2200
+    benchmark:
+        f"{L}/benchmarks/{FAMILY}.tsv"
+    script:
+        "execution.py"
+
+rule report:
+    input:
+        code=CODE+[f"{D}/reporting.py"],
+        family=expand(f"{O}/families/{FAMILY}.tsv", endpoint=E, atlas=A, predictor=P),
+        family_qc=expand(f"{L}/families/{FAMILY}.qc.json", endpoint=E, atlas=A, predictor=P),
+        gates=[f"{L}/{k}.qc.json" for k in ("verify", "numerical", "magma_synthetic", "magma_baseline",
+                                           "hpa_markers", "schizophrenia_provenance")]+
+              expand(f"{L}/{{atlas}}.{{stage}}.qc.json", atlas=A, stage=["prepare", "controls"]),
+        controls=expand(f"{O}/controls/{{atlas}}.tsv", atlas=A),
+        markers=rules.markers.output.table
+    output:
+        report=f"{O}/REPORT.md",
+        effects=f"{O}/effects.tsv",
+        families=f"{O}/families.tsv",
+        targets=f"{O}/motivated_labels.tsv",
+        provenance=f"{O}/provenance.json",
+        disease=f"{O}/figures/disease.png",
+        sensitivity=f"{O}/figures/sensitivity.png",
+        controls=f"{O}/figures/controls.png",
+        checksum=f"{O}/checksums.sha256",
+        qc=f"{L}/report.qc.json"
+    params:
+        action="report"
+    script:
+        "execution.py"
