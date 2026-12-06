@@ -12,3 +12,5 @@ logs/*
 *.tar.gz
 
 .snakemake/
+__pycache__/
+.pytest_cache/

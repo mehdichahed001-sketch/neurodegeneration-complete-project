@@ -49,9 +49,23 @@ conda deactivate
 
 ## Workflow and data access
 
-The intended full-workflow command is `snakemake --use-conda -j 8`. At M0,
-`rule all` is an empty scaffold. The production workflow will use verified
-inputs stored outside Git under `data/` and `ref/`. See
+The M3 workflow targets the verified Tabula Sapiens inputs, tissue-level
+QC and statistics, the merged cube, the G1 comparison and three baseline
+specificity tables. Full-atlas work remains blocked at M2. See
+[QUESTIONS.md](docs/QUESTIONS.md) for the archive access issue.
+
+After M2 is accepted, put the pinned R environment on `PATH` for its
+seismicGWAS installation and run Snakemake with resource limits suitable
+for this host. The R rule uses that installed package. Python rules use
+the versioned Conda environment.
+
+```bash
+conda activate ts2-r-seismic
+snakemake --use-conda --cores 6 --resources mem_mb=20000
+```
+
+`results/qc/g1_passed.json` records production equivalence. Logs and both
+streaming passes' benchmarks are written per rule. See
 [AGENTS.md](AGENTS.md) for the study accessions and [the source inspection](docs/INSPECTION.md)
 for the observed package behavior.
 
@@ -68,6 +82,15 @@ selected harmonised GWAS payloads, and reference inputs. Use
 and verify all listed inputs, or pass individual manifest keys as arguments.
 The downloader retains partial files for resumption and logs verified bytes
 and MD5 values to `logs/download_all.qc.json`.
+
+Use the same downloader to resume M2. To reattempt the blocked archive
+individually, run `bash workflow/scripts/download_all.sh seismic_all_data`.
+Record verified digests and inspect the available files with the atlas
+Python environment.
+
+```bash
+PYTHONPATH=src python workflow/scripts/inspect_inputs.py --partial --update-manifest
+```
 
 See [ACCESS_LOG.md](docs/ACCESS_LOG.md) for acquisition status and
 [QUESTIONS.md](docs/QUESTIONS.md) for items that need review before advancing.
