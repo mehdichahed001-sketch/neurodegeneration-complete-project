@@ -1,0 +1,1690 @@
+{
+  "passed": true,
+  "limit": 0.1,
+  "stages": [
+    {
+      "variant": "primary",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "primary",
+      "stage": "specificity",
+      "input": 20609,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "primary",
+      "stage": "mapping",
+      "input": 15260,
+      "lost": 165,
+      "loss_fraction": 0.010812581913499346,
+      "passed": true
+    },
+    {
+      "variant": "primary",
+      "stage": "AD_bellenguez2022",
+      "input": 15095,
+      "lost": 164,
+      "loss_fraction": 0.010864524677045378,
+      "passed": true
+    },
+    {
+      "variant": "primary",
+      "stage": "PD_nalls2019",
+      "input": 15095,
+      "lost": 155,
+      "loss_fraction": 0.010268300761841669,
+      "passed": true
+    },
+    {
+      "variant": "primary",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15095,
+      "lost": 229,
+      "loss_fraction": 0.01517058628684995,
+      "passed": true
+    },
+    {
+      "variant": "primary",
+      "stage": "common_disease_universe",
+      "input": 15095,
+      "lost": 238,
+      "loss_fraction": 0.01576681020205366,
+      "passed": true
+    },
+    {
+      "variant": "paper_defaults",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "paper_defaults",
+      "stage": "specificity",
+      "input": 21432,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "paper_defaults",
+      "stage": "mapping",
+      "input": 15595,
+      "lost": 169,
+      "loss_fraction": 0.010836806668804103,
+      "passed": true
+    },
+    {
+      "variant": "paper_defaults",
+      "stage": "AD_bellenguez2022",
+      "input": 15426,
+      "lost": 181,
+      "loss_fraction": 0.01173343705432387,
+      "passed": true
+    },
+    {
+      "variant": "paper_defaults",
+      "stage": "PD_nalls2019",
+      "input": 15426,
+      "lost": 173,
+      "loss_fraction": 0.01121483210164657,
+      "passed": true
+    },
+    {
+      "variant": "paper_defaults",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15426,
+      "lost": 248,
+      "loss_fraction": 0.01607675353299624,
+      "passed": true
+    },
+    {
+      "variant": "paper_defaults",
+      "stage": "common_disease_universe",
+      "input": 15426,
+      "lost": 256,
+      "loss_fraction": 0.016595358485673537,
+      "passed": true
+    },
+    {
+      "variant": "fine",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "fine",
+      "stage": "specificity",
+      "input": 19341,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "fine",
+      "stage": "mapping",
+      "input": 14567,
+      "lost": 153,
+      "loss_fraction": 0.0105031921466328,
+      "passed": true
+    },
+    {
+      "variant": "fine",
+      "stage": "AD_bellenguez2022",
+      "input": 14414,
+      "lost": 138,
+      "loss_fraction": 0.00957402525322603,
+      "passed": true
+    },
+    {
+      "variant": "fine",
+      "stage": "PD_nalls2019",
+      "input": 14414,
+      "lost": 130,
+      "loss_fraction": 0.009019009296517276,
+      "passed": true
+    },
+    {
+      "variant": "fine",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 14414,
+      "lost": 200,
+      "loss_fraction": 0.013875398917718884,
+      "passed": true
+    },
+    {
+      "variant": "fine",
+      "stage": "common_disease_universe",
+      "input": 14414,
+      "lost": 208,
+      "loss_fraction": 0.01443041487442764,
+      "passed": true
+    },
+    {
+      "variant": "no_testis",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "no_testis",
+      "stage": "specificity",
+      "input": 20608,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "no_testis",
+      "stage": "mapping",
+      "input": 15260,
+      "lost": 165,
+      "loss_fraction": 0.010812581913499346,
+      "passed": true
+    },
+    {
+      "variant": "no_testis",
+      "stage": "AD_bellenguez2022",
+      "input": 15095,
+      "lost": 164,
+      "loss_fraction": 0.010864524677045378,
+      "passed": true
+    },
+    {
+      "variant": "no_testis",
+      "stage": "PD_nalls2019",
+      "input": 15095,
+      "lost": 155,
+      "loss_fraction": 0.010268300761841669,
+      "passed": true
+    },
+    {
+      "variant": "no_testis",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15095,
+      "lost": 229,
+      "loss_fraction": 0.01517058628684995,
+      "passed": true
+    },
+    {
+      "variant": "no_testis",
+      "stage": "common_disease_universe",
+      "input": 15095,
+      "lost": 238,
+      "loss_fraction": 0.01576681020205366,
+      "passed": true
+    },
+    {
+      "variant": "chem_3p_only",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "chem_3p_only",
+      "stage": "specificity",
+      "input": 20666,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "chem_3p_only",
+      "stage": "mapping",
+      "input": 15257,
+      "lost": 171,
+      "loss_fraction": 0.0112079701120797,
+      "passed": true
+    },
+    {
+      "variant": "chem_3p_only",
+      "stage": "AD_bellenguez2022",
+      "input": 15086,
+      "lost": 164,
+      "loss_fraction": 0.010871006230942596,
+      "passed": true
+    },
+    {
+      "variant": "chem_3p_only",
+      "stage": "PD_nalls2019",
+      "input": 15086,
+      "lost": 155,
+      "loss_fraction": 0.010274426620707941,
+      "passed": true
+    },
+    {
+      "variant": "chem_3p_only",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15086,
+      "lost": 228,
+      "loss_fraction": 0.015113350125944584,
+      "passed": true
+    },
+    {
+      "variant": "chem_3p_only",
+      "stage": "common_disease_universe",
+      "input": 15086,
+      "lost": 237,
+      "loss_fraction": 0.01570992973617924,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP1",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP1",
+      "stage": "specificity",
+      "input": 20598,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP1",
+      "stage": "mapping",
+      "input": 15229,
+      "lost": 169,
+      "loss_fraction": 0.011097248670300085,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP1",
+      "stage": "AD_bellenguez2022",
+      "input": 15060,
+      "lost": 163,
+      "loss_fraction": 0.010823373173970783,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP1",
+      "stage": "PD_nalls2019",
+      "input": 15060,
+      "lost": 154,
+      "loss_fraction": 0.010225763612217796,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP1",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15060,
+      "lost": 228,
+      "loss_fraction": 0.015139442231075698,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP1",
+      "stage": "common_disease_universe",
+      "input": 15060,
+      "lost": 237,
+      "loss_fraction": 0.015737051792828687,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP10",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP10",
+      "stage": "specificity",
+      "input": 20614,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP10",
+      "stage": "mapping",
+      "input": 15263,
+      "lost": 165,
+      "loss_fraction": 0.010810456659896482,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP10",
+      "stage": "AD_bellenguez2022",
+      "input": 15098,
+      "lost": 164,
+      "loss_fraction": 0.010862365876275003,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP10",
+      "stage": "PD_nalls2019",
+      "input": 15098,
+      "lost": 155,
+      "loss_fraction": 0.010266260431845278,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP10",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15098,
+      "lost": 229,
+      "loss_fraction": 0.015167571863823023,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP10",
+      "stage": "common_disease_universe",
+      "input": 15098,
+      "lost": 238,
+      "loss_fraction": 0.01576367730825275,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP11",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP11",
+      "stage": "specificity",
+      "input": 20608,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP11",
+      "stage": "mapping",
+      "input": 15255,
+      "lost": 165,
+      "loss_fraction": 0.010816125860373648,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP11",
+      "stage": "AD_bellenguez2022",
+      "input": 15090,
+      "lost": 164,
+      "loss_fraction": 0.010868124585818423,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP11",
+      "stage": "PD_nalls2019",
+      "input": 15090,
+      "lost": 155,
+      "loss_fraction": 0.01027170311464546,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP11",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15090,
+      "lost": 229,
+      "loss_fraction": 0.015175612988734261,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP11",
+      "stage": "common_disease_universe",
+      "input": 15090,
+      "lost": 238,
+      "loss_fraction": 0.015772034459907224,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP12",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP12",
+      "stage": "specificity",
+      "input": 20582,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP12",
+      "stage": "mapping",
+      "input": 15247,
+      "lost": 165,
+      "loss_fraction": 0.01082180101003476,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP12",
+      "stage": "AD_bellenguez2022",
+      "input": 15082,
+      "lost": 161,
+      "loss_fraction": 0.010674976793528709,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP12",
+      "stage": "PD_nalls2019",
+      "input": 15082,
+      "lost": 153,
+      "loss_fraction": 0.0101445431640366,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP12",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15082,
+      "lost": 227,
+      "loss_fraction": 0.015051054236838616,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP12",
+      "stage": "common_disease_universe",
+      "input": 15082,
+      "lost": 235,
+      "loss_fraction": 0.015581487866330726,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP13",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP13",
+      "stage": "specificity",
+      "input": 20609,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP13",
+      "stage": "mapping",
+      "input": 15260,
+      "lost": 165,
+      "loss_fraction": 0.010812581913499346,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP13",
+      "stage": "AD_bellenguez2022",
+      "input": 15095,
+      "lost": 164,
+      "loss_fraction": 0.010864524677045378,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP13",
+      "stage": "PD_nalls2019",
+      "input": 15095,
+      "lost": 155,
+      "loss_fraction": 0.010268300761841669,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP13",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15095,
+      "lost": 229,
+      "loss_fraction": 0.01517058628684995,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP13",
+      "stage": "common_disease_universe",
+      "input": 15095,
+      "lost": 238,
+      "loss_fraction": 0.01576681020205366,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP14",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP14",
+      "stage": "specificity",
+      "input": 20621,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP14",
+      "stage": "mapping",
+      "input": 15258,
+      "lost": 168,
+      "loss_fraction": 0.01101061738104601,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP14",
+      "stage": "AD_bellenguez2022",
+      "input": 15090,
+      "lost": 165,
+      "loss_fraction": 0.010934393638170975,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP14",
+      "stage": "PD_nalls2019",
+      "input": 15090,
+      "lost": 156,
+      "loss_fraction": 0.010337972166998012,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP14",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15090,
+      "lost": 228,
+      "loss_fraction": 0.015109343936381709,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP14",
+      "stage": "common_disease_universe",
+      "input": 15090,
+      "lost": 237,
+      "loss_fraction": 0.01570576540755467,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP15",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP15",
+      "stage": "specificity",
+      "input": 20579,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP15",
+      "stage": "mapping",
+      "input": 15251,
+      "lost": 165,
+      "loss_fraction": 0.010818962690971084,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP15",
+      "stage": "AD_bellenguez2022",
+      "input": 15086,
+      "lost": 164,
+      "loss_fraction": 0.010871006230942596,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP15",
+      "stage": "PD_nalls2019",
+      "input": 15086,
+      "lost": 155,
+      "loss_fraction": 0.010274426620707941,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP15",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15086,
+      "lost": 229,
+      "loss_fraction": 0.01517963674930399,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP15",
+      "stage": "common_disease_universe",
+      "input": 15086,
+      "lost": 238,
+      "loss_fraction": 0.015776216359538645,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP17",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP17",
+      "stage": "specificity",
+      "input": 20608,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP17",
+      "stage": "mapping",
+      "input": 15259,
+      "lost": 165,
+      "loss_fraction": 0.010813290517071892,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP17",
+      "stage": "AD_bellenguez2022",
+      "input": 15094,
+      "lost": 163,
+      "loss_fraction": 0.01079899297734199,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP17",
+      "stage": "PD_nalls2019",
+      "input": 15094,
+      "lost": 155,
+      "loss_fraction": 0.010268981052073672,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP17",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15094,
+      "lost": 229,
+      "loss_fraction": 0.015171591360805618,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP17",
+      "stage": "common_disease_universe",
+      "input": 15094,
+      "lost": 237,
+      "loss_fraction": 0.015701603286073937,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP19",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP19",
+      "stage": "specificity",
+      "input": 20636,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP19",
+      "stage": "mapping",
+      "input": 15262,
+      "lost": 169,
+      "loss_fraction": 0.011073253833049404,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP19",
+      "stage": "AD_bellenguez2022",
+      "input": 15093,
+      "lost": 163,
+      "loss_fraction": 0.01079970847412708,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP19",
+      "stage": "PD_nalls2019",
+      "input": 15093,
+      "lost": 155,
+      "loss_fraction": 0.01026966143245213,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP19",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15093,
+      "lost": 229,
+      "loss_fraction": 0.015172596567945406,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP19",
+      "stage": "common_disease_universe",
+      "input": 15093,
+      "lost": 237,
+      "loss_fraction": 0.015702643609620353,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP2",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP2",
+      "stage": "specificity",
+      "input": 20511,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP2",
+      "stage": "mapping",
+      "input": 15244,
+      "lost": 168,
+      "loss_fraction": 0.01102072946733141,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP2",
+      "stage": "AD_bellenguez2022",
+      "input": 15076,
+      "lost": 164,
+      "loss_fraction": 0.010878217033695941,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP2",
+      "stage": "PD_nalls2019",
+      "input": 15076,
+      "lost": 156,
+      "loss_fraction": 0.010347572300344918,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP2",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15076,
+      "lost": 228,
+      "loss_fraction": 0.015123374900504112,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP2",
+      "stage": "common_disease_universe",
+      "input": 15076,
+      "lost": 237,
+      "loss_fraction": 0.01572035022552401,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP20",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP20",
+      "stage": "specificity",
+      "input": 20609,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP20",
+      "stage": "mapping",
+      "input": 15260,
+      "lost": 165,
+      "loss_fraction": 0.010812581913499346,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP20",
+      "stage": "AD_bellenguez2022",
+      "input": 15095,
+      "lost": 164,
+      "loss_fraction": 0.010864524677045378,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP20",
+      "stage": "PD_nalls2019",
+      "input": 15095,
+      "lost": 155,
+      "loss_fraction": 0.010268300761841669,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP20",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15095,
+      "lost": 229,
+      "loss_fraction": 0.01517058628684995,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP20",
+      "stage": "common_disease_universe",
+      "input": 15095,
+      "lost": 238,
+      "loss_fraction": 0.01576681020205366,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP21",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP21",
+      "stage": "specificity",
+      "input": 20561,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP21",
+      "stage": "mapping",
+      "input": 15240,
+      "lost": 169,
+      "loss_fraction": 0.011089238845144357,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP21",
+      "stage": "AD_bellenguez2022",
+      "input": 15071,
+      "lost": 165,
+      "loss_fraction": 0.01094817862119302,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP21",
+      "stage": "PD_nalls2019",
+      "input": 15071,
+      "lost": 156,
+      "loss_fraction": 0.010351005241855218,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP21",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15071,
+      "lost": 229,
+      "loss_fraction": 0.015194744874261827,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP21",
+      "stage": "common_disease_universe",
+      "input": 15071,
+      "lost": 238,
+      "loss_fraction": 0.01579191825359963,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP25",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP25",
+      "stage": "specificity",
+      "input": 20550,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP25",
+      "stage": "mapping",
+      "input": 15240,
+      "lost": 164,
+      "loss_fraction": 0.010761154855643044,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP25",
+      "stage": "AD_bellenguez2022",
+      "input": 15076,
+      "lost": 166,
+      "loss_fraction": 0.011010878217033697,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP25",
+      "stage": "PD_nalls2019",
+      "input": 15076,
+      "lost": 157,
+      "loss_fraction": 0.010413902892013797,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP25",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15076,
+      "lost": 231,
+      "loss_fraction": 0.015322366675510745,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP25",
+      "stage": "common_disease_universe",
+      "input": 15076,
+      "lost": 240,
+      "loss_fraction": 0.015919342000530644,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP26",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP26",
+      "stage": "specificity",
+      "input": 20607,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP26",
+      "stage": "mapping",
+      "input": 15257,
+      "lost": 165,
+      "loss_fraction": 0.010814708002883922,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP26",
+      "stage": "AD_bellenguez2022",
+      "input": 15092,
+      "lost": 164,
+      "loss_fraction": 0.010866684336072092,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP26",
+      "stage": "PD_nalls2019",
+      "input": 15092,
+      "lost": 155,
+      "loss_fraction": 0.010270341902994964,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP26",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15092,
+      "lost": 228,
+      "loss_fraction": 0.015107341637953882,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP26",
+      "stage": "common_disease_universe",
+      "input": 15092,
+      "lost": 237,
+      "loss_fraction": 0.01570368407103101,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP27",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP27",
+      "stage": "specificity",
+      "input": 20556,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP27",
+      "stage": "mapping",
+      "input": 15253,
+      "lost": 166,
+      "loss_fraction": 0.010883104962958107,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP27",
+      "stage": "AD_bellenguez2022",
+      "input": 15087,
+      "lost": 162,
+      "loss_fraction": 0.010737721216941738,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP27",
+      "stage": "PD_nalls2019",
+      "input": 15087,
+      "lost": 153,
+      "loss_fraction": 0.010141181149333864,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP27",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15087,
+      "lost": 227,
+      "loss_fraction": 0.015046066149665275,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP27",
+      "stage": "common_disease_universe",
+      "input": 15087,
+      "lost": 236,
+      "loss_fraction": 0.01564260621727315,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP28",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP28",
+      "stage": "specificity",
+      "input": 20603,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP28",
+      "stage": "mapping",
+      "input": 15259,
+      "lost": 165,
+      "loss_fraction": 0.010813290517071892,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP28",
+      "stage": "AD_bellenguez2022",
+      "input": 15094,
+      "lost": 163,
+      "loss_fraction": 0.01079899297734199,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP28",
+      "stage": "PD_nalls2019",
+      "input": 15094,
+      "lost": 155,
+      "loss_fraction": 0.010268981052073672,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP28",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15094,
+      "lost": 229,
+      "loss_fraction": 0.015171591360805618,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP28",
+      "stage": "common_disease_universe",
+      "input": 15094,
+      "lost": 237,
+      "loss_fraction": 0.015701603286073937,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP3",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP3",
+      "stage": "specificity",
+      "input": 20614,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP3",
+      "stage": "mapping",
+      "input": 15261,
+      "lost": 165,
+      "loss_fraction": 0.010811873402791428,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP3",
+      "stage": "AD_bellenguez2022",
+      "input": 15096,
+      "lost": 164,
+      "loss_fraction": 0.01086380498145204,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP3",
+      "stage": "PD_nalls2019",
+      "input": 15096,
+      "lost": 155,
+      "loss_fraction": 0.01026762056173821,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP3",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15096,
+      "lost": 229,
+      "loss_fraction": 0.015169581346051935,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP3",
+      "stage": "common_disease_universe",
+      "input": 15096,
+      "lost": 238,
+      "loss_fraction": 0.015765765765765764,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP30",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP30",
+      "stage": "specificity",
+      "input": 20600,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP30",
+      "stage": "mapping",
+      "input": 15254,
+      "lost": 167,
+      "loss_fraction": 0.010947948079192343,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP30",
+      "stage": "AD_bellenguez2022",
+      "input": 15087,
+      "lost": 164,
+      "loss_fraction": 0.010870285676410154,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP30",
+      "stage": "PD_nalls2019",
+      "input": 15087,
+      "lost": 156,
+      "loss_fraction": 0.010340027838536488,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP30",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15087,
+      "lost": 230,
+      "loss_fraction": 0.0152449128388679,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP30",
+      "stage": "common_disease_universe",
+      "input": 15087,
+      "lost": 238,
+      "loss_fraction": 0.015775170676741567,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP4",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP4",
+      "stage": "specificity",
+      "input": 20610,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP4",
+      "stage": "mapping",
+      "input": 15258,
+      "lost": 168,
+      "loss_fraction": 0.01101061738104601,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP4",
+      "stage": "AD_bellenguez2022",
+      "input": 15090,
+      "lost": 165,
+      "loss_fraction": 0.010934393638170975,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP4",
+      "stage": "PD_nalls2019",
+      "input": 15090,
+      "lost": 156,
+      "loss_fraction": 0.010337972166998012,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP4",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15090,
+      "lost": 229,
+      "loss_fraction": 0.015175612988734261,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP4",
+      "stage": "common_disease_universe",
+      "input": 15090,
+      "lost": 238,
+      "loss_fraction": 0.015772034459907224,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP5",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP5",
+      "stage": "specificity",
+      "input": 20580,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP5",
+      "stage": "mapping",
+      "input": 15236,
+      "lost": 165,
+      "loss_fraction": 0.010829614071934892,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP5",
+      "stage": "AD_bellenguez2022",
+      "input": 15071,
+      "lost": 164,
+      "loss_fraction": 0.01088182602348882,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP5",
+      "stage": "PD_nalls2019",
+      "input": 15071,
+      "lost": 155,
+      "loss_fraction": 0.010284652644151019,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP5",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15071,
+      "lost": 229,
+      "loss_fraction": 0.015194744874261827,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP5",
+      "stage": "common_disease_universe",
+      "input": 15071,
+      "lost": 238,
+      "loss_fraction": 0.01579191825359963,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP6",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP6",
+      "stage": "specificity",
+      "input": 20607,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP6",
+      "stage": "mapping",
+      "input": 15258,
+      "lost": 165,
+      "loss_fraction": 0.01081399921352733,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP6",
+      "stage": "AD_bellenguez2022",
+      "input": 15093,
+      "lost": 165,
+      "loss_fraction": 0.010932220234545816,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP6",
+      "stage": "PD_nalls2019",
+      "input": 15093,
+      "lost": 156,
+      "loss_fraction": 0.0103359173126615,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP6",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15093,
+      "lost": 230,
+      "loss_fraction": 0.015238852448154774,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP6",
+      "stage": "common_disease_universe",
+      "input": 15093,
+      "lost": 239,
+      "loss_fraction": 0.01583515537003909,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP7",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP7",
+      "stage": "specificity",
+      "input": 20598,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP7",
+      "stage": "mapping",
+      "input": 15256,
+      "lost": 165,
+      "loss_fraction": 0.010815416885159936,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP7",
+      "stage": "AD_bellenguez2022",
+      "input": 15091,
+      "lost": 164,
+      "loss_fraction": 0.010867404413226426,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP7",
+      "stage": "PD_nalls2019",
+      "input": 15091,
+      "lost": 155,
+      "loss_fraction": 0.010271022463720098,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP7",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15091,
+      "lost": 228,
+      "loss_fraction": 0.015108342720826983,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP7",
+      "stage": "common_disease_universe",
+      "input": 15091,
+      "lost": 237,
+      "loss_fraction": 0.015704724670333313,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP8",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP8",
+      "stage": "specificity",
+      "input": 20638,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP8",
+      "stage": "mapping",
+      "input": 15275,
+      "lost": 169,
+      "loss_fraction": 0.011063829787234043,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP8",
+      "stage": "AD_bellenguez2022",
+      "input": 15106,
+      "lost": 166,
+      "loss_fraction": 0.01098901098901099,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP8",
+      "stage": "PD_nalls2019",
+      "input": 15106,
+      "lost": 157,
+      "loss_fraction": 0.010393221236594731,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP8",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15106,
+      "lost": 231,
+      "loss_fraction": 0.015291936978683966,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP8",
+      "stage": "common_disease_universe",
+      "input": 15106,
+      "lost": 240,
+      "loss_fraction": 0.015887726731100223,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP9",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP9",
+      "stage": "specificity",
+      "input": 20614,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP9",
+      "stage": "mapping",
+      "input": 15257,
+      "lost": 166,
+      "loss_fraction": 0.010880251687749885,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP9",
+      "stage": "AD_bellenguez2022",
+      "input": 15091,
+      "lost": 164,
+      "loss_fraction": 0.010867404413226426,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP9",
+      "stage": "PD_nalls2019",
+      "input": 15091,
+      "lost": 155,
+      "loss_fraction": 0.010271022463720098,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP9",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15091,
+      "lost": 229,
+      "loss_fraction": 0.015174607381883242,
+      "passed": true
+    },
+    {
+      "variant": "lodo_TSP9",
+      "stage": "common_disease_universe",
+      "input": 15091,
+      "lost": 238,
+      "loss_fraction": 0.01577098933138957,
+      "passed": true
+    },
+    {
+      "variant": "no_eye_microglia",
+      "stage": "cube",
+      "input": 61806,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "no_eye_microglia",
+      "stage": "specificity",
+      "input": 20604,
+      "lost": 0,
+      "loss_fraction": 0.0,
+      "passed": true
+    },
+    {
+      "variant": "no_eye_microglia",
+      "stage": "mapping",
+      "input": 15261,
+      "lost": 165,
+      "loss_fraction": 0.010811873402791428,
+      "passed": true
+    },
+    {
+      "variant": "no_eye_microglia",
+      "stage": "AD_bellenguez2022",
+      "input": 15096,
+      "lost": 164,
+      "loss_fraction": 0.01086380498145204,
+      "passed": true
+    },
+    {
+      "variant": "no_eye_microglia",
+      "stage": "PD_nalls2019",
+      "input": 15096,
+      "lost": 155,
+      "loss_fraction": 0.01026762056173821,
+      "passed": true
+    },
+    {
+      "variant": "no_eye_microglia",
+      "stage": "ALS_vanrheenen2021_EUR",
+      "input": 15096,
+      "lost": 229,
+      "loss_fraction": 0.015169581346051935,
+      "passed": true
+    },
+    {
+      "variant": "no_eye_microglia",
+      "stage": "common_disease_universe",
+      "input": 15096,
+      "lost": 238,
+      "loss_fraction": 0.015765765765765764,
+      "passed": true
+    }
+  ],
+  "primary_exclusion_reasons": {
+    "absent_reference_gene_location": 135,
+    "no_eligible_snp_in_one_or_more_traits": 103
+  }
+}

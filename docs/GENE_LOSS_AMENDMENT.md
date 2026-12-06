@@ -27,3 +27,20 @@ The existing G2 control-specific overlap and complete-case checks apply.
 
 [Original proposal and audit](GENE_ATTRITION.md) ·
 [Original G1 pass](../results/qc/g1_passed.json)
+
+## Verification and G2
+
+The verifier checked seven governed rows for each of 30 variants.
+All 210 rows passed the 10% limit. The 238 primary exclusions reconcile
+to 135 genes absent from the MAGMA gene-location file and 103 present
+in the file without an eligible SNP for at least one trait. All genes
+with preflight SNP support received scores. The production common
+universe contains 14,857 unique Entrez IDs.
+
+G2 passed for pancreatic beta cells with T2D (FDR 0.0001198, rank 1)
+and for hepatocytes with LDL (FDR 0.00001305, rank 5), among 147 tested
+cell types. The gate stamp records both G1 and G2.
+
+[All denominators](../results/qc/gene_loss_denominators.tsv) ·
+[Excluded gene ledger](../results/qc/primary_score_exclusions.tsv) ·
+[G2 results](../results/qc/gates_report.md)

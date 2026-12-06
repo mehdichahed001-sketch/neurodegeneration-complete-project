@@ -15,10 +15,10 @@ gene-loss limit. All variants started with 61,806 features.
 The two filters used the frozen thresholds and eligibility rules.
 The loss calculation uses the complete feature-axis denominator,
 including features ineligible under the expression filters.
-The human authorized independent MAGMA after trait QC and requested
-an audit for every specificity variant. G2 and enrichment remain
-blocked while the full-atlas specificity stop is under review. The
-stage-specific 10% technical-loss proposal awaits approval.
+The human approved the stage-specific protocol after reviewing the audit.
+The original stop is kept as historical evidence. Verification under the
+approved denominators and both G2 controls passed.
+[Approved amendment and verification](GENE_LOSS_AMENDMENT.md)
 [Production G1 result](../results/qc/g1_passed.json) ·
 [Original failed QC](../results/qc/original_specificity) ·
 [Denominator proposal](GENE_ATTRITION.md)
