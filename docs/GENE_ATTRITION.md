@@ -1,8 +1,8 @@
 # Proposed gene-loss denominators
 
-The original full-axis audit failed and remains the production stop.
-This proposal is for review. G1, expression thresholds, variant definitions,
-and the production checks retain their existing behavior.
+This page preserves the proposal and the audit at the original full-axis
+stop. The owner subsequently approved the stage-specific protocol.
+[Approved amendment and verification](GENE_LOSS_AMENDMENT.md)
 
 Apply the 10% technical-loss limit independently to each variant and
 each transition below. A loss greater than 10% triggers a stop. An empty
@@ -81,7 +81,7 @@ support. The common three-trait intersection lost 1.44–1.66% of
 mapped genes across variants. For primary, 14,857 of 15,095 mapped
 genes had all three scores. Of the 238 missing any score, 135 were
 absent from the reference gene-location file and 103 had no approved
-SNP in their window for at least one trait. This audit reports
-provisional counts. The current atlas stop still holds, the production
-gene universe has not been built, and enrichment has not run.
+SNP in their window for at least one trait. These were provisional counts
+at the original stop. The production verifier later reconciled the same
+exclusions against the source gene and SNP-window tables.
 [Per-variant score coverage](../results/qc/gene_attrition_score_overlap.tsv)

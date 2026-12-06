@@ -1,0 +1,890 @@
+trait	spec_variant	cell_type	ontology	term_id	description	p	fdr	count	reason
+AD_bellenguez2022	primary	intermediate monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.6559475463137e-20	4.26333560738428e-17	36	significant_association
+AD_bellenguez2022	primary	intermediate monocyte	BP	GO:0002366	leukocyte activation involved in immune response	2.82059914481262e-20	4.26333560738428e-17	34	significant_association
+AD_bellenguez2022	primary	intermediate monocyte	BP	GO:0002263	cell activation involved in immune response	4.49809630243673e-20	4.53258170742207e-17	34	significant_association
+AD_bellenguez2022	primary	intermediate monocyte	BP	GO:0002250	adaptive immune response	1.94820965628925e-19	1.4723594477406e-16	39	significant_association
+AD_bellenguez2022	primary	intermediate monocyte	BP	GO:0002443	leukocyte mediated immunity	3.60729427397103e-18	2.18097011804288e-15	35	significant_association
+AD_bellenguez2022	primary	macrophage	BP	GO:0002250	adaptive immune response	1.0995431196115e-22	3.56801742313931e-19	43	significant_association
+AD_bellenguez2022	primary	macrophage	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	2.6276130733435e-18	4.26330221149982e-15	34	significant_association
+AD_bellenguez2022	primary	macrophage	BP	GO:0002366	leukocyte activation involved in immune response	4.87063350549312e-18	5.26840190844172e-15	32	significant_association
+AD_bellenguez2022	primary	macrophage	BP	GO:0002263	cell activation involved in immune response	7.50288687172936e-18	6.08671697469044e-15	32	significant_association
+AD_bellenguez2022	primary	macrophage	BP	GO:0050867	positive regulation of cell activation	1.54374701132844e-17	1.00189181035216e-14	35	significant_association
+AD_bellenguez2022	primary	monocyte	BP	GO:0002366	leukocyte activation involved in immune response	2.46945824216726e-20	4.17021593742887e-17	35	significant_association
+AD_bellenguez2022	primary	monocyte	BP	GO:0002250	adaptive immune response	3.79540711229759e-20	4.17021593742887e-17	41	significant_association
+AD_bellenguez2022	primary	monocyte	BP	GO:0002263	cell activation involved in immune response	3.98682211991288e-20	4.17021593742887e-17	35	significant_association
+AD_bellenguez2022	primary	monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.5036452443534e-19	1.17960969419524e-16	36	significant_association
+AD_bellenguez2022	primary	monocyte	BP	GO:0002443	leukocyte mediated immunity	3.91682605594309e-18	2.45820003270988e-15	36	significant_association
+AD_bellenguez2022	primary	microglial cell	BP	GO:0002250	adaptive immune response	9.01694530379393e-21	2.83312421445205e-17	40	significant_association
+AD_bellenguez2022	primary	microglial cell	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	6.07000016540886e-20	9.53597025985732e-17	35	significant_association
+AD_bellenguez2022	primary	microglial cell	BP	GO:0022407	regulation of cell-cell adhesion	1.85562561610051e-19	1.94345856192926e-16	41	significant_association
+AD_bellenguez2022	primary	microglial cell	BP	GO:0002366	leukocyte activation involved in immune response	1.1028639773577e-18	8.66299654214473e-16	32	significant_association
+AD_bellenguez2022	primary	microglial cell	BP	GO:0002697	regulation of immune effector process	1.63185979705921e-18	8.92518532563736e-16	35	significant_association
+AD_bellenguez2022	primary	classical monocyte	BP	GO:0002366	leukocyte activation involved in immune response	1.75108911062644e-15	3.61850307989937e-12	29	significant_association
+AD_bellenguez2022	primary	classical monocyte	BP	GO:0002263	cell activation involved in immune response	2.57087252568339e-15	3.61850307989937e-12	29	significant_association
+AD_bellenguez2022	primary	classical monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	5.73818626470082e-15	5.38433144504427e-12	30	significant_association
+AD_bellenguez2022	primary	classical monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	1.52004659603019e-13	9.66336381093747e-11	17	significant_association
+AD_bellenguez2022	primary	classical monocyte	BP	GO:0002757	immune response-activating signaling pathway	1.71640565025532e-13	9.66336381093747e-11	35	significant_association
+AD_bellenguez2022	primary	non-classical monocyte	BP	GO:0002366	leukocyte activation involved in immune response	4.66557457279371e-21	1.09758513472221e-17	34	significant_association
+AD_bellenguez2022	primary	non-classical monocyte	BP	GO:0002263	cell activation involved in immune response	7.46656554232793e-21	1.09758513472221e-17	34	significant_association
+AD_bellenguez2022	primary	non-classical monocyte	BP	GO:0002250	adaptive immune response	2.07654447249551e-19	1.63126916202962e-16	38	significant_association
+AD_bellenguez2022	primary	non-classical monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	2.21941382589064e-19	1.63126916202962e-16	34	significant_association
+AD_bellenguez2022	primary	non-classical monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	5.32055755631091e-19	2.90596461388138e-16	21	significant_association
+AD_bellenguez2022	primary	colon macrophage	BP	GO:0002250	adaptive immune response	8.93499375947018e-21	2.80737503922553e-17	39	significant_association
+AD_bellenguez2022	primary	colon macrophage	BP	GO:0002274	myeloid leukocyte activation	7.03215875202185e-18	1.10475213994263e-14	28	significant_association
+AD_bellenguez2022	primary	colon macrophage	BP	GO:0002366	leukocyte activation involved in immune response	1.8060457880641e-17	1.8915319553658e-14	30	significant_association
+AD_bellenguez2022	primary	colon macrophage	BP	GO:0002263	cell activation involved in immune response	2.71020166224084e-17	2.05957573549471e-14	30	significant_association
+AD_bellenguez2022	primary	colon macrophage	BP	GO:0050867	positive regulation of cell activation	3.27749162236587e-17	2.05957573549471e-14	33	significant_association
+AD_bellenguez2022	primary	myeloid leukocyte	BP	GO:0002250	adaptive immune response	3.76346523895476e-22	1.27995452776851e-18	43	significant_association
+AD_bellenguez2022	primary	myeloid leukocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	9.80681885752751e-20	1.66764954672255e-16	36	significant_association
+AD_bellenguez2022	primary	myeloid leukocyte	BP	GO:0002366	leukocyte activation involved in immune response	1.52359355582415e-19	1.72724722778597e-16	34	significant_association
+AD_bellenguez2022	primary	myeloid leukocyte	BP	GO:0002263	cell activation involved in immune response	2.42118258468441e-19	2.05861049262792e-16	34	significant_association
+AD_bellenguez2022	primary	myeloid leukocyte	BP	GO:0002697	regulation of immune effector process	3.61338653405203e-19	2.45782552046219e-16	37	significant_association
+AD_bellenguez2022	primary	myeloid dendritic cell	BP	GO:0002366	leukocyte activation involved in immune response	2.15581129715921e-23	5.5384907824134e-20	37	significant_association
+AD_bellenguez2022	primary	myeloid dendritic cell	BP	GO:0002263	cell activation involved in immune response	3.61638314228756e-23	5.5384907824134e-20	37	significant_association
+AD_bellenguez2022	primary	myeloid dendritic cell	BP	GO:0002250	adaptive immune response	2.63407496262062e-21	2.68939053683566e-18	41	significant_association
+AD_bellenguez2022	primary	myeloid dendritic cell	BP	GO:0002697	regulation of immune effector process	3.4240445846017e-18	2.62196214065875e-15	35	significant_association
+AD_bellenguez2022	primary	myeloid dendritic cell	BP	GO:0050867	positive regulation of cell activation	6.53658395292499e-18	4.00431132956185e-15	35	significant_association
+AD_bellenguez2022	primary	hematopoietic precursor cell	BP	GO:0002366	leukocyte activation involved in immune response	1.38318929576688e-09	2.12915930168553e-06	19	significant_association
+AD_bellenguez2022	primary	hematopoietic precursor cell	BP	GO:0002263	cell activation involved in immune response	1.76036320933074e-09	2.12915930168553e-06	19	significant_association
+AD_bellenguez2022	primary	hematopoietic precursor cell	BP	GO:0002275	myeloid cell activation involved in immune response	1.75384538836931e-08	1.3407647634194e-05	11	significant_association
+AD_bellenguez2022	primary	hematopoietic precursor cell	BP	GO:0044772	mitotic cell cycle phase transition	2.21705624376917e-08	1.3407647634194e-05	21	significant_association
+AD_bellenguez2022	primary	hematopoietic precursor cell	BP	GO:1901990	regulation of mitotic cell cycle phase transition	4.25454172898371e-08	2.05834728848232e-05	18	significant_association
+AD_bellenguez2022	primary	mononuclear phagocyte	BP	GO:0002366	leukocyte activation involved in immune response	6.87546937975487e-17	1.10419004976355e-13	30	significant_association
+AD_bellenguez2022	primary	mononuclear phagocyte	BP	GO:0002697	regulation of immune effector process	7.61921953064546e-17	1.10419004976355e-13	33	significant_association
+AD_bellenguez2022	primary	mononuclear phagocyte	BP	GO:0002263	cell activation involved in immune response	1.02874849356852e-16	1.10419004976355e-13	30	significant_association
+AD_bellenguez2022	primary	mononuclear phagocyte	BP	GO:0071219	cellular response to molecule of bacterial origin	8.87411077182092e-16	6.94742710989709e-13	25	significant_association
+AD_bellenguez2022	primary	mononuclear phagocyte	BP	GO:0002250	adaptive immune response	1.07879302948713e-15	6.94742710989709e-13	34	significant_association
+AD_bellenguez2022	primary	tissue-resident macrophage	BP	GO:0002274	myeloid leukocyte activation	4.16183849863129e-21	1.18715938784026e-17	31	significant_association
+AD_bellenguez2022	primary	tissue-resident macrophage	BP	GO:0002250	adaptive immune response	7.45469003353383e-21	1.18715938784026e-17	39	significant_association
+AD_bellenguez2022	primary	tissue-resident macrophage	BP	GO:0002366	leukocyte activation involved in immune response	1.64580248720538e-20	1.74729364058304e-17	33	significant_association
+AD_bellenguez2022	primary	tissue-resident macrophage	BP	GO:0002263	cell activation involved in immune response	2.59574121935249e-20	2.06685894590942e-17	33	significant_association
+AD_bellenguez2022	primary	tissue-resident macrophage	BP	GO:0002697	regulation of immune effector process	2.14336117146181e-19	1.36532106622117e-16	35	significant_association
+AD_bellenguez2022	primary	neutrophil	BP	GO:0002274	myeloid leukocyte activation	5.73596271979147e-15	1.15751727685392e-11	20	significant_association
+AD_bellenguez2022	primary	neutrophil	BP	GO:0002444	myeloid leukocyte mediated immunity	2.49226485679996e-13	1.4710664694764e-10	14	significant_association
+AD_bellenguez2022	primary	neutrophil	BP	GO:0032640	tumor necrosis factor production	2.91588992958653e-13	1.4710664694764e-10	16	significant_association
+AD_bellenguez2022	primary	neutrophil	BP	GO:0032680	regulation of tumor necrosis factor production	2.91588992958653e-13	1.4710664694764e-10	16	significant_association
+AD_bellenguez2022	primary	neutrophil	BP	GO:0071706	tumor necrosis factor superfamily cytokine production	4.37425694089339e-13	1.47120841778714e-10	16	significant_association
+AD_bellenguez2022	primary	langerhans cell	BP	GO:0002399	MHC class II protein complex assembly	4.08504835554441e-15	5.30035024131887e-12	9	significant_association
+AD_bellenguez2022	primary	langerhans cell	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	4.08504835554441e-15	5.30035024131887e-12	9	significant_association
+AD_bellenguez2022	primary	langerhans cell	BP	GO:0002478	antigen processing and presentation of exogenous peptide antigen	1.372303247478e-14	1.14771454952118e-11	12	significant_association
+AD_bellenguez2022	primary	langerhans cell	BP	GO:0002396	MHC protein complex assembly	2.21139604917376e-14	1.14771454952118e-11	10	significant_association
+AD_bellenguez2022	primary	langerhans cell	BP	GO:0002501	peptide antigen assembly with MHC protein complex	2.21139604917376e-14	1.14771454952118e-11	10	significant_association
+AD_bellenguez2022	primary	b cell	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	8.96718673429362e-16	1.21057020912964e-12	18	significant_association
+AD_bellenguez2022	primary	b cell	BP	GO:0002250	adaptive immune response	4.90050782711584e-15	2.37571433749646e-12	19	significant_association
+AD_bellenguez2022	primary	b cell	BP	GO:0050870	positive regulation of T cell activation	5.27936519443658e-15	2.37571433749646e-12	16	significant_association
+AD_bellenguez2022	primary	b cell	BP	GO:0050863	regulation of T cell activation	8.25347583584179e-15	2.7855480945966e-12	18	significant_association
+AD_bellenguez2022	primary	b cell	BP	GO:1903039	positive regulation of leukocyte cell-cell adhesion	1.74794896413829e-14	4.71946220317337e-12	16	significant_association
+AD_bellenguez2022	primary	regulatory t cell	BP	GO:0007159	leukocyte cell-cell adhesion	1.80997928962431e-12	4.69327629799583e-09	27	significant_association
+AD_bellenguez2022	primary	regulatory t cell	BP	GO:0051249	regulation of lymphocyte activation	4.95180176026806e-12	6.42001098218754e-09	29	significant_association
+AD_bellenguez2022	primary	regulatory t cell	BP	GO:0002250	adaptive immune response	3.57789393887845e-11	3.09249299450394e-08	26	significant_association
+AD_bellenguez2022	primary	regulatory t cell	BP	GO:0050863	regulation of T cell activation	8.13184096134921e-11	5.27146590319463e-08	24	significant_association
+AD_bellenguez2022	primary	regulatory t cell	BP	GO:0042267	natural killer cell mediated cytotoxicity	1.10685692207709e-10	5.74015999789178e-08	12	significant_association
+AD_bellenguez2022	primary	natural killer cell	BP	GO:0002443	leukocyte mediated immunity	4.81368678847967e-20	1.08067268401369e-16	30	significant_association
+AD_bellenguez2022	primary	natural killer cell	BP	GO:0002228	natural killer cell mediated immunity	2.08404049576061e-17	2.33933545649129e-14	16	significant_association
+AD_bellenguez2022	primary	natural killer cell	BP	GO:0042267	natural killer cell mediated cytotoxicity	1.58295393960657e-16	1.18457719813891e-13	15	significant_association
+AD_bellenguez2022	primary	natural killer cell	BP	GO:0002703	regulation of leukocyte mediated immunity	4.25105952431463e-16	1.96747255029353e-13	22	significant_association
+AD_bellenguez2022	primary	natural killer cell	BP	GO:0002366	leukocyte activation involved in immune response	4.38189877570942e-16	1.96747255029353e-13	24	significant_association
+AD_bellenguez2022	primary	cd4-positive, alpha-beta thymocyte	BP	GO:0007159	leukocyte cell-cell adhesion	2.63121560950169e-11	7.3016233163672e-08	27	significant_association
+AD_bellenguez2022	primary	cd4-positive, alpha-beta thymocyte	BP	GO:0051249	regulation of lymphocyte activation	4.01888741038764e-10	5.57620628191285e-07	28	significant_association
+AD_bellenguez2022	primary	cd4-positive, alpha-beta thymocyte	BP	GO:0032944	regulation of mononuclear cell proliferation	1.02306357059568e-09	9.46333802801008e-07	19	significant_association
+AD_bellenguez2022	primary	cd4-positive, alpha-beta thymocyte	BP	GO:0002250	adaptive immune response	2.21012914743995e-09	1.53327709603646e-06	25	significant_association
+AD_bellenguez2022	primary	cd4-positive, alpha-beta thymocyte	BP	GO:0050863	regulation of T cell activation	4.38363733440372e-09	1.75950994094264e-06	23	significant_association
+AD_bellenguez2022	paper_defaults	intermediate monocyte	BP	GO:0002366	leukocyte activation involved in immune response	2.81763019389861e-22	7.0294135765174e-19	36	significant_association
+AD_bellenguez2022	paper_defaults	intermediate monocyte	BP	GO:0002263	cell activation involved in immune response	4.64601029512056e-22	7.0294135765174e-19	36	significant_association
+AD_bellenguez2022	paper_defaults	intermediate monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.6346339539418e-21	1.64880078154263e-18	37	significant_association
+AD_bellenguez2022	paper_defaults	intermediate monocyte	BP	GO:0002250	adaptive immune response	2.01758458127097e-19	1.52630273573149e-16	39	significant_association
+AD_bellenguez2022	paper_defaults	intermediate monocyte	BP	GO:0002443	leukocyte mediated immunity	3.72302785400812e-18	2.25317645724571e-15	35	significant_association
+AD_bellenguez2022	paper_defaults	macrophage	BP	GO:0002250	adaptive immune response	2.95075293543106e-24	9.49847369915257e-21	44	significant_association
+AD_bellenguez2022	paper_defaults	macrophage	BP	GO:0050867	positive regulation of cell activation	6.30596708577317e-19	1.01494540245519e-15	36	significant_association
+AD_bellenguez2022	paper_defaults	macrophage	BP	GO:0002366	leukocyte activation involved in immune response	1.718210591135e-18	1.70789502796243e-15	32	significant_association
+AD_bellenguez2022	paper_defaults	macrophage	BP	GO:0002697	regulation of immune effector process	2.63404647435209e-18	1.70789502796243e-15	35	significant_association
+AD_bellenguez2022	paper_defaults	macrophage	BP	GO:0002263	cell activation involved in immune response	2.65283477471642e-18	1.70789502796243e-15	32	significant_association
+AD_bellenguez2022	paper_defaults	microglial cell	BP	GO:0002250	adaptive immune response	2.70315154034045e-21	8.46627062434628e-18	40	significant_association
+AD_bellenguez2022	paper_defaults	microglial cell	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.89300520714396e-20	2.96444615438745e-17	35	significant_association
+AD_bellenguez2022	paper_defaults	microglial cell	BP	GO:0022407	regulation of cell-cell adhesion	5.51284330996673e-20	5.75540841560526e-17	41	significant_association
+AD_bellenguez2022	paper_defaults	microglial cell	BP	GO:0002366	leukocyte activation involved in immune response	4.20783581013605e-19	3.29473543933653e-16	32	significant_association
+AD_bellenguez2022	paper_defaults	microglial cell	BP	GO:0002697	regulation of immune effector process	5.75686839551789e-19	3.40121874913733e-16	35	significant_association
+AD_bellenguez2022	paper_defaults	monocyte	BP	GO:0002366	leukocyte activation involved in immune response	2.59228947507398e-23	6.98765842374288e-20	38	significant_association
+AD_bellenguez2022	paper_defaults	monocyte	BP	GO:0002263	cell activation involved in immune response	4.40167459763331e-23	6.98765842374288e-20	38	significant_association
+AD_bellenguez2022	paper_defaults	monocyte	BP	GO:0002250	adaptive immune response	5.15303851644209e-21	5.45363242990121e-18	42	significant_association
+AD_bellenguez2022	paper_defaults	monocyte	BP	GO:0002443	leukocyte mediated immunity	7.87131424577192e-21	6.24785568258147e-18	39	significant_association
+AD_bellenguez2022	paper_defaults	monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.60405609247952e-20	1.0185756187245e-17	37	significant_association
+AD_bellenguez2022	paper_defaults	classical monocyte	BP	GO:0002366	leukocyte activation involved in immune response	1.18897202738363e-17	2.52223964763982e-14	31	significant_association
+AD_bellenguez2022	paper_defaults	classical monocyte	BP	GO:0002263	cell activation involved in immune response	1.80676192524342e-17	2.52223964763982e-14	31	significant_association
+AD_bellenguez2022	paper_defaults	classical monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	2.57905835958848e-15	2.40024364665701e-12	30	significant_association
+AD_bellenguez2022	paper_defaults	classical monocyte	BP	GO:0002443	leukocyte mediated immunity	5.77071139446041e-15	3.53023070741283e-12	31	significant_association
+AD_bellenguez2022	paper_defaults	classical monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	6.32204639579661e-15	3.53023070741283e-12	18	significant_association
+AD_bellenguez2022	paper_defaults	colon macrophage	BP	GO:0002250	adaptive immune response	5.06866992804122e-22	1.56926020972156e-18	40	significant_association
+AD_bellenguez2022	paper_defaults	colon macrophage	BP	GO:0002366	leukocyte activation involved in immune response	1.10711195670054e-18	1.71380930897244e-15	31	significant_association
+AD_bellenguez2022	paper_defaults	colon macrophage	BP	GO:0002263	cell activation involved in immune response	1.69074756326441e-18	1.73231058808569e-15	31	significant_association
+AD_bellenguez2022	paper_defaults	colon macrophage	BP	GO:0050867	positive regulation of cell activation	2.23812737478771e-18	1.73231058808569e-15	34	significant_association
+AD_bellenguez2022	paper_defaults	colon macrophage	BP	GO:0002274	myeloid leukocyte activation	4.26647076359394e-18	2.64179869681737e-15	28	significant_association
+AD_bellenguez2022	paper_defaults	non-classical monocyte	BP	GO:0002366	leukocyte activation involved in immune response	2.92769140938337e-23	7.14509536904831e-20	36	significant_association
+AD_bellenguez2022	paper_defaults	non-classical monocyte	BP	GO:0002263	cell activation involved in immune response	4.8474188392458e-23	7.14509536904831e-20	36	significant_association
+AD_bellenguez2022	paper_defaults	non-classical monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	2.05813002892636e-20	2.02245577509164e-17	22	significant_association
+AD_bellenguez2022	paper_defaults	non-classical monocyte	BP	GO:0002443	leukocyte mediated immunity	5.14071894463529e-20	3.78870986219621e-17	36	significant_association
+AD_bellenguez2022	paper_defaults	non-classical monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.52004564968119e-19	7.52404798017003e-17	34	significant_association
+AD_bellenguez2022	paper_defaults	myeloid leukocyte	BP	GO:0002250	adaptive immune response	1.14342084670937e-22	3.84875457002375e-19	43	significant_association
+AD_bellenguez2022	paper_defaults	myeloid leukocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	3.57125307876645e-21	6.01041893156394e-18	37	significant_association
+AD_bellenguez2022	paper_defaults	myeloid leukocyte	BP	GO:0002366	leukocyte activation involved in immune response	5.95430925755304e-20	6.68073498697451e-17	34	significant_association
+AD_bellenguez2022	paper_defaults	myeloid leukocyte	BP	GO:0002263	cell activation involved in immune response	9.48102763587019e-20	7.97828475558476e-17	34	significant_association
+AD_bellenguez2022	paper_defaults	myeloid leukocyte	BP	GO:0002697	regulation of immune effector process	1.31770468601778e-19	8.87078794627173e-17	37	significant_association
+AD_bellenguez2022	paper_defaults	myeloid dendritic cell	BP	GO:0002366	leukocyte activation involved in immune response	1.01962021751425e-25	2.73421313041437e-22	39	significant_association
+AD_bellenguez2022	paper_defaults	myeloid dendritic cell	BP	GO:0002263	cell activation involved in immune response	1.77086342643418e-25	2.73421313041437e-22	39	significant_association
+AD_bellenguez2022	paper_defaults	myeloid dendritic cell	BP	GO:0002250	adaptive immune response	2.1886706764549e-23	2.25287168296424e-20	43	significant_association
+AD_bellenguez2022	paper_defaults	myeloid dendritic cell	BP	GO:0050867	positive regulation of cell activation	8.47316448664323e-22	6.54128298368858e-19	39	significant_association
+AD_bellenguez2022	paper_defaults	myeloid dendritic cell	BP	GO:0002696	positive regulation of leukocyte activation	1.29855488706713e-20	8.01987498252663e-18	37	significant_association
+AD_bellenguez2022	paper_defaults	hematopoietic precursor cell	BP	GO:0002366	leukocyte activation involved in immune response	7.47380281772161e-11	1.21876311721321e-07	21	significant_association
+AD_bellenguez2022	paper_defaults	hematopoietic precursor cell	BP	GO:0002263	cell activation involved in immune response	9.78926198564826e-11	1.21876311721321e-07	21	significant_association
+AD_bellenguez2022	paper_defaults	hematopoietic precursor cell	BP	GO:0002757	immune response-activating signaling pathway	7.87803141827111e-10	6.53876607716502e-07	26	significant_association
+AD_bellenguez2022	paper_defaults	hematopoietic precursor cell	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	3.933882623861e-09	2.44884193335347e-06	20	significant_association
+AD_bellenguez2022	paper_defaults	hematopoietic precursor cell	BP	GO:0002275	myeloid cell activation involved in immune response	3.03617551614106e-08	1.51201540703825e-05	11	significant_association
+AD_bellenguez2022	paper_defaults	mononuclear phagocyte	BP	GO:0002697	regulation of immune effector process	4.78839220634229e-18	1.51600497252797e-14	34	significant_association
+AD_bellenguez2022	paper_defaults	mononuclear phagocyte	BP	GO:0002366	leukocyte activation involved in immune response	3.65701805838491e-17	3.87422152957918e-14	30	significant_association
+AD_bellenguez2022	paper_defaults	mononuclear phagocyte	BP	GO:0071219	cellular response to molecule of bacterial origin	3.78329552120761e-17	3.87422152957918e-14	26	significant_association
+AD_bellenguez2022	paper_defaults	mononuclear phagocyte	BP	GO:0002263	cell activation involved in immune response	5.47952186394359e-17	3.87422152957918e-14	30	significant_association
+AD_bellenguez2022	paper_defaults	mononuclear phagocyte	BP	GO:0071216	cellular response to biotic stimulus	6.11847998985973e-17	3.87422152957918e-14	27	significant_association
+AD_bellenguez2022	paper_defaults	tissue-resident macrophage	BP	GO:0002250	adaptive immune response	5.06866992804122e-22	1.62704304690123e-18	40	significant_association
+AD_bellenguez2022	paper_defaults	tissue-resident macrophage	BP	GO:0002274	myeloid leukocyte activation	2.74090848429676e-21	4.39915811729629e-18	31	significant_association
+AD_bellenguez2022	paper_defaults	tissue-resident macrophage	BP	GO:0002366	leukocyte activation involved in immune response	1.05988093962561e-20	1.07407445115952e-17	33	significant_association
+AD_bellenguez2022	paper_defaults	tissue-resident macrophage	BP	GO:0002697	regulation of immune effector process	1.48938033118944e-20	1.07407445115952e-17	36	significant_association
+AD_bellenguez2022	paper_defaults	tissue-resident macrophage	BP	GO:0002263	cell activation involved in immune response	1.67301316379988e-20	1.07407445115952e-17	33	significant_association
+AD_bellenguez2022	paper_defaults	neutrophil	BP	GO:0002274	myeloid leukocyte activation	2.32681781729701e-15	4.9770633111983e-12	21	significant_association
+AD_bellenguez2022	paper_defaults	neutrophil	BP	GO:0032640	tumor necrosis factor production	6.48695360246997e-14	4.28681112359075e-11	17	significant_association
+AD_bellenguez2022	paper_defaults	neutrophil	BP	GO:0032680	regulation of tumor necrosis factor production	6.48695360246997e-14	4.28681112359075e-11	17	significant_association
+AD_bellenguez2022	paper_defaults	neutrophil	BP	GO:0071706	tumor necrosis factor superfamily cytokine production	1.00205963618297e-13	4.28681112359075e-11	17	significant_association
+AD_bellenguez2022	paper_defaults	neutrophil	BP	GO:1903555	regulation of tumor necrosis factor superfamily cytokine production	1.00205963618297e-13	4.28681112359075e-11	17	significant_association
+AD_bellenguez2022	paper_defaults	langerhans cell	BP	GO:0002399	MHC class II protein complex assembly	3.50144359766051e-15	4.44683336902885e-12	9	significant_association
+AD_bellenguez2022	paper_defaults	langerhans cell	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	3.50144359766051e-15	4.44683336902885e-12	9	significant_association
+AD_bellenguez2022	paper_defaults	langerhans cell	BP	GO:0002478	antigen processing and presentation of exogenous peptide antigen	1.11934450575005e-14	9.47205577292269e-12	12	significant_association
+AD_bellenguez2022	paper_defaults	langerhans cell	BP	GO:0002396	MHC protein complex assembly	1.86457790805565e-14	9.47205577292269e-12	10	significant_association
+AD_bellenguez2022	paper_defaults	langerhans cell	BP	GO:0002501	peptide antigen assembly with MHC protein complex	1.86457790805565e-14	9.47205577292269e-12	10	significant_association
+AD_bellenguez2022	paper_defaults	b cell	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	8.45962339369687e-17	1.17927150108134e-13	19	significant_association
+AD_bellenguez2022	paper_defaults	b cell	BP	GO:0002250	adaptive immune response	6.18927282313907e-16	4.31392315772793e-13	20	significant_association
+AD_bellenguez2022	paper_defaults	b cell	BP	GO:0050863	regulation of T cell activation	9.42466790589885e-16	4.37932902027433e-13	19	significant_association
+AD_bellenguez2022	paper_defaults	b cell	BP	GO:0002429	immune response-activating cell surface receptor signaling pathway	7.66316848094046e-15	2.61814422036914e-12	17	significant_association
+AD_bellenguez2022	paper_defaults	b cell	BP	GO:0050870	positive regulation of T cell activation	9.39076119214181e-15	2.61814422036914e-12	16	significant_association
+AD_bellenguez2022	paper_defaults	regulatory t cell	BP	GO:0007159	leukocyte cell-cell adhesion	1.24630059001888e-12	3.12696818035738e-09	27	significant_association
+AD_bellenguez2022	paper_defaults	regulatory t cell	BP	GO:0051249	regulation of lymphocyte activation	1.89701722634604e-11	2.10634495284718e-08	28	significant_association
+AD_bellenguez2022	paper_defaults	regulatory t cell	BP	GO:0002250	adaptive immune response	2.51854717359168e-11	2.10634495284718e-08	26	significant_association
+AD_bellenguez2022	paper_defaults	regulatory t cell	BP	GO:0050863	regulation of T cell activation	5.87291841227482e-11	3.68378807409938e-08	24	significant_association
+AD_bellenguez2022	paper_defaults	regulatory t cell	BP	GO:0042267	natural killer cell mediated cytotoxicity	9.26362911608435e-11	4.64848909045113e-08	12	significant_association
+AD_bellenguez2022	paper_defaults	natural killer cell	BP	GO:0002443	leukocyte mediated immunity	2.52478527030342e-20	5.64541986439845e-17	30	significant_association
+AD_bellenguez2022	paper_defaults	natural killer cell	BP	GO:0002228	natural killer cell mediated immunity	1.47674718665955e-17	1.65100335468537e-14	16	significant_association
+AD_bellenguez2022	paper_defaults	natural killer cell	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	3.22930192100122e-17	2.40690636511958e-14	26	significant_association
+AD_bellenguez2022	paper_defaults	natural killer cell	BP	GO:0042267	natural killer cell mediated cytotoxicity	1.1473284455059e-16	6.413566010378e-14	15	significant_association
+AD_bellenguez2022	paper_defaults	natural killer cell	BP	GO:0002366	leukocyte activation involved in immune response	2.65440190526744e-16	9.98017193228393e-14	24	significant_association
+AD_bellenguez2022	paper_defaults	cd4-positive, alpha-beta thymocyte	BP	GO:0007159	leukocyte cell-cell adhesion	1.34779861949349e-11	3.65522985606635e-08	27	significant_association
+AD_bellenguez2022	paper_defaults	cd4-positive, alpha-beta thymocyte	BP	GO:0032944	regulation of mononuclear cell proliferation	6.32828429837844e-10	8.58115350860116e-07	19	significant_association
+AD_bellenguez2022	paper_defaults	cd4-positive, alpha-beta thymocyte	BP	GO:0051249	regulation of lymphocyte activation	9.98122893880609e-10	9.02303096068071e-07	27	significant_association
+AD_bellenguez2022	paper_defaults	cd4-positive, alpha-beta thymocyte	BP	GO:0050863	regulation of T cell activation	2.52511184754519e-09	1.252018470968e-06	23	significant_association
+AD_bellenguez2022	paper_defaults	cd4-positive, alpha-beta thymocyte	BP	GO:0070663	regulation of leukocyte proliferation	2.75261480598505e-09	1.252018470968e-06	19	significant_association
+AD_bellenguez2022	paper_defaults	plasmacytoid dendritic cell	BP	GO:0007159	leukocyte cell-cell adhesion	1.77845340136582e-13	2.56463210912084e-10	26	significant_association
+AD_bellenguez2022	paper_defaults	plasmacytoid dendritic cell	BP	GO:0050863	regulation of T cell activation	2.36371622960446e-13	2.56463210912084e-10	25	significant_association
+AD_bellenguez2022	paper_defaults	plasmacytoid dendritic cell	BP	GO:0051249	regulation of lymphocyte activation	2.22652420451407e-12	1.61051917459851e-09	27	significant_association
+AD_bellenguez2022	paper_defaults	plasmacytoid dendritic cell	BP	GO:0050870	positive regulation of T cell activation	3.88067475426044e-12	2.10526605418629e-09	20	significant_association
+AD_bellenguez2022	paper_defaults	plasmacytoid dendritic cell	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	7.04267405887117e-12	2.84656759967003e-09	22	significant_association
+AD_bellenguez2022	fine	Trachea | macrophage	BP	GO:0002250	adaptive immune response	1.19648807353645e-13	4.20685206655416e-10	36	significant_association
+AD_bellenguez2022	fine	Trachea | macrophage	BP	GO:0002274	myeloid leukocyte activation	1.25994754640006e-12	2.21498778657131e-09	26	significant_association
+AD_bellenguez2022	fine	Trachea | macrophage	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	3.18237666684136e-12	3.72974545353807e-09	30	significant_association
+AD_bellenguez2022	fine	Trachea | macrophage	BP	GO:0002275	myeloid cell activation involved in immune response	5.77515713410744e-12	5.07636312088044e-09	17	significant_association
+AD_bellenguez2022	fine	Trachea | macrophage	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	3.03999361279761e-11	1.98814919568961e-08	11	significant_association
+AD_bellenguez2022	fine	Trachea | monocyte	BP	GO:0002274	myeloid leukocyte activation	7.39894793561389e-14	2.38468091964836e-10	27	significant_association
+AD_bellenguez2022	fine	Trachea | monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	2.56419518483889e-13	3.53069266069403e-10	18	significant_association
+AD_bellenguez2022	fine	Trachea | monocyte	BP	GO:0002366	leukocyte activation involved in immune response	3.28640334535591e-13	3.53069266069403e-10	29	significant_association
+AD_bellenguez2022	fine	Trachea | monocyte	BP	GO:0002263	cell activation involved in immune response	4.7761060661021e-13	3.84834746276176e-10	29	significant_association
+AD_bellenguez2022	fine	Trachea | monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.22993497645289e-12	7.92816085821533e-10	30	significant_association
+AD_bellenguez2022	fine	Stomach | macrophage	BP	GO:0002250	adaptive immune response	1.28784857650908e-16	4.45080468041538e-13	38	significant_association
+AD_bellenguez2022	fine	Stomach | macrophage	BP	GO:0002366	leukocyte activation involved in immune response	1.17873844831054e-15	2.03686003868061e-12	31	significant_association
+AD_bellenguez2022	fine	Stomach | macrophage	BP	GO:0002263	cell activation involved in immune response	1.77997387627962e-15	2.05052990547412e-12	31	significant_association
+AD_bellenguez2022	fine	Stomach | macrophage	BP	GO:0002275	myeloid cell activation involved in immune response	5.74373931539266e-15	4.96259076849926e-12	19	significant_association
+AD_bellenguez2022	fine	Stomach | macrophage	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	9.5195023914063e-15	6.57988005294003e-12	13	significant_association
+AD_bellenguez2022	fine	Pancreas | macrophage	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	4.14082828262472e-10	1.2302400827678e-06	24	significant_association
+AD_bellenguez2022	fine	Pancreas | macrophage	BP	GO:0060627	regulation of vesicle-mediated transport	6.48029288141458e-09	9.35156324446117e-06	28	significant_association
+AD_bellenguez2022	fine	Pancreas | macrophage	BP	GO:0140105	interleukin-10-mediated signaling pathway	9.44284407047576e-09	9.35156324446117e-06	6	significant_association
+AD_bellenguez2022	fine	Pancreas | macrophage	BP	GO:0002275	myeloid cell activation involved in immune response	3.50352650100129e-08	2.09570526227881e-05	12	significant_association
+AD_bellenguez2022	fine	Pancreas | macrophage	BP	GO:0002274	myeloid leukocyte activation	3.52693581669271e-08	2.09570526227881e-05	18	significant_association
+AD_bellenguez2022	fine	Lymph_Node | classical monocyte	BP	GO:0002366	leukocyte activation involved in immune response	7.65630236299643e-13	1.9279484363627e-09	30	significant_association
+AD_bellenguez2022	fine	Lymph_Node | classical monocyte	BP	GO:0002263	cell activation involved in immune response	1.12122619154562e-12	1.9279484363627e-09	30	significant_association
+AD_bellenguez2022	fine	Lymph_Node | classical monocyte	BP	GO:0002250	adaptive immune response	4.31086130644757e-12	4.94168401095773e-09	35	significant_association
+AD_bellenguez2022	fine	Lymph_Node | classical monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.72312261769618e-11	1.48145467056429e-08	30	significant_association
+AD_bellenguez2022	fine	Lymph_Node | classical monocyte	BP	GO:0002699	positive regulation of immune effector process	3.22109093787469e-11	2.21546634707021e-08	25	significant_association
+AD_bellenguez2022	fine	Spleen | intermediate monocyte	BP	GO:0002366	leukocyte activation involved in immune response	5.96481021948727e-12	1.42480444873288e-08	28	significant_association
+AD_bellenguez2022	fine	Spleen | intermediate monocyte	BP	GO:0002263	cell activation involved in immune response	8.49615055893191e-12	1.42480444873288e-08	28	significant_association
+AD_bellenguez2022	fine	Spleen | intermediate monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	2.06641770443994e-11	2.31025499356385e-08	29	significant_association
+AD_bellenguez2022	fine	Spleen | intermediate monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	7.17906277518733e-11	5.61823326825069e-08	16	significant_association
+AD_bellenguez2022	fine	Spleen | intermediate monocyte	BP	GO:0002250	adaptive immune response	8.37542228421391e-11	5.61823326825069e-08	32	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | macrophage	BP	GO:0019882	antigen processing and presentation	3.03533911610995e-12	7.13556483848658e-09	17	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | macrophage	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	5.91344272141743e-12	7.13556483848658e-09	11	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | macrophage	BP	GO:0002250	adaptive immune response	6.25743774202273e-12	7.13556483848658e-09	31	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | macrophage	BP	GO:0002504	antigen processing and presentation of peptide or polysaccharide antigen via MHC class II	1.26942848937846e-11	1.03463502318783e-08	11	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | macrophage	BP	GO:0002274	myeloid leukocyte activation	1.51218214438443e-11	1.03463502318783e-08	23	significant_association
+AD_bellenguez2022	fine	Thymus | macrophage	BP	GO:0060627	regulation of vesicle-mediated transport	6.19418079571895e-09	1.76264011694691e-05	30	significant_association
+AD_bellenguez2022	fine	Thymus | macrophage	BP	GO:0048002	antigen processing and presentation of peptide antigen	1.46493723834482e-08	1.76264011694691e-05	11	significant_association
+AD_bellenguez2022	fine	Thymus | macrophage	BP	GO:0140105	interleukin-10-mediated signaling pathway	1.93466863753791e-08	1.76264011694691e-05	6	significant_association
+AD_bellenguez2022	fine	Thymus | macrophage	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	2.23189631775488e-08	1.76264011694691e-05	23	significant_association
+AD_bellenguez2022	fine	Thymus | macrophage	BP	GO:0002274	myeloid leukocyte activation	4.18830412173977e-08	2.64617054411519e-05	19	significant_association
+AD_bellenguez2022	fine	Liver | macrophage	BP	GO:0002250	adaptive immune response	2.50790638971075e-16	8.16323529850849e-13	35	significant_association
+AD_bellenguez2022	fine	Liver | macrophage	BP	GO:0002697	regulation of immune effector process	7.93092752318957e-16	1.2907584543991e-12	32	significant_association
+AD_bellenguez2022	fine	Liver | macrophage	BP	GO:0002703	regulation of leukocyte mediated immunity	1.96797911890839e-15	2.1352573440156e-12	26	significant_association
+AD_bellenguez2022	fine	Liver | macrophage	BP	GO:0002443	leukocyte mediated immunity	5.2167517985097e-15	4.24513177603727e-12	31	significant_association
+AD_bellenguez2022	fine	Liver | macrophage	BP	GO:0002274	myeloid leukocyte activation	2.72727211821257e-14	1.77545414895638e-11	25	significant_association
+AD_bellenguez2022	fine	Eye | microglial cell	BP	GO:0002250	adaptive immune response	2.58045039196913e-15	8.21615404802971e-12	34	significant_association
+AD_bellenguez2022	fine	Eye | microglial cell	BP	GO:0002275	myeloid cell activation involved in immune response	1.19836776371872e-13	1.90780147984021e-10	17	significant_association
+AD_bellenguez2022	fine	Eye | microglial cell	BP	GO:0002274	myeloid leukocyte activation	3.11669897344624e-13	3.30785651048427e-10	24	significant_association
+AD_bellenguez2022	fine	Eye | microglial cell	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.75193268287833e-12	1.39453841557115e-09	27	significant_association
+AD_bellenguez2022	fine	Eye | microglial cell	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	2.28026153171264e-12	1.45207054339461e-09	11	significant_association
+AD_bellenguez2022	fine	Spleen | classical monocyte	BP	GO:0002366	leukocyte activation involved in immune response	4.8038237254552e-13	1.13413303315543e-09	29	significant_association
+AD_bellenguez2022	fine	Spleen | classical monocyte	BP	GO:0002263	cell activation involved in immune response	6.97284373289537e-13	1.13413303315543e-09	29	significant_association
+AD_bellenguez2022	fine	Spleen | classical monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	4.65474494834019e-11	5.04729510565021e-08	16	significant_association
+AD_bellenguez2022	fine	Spleen | classical monocyte	BP	GO:0002250	adaptive immune response	1.79388690925502e-10	1.23628704345768e-07	31	significant_association
+AD_bellenguez2022	fine	Spleen | classical monocyte	BP	GO:0002699	positive regulation of immune effector process	1.90022601207759e-10	1.23628704345768e-07	23	significant_association
+AD_bellenguez2022	fine	Blood | intermediate monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	6.99326001477238e-09	1.43900269981513e-05	24	significant_association
+AD_bellenguez2022	fine	Blood | intermediate monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	1.83145899490055e-08	1.43900269981513e-05	13	significant_association
+AD_bellenguez2022	fine	Blood | intermediate monocyte	BP	GO:0140105	interleukin-10-mediated signaling pathway	2.17981440526558e-08	1.43900269981513e-05	6	significant_association
+AD_bellenguez2022	fine	Blood | intermediate monocyte	BP	GO:0032640	tumor necrosis factor production	3.20998220839226e-08	1.43900269981513e-05	16	significant_association
+AD_bellenguez2022	fine	Blood | intermediate monocyte	BP	GO:0032680	regulation of tumor necrosis factor production	3.20998220839226e-08	1.43900269981513e-05	16	significant_association
+AD_bellenguez2022	fine	Lung | intermediate monocyte	BP	GO:0032640	tumor necrosis factor production	6.81449050541719e-13	9.80860255381893e-10	22	significant_association
+AD_bellenguez2022	fine	Lung | intermediate monocyte	BP	GO:0032680	regulation of tumor necrosis factor production	6.81449050541719e-13	9.80860255381893e-10	22	significant_association
+AD_bellenguez2022	fine	Lung | intermediate monocyte	BP	GO:0071706	tumor necrosis factor superfamily cytokine production	1.18318486777068e-12	9.80860255381893e-10	22	significant_association
+AD_bellenguez2022	fine	Lung | intermediate monocyte	BP	GO:1903555	regulation of tumor necrosis factor superfamily cytokine production	1.18318486777068e-12	9.80860255381893e-10	22	significant_association
+AD_bellenguez2022	fine	Lung | intermediate monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	2.64079225505541e-12	1.75137342355275e-09	30	significant_association
+AD_bellenguez2022	fine	Blood | classical monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	1.07589833746526e-10	3.08675233018782e-07	15	significant_association
+AD_bellenguez2022	fine	Blood | classical monocyte	BP	GO:0002366	leukocyte activation involved in immune response	1.62398509961258e-09	2.06226157786468e-06	23	significant_association
+AD_bellenguez2022	fine	Blood | classical monocyte	BP	GO:0002263	cell activation involved in immune response	2.15642549097038e-09	2.06226157786468e-06	23	significant_association
+AD_bellenguez2022	fine	Blood | classical monocyte	BP	GO:0140105	interleukin-10-mediated signaling pathway	1.75541470215292e-08	1.25907119511918e-05	6	significant_association
+AD_bellenguez2022	fine	Blood | classical monocyte	BP	GO:0002274	myeloid leukocyte activation	3.2255447388592e-08	1.85081757115741e-05	19	significant_association
+AD_bellenguez2022	fine	Spleen | monocyte	BP	GO:0002250	adaptive immune response	2.04270585833321e-12	6.83285109612459e-09	34	significant_association
+AD_bellenguez2022	fine	Spleen | monocyte	BP	GO:0002274	myeloid leukocyte activation	3.92626783260744e-11	6.56668295003595e-08	24	significant_association
+AD_bellenguez2022	fine	Spleen | monocyte	BP	GO:0002366	leukocyte activation involved in immune response	1.14404072684011e-10	1.27560541042672e-07	26	significant_association
+AD_bellenguez2022	fine	Spleen | monocyte	BP	GO:0002263	cell activation involved in immune response	1.58010296500059e-10	1.32136110448174e-07	26	significant_association
+AD_bellenguez2022	fine	Spleen | monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	3.26997476806636e-10	2.18761311983639e-07	27	significant_association
+AD_bellenguez2022	fine	Bladder | monocyte	BP	GO:0002250	adaptive immune response	1.74496292492969e-21	6.50871170998775e-18	47	significant_association
+AD_bellenguez2022	fine	Bladder | monocyte	BP	GO:0002263	cell activation involved in immune response	8.37654746025517e-18	1.56222610133759e-14	36	significant_association
+AD_bellenguez2022	fine	Bladder | monocyte	BP	GO:0002366	leukocyte activation involved in immune response	3.82787472915725e-17	4.75932424658551e-14	35	significant_association
+AD_bellenguez2022	fine	Bladder | monocyte	BP	GO:0002443	leukocyte mediated immunity	1.03808982119725e-16	8.56520552134162e-14	38	significant_association
+AD_bellenguez2022	fine	Bladder | monocyte	BP	GO:0002697	regulation of immune effector process	1.14815087417448e-16	8.56520552134162e-14	38	significant_association
+AD_bellenguez2022	fine	Ear | macrophage	BP	GO:0002250	adaptive immune response	4.46360768852646e-09	1.37823067782495e-05	27	significant_association
+AD_bellenguez2022	fine	Ear | macrophage	BP	GO:0032635	interleukin-6 production	1.64217535960601e-08	1.37823067782495e-05	15	significant_association
+AD_bellenguez2022	fine	Ear | macrophage	BP	GO:0032675	regulation of interleukin-6 production	1.64217535960601e-08	1.37823067782495e-05	15	significant_association
+AD_bellenguez2022	fine	Ear | macrophage	BP	GO:0140105	interleukin-10-mediated signaling pathway	1.67108903040309e-08	1.37823067782495e-05	6	significant_association
+AD_bellenguez2022	fine	Ear | macrophage	BP	GO:0002699	positive regulation of immune effector process	1.4089982406098e-07	8.29907887207325e-05	18	significant_association
+AD_bellenguez2022	fine	Lung | classical monocyte	BP	GO:0002250	adaptive immune response	3.42657458393992e-12	5.8003793492986e-09	34	significant_association
+AD_bellenguez2022	fine	Lung | classical monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	6.11675094843241e-12	5.8003793492986e-09	17	significant_association
+AD_bellenguez2022	fine	Lung | classical monocyte	BP	GO:0032640	tumor necrosis factor production	7.16735353008239e-12	5.8003793492986e-09	21	significant_association
+AD_bellenguez2022	fine	Lung | classical monocyte	BP	GO:0032680	regulation of tumor necrosis factor production	7.16735353008239e-12	5.8003793492986e-09	21	significant_association
+AD_bellenguez2022	fine	Lung | classical monocyte	BP	GO:0002274	myeloid leukocyte activation	9.07648141889247e-12	5.8003793492986e-09	25	significant_association
+AD_bellenguez2022	fine	Vasculature | monocyte	BP	GO:0002274	myeloid leukocyte activation	2.31756923959664e-12	7.17519436579119e-09	24	significant_association
+AD_bellenguez2022	fine	Vasculature | monocyte	BP	GO:0002263	cell activation involved in immune response	8.01303616787831e-12	1.24041799878756e-08	26	significant_association
+AD_bellenguez2022	fine	Vasculature | monocyte	BP	GO:0002366	leukocyte activation involved in immune response	3.54887735781285e-11	3.66244143326287e-08	25	significant_association
+AD_bellenguez2022	fine	Vasculature | monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	8.51893760206879e-11	6.59365770400124e-08	15	significant_association
+AD_bellenguez2022	fine	Vasculature | monocyte	BP	GO:0002443	leukocyte mediated immunity	5.53331447936091e-10	3.42622832562028e-07	26	significant_association
+AD_bellenguez2022	fine	Eye | macrophage	BP	GO:0002250	adaptive immune response	2.29870443539709e-10	7.40642569084944e-07	27	significant_association
+AD_bellenguez2022	fine	Eye | macrophage	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	1.39396273155259e-09	1.72644023857125e-06	9	significant_association
+AD_bellenguez2022	fine	Eye | macrophage	BP	GO:0002504	antigen processing and presentation of peptide or polysaccharide antigen via MHC class II	2.53404494268344e-09	1.72644023857125e-06	9	significant_association
+AD_bellenguez2022	fine	Eye | macrophage	BP	GO:0060627	regulation of vesicle-mediated transport	2.79952177511506e-09	1.72644023857125e-06	28	significant_association
+AD_bellenguez2022	fine	Eye | macrophage	BP	GO:0048002	antigen processing and presentation of peptide antigen	2.84685358635127e-09	1.72644023857125e-06	11	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | macrophage	BP	GO:0002250	adaptive immune response	1.05505679723417e-11	3.41205368225529e-08	32	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | macrophage	BP	GO:0002443	leukocyte mediated immunity	6.05792816897916e-10	9.79566984923931e-07	27	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | macrophage	BP	GO:0002366	leukocyte activation involved in immune response	9.99342219714148e-10	1.07729091285185e-06	24	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | macrophage	BP	GO:0002263	cell activation involved in immune response	1.34240414663701e-09	1.08533375255602e-06	24	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | macrophage	BP	GO:0002275	myeloid cell activation involved in immune response	2.56035165630115e-09	1.41045952978292e-06	14	significant_association
+AD_bellenguez2022	fine	Lymph_Node | macrophage	BP	GO:0002683	negative regulation of immune system process	6.72856673427471e-10	1.12291672580102e-06	30	significant_association
+AD_bellenguez2022	fine	Lymph_Node | macrophage	BP	GO:0071402	cellular response to lipoprotein particle stimulus	7.09808296966509e-10	1.12291672580102e-06	10	significant_association
+AD_bellenguez2022	fine	Lymph_Node | macrophage	BP	GO:0048002	antigen processing and presentation of peptide antigen	4.61970668255969e-09	4.87225064787295e-06	11	significant_association
+AD_bellenguez2022	fine	Lymph_Node | macrophage	BP	GO:0060627	regulation of vesicle-mediated transport	7.93960003393849e-09	5.60320377466762e-06	28	significant_association
+AD_bellenguez2022	fine	Lymph_Node | macrophage	BP	GO:0140105	interleukin-10-mediated signaling pathway	9.96932126956483e-09	5.60320377466762e-06	6	significant_association
+AD_bellenguez2022	fine	Blood | monocyte	BP	GO:0002274	myeloid leukocyte activation	1.21931971756444e-08	2.30157294295775e-05	20	significant_association
+AD_bellenguez2022	fine	Blood | monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	2.01139154209111e-08	2.30157294295775e-05	13	significant_association
+AD_bellenguez2022	fine	Blood | monocyte	BP	GO:0140105	interleukin-10-mediated signaling pathway	2.28481761378996e-08	2.30157294295775e-05	6	significant_association
+AD_bellenguez2022	fine	Blood | monocyte	BP	GO:0032613	interleukin-10 production	4.45196447008202e-08	2.69076732571757e-05	10	significant_association
+AD_bellenguez2022	fine	Blood | monocyte	BP	GO:0032653	regulation of interleukin-10 production	4.45196447008202e-08	2.69076732571757e-05	10	significant_association
+AD_bellenguez2022	fine	Prostate | macrophage	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	2.64574314196071e-12	4.83728796014106e-09	11	significant_association
+AD_bellenguez2022	fine	Prostate | macrophage	BP	GO:0002274	myeloid leukocyte activation	3.26656165246009e-12	4.83728796014106e-09	23	significant_association
+AD_bellenguez2022	fine	Prostate | macrophage	BP	GO:0002504	antigen processing and presentation of peptide or polysaccharide antigen via MHC class II	5.69338146810024e-12	4.83728796014106e-09	11	significant_association
+AD_bellenguez2022	fine	Prostate | macrophage	BP	GO:0002399	MHC class II protein complex assembly	7.62257793908141e-12	4.83728796014106e-09	8	significant_association
+AD_bellenguez2022	fine	Prostate | macrophage	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	7.62257793908141e-12	4.83728796014106e-09	8	significant_association
+AD_bellenguez2022	fine	Tongue | macrophage	BP	GO:0002399	MHC class II protein complex assembly	5.74959681484242e-14	6.28061064982051e-11	9	significant_association
+AD_bellenguez2022	fine	Tongue | macrophage	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	5.74959681484242e-14	6.28061064982051e-11	9	significant_association
+AD_bellenguez2022	fine	Tongue | macrophage	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	5.80463091480639e-14	6.28061064982051e-11	12	significant_association
+AD_bellenguez2022	fine	Tongue | macrophage	BP	GO:0002250	adaptive immune response	7.75904357774693e-14	6.29646386334164e-11	32	significant_association
+AD_bellenguez2022	fine	Tongue | macrophage	BP	GO:0002504	antigen processing and presentation of peptide or polysaccharide antigen via MHC class II	1.36893613186813e-13	8.88713336808788e-11	12	significant_association
+AD_bellenguez2022	fine	Lymph_Node | intermediate monocyte	BP	GO:0002250	adaptive immune response	6.86942996202605e-15	1.2479330946648e-11	37	significant_association
+AD_bellenguez2022	fine	Lymph_Node | intermediate monocyte	BP	GO:0002366	leukocyte activation involved in immune response	7.4704166097863e-15	1.2479330946648e-11	31	significant_association
+AD_bellenguez2022	fine	Lymph_Node | intermediate monocyte	BP	GO:0002263	cell activation involved in immune response	1.12222220635063e-14	1.24978146380582e-11	31	significant_association
+AD_bellenguez2022	fine	Lymph_Node | intermediate monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.22993497645289e-12	1.02730318908228e-09	30	significant_association
+AD_bellenguez2022	fine	Lymph_Node | intermediate monocyte	BP	GO:0019221	cytokine-mediated signaling pathway	4.56276412700483e-12	3.04883898966463e-09	35	significant_association
+AD_bellenguez2022	fine	Vasculature | macrophage	BP	GO:0002250	adaptive immune response	5.92635212265761e-10	1.86620828342488e-06	27	significant_association
+AD_bellenguez2022	fine	Vasculature | macrophage	BP	GO:0002274	myeloid leukocyte activation	6.41391026820626e-09	1.00987017172908e-05	19	significant_association
+AD_bellenguez2022	fine	Vasculature | macrophage	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.25712866901666e-08	1.31956605957782e-05	22	significant_association
+AD_bellenguez2022	fine	Vasculature | macrophage	BP	GO:0002703	regulation of leukocyte mediated immunity	2.84780561139299e-08	1.840597008631e-05	18	significant_association
+AD_bellenguez2022	fine	Vasculature | macrophage	BP	GO:0060627	regulation of vesicle-mediated transport	2.92251033444109e-08	1.840597008631e-05	27	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | intermediate monocyte	BP	GO:0002250	adaptive immune response	6.00528172275982e-11	1.82380405920216e-07	30	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | intermediate monocyte	BP	GO:0002366	leukocyte activation involved in immune response	3.20526466707308e-10	4.37710498292185e-07	24	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | intermediate monocyte	BP	GO:0002263	cell activation involved in immune response	4.3237783828665e-10	4.37710498292185e-07	24	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | intermediate monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	1.24464744327968e-09	9.44998571310097e-07	14	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | intermediate monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	3.69230810609275e-09	2.24270794364073e-06	24	significant_association
+AD_bellenguez2022	fine	Fat | macrophage	BP	GO:0002274	myeloid leukocyte activation	1.73751665909843e-13	5.93188187416202e-10	25	significant_association
+AD_bellenguez2022	fine	Fat | macrophage	BP	GO:0006898	receptor-mediated endocytosis	2.8883947764967e-10	3.06599174187751e-07	22	significant_association
+AD_bellenguez2022	fine	Fat | macrophage	BP	GO:0002443	leukocyte mediated immunity	3.17363529367638e-10	3.06599174187751e-07	26	significant_association
+AD_bellenguez2022	fine	Fat | macrophage	BP	GO:0060627	regulation of vesicle-mediated transport	3.59225745972761e-10	3.06599174187751e-07	31	significant_association
+AD_bellenguez2022	fine	Fat | macrophage	BP	GO:0071402	cellular response to lipoprotein particle stimulus	1.18496058734197e-09	8.09091089037096e-07	10	significant_association
+AD_bellenguez2022	fine	Blood | macrophage	BP	GO:0002274	myeloid leukocyte activation	1.40641731488297e-09	1.70646067435703e-06	22	significant_association
+AD_bellenguez2022	fine	Blood | macrophage	BP	GO:0032640	tumor necrosis factor production	2.27923988813268e-09	1.70646067435703e-06	18	significant_association
+AD_bellenguez2022	fine	Blood | macrophage	BP	GO:0032680	regulation of tumor necrosis factor production	2.27923988813268e-09	1.70646067435703e-06	18	significant_association
+AD_bellenguez2022	fine	Blood | macrophage	BP	GO:0002366	leukocyte activation involved in immune response	3.10260081333993e-09	1.70646067435703e-06	24	significant_association
+AD_bellenguez2022	fine	Blood | macrophage	BP	GO:0071706	tumor necrosis factor superfamily cytokine production	3.50522562346531e-09	1.70646067435703e-06	18	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	5.60131458099007e-11	1.60925767911845e-07	15	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | monocyte	BP	GO:0002274	myeloid leukocyte activation	2.58492113279023e-09	3.40507492357778e-06	20	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | monocyte	BP	GO:0002366	leukocyte activation involved in immune response	3.61586707796194e-09	3.40507492357778e-06	22	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | monocyte	BP	GO:0002263	cell activation involved in immune response	4.74079348914414e-09	3.40507492357778e-06	22	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | monocyte	BP	GO:0140105	interleukin-10-mediated signaling pathway	1.33196952415678e-08	7.65349688580484e-06	6	significant_association
+AD_bellenguez2022	fine	Large_Intestine | colon macrophage	BP	GO:0002250	adaptive immune response	3.41448653359097e-15	1.11995158301784e-11	34	significant_association
+AD_bellenguez2022	fine	Large_Intestine | colon macrophage	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	7.22669435033139e-14	1.18517787345435e-10	12	significant_association
+AD_bellenguez2022	fine	Large_Intestine | colon macrophage	BP	GO:0002504	antigen processing and presentation of peptide or polysaccharide antigen via MHC class II	1.70332786414345e-13	1.8623051314635e-10	12	significant_association
+AD_bellenguez2022	fine	Large_Intestine | colon macrophage	BP	GO:0002274	myeloid leukocyte activation	3.81049934336195e-13	3.1246094615568e-10	24	significant_association
+AD_bellenguez2022	fine	Large_Intestine | colon macrophage	BP	GO:0019882	antigen processing and presentation	8.52784439417843e-13	5.3407859555117e-10	17	significant_association
+AD_bellenguez2022	fine	Lymph_Node | non-classical monocyte	BP	GO:0002250	adaptive immune response	6.82246288227968e-14	2.37080585159219e-10	36	significant_association
+AD_bellenguez2022	fine	Lymph_Node | non-classical monocyte	BP	GO:0019221	cytokine-mediated signaling pathway	1.66404046160761e-12	2.89127030204323e-09	36	significant_association
+AD_bellenguez2022	fine	Lymph_Node | non-classical monocyte	BP	GO:0002366	leukocyte activation involved in immune response	3.22113436352009e-12	3.73114730441077e-09	28	significant_association
+AD_bellenguez2022	fine	Lymph_Node | non-classical monocyte	BP	GO:0002263	cell activation involved in immune response	4.59790679300329e-12	3.99443152642161e-09	28	significant_association
+AD_bellenguez2022	fine	Lymph_Node | non-classical monocyte	BP	GO:0002443	leukocyte mediated immunity	1.70702541100705e-11	1.06589996800954e-08	30	significant_association
+AD_bellenguez2022	fine	Liver | monocyte	BP	GO:0002366	leukocyte activation involved in immune response	5.91691143720911e-16	1.03298800101716e-12	31	significant_association
+AD_bellenguez2022	fine	Liver | monocyte	BP	GO:0002697	regulation of immune effector process	7.21928784929128e-16	1.03298800101716e-12	34	significant_association
+AD_bellenguez2022	fine	Liver | monocyte	BP	GO:0002263	cell activation involved in immune response	8.95136915959408e-16	1.03298800101716e-12	31	significant_association
+AD_bellenguez2022	fine	Liver | monocyte	BP	GO:0019221	cytokine-mediated signaling pathway	1.08783080566567e-14	9.41517562303637e-12	37	significant_association
+AD_bellenguez2022	fine	Liver | monocyte	BP	GO:0002703	regulation of leukocyte mediated immunity	4.16238294783113e-14	2.79854590643888e-11	26	significant_association
+AD_bellenguez2022	fine	Lung | monocyte	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	1.35987945708471e-14	4.50120100295038e-11	13	significant_association
+AD_bellenguez2022	fine	Lung | monocyte	BP	GO:0002504	antigen processing and presentation of peptide or polysaccharide antigen via MHC class II	3.50672210788624e-14	5.80362508855173e-11	13	significant_association
+AD_bellenguez2022	fine	Lung | monocyte	BP	GO:0002399	MHC class II protein complex assembly	2.77203241897808e-13	2.29385682670436e-10	9	significant_association
+AD_bellenguez2022	fine	Lung | monocyte	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	2.77203241897808e-13	2.29385682670436e-10	9	significant_association
+AD_bellenguez2022	fine	Lung | monocyte	BP	GO:0002250	adaptive immune response	3.5687545230212e-13	2.36251549424003e-10	34	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | classical monocyte	BP	GO:0002366	leukocyte activation involved in immune response	5.56376825278941e-11	1.14259668500375e-07	25	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | classical monocyte	BP	GO:0002263	cell activation involved in immune response	7.62748120830277e-11	1.14259668500375e-07	25	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | classical monocyte	BP	GO:0032640	tumor necrosis factor production	3.76209591048768e-10	2.81780983695527e-07	18	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | classical monocyte	BP	GO:0032680	regulation of tumor necrosis factor production	3.76209591048768e-10	2.81780983695527e-07	18	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | classical monocyte	BP	GO:0071706	tumor necrosis factor superfamily cytokine production	5.83544350584345e-10	2.91383145725116e-07	18	significant_association
+AD_bellenguez2022	fine	Fat | intermediate monocyte	BP	GO:0002274	myeloid leukocyte activation	2.06346874222202e-12	7.11690369192374e-09	26	significant_association
+AD_bellenguez2022	fine	Fat | intermediate monocyte	BP	GO:0002366	leukocyte activation involved in immune response	4.70578807856327e-11	7.2601147179202e-08	27	significant_association
+AD_bellenguez2022	fine	Fat | intermediate monocyte	BP	GO:0002263	cell activation involved in immune response	6.58608951182383e-11	7.2601147179202e-08	27	significant_association
+AD_bellenguez2022	fine	Fat | intermediate monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	8.86911402190325e-11	7.2601147179202e-08	16	significant_association
+AD_bellenguez2022	fine	Fat | intermediate monocyte	BP	GO:0019221	cytokine-mediated signaling pathway	1.05249561002032e-10	7.2601147179202e-08	34	significant_association
+AD_bellenguez2022	fine	Liver | classical monocyte	BP	GO:0019221	cytokine-mediated signaling pathway	3.37664398729655e-13	1.06244969423779e-09	33	significant_association
+AD_bellenguez2022	fine	Liver | classical monocyte	BP	GO:0002366	leukocyte activation involved in immune response	6.81970611611833e-13	1.06244969423779e-09	26	significant_association
+AD_bellenguez2022	fine	Liver | classical monocyte	BP	GO:0002263	cell activation involved in immune response	9.57737104180698e-13	1.06244969423779e-09	26	significant_association
+AD_bellenguez2022	fine	Liver | classical monocyte	BP	GO:0002697	regulation of immune effector process	2.28235596364162e-12	1.89892016174982e-09	28	significant_association
+AD_bellenguez2022	fine	Liver | classical monocyte	BP	GO:0002699	positive regulation of immune effector process	1.67748277258977e-11	1.01869220277129e-08	22	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | myeloid dendritic cell	BP	GO:0002399	MHC class II protein complex assembly	5.88863877314356e-12	7.97321689883638e-09	8	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | myeloid dendritic cell	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	5.88863877314356e-12	7.97321689883638e-09	8	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | myeloid dendritic cell	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	5.82793106761268e-11	5.26067911036505e-08	10	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | myeloid dendritic cell	BP	GO:0002504	antigen processing and presentation of peptide or polysaccharide antigen via MHC class II	1.15088744829363e-10	7.79150802494787e-08	10	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | myeloid dendritic cell	BP	GO:0019886	antigen processing and presentation of exogenous peptide antigen via MHC class II	4.11554863307063e-10	2.22898113967105e-07	9	significant_association
+AD_bellenguez2022	fine	Liver | intermediate monocyte	BP	GO:0002697	regulation of immune effector process	1.21715050782037e-15	2.12470168855538e-12	33	significant_association
+AD_bellenguez2022	fine	Liver | intermediate monocyte	BP	GO:0002366	leukocyte activation involved in immune response	1.25095216536467e-15	2.12470168855538e-12	30	significant_association
+AD_bellenguez2022	fine	Liver | intermediate monocyte	BP	GO:0002263	cell activation involved in immune response	1.8675959758764e-15	2.12470168855538e-12	30	significant_association
+AD_bellenguez2022	fine	Liver | intermediate monocyte	BP	GO:0002274	myeloid leukocyte activation	2.54268915478865e-15	2.16954952132342e-12	27	significant_association
+AD_bellenguez2022	fine	Liver | intermediate monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	4.83118077740545e-15	3.29776399865696e-12	31	significant_association
+AD_bellenguez2022	fine	Eye | myeloid leukocyte	BP	GO:0002250	adaptive immune response	1.04116327706661e-17	3.89395065622911e-14	42	significant_association
+AD_bellenguez2022	fine	Eye | myeloid leukocyte	BP	GO:0002366	leukocyte activation involved in immune response	1.60735832056861e-16	3.00576005946331e-13	34	significant_association
+AD_bellenguez2022	fine	Eye | myeloid leukocyte	BP	GO:0002263	cell activation involved in immune response	2.52419717340897e-16	3.14683247618318e-13	34	significant_association
+AD_bellenguez2022	fine	Eye | myeloid leukocyte	BP	GO:0002697	regulation of immune effector process	2.50403754657658e-15	2.3412751060491e-12	36	significant_association
+AD_bellenguez2022	fine	Eye | myeloid leukocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	3.94339683501825e-14	2.94966083259365e-11	33	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | non-classical monocyte	BP	GO:0032640	tumor necrosis factor production	1.29272563508122e-12	1.46921856684445e-09	20	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | non-classical monocyte	BP	GO:0032680	regulation of tumor necrosis factor production	1.29272563508122e-12	1.46921856684445e-09	20	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | non-classical monocyte	BP	GO:0071706	tumor necrosis factor superfamily cytokine production	2.14171802747005e-12	1.46921856684445e-09	20	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | non-classical monocyte	BP	GO:1903555	regulation of tumor necrosis factor superfamily cytokine production	2.14171802747005e-12	1.46921856684445e-09	20	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | non-classical monocyte	BP	GO:0002366	leukocyte activation involved in immune response	6.52925412268481e-11	3.58325466252942e-08	24	significant_association
+AD_bellenguez2022	fine	Mammary | macrophage	BP	GO:0050867	positive regulation of cell activation	1.20083663965611e-10	2.29097686453708e-07	29	significant_association
+AD_bellenguez2022	fine	Mammary | macrophage	BP	GO:0002274	myeloid leukocyte activation	1.54884803902701e-10	2.29097686453708e-07	23	significant_association
+AD_bellenguez2022	fine	Mammary | macrophage	BP	GO:0002696	positive regulation of leukocyte activation	1.92465152439407e-10	2.29097686453708e-07	28	significant_association
+AD_bellenguez2022	fine	Mammary | macrophage	BP	GO:0002275	myeloid cell activation involved in immune response	4.0093777317008e-10	3.57937196997589e-07	15	significant_association
+AD_bellenguez2022	fine	Mammary | macrophage	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	5.06999264951428e-10	3.6209887502831e-07	10	significant_association
+AD_bellenguez2022	fine	Eye | monocyte	BP	GO:0002250	adaptive immune response	2.89920758424422e-15	8.97014826565161e-12	36	significant_association
+AD_bellenguez2022	fine	Eye | monocyte	BP	GO:0002366	leukocyte activation involved in immune response	3.95549046661148e-14	5.96672347710297e-11	29	significant_association
+AD_bellenguez2022	fine	Eye | monocyte	BP	GO:0002263	cell activation involved in immune response	5.78544616396539e-14	5.96672347710297e-11	29	significant_association
+AD_bellenguez2022	fine	Eye | monocyte	BP	GO:0002274	myeloid leukocyte activation	7.84821407340028e-14	6.07059358577512e-11	26	significant_association
+AD_bellenguez2022	fine	Eye | monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.42690224203508e-13	8.82967107371307e-11	30	significant_association
+AD_bellenguez2022	fine	Blood | non-classical monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	2.0631859405007e-09	5.48188504391037e-06	24	significant_association
+AD_bellenguez2022	fine	Blood | non-classical monocyte	BP	GO:0002250	adaptive immune response	1.35263240775822e-08	1.33955694911413e-05	26	significant_association
+AD_bellenguez2022	fine	Blood | non-classical monocyte	BP	GO:0140105	interleukin-10-mediated signaling pathway	1.51248432342581e-08	1.33955694911413e-05	6	significant_association
+AD_bellenguez2022	fine	Blood | non-classical monocyte	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	8.07219955978171e-08	3.93273287415995e-05	8	significant_association
+AD_bellenguez2022	fine	Blood | non-classical monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	8.33237539736107e-08	3.93273287415995e-05	12	significant_association
+AD_bellenguez2022	fine	Large_Intestine | myeloid dendritic cell	BP	GO:0002250	adaptive immune response	9.42661221829996e-16	3.0985274361552e-12	34	significant_association
+AD_bellenguez2022	fine	Large_Intestine | myeloid dendritic cell	BP	GO:0002696	positive regulation of leukocyte activation	6.5223804938806e-13	1.07195323416928e-09	28	significant_association
+AD_bellenguez2022	fine	Large_Intestine | myeloid dendritic cell	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	1.59821690737813e-12	1.36991135265094e-09	11	significant_association
+AD_bellenguez2022	fine	Large_Intestine | myeloid dendritic cell	BP	GO:0002683	negative regulation of immune system process	1.8084704452947e-12	1.36991135265094e-09	33	significant_association
+AD_bellenguez2022	fine	Large_Intestine | myeloid dendritic cell	BP	GO:0050867	positive regulation of cell activation	2.08383229791746e-12	1.36991135265094e-09	28	significant_association
+AD_bellenguez2022	fine	Spleen | macrophage	BP	GO:0002250	adaptive immune response	5.24976910583902e-13	1.7025001210236e-09	31	significant_association
+AD_bellenguez2022	fine	Spleen | macrophage	BP	GO:0002683	negative regulation of immune system process	9.39091344462868e-11	1.52273661504654e-07	31	significant_association
+AD_bellenguez2022	fine	Spleen | macrophage	BP	GO:0002399	MHC class II protein complex assembly	5.33390017901159e-10	3.77024194588833e-07	7	significant_association
+AD_bellenguez2022	fine	Spleen | macrophage	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	5.33390017901159e-10	3.77024194588833e-07	7	significant_association
+AD_bellenguez2022	fine	Spleen | macrophage	BP	GO:0002703	regulation of leukocyte mediated immunity	5.81289230016703e-10	3.77024194588833e-07	20	significant_association
+AD_bellenguez2022	fine	Lung | non-classical monocyte	BP	GO:0002366	leukocyte activation involved in immune response	2.20407305840466e-16	5.49270053517911e-13	32	significant_association
+AD_bellenguez2022	fine	Lung | non-classical monocyte	BP	GO:0002263	cell activation involved in immune response	3.3811637643454e-16	5.49270053517911e-13	32	significant_association
+AD_bellenguez2022	fine	Lung | non-classical monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	1.01789417850157e-13	1.1023793953172e-10	18	significant_association
+AD_bellenguez2022	fine	Lung | non-classical monocyte	BP	GO:0002250	adaptive immune response	2.25537104407933e-13	1.83192513055343e-10	34	significant_association
+AD_bellenguez2022	fine	Lung | non-classical monocyte	BP	GO:0002697	regulation of immune effector process	5.07885775419238e-13	3.3002417686742e-10	31	significant_association
+AD_bellenguez2022	fine	Bladder | macrophage	BP	GO:0002274	myeloid leukocyte activation	5.43897773040451e-16	1.23104442026865e-12	29	significant_association
+AD_bellenguez2022	fine	Bladder | macrophage	BP	GO:0002263	cell activation involved in immune response	6.70320947600678e-16	1.23104442026865e-12	32	significant_association
+AD_bellenguez2022	fine	Bladder | macrophage	BP	GO:0071219	cellular response to molecule of bacterial origin	1.29129772593891e-15	1.58097884912454e-12	27	significant_association
+AD_bellenguez2022	fine	Bladder | macrophage	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	2.16688253258779e-15	1.67509366920274e-12	33	significant_association
+AD_bellenguez2022	fine	Bladder | macrophage	BP	GO:0002250	adaptive immune response	2.56067547025395e-15	1.67509366920274e-12	37	significant_association
+AD_bellenguez2022	fine	Fat | monocyte	BP	GO:0002274	myeloid leukocyte activation	2.23748580395448e-12	7.7461758532904e-09	26	significant_association
+AD_bellenguez2022	fine	Fat | monocyte	BP	GO:0019221	cytokine-mediated signaling pathway	6.01458076262425e-12	1.04112393001026e-08	36	significant_association
+AD_bellenguez2022	fine	Fat | monocyte	BP	GO:0002366	leukocyte activation involved in immune response	9.15255097716061e-12	1.05620438276433e-08	28	significant_association
+AD_bellenguez2022	fine	Fat | monocyte	BP	GO:0002263	cell activation involved in immune response	1.30168673249579e-11	1.12660986697511e-08	28	significant_association
+AD_bellenguez2022	fine	Fat | monocyte	BP	GO:0002699	positive regulation of immune effector process	8.12622085240779e-11	5.39237134750777e-08	24	significant_association
+AD_bellenguez2022	fine	Spleen | non-classical monocyte	BP	GO:0002250	adaptive immune response	1.95793190333791e-15	5.84051086765699e-12	36	significant_association
+AD_bellenguez2022	fine	Spleen | non-classical monocyte	BP	GO:0002366	leukocyte activation involved in immune response	1.98982551796586e-13	2.84926925438457e-10	28	significant_association
+AD_bellenguez2022	fine	Spleen | non-classical monocyte	BP	GO:0002263	cell activation involved in immune response	2.86550712811053e-13	2.84926925438457e-10	28	significant_association
+AD_bellenguez2022	fine	Spleen | non-classical monocyte	BP	GO:0002443	leukocyte mediated immunity	1.5684514511108e-10	1.16967266966588e-07	27	significant_association
+AD_bellenguez2022	fine	Spleen | non-classical monocyte	BP	GO:0032640	tumor necrosis factor production	3.51967027087867e-10	1.74986273633851e-07	18	significant_association
+AD_bellenguez2022	fine	Lymph_Node | myeloid dendritic cell	BP	GO:0002250	adaptive immune response	3.31205517585776e-16	9.84342798264925e-13	36	significant_association
+AD_bellenguez2022	fine	Lymph_Node | myeloid dendritic cell	BP	GO:0050867	positive regulation of cell activation	3.02431628808955e-12	4.49413400410107e-09	29	significant_association
+AD_bellenguez2022	fine	Lymph_Node | myeloid dendritic cell	BP	GO:0050870	positive regulation of T cell activation	4.64146708356528e-12	4.59814672411867e-09	24	significant_association
+AD_bellenguez2022	fine	Lymph_Node | myeloid dendritic cell	BP	GO:0019884	antigen processing and presentation of exogenous antigen	9.5019864008961e-12	5.19873264546729e-09	12	significant_association
+AD_bellenguez2022	fine	Lymph_Node | myeloid dendritic cell	BP	GO:0002399	MHC class II protein complex assembly	1.04954225682381e-11	5.19873264546729e-09	8	significant_association
+AD_bellenguez2022	fine	Small_Intestine | macrophage	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	2.92944252258272e-14	9.38593384235502e-11	12	significant_association
+AD_bellenguez2022	fine	Small_Intestine | macrophage	BP	GO:0002504	antigen processing and presentation of peptide or polysaccharide antigen via MHC class II	6.92059248010139e-14	1.10867891531224e-10	12	significant_association
+AD_bellenguez2022	fine	Small_Intestine | macrophage	BP	GO:0019882	antigen processing and presentation	2.49172288246413e-13	2.66116003847169e-10	17	significant_association
+AD_bellenguez2022	fine	Small_Intestine | macrophage	BP	GO:0002250	adaptive immune response	3.46896096196493e-12	2.14169873203057e-09	29	significant_association
+AD_bellenguez2022	fine	Small_Intestine | macrophage	BP	GO:0002399	MHC class II protein complex assembly	4.01067178282877e-12	2.14169873203057e-09	8	significant_association
+AD_bellenguez2022	fine	Trachea | neutrophil	BP	GO:0002275	myeloid cell activation involved in immune response	7.01015074942246e-14	2.11005537557616e-10	17	significant_association
+AD_bellenguez2022	fine	Trachea | neutrophil	BP	GO:0002274	myeloid leukocyte activation	1.51496734121725e-13	2.28002584853196e-10	24	significant_association
+AD_bellenguez2022	fine	Trachea | neutrophil	BP	GO:0002444	myeloid leukocyte mediated immunity	5.12469710328907e-13	5.1417794269667e-10	17	significant_association
+AD_bellenguez2022	fine	Trachea | neutrophil	BP	GO:0002886	regulation of myeloid leukocyte mediated immunity	1.82322681506766e-11	1.37197817833841e-08	12	significant_association
+AD_bellenguez2022	fine	Trachea | neutrophil	BP	GO:0036230	granulocyte activation	2.35035514117312e-11	1.41491379498622e-08	12	significant_association
+AD_bellenguez2022	fine	Lung | macrophage	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	2.1689827250063e-12	4.82787702374166e-09	11	significant_association
+AD_bellenguez2022	fine	Lung | macrophage	BP	GO:0002504	antigen processing and presentation of peptide or polysaccharide antigen via MHC class II	4.67010614693152e-12	4.82787702374166e-09	11	significant_association
+AD_bellenguez2022	fine	Lung | macrophage	BP	GO:0002399	MHC class II protein complex assembly	6.58421687520172e-12	4.82787702374166e-09	8	significant_association
+AD_bellenguez2022	fine	Lung | macrophage	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	6.58421687520172e-12	4.82787702374166e-09	8	significant_association
+AD_bellenguez2022	fine	Lung | macrophage	BP	GO:0048002	antigen processing and presentation of peptide antigen	1.49379862753147e-11	8.02162019962195e-09	13	significant_association
+AD_bellenguez2022	fine	Uterus | macrophage	BP	GO:0002274	myeloid leukocyte activation	2.43851039720277e-15	9.02248846965024e-12	29	significant_association
+AD_bellenguez2022	fine	Uterus | macrophage	BP	GO:0019221	cytokine-mediated signaling pathway	8.66221788440284e-14	1.37341703193508e-10	38	significant_association
+AD_bellenguez2022	fine	Uterus | macrophage	BP	GO:0002443	leukocyte mediated immunity	1.28945863657559e-13	1.37341703193508e-10	33	significant_association
+AD_bellenguez2022	fine	Uterus | macrophage	BP	GO:0002263	cell activation involved in immune response	1.48477516965955e-13	1.37341703193508e-10	30	significant_association
+AD_bellenguez2022	fine	Uterus | macrophage	BP	GO:0071219	cellular response to molecule of bacterial origin	3.37869891308879e-13	2.50023719568571e-10	25	significant_association
+AD_bellenguez2022	fine	Prostate | neutrophil	BP	GO:0002274	myeloid leukocyte activation	7.55476390236962e-16	2.2339436859307e-12	26	significant_association
+AD_bellenguez2022	fine	Prostate | neutrophil	BP	GO:0002275	myeloid cell activation involved in immune response	5.79063416495999e-13	8.56145261289334e-10	16	significant_association
+AD_bellenguez2022	fine	Prostate | neutrophil	BP	GO:0002366	leukocyte activation involved in immune response	6.65986384956998e-12	6.56440580105947e-09	24	significant_association
+AD_bellenguez2022	fine	Prostate | neutrophil	BP	GO:0002263	cell activation involved in immune response	9.09556307601248e-12	6.72389500394222e-09	24	significant_association
+AD_bellenguez2022	fine	Prostate | neutrophil	BP	GO:0002444	myeloid leukocyte mediated immunity	4.67030243181345e-11	2.60548245999997e-08	15	significant_association
+AD_bellenguez2022	fine	Vasculature | neutrophil	BP	GO:0002274	myeloid leukocyte activation	5.73276622533225e-12	1.62007973527889e-08	21	significant_association
+AD_bellenguez2022	fine	Vasculature | neutrophil	BP	GO:0032640	tumor necrosis factor production	3.75541130574242e-10	3.15612347801257e-07	16	significant_association
+AD_bellenguez2022	fine	Vasculature | neutrophil	BP	GO:0032680	regulation of tumor necrosis factor production	3.75541130574242e-10	3.15612347801257e-07	16	significant_association
+AD_bellenguez2022	fine	Vasculature | neutrophil	BP	GO:0071706	tumor necrosis factor superfamily cytokine production	5.58408258671721e-10	3.15612347801257e-07	16	significant_association
+AD_bellenguez2022	fine	Vasculature | neutrophil	BP	GO:1903555	regulation of tumor necrosis factor superfamily cytokine production	5.58408258671721e-10	3.15612347801257e-07	16	significant_association
+AD_bellenguez2022	fine	Large_Intestine | monocyte	BP	GO:0002366	leukocyte activation involved in immune response	1.29359401338927e-16	3.54047043374015e-13	33	significant_association
+AD_bellenguez2022	fine	Large_Intestine | monocyte	BP	GO:0002263	cell activation involved in immune response	2.00991793002563e-16	3.54047043374015e-13	33	significant_association
+AD_bellenguez2022	fine	Large_Intestine | monocyte	BP	GO:0002274	myeloid leukocyte activation	1.10949594051205e-15	1.30291806614132e-12	29	significant_association
+AD_bellenguez2022	fine	Large_Intestine | monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	1.78242716070151e-14	1.56987272178785e-11	19	significant_association
+AD_bellenguez2022	fine	Large_Intestine | monocyte	BP	GO:0036230	granulocyte activation	1.10829910499556e-12	7.80907549379869e-10	14	significant_association
+AD_bellenguez2022	fine	Muscle | macrophage	BP	GO:0002250	adaptive immune response	1.05505679723417e-11	3.70957969907533e-08	32	significant_association
+AD_bellenguez2022	fine	Muscle | macrophage	BP	GO:0002274	myeloid leukocyte activation	7.79073319677356e-11	1.36961089599279e-07	23	significant_association
+AD_bellenguez2022	fine	Muscle | macrophage	BP	GO:0071402	cellular response to lipoprotein particle stimulus	1.62424480327102e-10	1.70571418657045e-07	11	significant_association
+AD_bellenguez2022	fine	Muscle | macrophage	BP	GO:0002263	cell activation involved in immune response	2.51919797121809e-10	1.70571418657045e-07	25	significant_association
+AD_bellenguez2022	fine	Muscle | macrophage	BP	GO:0071219	cellular response to molecule of bacterial origin	2.54900132251608e-10	1.70571418657045e-07	21	significant_association
+AD_bellenguez2022	fine	Liver | non-classical monocyte	BP	GO:0002250	adaptive immune response	8.0322378790761e-18	2.43376807736006e-14	37	significant_association
+AD_bellenguez2022	fine	Liver | non-classical monocyte	BP	GO:0002443	leukocyte mediated immunity	2.12226730654579e-12	2.30517952327803e-09	28	significant_association
+AD_bellenguez2022	fine	Liver | non-classical monocyte	BP	GO:0002697	regulation of immune effector process	2.28235596364162e-12	2.30517952327803e-09	28	significant_association
+AD_bellenguez2022	fine	Liver | non-classical monocyte	BP	GO:0002366	leukocyte activation involved in immune response	4.67469002328416e-12	3.54107769263775e-09	25	significant_association
+AD_bellenguez2022	fine	Liver | non-classical monocyte	BP	GO:0002263	cell activation involved in immune response	6.45917300630519e-12	3.91425884182095e-09	25	significant_association
+AD_bellenguez2022	fine	Blood | regulatory t cell	BP	GO:0070665	positive regulation of leukocyte proliferation	5.40037465664023e-06	0.00756776280632028	11	significant_association
+AD_bellenguez2022	fine	Blood | regulatory t cell	BP	GO:0042102	positive regulation of T cell proliferation	5.88244291202509e-06	0.00756776280632028	9	significant_association
+AD_bellenguez2022	fine	Blood | regulatory t cell	BP	GO:0050671	positive regulation of lymphocyte proliferation	1.32426877651711e-05	0.00979625404213617	10	significant_association
+AD_bellenguez2022	fine	Blood | regulatory t cell	BP	GO:0032946	positive regulation of mononuclear cell proliferation	1.52293105979575e-05	0.00979625404213617	10	significant_association
+AD_bellenguez2022	fine	Lymph_Node | neutrophil	BP	GO:0002274	myeloid leukocyte activation	3.1189223744628e-15	8.95130721470822e-12	25	significant_association
+AD_bellenguez2022	fine	Lymph_Node | neutrophil	BP	GO:0002366	leukocyte activation involved in immune response	3.1156762098672e-12	3.62265059842238e-09	24	significant_association
+AD_bellenguez2022	fine	Lymph_Node | neutrophil	BP	GO:0002263	cell activation involved in immune response	4.26415482932123e-12	3.62265059842238e-09	24	significant_association
+AD_bellenguez2022	fine	Lymph_Node | neutrophil	BP	GO:0002275	myeloid cell activation involved in immune response	5.04899038107648e-12	3.62265059842238e-09	15	significant_association
+AD_bellenguez2022	fine	Lymph_Node | neutrophil	BP	GO:0032640	tumor necrosis factor production	1.00692057677654e-11	4.66958312434734e-09	18	significant_association
+AD_bellenguez2022	fine	Small_Intestine | monocyte	BP	GO:0002366	leukocyte activation involved in immune response	7.28155934869616e-14	1.96107528330226e-10	31	significant_association
+AD_bellenguez2022	fine	Small_Intestine | monocyte	BP	GO:0002263	cell activation involved in immune response	1.08616742359582e-13	1.96107528330226e-10	31	significant_association
+AD_bellenguez2022	fine	Small_Intestine | monocyte	BP	GO:0002274	myeloid leukocyte activation	5.44978597854498e-13	6.55972572284198e-10	27	significant_association
+AD_bellenguez2022	fine	Small_Intestine | monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	1.04625577395672e-12	9.44507399939426e-10	18	significant_association
+AD_bellenguez2022	fine	Small_Intestine | monocyte	BP	GO:0002250	adaptive immune response	2.37944007209278e-12	1.7184316200654e-09	35	significant_association
+AD_bellenguez2022	fine	Eye | intermediate monocyte	BP	GO:0002697	regulation of immune effector process	3.67881072968132e-13	7.46924366253467e-10	31	significant_association
+AD_bellenguez2022	fine	Eye | intermediate monocyte	BP	GO:0002274	myeloid leukocyte activation	8.57448305074723e-13	7.46924366253467e-10	25	significant_association
+AD_bellenguez2022	fine	Eye | intermediate monocyte	BP	GO:0032640	tumor necrosis factor production	9.30734935581089e-13	7.46924366253467e-10	21	significant_association
+AD_bellenguez2022	fine	Eye | intermediate monocyte	BP	GO:0032680	regulation of tumor necrosis factor production	9.30734935581089e-13	7.46924366253467e-10	21	significant_association
+AD_bellenguez2022	fine	Eye | intermediate monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.33758921048722e-12	7.46924366253467e-10	29	significant_association
+AD_bellenguez2022	fine	Muscle | monocyte	BP	GO:0019221	cytokine-mediated signaling pathway	2.02092579360513e-14	7.11163786769646e-11	38	significant_association
+AD_bellenguez2022	fine	Muscle | monocyte	BP	GO:0002366	leukocyte activation involved in immune response	2.0240003255705e-13	3.04196811312157e-10	29	significant_association
+AD_bellenguez2022	fine	Muscle | monocyte	BP	GO:0002263	cell activation involved in immune response	2.94595725541195e-13	3.04196811312157e-10	29	significant_association
+AD_bellenguez2022	fine	Muscle | monocyte	BP	GO:0002274	myeloid leukocyte activation	3.45776426612285e-13	3.04196811312157e-10	26	significant_association
+AD_bellenguez2022	fine	Muscle | monocyte	BP	GO:0050867	positive regulation of cell activation	5.13028268584178e-13	3.61069295429545e-10	32	significant_association
+AD_bellenguez2022	fine	Stomach | monocyte	BP	GO:0002263	cell activation involved in immune response	3.47784683171491e-13	1.1845546308821e-09	30	significant_association
+AD_bellenguez2022	fine	Stomach | monocyte	BP	GO:0002366	leukocyte activation involved in immune response	1.43976271869774e-12	2.34272484533606e-09	29	significant_association
+AD_bellenguez2022	fine	Stomach | monocyte	BP	GO:0002274	myeloid leukocyte activation	2.06346874222202e-12	2.34272484533606e-09	26	significant_association
+AD_bellenguez2022	fine	Stomach | monocyte	BP	GO:0032640	tumor necrosis factor production	1.00598186494509e-11	6.85274846400593e-09	21	significant_association
+AD_bellenguez2022	fine	Stomach | monocyte	BP	GO:0032680	regulation of tumor necrosis factor production	1.00598186494509e-11	6.85274846400593e-09	21	significant_association
+AD_bellenguez2022	fine	Ovary | macrophage	BP	GO:0002250	adaptive immune response	2.54539297997701e-15	9.17868708579711e-12	36	significant_association
+AD_bellenguez2022	fine	Ovary | macrophage	BP	GO:0002697	regulation of immune effector process	2.12512206122336e-13	3.83159507638571e-10	31	significant_association
+AD_bellenguez2022	fine	Ovary | macrophage	BP	GO:0002263	cell activation involved in immune response	3.51586428096799e-13	4.22606886572353e-10	28	significant_association
+AD_bellenguez2022	fine	Ovary | macrophage	BP	GO:0002460	adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains	7.8614037275403e-13	7.08705546037758e-10	27	significant_association
+AD_bellenguez2022	fine	Ovary | macrophage	BP	GO:0002366	leukocyte activation involved in immune response	1.6070727502767e-12	1.15902086749956e-09	27	significant_association
+AD_bellenguez2022	fine	Heart | macrophage	BP	GO:0032640	tumor necrosis factor production	8.78800945624552e-10	5.36084470500017e-07	16	significant_association
+AD_bellenguez2022	fine	Heart | macrophage	BP	GO:0032680	regulation of tumor necrosis factor production	8.78800945624552e-10	5.36084470500017e-07	16	significant_association
+AD_bellenguez2022	fine	Heart | macrophage	BP	GO:0032635	interleukin-6 production	9.83627104621601e-10	5.36084470500017e-07	15	significant_association
+AD_bellenguez2022	fine	Heart | macrophage	BP	GO:0032675	regulation of interleukin-6 production	9.83627104621601e-10	5.36084470500017e-07	15	significant_association
+AD_bellenguez2022	fine	Heart | macrophage	BP	GO:0002250	adaptive immune response	1.17279872542065e-09	5.36084470500017e-07	25	significant_association
+AD_bellenguez2022	fine	Liver | neutrophil	BP	GO:0030595	leukocyte chemotaxis	1.15379755021997e-11	3.27101605487361e-08	19	significant_association
+AD_bellenguez2022	fine	Liver | neutrophil	BP	GO:0002274	myeloid leukocyte activation	7.31793165826099e-11	9.65403823273268e-08	19	significant_association
+AD_bellenguez2022	fine	Liver | neutrophil	BP	GO:0097529	myeloid leukocyte migration	1.02159134737912e-10	9.65403823273268e-08	18	significant_association
+AD_bellenguez2022	fine	Liver | neutrophil	BP	GO:0001819	positive regulation of cytokine production	4.12210894568972e-10	2.92154471525759e-07	25	significant_association
+AD_bellenguez2022	fine	Liver | neutrophil	BP	GO:0002444	myeloid leukocyte mediated immunity	6.20205859211928e-10	3.51656722173163e-07	13	significant_association
+AD_bellenguez2022	fine	Tongue | neutrophil	BP	GO:0002275	myeloid cell activation involved in immune response	2.84146646873795e-15	7.47305681278081e-12	17	significant_association
+AD_bellenguez2022	fine	Tongue | neutrophil	BP	GO:0002274	myeloid leukocyte activation	1.97364684264538e-14	2.59534559807867e-11	23	significant_association
+AD_bellenguez2022	fine	Tongue | neutrophil	BP	GO:0002444	myeloid leukocyte mediated immunity	3.44692576680252e-13	3.02180492223021e-10	16	significant_association
+AD_bellenguez2022	fine	Tongue | neutrophil	BP	GO:0002366	leukocyte activation involved in immune response	1.38218410958189e-11	9.08786052050093e-09	22	significant_association
+AD_bellenguez2022	fine	Tongue | neutrophil	BP	GO:0002263	cell activation involved in immune response	1.84393672827757e-11	9.69910719074002e-09	22	significant_association
+AD_bellenguez2022	fine	Spleen | neutrophil	BP	GO:0002274	myeloid leukocyte activation	1.28258970440131e-14	3.64768511931734e-11	24	significant_association
+AD_bellenguez2022	fine	Spleen | neutrophil	BP	GO:0002366	leukocyte activation involved in immune response	1.40834794336405e-12	1.83111435930731e-09	24	significant_association
+AD_bellenguez2022	fine	Spleen | neutrophil	BP	GO:0002263	cell activation involved in immune response	1.93155523133683e-12	1.83111435930731e-09	24	significant_association
+AD_bellenguez2022	fine	Spleen | neutrophil	BP	GO:0032640	tumor necrosis factor production	5.44957790124639e-12	3.05421321575155e-09	18	significant_association
+AD_bellenguez2022	fine	Spleen | neutrophil	BP	GO:0032680	regulation of tumor necrosis factor production	5.44957790124639e-12	3.05421321575155e-09	18	significant_association
+AD_bellenguez2022	fine	Pancreas | b cell	BP	GO:0002399	MHC class II protein complex assembly	3.34207673121807e-15	3.83503304907274e-12	9	significant_association
+AD_bellenguez2022	fine	Pancreas | b cell	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	3.34207673121807e-15	3.83503304907274e-12	9	significant_association
+AD_bellenguez2022	fine	Pancreas | b cell	BP	GO:0002478	antigen processing and presentation of exogenous peptide antigen	4.19983395292986e-13	3.21287297399134e-10	11	significant_association
+AD_bellenguez2022	fine	Pancreas | b cell	BP	GO:0019886	antigen processing and presentation of exogenous peptide antigen via MHC class II	6.1147995415159e-13	3.50836623694475e-10	10	significant_association
+AD_bellenguez2022	fine	Pancreas | b cell	BP	GO:0002396	MHC protein complex assembly	1.26378569337073e-12	4.83398027714303e-10	9	significant_association
+AD_bellenguez2022	fine	Large_Intestine | myeloid leukocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.21763424637845e-09	4.41392414312189e-06	25	significant_association
+AD_bellenguez2022	fine	Large_Intestine | myeloid leukocyte	BP	GO:0002366	leukocyte activation involved in immune response	2.81595849904229e-09	4.50872130788295e-06	23	significant_association
+AD_bellenguez2022	fine	Large_Intestine | myeloid leukocyte	BP	GO:0002263	cell activation involved in immune response	3.73135556514451e-09	4.50872130788295e-06	23	significant_association
+AD_bellenguez2022	fine	Large_Intestine | myeloid leukocyte	BP	GO:0019221	cytokine-mediated signaling pathway	5.92310541454311e-09	5.36781428192969e-06	29	significant_association
+AD_bellenguez2022	fine	Large_Intestine | myeloid leukocyte	BP	GO:0002274	myeloid leukocyte activation	9.31600929544877e-09	6.75410673920036e-06	20	significant_association
+AD_bellenguez2022	fine	Blood | neutrophil	BP	GO:0002274	myeloid leukocyte activation	2.27548266225623e-11	5.8593678553098e-08	20	significant_association
+AD_bellenguez2022	fine	Blood | neutrophil	BP	GO:0002275	myeloid cell activation involved in immune response	2.69500255423562e-10	3.46981578857836e-07	13	significant_association
+AD_bellenguez2022	fine	Blood | neutrophil	BP	GO:0002444	myeloid leukocyte mediated immunity	1.17353911534076e-09	1.00728774066748e-06	13	significant_association
+AD_bellenguez2022	fine	Blood | neutrophil	BP	GO:0032640	tumor necrosis factor production	1.97413529878247e-09	1.01667967887297e-06	15	significant_association
+AD_bellenguez2022	fine	Blood | neutrophil	BP	GO:0032680	regulation of tumor necrosis factor production	1.97413529878247e-09	1.01667967887297e-06	15	significant_association
+AD_bellenguez2022	fine	Blood | basophil	BP	GO:0002275	myeloid cell activation involved in immune response	7.5439278817706e-08	7.07269812907953e-05	10	significant_association
+AD_bellenguez2022	fine	Blood | basophil	BP	GO:0002886	regulation of myeloid leukocyte mediated immunity	8.80782131223238e-08	7.07269812907953e-05	8	significant_association
+AD_bellenguez2022	fine	Blood | basophil	BP	GO:0043299	leukocyte degranulation	9.6009476865333e-08	7.07269812907953e-05	9	significant_association
+AD_bellenguez2022	fine	Blood | basophil	BP	GO:0002703	regulation of leukocyte mediated immunity	1.80295495379111e-07	8.38207569046251e-05	14	significant_association
+AD_bellenguez2022	fine	Blood | basophil	BP	GO:0002274	myeloid leukocyte activation	2.25947531101088e-07	8.38207569046251e-05	14	significant_association
+AD_bellenguez2022	fine	Stomach | mononuclear phagocyte	BP	GO:0002263	cell activation involved in immune response	6.1145743027105e-14	2.25627791770018e-10	30	significant_association
+AD_bellenguez2022	fine	Stomach | mononuclear phagocyte	BP	GO:0002366	leukocyte activation involved in immune response	2.7109184786987e-13	5.0016445931991e-10	29	significant_association
+AD_bellenguez2022	fine	Stomach | mononuclear phagocyte	BP	GO:0002250	adaptive immune response	8.68974781865119e-13	1.0688389816941e-09	34	significant_association
+AD_bellenguez2022	fine	Stomach | mononuclear phagocyte	BP	GO:0071219	cellular response to molecule of bacterial origin	1.22615254292926e-12	1.13112572085224e-09	24	significant_association
+AD_bellenguez2022	fine	Stomach | mononuclear phagocyte	BP	GO:0071216	cellular response to biotic stimulus	2.08558268265271e-12	1.5391600197977e-09	25	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | monocyte	BP	GO:0002443	leukocyte mediated immunity	8.81036010882255e-13	1.04225139838743e-09	27	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | monocyte	BP	GO:0002697	regulation of immune effector process	9.46025184045541e-13	1.04225139838743e-09	27	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | monocyte	BP	GO:0002250	adaptive immune response	1.09387494591629e-12	1.04225139838743e-09	29	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | monocyte	BP	GO:0002703	regulation of leukocyte mediated immunity	1.3562152223649e-12	1.04225139838743e-09	22	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | monocyte	BP	GO:0002274	myeloid leukocyte activation	1.96817593675356e-12	1.21003456591609e-09	22	significant_association
+AD_bellenguez2022	fine	Stomach | neutrophil	BP	GO:0002274	myeloid leukocyte activation	1.44547417959758e-14	4.21933913024533e-11	24	significant_association
+AD_bellenguez2022	fine	Stomach | neutrophil	BP	GO:0002444	myeloid leukocyte mediated immunity	1.34433912490604e-12	1.96206295280036e-09	16	significant_association
+AD_bellenguez2022	fine	Stomach | neutrophil	BP	GO:0002275	myeloid cell activation involved in immune response	3.22351855556345e-12	3.13648355456324e-09	15	significant_association
+AD_bellenguez2022	fine	Stomach | neutrophil	BP	GO:0002886	regulation of myeloid leukocyte mediated immunity	5.32933096322269e-12	3.88907927041175e-09	12	significant_association
+AD_bellenguez2022	fine	Stomach | neutrophil	BP	GO:0036230	granulocyte activation	6.88049894430259e-12	4.01683528368385e-09	12	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | natural killer cell	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	9.91098064684226e-12	1.37801927022672e-08	25	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | natural killer cell	BP	GO:0002443	leukocyte mediated immunity	1.02607540597671e-11	1.37801927022672e-08	26	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | natural killer cell	BP	GO:0002429	immune response-activating cell surface receptor signaling pathway	7.38523728560005e-11	6.61224911637391e-08	23	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | natural killer cell	BP	GO:0002757	immune response-activating signaling pathway	2.57415801827756e-10	1.72854710927338e-07	29	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | natural killer cell	BP	GO:0050853	B cell receptor signaling pathway	9.09506047983674e-10	4.31202835987875e-07	11	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | b cell	BP	GO:0002399	MHC class II protein complex assembly	1.71463056155055e-13	2.07213103363384e-10	8	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | b cell	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	1.71463056155055e-13	2.07213103363384e-10	8	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | b cell	BP	GO:0002478	antigen processing and presentation of exogenous peptide antigen	3.83384492550387e-12	3.08880106164762e-09	10	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | b cell	BP	GO:0019886	antigen processing and presentation of exogenous peptide antigen via MHC class II	8.17245627583347e-12	4.93820670467238e-09	9	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | b cell	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.12845227615421e-11	5.45493830292943e-09	21	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | hematopoietic precursor cell	BP	GO:0044772	mitotic cell cycle phase transition	7.93851923024738e-12	1.77981601142146e-08	25	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | hematopoietic precursor cell	BP	GO:0006334	nucleosome assembly	1.79683667234095e-11	2.0142539096942e-08	13	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | hematopoietic precursor cell	BP	GO:0065004	protein-DNA complex assembly	1.07216046602117e-10	7.43361402095294e-08	17	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | hematopoietic precursor cell	BP	GO:0040029	epigenetic regulation of gene expression	1.33923871197052e-10	7.43361402095294e-08	19	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | hematopoietic precursor cell	BP	GO:0044770	cell cycle phase transition	1.65780865766123e-10	7.43361402095294e-08	26	significant_association
+AD_bellenguez2022	fine	Bladder | neutrophil	BP	GO:0002366	leukocyte activation involved in immune response	3.01361573148182e-13	3.78680187304486e-10	23	significant_association
+AD_bellenguez2022	fine	Bladder | neutrophil	BP	GO:0002274	myeloid leukocyte activation	3.31291112933785e-13	3.78680187304486e-10	21	significant_association
+AD_bellenguez2022	fine	Bladder | neutrophil	BP	GO:0002263	cell activation involved in immune response	4.10271058834762e-13	3.78680187304486e-10	23	significant_association
+AD_bellenguez2022	fine	Bladder | neutrophil	BP	GO:0002275	myeloid cell activation involved in immune response	4.52425332221683e-12	3.1319143623046e-09	14	significant_association
+AD_bellenguez2022	fine	Bladder | neutrophil	BP	GO:0002444	myeloid leukocyte mediated immunity	2.28409344831982e-11	1.26493095167952e-08	14	significant_association
+AD_bellenguez2022	fine	Liver | myeloid dendritic cell	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	1.41833287807295e-16	3.91243387421783e-13	13	significant_association
+AD_bellenguez2022	fine	Liver | myeloid dendritic cell	BP	GO:0002697	regulation of immune effector process	3.30773836689053e-16	3.91243387421783e-13	30	significant_association
+AD_bellenguez2022	fine	Liver | myeloid dendritic cell	BP	GO:0002504	antigen processing and presentation of peptide or polysaccharide antigen via MHC class II	3.69795262213406e-16	3.91243387421783e-13	13	significant_association
+AD_bellenguez2022	fine	Liver | myeloid dendritic cell	BP	GO:0002250	adaptive immune response	3.28258010329717e-15	2.6047273119663e-12	31	significant_association
+AD_bellenguez2022	fine	Liver | myeloid dendritic cell	BP	GO:0002399	MHC class II protein complex assembly	1.15383534016108e-14	5.6489109085801e-12	9	significant_association
+AD_bellenguez2022	fine	Fat | neutrophil	BP	GO:0002274	myeloid leukocyte activation	6.65744885253128e-14	1.86808014802028e-10	23	significant_association
+AD_bellenguez2022	fine	Fat | neutrophil	BP	GO:0002275	myeloid cell activation involved in immune response	2.02539390302239e-12	2.84162764594041e-09	15	significant_association
+AD_bellenguez2022	fine	Fat | neutrophil	BP	GO:0002366	leukocyte activation involved in immune response	5.88326896632764e-12	5.50281757317178e-09	23	significant_association
+AD_bellenguez2022	fine	Fat | neutrophil	BP	GO:0002263	cell activation involved in immune response	7.9518360484887e-12	5.57821298801482e-09	23	significant_association
+AD_bellenguez2022	fine	Fat | neutrophil	BP	GO:0002444	myeloid leukocyte mediated immunity	1.14846563087541e-11	6.44518912047279e-09	15	significant_association
+AD_bellenguez2022	fine	Eye | neutrophil	BP	GO:0002274	myeloid leukocyte activation	8.91492052807838e-17	2.65129736505051e-13	25	significant_association
+AD_bellenguez2022	fine	Eye | neutrophil	BP	GO:0002444	myeloid leukocyte mediated immunity	3.36620722451046e-12	4.67465934901157e-09	15	significant_association
+AD_bellenguez2022	fine	Eye | neutrophil	BP	GO:0042119	neutrophil activation	7.28801728695372e-12	4.67465934901157e-09	11	significant_association
+AD_bellenguez2022	fine	Eye | neutrophil	BP	GO:0032640	tumor necrosis factor production	9.1920129330219e-12	4.67465934901157e-09	17	significant_association
+AD_bellenguez2022	fine	Eye | neutrophil	BP	GO:0032680	regulation of tumor necrosis factor production	9.1920129330219e-12	4.67465934901157e-09	17	significant_association
+AD_bellenguez2022	fine	Skin | macrophage	BP	GO:0002250	adaptive immune response	2.12020286150826e-13	7.34226250940312e-10	33	significant_association
+AD_bellenguez2022	fine	Skin | macrophage	BP	GO:0050867	positive regulation of cell activation	7.14026600139797e-12	1.23633705814206e-08	29	significant_association
+AD_bellenguez2022	fine	Skin | macrophage	BP	GO:0002696	positive regulation of leukocyte activation	1.25767883287201e-11	1.45178059941192e-08	28	significant_association
+AD_bellenguez2022	fine	Skin | macrophage	BP	GO:1903039	positive regulation of leukocyte cell-cell adhesion	2.79877255061199e-10	1.97716149344031e-07	23	significant_association
+AD_bellenguez2022	fine	Skin | macrophage	BP	GO:0051251	positive regulation of lymphocyte activation	2.85469461946334e-10	1.97716149344031e-07	25	significant_association
+AD_bellenguez2022	fine	Uterus | monocyte	BP	GO:0002250	adaptive immune response	1.8564313274448e-15	6.27288145543597e-12	35	significant_association
+AD_bellenguez2022	fine	Uterus | monocyte	BP	GO:0002275	myeloid cell activation involved in immune response	2.68072367057701e-13	3.56025398076035e-10	17	significant_association
+AD_bellenguez2022	fine	Uterus | monocyte	BP	GO:0002366	leukocyte activation involved in immune response	3.16092392491301e-13	3.56025398076035e-10	27	significant_association
+AD_bellenguez2022	fine	Uterus | monocyte	BP	GO:0002263	cell activation involved in immune response	4.49710448915419e-13	3.798929017213e-10	27	significant_association
+AD_bellenguez2022	fine	Uterus | monocyte	BP	GO:0050867	positive regulation of cell activation	2.70898128303379e-12	1.83072955107423e-09	29	significant_association
+AD_bellenguez2022	fine	Spleen | b cell	BP	GO:0002399	MHC class II protein complex assembly	2.97497192363011e-15	3.54170407508164e-12	9	significant_association
+AD_bellenguez2022	fine	Spleen | b cell	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	2.97497192363011e-15	3.54170407508164e-12	9	significant_association
+AD_bellenguez2022	fine	Spleen | b cell	BP	GO:0019886	antigen processing and presentation of exogenous peptide antigen via MHC class II	5.38121721688465e-13	4.27089273113412e-10	10	significant_association
+AD_bellenguez2022	fine	Spleen | b cell	BP	GO:0002396	MHC protein complex assembly	1.12622650460353e-12	5.36309061492199e-10	9	significant_association
+AD_bellenguez2022	fine	Spleen | b cell	BP	GO:0002501	peptide antigen assembly with MHC protein complex	1.12622650460353e-12	5.36309061492199e-10	9	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | cd8-positive, alpha-beta t cell	BP	GO:0002449	lymphocyte mediated immunity	2.37430983582081e-08	3.6153290025149e-05	19	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | cd8-positive, alpha-beta t cell	BP	GO:0002443	leukocyte mediated immunity	3.4787220001208e-08	3.6153290025149e-05	22	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | cd8-positive, alpha-beta t cell	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	3.79362959340493e-08	3.6153290025149e-05	21	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | cd8-positive, alpha-beta t cell	BP	GO:0042267	natural killer cell mediated cytotoxicity	1.16740713886433e-07	8.34404252503281e-05	10	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | cd8-positive, alpha-beta t cell	BP	GO:0050851	antigen receptor-mediated signaling pathway	2.05606251524017e-07	9.72568714745905e-05	15	significant_association
+AD_bellenguez2022	fine	Lymph_Node | b cell	BP	GO:0002399	MHC class II protein complex assembly	2.97497192363011e-15	3.7648269693539e-12	9	significant_association
+AD_bellenguez2022	fine	Lymph_Node | b cell	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	2.97497192363011e-15	3.7648269693539e-12	9	significant_association
+AD_bellenguez2022	fine	Lymph_Node | b cell	BP	GO:0002478	antigen processing and presentation of exogenous peptide antigen	3.65061224472993e-13	3.07989986380382e-10	11	significant_association
+AD_bellenguez2022	fine	Lymph_Node | b cell	BP	GO:0019886	antigen processing and presentation of exogenous peptide antigen via MHC class II	5.38121721688465e-13	3.40496519398376e-10	10	significant_association
+AD_bellenguez2022	fine	Lymph_Node | b cell	BP	GO:0002396	MHC protein complex assembly	1.12622650460353e-12	4.75079880525254e-10	9	significant_association
+AD_bellenguez2022	fine	Skin | mature nk t cell	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	4.34926642705432e-07	0.000539470858407533	20	significant_association
+AD_bellenguez2022	fine	Skin | mature nk t cell	BP	GO:0002429	immune response-activating cell surface receptor signaling pathway	5.4136232780316e-07	0.000539470858407533	19	significant_association
+AD_bellenguez2022	fine	Skin | mature nk t cell	BP	GO:0050853	B cell receptor signaling pathway	5.59037158971537e-07	0.000539470858407533	9	significant_association
+AD_bellenguez2022	fine	Skin | mature nk t cell	BP	GO:0045576	mast cell activation	7.57528242758097e-07	0.000548261065696173	9	significant_association
+AD_bellenguez2022	fine	Skin | mature nk t cell	BP	GO:0002757	immune response-activating signaling pathway	9.6426562254828e-07	0.000558309795455454	25	significant_association
+AD_bellenguez2022	fine	Fat | hematopoietic precursor cell	BP	GO:1901989	positive regulation of cell cycle phase transition	7.16955274864269e-10	1.5972949528539e-06	13	significant_association
+AD_bellenguez2022	fine	Fat | hematopoietic precursor cell	BP	GO:0090068	positive regulation of cell cycle process	1.24545415427205e-09	1.5972949528539e-06	18	significant_association
+AD_bellenguez2022	fine	Fat | hematopoietic precursor cell	BP	GO:0045931	positive regulation of mitotic cell cycle	3.65694159652854e-09	3.1266850650319e-06	13	significant_association
+AD_bellenguez2022	fine	Fat | hematopoietic precursor cell	BP	GO:0045787	positive regulation of cell cycle	7.49077383218048e-09	4.80345871988573e-06	19	significant_association
+AD_bellenguez2022	fine	Fat | hematopoietic precursor cell	BP	GO:1901992	positive regulation of mitotic cell cycle phase transition	1.11671389761757e-08	5.72874229477812e-06	11	significant_association
+AD_bellenguez2022	fine	Spleen | natural killer cell	BP	GO:0002443	leukocyte mediated immunity	5.70348057617415e-15	1.57416063902407e-11	30	significant_association
+AD_bellenguez2022	fine	Spleen | natural killer cell	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.10729205480828e-11	1.52806303563542e-08	25	significant_association
+AD_bellenguez2022	fine	Spleen | natural killer cell	BP	GO:0002703	regulation of leukocyte mediated immunity	1.98417622190342e-11	1.82544212415115e-08	21	significant_association
+AD_bellenguez2022	fine	Spleen | natural killer cell	BP	GO:0002449	lymphocyte mediated immunity	3.10146834156529e-11	2.14001315568005e-08	22	significant_association
+AD_bellenguez2022	fine	Spleen | natural killer cell	BP	GO:0031341	regulation of cell killing	7.13126679758297e-11	3.75966754877084e-08	14	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | intermediate monocyte	BP	GO:0019221	cytokine-mediated signaling pathway	4.99166892079952e-12	1.47803316744874e-08	28	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | intermediate monocyte	BP	GO:0002250	adaptive immune response	1.52407094361168e-11	1.97204340422035e-08	26	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | intermediate monocyte	BP	GO:0002697	regulation of immune effector process	1.99801763345526e-11	1.97204340422035e-08	24	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | intermediate monocyte	BP	GO:0002703	regulation of leukocyte mediated immunity	8.84650077121653e-11	5.5410260493315e-08	19	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | intermediate monocyte	BP	GO:0002366	leukocyte activation involved in immune response	9.97724957281135e-11	5.5410260493315e-08	21	significant_association
+AD_bellenguez2022	fine	Tongue | monocyte	BP	GO:0002399	MHC class II protein complex assembly	3.96826397387283e-15	5.59922046713457e-12	9	significant_association
+AD_bellenguez2022	fine	Tongue | monocyte	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	3.96826397387283e-15	5.59922046713457e-12	9	significant_association
+AD_bellenguez2022	fine	Tongue | monocyte	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	8.2223229419067e-14	7.73446511402024e-11	11	significant_association
+AD_bellenguez2022	fine	Tongue | monocyte	BP	GO:0050867	positive regulation of cell activation	1.29757261927954e-13	9.15437482901715e-11	26	significant_association
+AD_bellenguez2022	fine	Tongue | monocyte	BP	GO:0002504	antigen processing and presentation of peptide or polysaccharide antigen via MHC class II	1.7845674705828e-13	1.00720988039693e-10	11	significant_association
+AD_bellenguez2022	fine	Trachea | b cell	BP	GO:0002399	MHC class II protein complex assembly	1.95538258504499e-15	2.4989789436875e-12	9	significant_association
+AD_bellenguez2022	fine	Trachea | b cell	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	1.95538258504499e-15	2.4989789436875e-12	9	significant_association
+AD_bellenguez2022	fine	Trachea | b cell	BP	GO:0002478	antigen processing and presentation of exogenous peptide antigen	5.1540013399559e-15	4.39120914164243e-12	12	significant_association
+AD_bellenguez2022	fine	Trachea | b cell	BP	GO:0002396	MHC protein complex assembly	9.77044065347006e-15	4.9946492620539e-12	10	significant_association
+AD_bellenguez2022	fine	Trachea | b cell	BP	GO:0002501	peptide antigen assembly with MHC protein complex	9.77044065347006e-15	4.9946492620539e-12	10	significant_association
+AD_bellenguez2022	fine	Trachea | granulocyte	BP	GO:0036230	granulocyte activation	3.75063545198089e-08	0.000108430870916767	9	significant_association
+AD_bellenguez2022	fine	Trachea | granulocyte	BP	GO:0042119	neutrophil activation	1.72280170404613e-07	0.000249030986319869	8	significant_association
+AD_bellenguez2022	fine	Trachea | granulocyte	BP	GO:0050900	leukocyte migration	3.42644237102891e-07	0.000251542262233799	19	significant_association
+AD_bellenguez2022	fine	Trachea | granulocyte	BP	GO:0002886	regulation of myeloid leukocyte mediated immunity	4.85014452026296e-07	0.000251542262233799	8	significant_association
+AD_bellenguez2022	fine	Trachea | granulocyte	BP	GO:0006935	chemotaxis	5.41530134208743e-07	0.000251542262233799	20	significant_association
+AD_bellenguez2022	fine	Skin | neutrophil	BP	GO:0002274	myeloid leukocyte activation	2.88826438964886e-13	8.87563646939094e-10	23	significant_association
+AD_bellenguez2022	fine	Skin | neutrophil	BP	GO:0002444	myeloid leukocyte mediated immunity	2.34344232712907e-12	3.33911816567341e-09	16	significant_association
+AD_bellenguez2022	fine	Skin | neutrophil	BP	GO:0002366	leukocyte activation involved in immune response	3.47993013513609e-12	3.33911816567341e-09	24	significant_association
+AD_bellenguez2022	fine	Skin | neutrophil	BP	GO:0002263	cell activation involved in immune response	4.76124192936332e-12	3.33911816567341e-09	24	significant_association
+AD_bellenguez2022	fine	Skin | neutrophil	BP	GO:0002275	myeloid cell activation involved in immune response	5.43299408667981e-12	3.33911816567341e-09	15	significant_association
+AD_bellenguez2022	fine	Lymph_Node | regulatory t cell	BP	GO:0007159	leukocyte cell-cell adhesion	6.77864912113975e-07	0.00194208297320654	22	significant_association
+AD_bellenguez2022	fine	Lymph_Node | regulatory t cell	BP	GO:1903037	regulation of leukocyte cell-cell adhesion	2.2423138926051e-06	0.00321211465115681	20	significant_association
+AD_bellenguez2022	fine	Lymph_Node | regulatory t cell	BP	GO:0051249	regulation of lymphocyte activation	4.42349744925727e-06	0.0042244400640407	23	significant_association
+AD_bellenguez2022	fine	Lymph_Node | regulatory t cell	BP	GO:0050863	regulation of T cell activation	1.08864460409432e-05	0.00779741697682553	19	significant_association
+AD_bellenguez2022	fine	Lymph_Node | regulatory t cell	BP	GO:0022407	regulation of cell-cell adhesion	1.40164478496358e-05	0.00803142461784133	22	significant_association
+AD_bellenguez2022	fine	Spleen | regulatory t cell	BP	GO:0002250	adaptive immune response	8.30688030621116e-06	0.0123962135920012	21	significant_association
+AD_bellenguez2022	fine	Spleen | regulatory t cell	BP	GO:0006882	intracellular zinc ion homeostasis	1.31834753654242e-05	0.0123962135920012	6	significant_association
+AD_bellenguez2022	fine	Spleen | regulatory t cell	BP	GO:0007159	leukocyte cell-cell adhesion	1.46606306511572e-05	0.0123962135920012	20	significant_association
+AD_bellenguez2022	fine	Spleen | regulatory t cell	BP	GO:0002757	immune response-activating signaling pathway	1.75025959647034e-05	0.0123962135920012	23	significant_association
+AD_bellenguez2022	fine	Spleen | regulatory t cell	BP	GO:0042102	positive regulation of T cell proliferation	3.38322474575589e-05	0.0191693514094529	9	significant_association
+AD_bellenguez2022	fine	Lung | neutrophil	BP	GO:0002274	myeloid leukocyte activation	1.63135283835278e-13	3.92503492907678e-10	20	significant_association
+AD_bellenguez2022	fine	Lung | neutrophil	BP	GO:0002444	myeloid leukocyte mediated immunity	4.51233361204638e-11	5.42833733529179e-08	13	significant_association
+AD_bellenguez2022	fine	Lung | neutrophil	BP	GO:0002275	myeloid cell activation involved in immune response	1.7061349467631e-10	1.18745117343083e-07	12	significant_association
+AD_bellenguez2022	fine	Lung | neutrophil	BP	GO:0097529	myeloid leukocyte migration	2.99832811632668e-10	1.18745117343083e-07	16	significant_association
+AD_bellenguez2022	fine	Lung | neutrophil	BP	GO:0032760	positive regulation of tumor necrosis factor production	3.25482928165659e-10	1.18745117343083e-07	12	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | classical monocyte	BP	GO:0002699	positive regulation of immune effector process	6.3512707173243e-15	1.25708665822158e-11	23	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | classical monocyte	BP	GO:0002250	adaptive immune response	1.56619506664204e-14	1.25708665822158e-11	29	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | classical monocyte	BP	GO:0002443	leukocyte mediated immunity	1.62186541112e-14	1.25708665822158e-11	27	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | classical monocyte	BP	GO:0002697	regulation of immune effector process	1.74534766847841e-14	1.25708665822158e-11	27	significant_association
+AD_bellenguez2022	fine	Salivary_Gland | classical monocyte	BP	GO:0002703	regulation of leukocyte mediated immunity	4.88024229262984e-14	2.81199560901331e-11	22	significant_association
+AD_bellenguez2022	fine	Vasculature | b cell	BP	GO:0002696	positive regulation of leukocyte activation	9.26752831673094e-14	1.51735736566572e-10	24	significant_association
+AD_bellenguez2022	fine	Vasculature | b cell	BP	GO:0002399	MHC class II protein complex assembly	1.81792016653241e-13	1.51735736566572e-10	8	significant_association
+AD_bellenguez2022	fine	Vasculature | b cell	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	1.81792016653241e-13	1.51735736566572e-10	8	significant_association
+AD_bellenguez2022	fine	Vasculature | b cell	BP	GO:0050867	positive regulation of cell activation	2.6220666692173e-13	1.64141373493003e-10	24	significant_association
+AD_bellenguez2022	fine	Vasculature | b cell	BP	GO:0051251	positive regulation of lymphocyte activation	1.06705878031145e-12	5.34383037179974e-10	22	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | cd4-positive, alpha-beta t cell	BP	GO:0002250	adaptive immune response	3.12259431621668e-08	9.51142228719601e-05	25	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | cd4-positive, alpha-beta t cell	BP	GO:0050867	positive regulation of cell activation	2.20871246713051e-07	0.000336386908743977	22	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | cd4-positive, alpha-beta t cell	BP	GO:0002696	positive regulation of leukocyte activation	4.15480390532297e-07	0.000421851089853792	21	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | cd4-positive, alpha-beta t cell	BP	GO:0007159	leukocyte cell-cell adhesion	9.12717032956474e-07	0.000683859405517543	22	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | cd4-positive, alpha-beta t cell	BP	GO:0002460	adaptive immune response based on somatic recombination of immune receptors built from immunoglobulin superfamily domains	1.1225531935613e-06	0.000683859405517543	18	significant_association
+AD_bellenguez2022	fine	Skin | langerhans cell	BP	GO:0002399	MHC class II protein complex assembly	8.01296662799813e-13	1.08615762642515e-09	8	significant_association
+AD_bellenguez2022	fine	Skin | langerhans cell	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	8.01296662799813e-13	1.08615762642515e-09	8	significant_association
+AD_bellenguez2022	fine	Skin | langerhans cell	BP	GO:0002396	MHC protein complex assembly	2.08477463127957e-12	1.41295600634973e-09	9	significant_association
+AD_bellenguez2022	fine	Skin | langerhans cell	BP	GO:0002501	peptide antigen assembly with MHC protein complex	2.08477463127957e-12	1.41295600634973e-09	9	significant_association
+AD_bellenguez2022	fine	Skin | langerhans cell	BP	GO:0002478	antigen processing and presentation of exogenous peptide antigen	2.55802100896528e-11	1.38695899106098e-08	10	significant_association
+AD_bellenguez2022	fine	Pancreas | natural killer cell	BP	GO:0002443	leukocyte mediated immunity	2.35847558063116e-09	6.01175425502881e-06	22	significant_association
+AD_bellenguez2022	fine	Pancreas | natural killer cell	BP	GO:0002703	regulation of leukocyte mediated immunity	8.09197692145817e-08	0.000103132245863984	16	significant_association
+AD_bellenguez2022	fine	Pancreas | natural killer cell	BP	GO:0042269	regulation of natural killer cell mediated cytotoxicity	1.42688554736149e-07	0.000121237708674148	8	significant_association
+AD_bellenguez2022	fine	Pancreas | natural killer cell	BP	GO:0002715	regulation of natural killer cell mediated immunity	3.49320424372722e-07	0.000142542153401864	8	significant_association
+AD_bellenguez2022	fine	Pancreas | natural killer cell	BP	GO:0002366	leukocyte activation involved in immune response	3.64112452098441e-07	0.000142542153401864	17	significant_association
+AD_bellenguez2022	fine	Trachea | natural killer cell	BP	GO:0002443	leukocyte mediated immunity	1.66435598759565e-14	4.94646599513426e-11	30	significant_association
+AD_bellenguez2022	fine	Trachea | natural killer cell	BP	GO:0002703	regulation of leukocyte mediated immunity	5.49568443307854e-12	7.14163122324337e-09	22	significant_association
+AD_bellenguez2022	fine	Trachea | natural killer cell	BP	GO:0031341	regulation of cell killing	9.04889200021193e-12	7.14163122324337e-09	15	significant_association
+AD_bellenguez2022	fine	Trachea | natural killer cell	BP	GO:0002449	lymphocyte mediated immunity	9.61188589938542e-12	7.14163122324337e-09	23	significant_association
+AD_bellenguez2022	fine	Trachea | natural killer cell	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	2.62302110584397e-11	1.33589840453406e-08	25	significant_association
+AD_bellenguez2022	fine	Skin | regulatory t cell	BP	GO:0051249	regulation of lymphocyte activation	4.41545778896215e-08	0.000120851079683894	25	significant_association
+AD_bellenguez2022	fine	Skin | regulatory t cell	BP	GO:1903037	regulation of leukocyte cell-cell adhesion	1.76450109883095e-06	0.00208327915274313	19	significant_association
+AD_bellenguez2022	fine	Skin | regulatory t cell	BP	GO:0050863	regulation of T cell activation	2.28346271765779e-06	0.00208327915274313	19	significant_association
+AD_bellenguez2022	fine	Skin | regulatory t cell	BP	GO:0032633	interleukin-4 production	3.91669259448049e-06	0.00210773209875475	6	significant_association
+AD_bellenguez2022	fine	Skin | regulatory t cell	BP	GO:0032673	regulation of interleukin-4 production	3.91669259448049e-06	0.00210773209875475	6	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | mature nk t cell	BP	GO:0002443	leukocyte mediated immunity	6.46583164175082e-08	0.000166236531509414	21	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | mature nk t cell	BP	GO:0050853	B cell receptor signaling pathway	2.73776497164012e-06	0.00231833787016676	8	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | mature nk t cell	BP	GO:0042269	regulation of natural killer cell mediated cytotoxicity	4.21727943893243e-06	0.00231833787016676	7	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | mature nk t cell	BP	GO:0002223	stimulatory C-type lectin receptor signaling pathway	6.57145796656576e-06	0.00231833787016676	5	significant_association
+AD_bellenguez2022	fine	Bone_Marrow | mature nk t cell	BP	GO:1990840	response to lectin	6.57145796656576e-06	0.00231833787016676	5	significant_association
+AD_bellenguez2022	fine	Liver | b cell	BP	GO:0002399	MHC class II protein complex assembly	1.12427958453429e-13	1.36543755541689e-10	8	significant_association
+AD_bellenguez2022	fine	Liver | b cell	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	1.12427958453429e-13	1.36543755541689e-10	8	significant_association
+AD_bellenguez2022	fine	Liver | b cell	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	4.60955177848707e-13	3.73220042331503e-10	22	significant_association
+AD_bellenguez2022	fine	Liver | b cell	BP	GO:0002478	antigen processing and presentation of exogenous peptide antigen	2.27609559340094e-12	1.38215904909272e-09	10	significant_association
+AD_bellenguez2022	fine	Liver | b cell	BP	GO:0019886	antigen processing and presentation of exogenous peptide antigen via MHC class II	5.10729150377133e-12	2.48112221253211e-09	9	significant_association
+AD_bellenguez2022	fine	Skin | cd8-positive, alpha-beta t cell	BP	GO:0051249	regulation of lymphocyte activation	8.13437754926221e-08	0.00025810379963809	28	significant_association
+AD_bellenguez2022	fine	Skin | cd8-positive, alpha-beta t cell	BP	GO:0002250	adaptive immune response	2.33659685384736e-07	0.000370701090862884	25	significant_association
+AD_bellenguez2022	fine	Skin | cd8-positive, alpha-beta t cell	BP	GO:0045785	positive regulation of cell adhesion	3.63098520913185e-07	0.000384037202285846	27	significant_association
+AD_bellenguez2022	fine	Skin | cd8-positive, alpha-beta t cell	BP	GO:0002757	immune response-activating signaling pathway	8.38726561214353e-07	0.000665319844683285	27	significant_association
+AD_bellenguez2022	fine	Skin | cd8-positive, alpha-beta t cell	BP	GO:1903037	regulation of leukocyte cell-cell adhesion	1.05723115954237e-06	0.00067091889384559	22	significant_association
+AD_bellenguez2022	fine	Uterus | neutrophil	BP	GO:0006935	chemotaxis	4.04261638246505e-13	7.14723309061949e-10	31	significant_association
+AD_bellenguez2022	fine	Uterus | neutrophil	BP	GO:0042330	taxis	4.33559787116742e-13	7.14723309061949e-10	31	significant_association
+AD_bellenguez2022	fine	Uterus | neutrophil	BP	GO:0060326	cell chemotaxis	2.35341305227685e-11	2.58640094445226e-08	24	significant_association
+AD_bellenguez2022	fine	Uterus | neutrophil	BP	GO:0002274	myeloid leukocyte activation	1.67954820811242e-10	1.11687105242682e-07	21	significant_association
+AD_bellenguez2022	fine	Uterus | neutrophil	BP	GO:0030595	leukocyte chemotaxis	1.69376865700154e-10	1.11687105242682e-07	20	significant_association
+AD_bellenguez2022	fine	Thymus | neutrophil	BP	GO:0042119	neutrophil activation	3.15217630954922e-09	5.77326222666606e-06	9	significant_association
+AD_bellenguez2022	fine	Thymus | neutrophil	BP	GO:0002283	neutrophil activation involved in immune response	4.48060708317118e-09	5.77326222666606e-06	7	significant_association
+AD_bellenguez2022	fine	Thymus | neutrophil	BP	GO:0036230	granulocyte activation	1.25443065382004e-08	1.04327317543855e-05	9	significant_association
+AD_bellenguez2022	fine	Thymus | neutrophil	BP	GO:0002275	myeloid cell activation involved in immune response	1.61936076901599e-08	1.04327317543855e-05	11	significant_association
+AD_bellenguez2022	fine	Thymus | neutrophil	BP	GO:0002444	myeloid leukocyte mediated immunity	5.49064998203994e-08	2.32062206360305e-05	11	significant_association
+AD_bellenguez2022	fine	Fat | natural killer cell	BP	GO:0002443	leukocyte mediated immunity	2.37593938404645e-12	6.80469039590904e-09	28	significant_association
+AD_bellenguez2022	fine	Fat | natural killer cell	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	4.14082828262472e-10	3.66823722128996e-07	24	significant_association
+AD_bellenguez2022	fine	Fat | natural killer cell	BP	GO:0002429	immune response-activating cell surface receptor signaling pathway	4.5757535686631e-10	3.66823722128996e-07	23	significant_association
+AD_bellenguez2022	fine	Fat | natural killer cell	BP	GO:0002757	immune response-activating signaling pathway	5.12323634258374e-10	3.66823722128996e-07	30	significant_association
+AD_bellenguez2022	fine	Fat | natural killer cell	BP	GO:0031341	regulation of cell killing	2.56656905612328e-09	1.22585796151616e-06	13	significant_association
+AD_bellenguez2022	fine	Bladder | regulatory t cell	BP	GO:0007059	chromosome segregation	7.34121842061197e-12	1.55633830516974e-08	28	significant_association
+AD_bellenguez2022	fine	Bladder | regulatory t cell	BP	GO:0044772	mitotic cell cycle phase transition	2.20866882482306e-09	2.34118895431245e-06	25	significant_association
+AD_bellenguez2022	fine	Bladder | regulatory t cell	BP	GO:0000280	nuclear division	4.67088085659281e-09	3.30075580532559e-06	24	significant_association
+AD_bellenguez2022	fine	Bladder | regulatory t cell	BP	GO:1901990	regulation of mitotic cell cycle phase transition	1.03345506609352e-08	4.43433382947148e-06	21	significant_association
+AD_bellenguez2022	fine	Bladder | regulatory t cell	BP	GO:0044770	cell cycle phase transition	1.0761617432492e-08	4.43433382947148e-06	27	significant_association
+AD_bellenguez2022	fine	Muscle | neutrophil	BP	GO:0002274	myeloid leukocyte activation	2.79541730856565e-16	8.37227483915412e-13	26	significant_association
+AD_bellenguez2022	fine	Muscle | neutrophil	BP	GO:0036230	granulocyte activation	4.01883854499872e-13	6.01821072113558e-10	13	significant_association
+AD_bellenguez2022	fine	Muscle | neutrophil	BP	GO:0042119	neutrophil activation	1.36006891676672e-12	1.35780213523877e-09	12	significant_association
+AD_bellenguez2022	fine	Muscle | neutrophil	BP	GO:0043300	regulation of leukocyte degranulation	1.46982799377236e-11	8.75169749242692e-09	11	significant_association
+AD_bellenguez2022	fine	Muscle | neutrophil	BP	GO:0030595	leukocyte chemotaxis	1.75326160115397e-11	8.75169749242692e-09	20	significant_association
+PD_nalls2019	primary	common myeloid progenitor	BP	GO:0000280	nuclear division	2.04173295828901e-09	5.27787969717708e-06	24	descriptive_top_three
+PD_nalls2019	primary	common myeloid progenitor	BP	GO:0048285	organelle fission	2.14193364296782e-08	1.88515590191738e-05	24	descriptive_top_three
+PD_nalls2019	primary	common myeloid progenitor	BP	GO:1901990	regulation of mitotic cell cycle phase transition	2.18780182040702e-08	1.88515590191738e-05	20	descriptive_top_three
+PD_nalls2019	primary	common myeloid progenitor	BP	GO:0098813	nuclear chromosome segregation	3.43096494907596e-08	2.21726109834034e-05	19	descriptive_top_three
+PD_nalls2019	primary	common myeloid progenitor	BP	GO:0045787	positive regulation of cell cycle	5.07445457199376e-08	2.24032990806245e-05	19	descriptive_top_three
+PD_nalls2019	fine	Pancreas | macrophage	BP	GO:0002274	myeloid leukocyte activation	1.96146358572323e-06	0.00237529461777765	15	significant_association
+PD_nalls2019	fine	Pancreas | macrophage	BP	GO:0032640	tumor necrosis factor production	3.89790002544348e-06	0.00237529461777765	12	significant_association
+PD_nalls2019	fine	Pancreas | macrophage	BP	GO:0032680	regulation of tumor necrosis factor production	3.89790002544348e-06	0.00237529461777765	12	significant_association
+PD_nalls2019	fine	Pancreas | macrophage	BP	GO:0002696	positive regulation of leukocyte activation	4.31586371754584e-06	0.00237529461777765	18	significant_association
+PD_nalls2019	fine	Pancreas | macrophage	BP	GO:0001819	positive regulation of cytokine production	4.6559641946841e-06	0.00237529461777765	21	significant_association
+PD_nalls2019	fine	Blood | intermediate monocyte	BP	GO:0032612	interleukin-1 production	7.19624140834571e-06	0.00817306132152045	10	significant_association
+PD_nalls2019	fine	Blood | intermediate monocyte	BP	GO:0032652	regulation of interleukin-1 production	7.19624140834571e-06	0.00817306132152045	10	significant_association
+PD_nalls2019	fine	Blood | intermediate monocyte	BP	GO:0006898	receptor-mediated endocytosis	1.22520111790703e-05	0.00817306132152045	15	significant_association
+PD_nalls2019	fine	Blood | intermediate monocyte	BP	GO:0007040	lysosome organization	1.3178105968269e-05	0.00817306132152045	10	significant_association
+PD_nalls2019	fine	Blood | intermediate monocyte	BP	GO:0080171	lytic vacuole organization	1.3178105968269e-05	0.00817306132152045	10	significant_association
+ALS_vanrheenen2021_EUR	primary	erythroid progenitor cell	BP	GO:0006334	nucleosome assembly	8.01932561617009e-17	1.61348831397342e-13	18	descriptive_top_three
+ALS_vanrheenen2021_EUR	primary	erythroid progenitor cell	BP	GO:0065004	protein-DNA complex assembly	1.82008278245335e-16	1.83100327914807e-13	24	descriptive_top_three
+ALS_vanrheenen2021_EUR	primary	erythroid progenitor cell	BP	GO:0071824	protein-DNA complex organization	1.68760567994574e-15	1.13182087601694e-12	24	descriptive_top_three
+ALS_vanrheenen2021_EUR	primary	erythroid progenitor cell	BP	GO:0034728	nucleosome organization	3.84962266265657e-15	1.93636019931626e-12	18	descriptive_top_three
+ALS_vanrheenen2021_EUR	primary	erythroid progenitor cell	BP	GO:0006260	DNA replication	9.18999972342463e-10	3.69805588870607e-07	20	descriptive_top_three
+ALS_vanrheenen2021_EUR	primary	monocyte	BP	GO:0002250	adaptive immune response	1.07879302948713e-15	3.35828270079342e-12	34	descriptive_top_three
+ALS_vanrheenen2021_EUR	primary	monocyte	BP	GO:0002757	immune response-activating signaling pathway	1.46223212295139e-12	2.27596429937384e-09	33	descriptive_top_three
+ALS_vanrheenen2021_EUR	primary	monocyte	BP	GO:0019884	antigen processing and presentation of exogenous antigen	6.6491855230318e-11	5.32130256633672e-08	11	descriptive_top_three
+ALS_vanrheenen2021_EUR	primary	monocyte	BP	GO:0050867	positive regulation of cell activation	6.83752337466974e-11	5.32130256633672e-08	26	descriptive_top_three
+ALS_vanrheenen2021_EUR	primary	monocyte	BP	GO:0002768	immune response-regulating cell surface receptor signaling pathway	1.66958905294303e-10	1.03948614436233e-07	24	descriptive_top_three
+ALS_vanrheenen2021_EUR	primary	myeloid dendritic cell	BP	GO:0002250	adaptive immune response	1.14343223820687e-21	3.34110900004047e-18	39	descriptive_top_three
+ALS_vanrheenen2021_EUR	primary	myeloid dendritic cell	BP	GO:0050867	positive regulation of cell activation	4.96972939226732e-17	7.26077464210256e-14	32	descriptive_top_three
+ALS_vanrheenen2021_EUR	primary	myeloid dendritic cell	BP	GO:0019882	antigen processing and presentation	3.26969929622513e-16	3.18468711452328e-13	19	descriptive_top_three
+ALS_vanrheenen2021_EUR	primary	myeloid dendritic cell	BP	GO:0002696	positive regulation of leukocyte activation	8.47563478102185e-16	5.0861351533815e-13	30	descriptive_top_three
+ALS_vanrheenen2021_EUR	primary	myeloid dendritic cell	BP	GO:0019884	antigen processing and presentation of exogenous antigen	8.70317445821612e-16	5.0861351533815e-13	14	descriptive_top_three
+ALS_vanrheenen2021_EUR	paper_defaults	erythroid progenitor cell	BP	GO:0065004	protein-DNA complex assembly	1.70830861904547e-13	3.57207332242408e-10	21	significant_association
+ALS_vanrheenen2021_EUR	paper_defaults	erythroid progenitor cell	BP	GO:0006334	nucleosome assembly	4.57989152424377e-13	4.78827658859686e-10	15	significant_association
+ALS_vanrheenen2021_EUR	paper_defaults	erythroid progenitor cell	BP	GO:0071824	protein-DNA complex organization	1.14589901901786e-12	7.98691616255449e-10	21	significant_association
+ALS_vanrheenen2021_EUR	paper_defaults	erythroid progenitor cell	BP	GO:0034728	nucleosome organization	1.04212081115013e-11	5.44768654028733e-09	15	significant_association
+ALS_vanrheenen2021_EUR	paper_defaults	erythroid progenitor cell	BP	GO:0032200	telomere organization	1.63834024897372e-08	6.8515389212081e-06	15	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | macrophage	BP	GO:0002250	adaptive immune response	1.38536041563559e-08	4.38050963423974e-05	27	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | macrophage	BP	GO:0050867	positive regulation of cell activation	7.68934165795174e-08	0.000121568491612217	24	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | macrophage	BP	GO:0002687	positive regulation of leukocyte migration	2.7723582795486e-07	0.000292206562664423	14	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | macrophage	BP	GO:0051251	positive regulation of lymphocyte activation	4.94969579391632e-07	0.000300229501001109	21	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | macrophage	BP	GO:0002696	positive regulation of leukocyte activation	5.40952890610276e-07	0.000300229501001109	22	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | intermediate monocyte	BP	GO:0140105	interleukin-10-mediated signaling pathway	1.61039295514501e-06	0.00489720497659597	5	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | intermediate monocyte	BP	GO:0002757	immune response-activating signaling pathway	8.26684649666773e-06	0.010030588699869	26	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | intermediate monocyte	BP	GO:0032611	interleukin-1 beta production	1.31938029593804e-05	0.010030588699869	10	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | intermediate monocyte	BP	GO:0032651	regulation of interleukin-1 beta production	1.31938029593804e-05	0.010030588699869	10	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | intermediate monocyte	BP	GO:0032612	interleukin-1 production	4.49764047168511e-05	0.0227955411239907	10	significant_association
+ALS_vanrheenen2021_EUR	fine	Fat | intermediate monocyte	BP	GO:0019221	cytokine-mediated signaling pathway	1.55251512105829e-06	0.00185237448735219	26	significant_association
+ALS_vanrheenen2021_EUR	fine	Fat | intermediate monocyte	BP	GO:0032757	positive regulation of interleukin-8 production	1.56983375488213e-06	0.00185237448735219	9	significant_association
+ALS_vanrheenen2021_EUR	fine	Fat | intermediate monocyte	BP	GO:0031349	positive regulation of defense response	2.22984472157395e-06	0.00185237448735219	27	significant_association
+ALS_vanrheenen2021_EUR	fine	Fat | intermediate monocyte	BP	GO:0032637	interleukin-8 production	2.65003503197739e-06	0.00185237448735219	10	significant_association
+ALS_vanrheenen2021_EUR	fine	Fat | intermediate monocyte	BP	GO:0032677	regulation of interleukin-8 production	2.65003503197739e-06	0.00185237448735219	10	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | monocyte	BP	GO:0140105	interleukin-10-mediated signaling pathway	1.44260919292547e-06	0.00449228502676993	5	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | monocyte	BP	GO:0032612	interleukin-1 production	6.05613332031929e-06	0.00551432786756465	11	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | monocyte	BP	GO:0032652	regulation of interleukin-1 production	6.05613332031929e-06	0.00551432786756465	11	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | monocyte	BP	GO:0050867	positive regulation of cell activation	8.51719542480373e-06	0.00551432786756465	21	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | monocyte	BP	GO:1905146	lysosomal protein catabolic process	8.85409098838255e-06	0.00551432786756465	6	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | myeloid dendritic cell	BP	GO:0019884	antigen processing and presentation of exogenous antigen	7.2275560563122e-11	1.95505391323245e-07	11	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | myeloid dendritic cell	BP	GO:0002399	MHC class II protein complex assembly	4.10374089507446e-10	3.70020637372547e-07	7	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | myeloid dendritic cell	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	4.10374089507446e-10	3.70020637372547e-07	7	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | myeloid dendritic cell	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	1.28197718940148e-09	8.66937074332751e-07	9	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | myeloid dendritic cell	BP	GO:0002504	antigen processing and presentation of peptide or polysaccharide antigen via MHC class II	2.33112107806327e-09	1.26113650323223e-06	9	significant_association
+ALS_vanrheenen2021_EUR	fine	Spleen | monocyte	BP	GO:0002250	adaptive immune response	1.32947669167286e-10	4.38195517575374e-07	32	significant_association
+ALS_vanrheenen2021_EUR	fine	Spleen | monocyte	BP	GO:0050867	positive regulation of cell activation	2.33469498223433e-09	3.84757733072218e-06	28	significant_association
+ALS_vanrheenen2021_EUR	fine	Spleen | monocyte	BP	GO:0002696	positive regulation of leukocyte activation	1.55894905494654e-08	1.71276536170127e-05	26	significant_association
+ALS_vanrheenen2021_EUR	fine	Spleen | monocyte	BP	GO:0019884	antigen processing and presentation of exogenous antigen	2.81223415309066e-08	2.31728094214671e-05	10	significant_association
+ALS_vanrheenen2021_EUR	fine	Spleen | monocyte	BP	GO:0051251	positive regulation of lymphocyte activation	4.82668818898259e-08	2.9232078251806e-05	24	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | erythroid progenitor cell	BP	GO:0065004	protein-DNA complex assembly	6.71051076849882e-12	1.4031678016931e-08	20	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | erythroid progenitor cell	BP	GO:0006334	nucleosome assembly	2.09038762420557e-11	2.18550026110692e-08	14	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | erythroid progenitor cell	BP	GO:0071824	protein-DNA complex organization	3.96414964074093e-11	2.76301229959643e-08	20	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | erythroid progenitor cell	BP	GO:0034728	nucleosome organization	3.65876556386089e-10	1.91261969850828e-07	14	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | erythroid progenitor cell	BP	GO:0006260	DNA replication	1.37326699391354e-08	5.74300256854643e-06	19	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | monocyte	BP	GO:0050867	positive regulation of cell activation	6.5891731867538e-07	0.0021223726834534	23	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | monocyte	BP	GO:0140105	interleukin-10-mediated signaling pathway	1.44260919292547e-06	0.00232332210520648	5	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | monocyte	BP	GO:1905146	lysosomal protein catabolic process	8.85409098838255e-06	0.00658173664704886	6	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | monocyte	BP	GO:0032943	mononuclear cell proliferation	9.64613073107538e-06	0.00658173664704886	18	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | monocyte	BP	GO:0070661	leukocyte proliferation	1.15111077393931e-05	0.00658173664704886	19	significant_association
+ALS_vanrheenen2021_EUR	fine	Trachea | monocyte	BP	GO:0002250	adaptive immune response	9.47431282514386e-10	2.0121003841196e-06	30	significant_association
+ALS_vanrheenen2021_EUR	fine	Trachea | monocyte	BP	GO:0019884	antigen processing and presentation of exogenous antigen	1.23479618540632e-09	2.0121003841196e-06	11	significant_association
+ALS_vanrheenen2021_EUR	fine	Trachea | monocyte	BP	GO:0019883	antigen processing and presentation of endogenous antigen	1.92950003509939e-08	1.7442603291497e-05	8	significant_association
+ALS_vanrheenen2021_EUR	fine	Trachea | monocyte	BP	GO:0019882	antigen processing and presentation	2.14085342638809e-08	1.7442603291497e-05	14	significant_association
+ALS_vanrheenen2021_EUR	fine	Trachea | monocyte	BP	GO:0050867	positive regulation of cell activation	7.52452742522035e-08	4.90448697575863e-05	25	significant_association
+ALS_vanrheenen2021_EUR	fine	Thymus | capillary endothelial cell	BP	GO:0001525	angiogenesis	8.94719924951082e-06	0.022367998123777	18	significant_association
+ALS_vanrheenen2021_EUR	fine	Thymus | capillary endothelial cell	BP	GO:0046688	response to copper ion	2.09074024095926e-05	0.0261342530119907	5	significant_association
+ALS_vanrheenen2021_EUR	fine	Thymus | capillary endothelial cell	BP	GO:0002478	antigen processing and presentation of exogenous peptide antigen	5.99535643415931e-05	0.0355011265335059	5	significant_association
+ALS_vanrheenen2021_EUR	fine	Thymus | capillary endothelial cell	BP	GO:0007219	Notch signaling pathway	8.02347770375057e-05	0.0355011265335059	9	significant_association
+ALS_vanrheenen2021_EUR	fine	Thymus | capillary endothelial cell	BP	GO:0002396	MHC protein complex assembly	8.52027036804141e-05	0.0355011265335059	4	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | classical monocyte	BP	GO:0140105	interleukin-10-mediated signaling pathway	1.3640787563494e-06	0.00437050833534349	5	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | classical monocyte	BP	GO:0032612	interleukin-1 production	3.3813406760589e-05	0.0323228245391144	10	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | classical monocyte	BP	GO:0032652	regulation of interleukin-1 production	3.3813406760589e-05	0.0323228245391144	10	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | classical monocyte	BP	GO:0001959	regulation of cytokine-mediated signaling pathway	5.66508288061828e-05	0.0323228245391144	12	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | classical monocyte	BP	GO:0032611	interleukin-1 beta production	6.40540126317739e-05	0.0323228245391144	9	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | intermediate monocyte	BP	GO:0002250	adaptive immune response	6.56135007057151e-09	2.032050116856e-05	28	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | intermediate monocyte	BP	GO:0050867	positive regulation of cell activation	3.35626847827771e-08	5.19718173861303e-05	25	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | intermediate monocyte	BP	GO:0071677	positive regulation of mononuclear cell migration	1.13362230383183e-07	0.000117027609165572	12	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | intermediate monocyte	BP	GO:0002696	positive regulation of leukocyte activation	2.32834245207278e-07	0.000180271914351735	23	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | intermediate monocyte	BP	GO:0002687	positive regulation of leukocyte migration	4.03653534007229e-07	0.000250022998964078	14	significant_association
+ALS_vanrheenen2021_EUR	fine	Spleen | classical monocyte	BP	GO:0140105	interleukin-10-mediated signaling pathway	1.66962443925923e-06	0.0054713592874525	5	significant_association
+ALS_vanrheenen2021_EUR	fine	Spleen | classical monocyte	BP	GO:0032943	mononuclear cell proliferation	3.80853008572716e-06	0.00624027654546396	19	significant_association
+ALS_vanrheenen2021_EUR	fine	Spleen | classical monocyte	BP	GO:0032944	regulation of mononuclear cell proliferation	1.28732134187895e-05	0.00955011219775666	16	significant_association
+ALS_vanrheenen2021_EUR	fine	Spleen | classical monocyte	BP	GO:0050867	positive regulation of cell activation	1.34028545456635e-05	0.00955011219775666	21	significant_association
+ALS_vanrheenen2021_EUR	fine	Spleen | classical monocyte	BP	GO:0019221	cytokine-mediated signaling pathway	1.73414622640358e-05	0.00955011219775666	24	significant_association
+ALS_vanrheenen2021_EUR	fine	Trachea | macrophage	BP	GO:0002250	adaptive immune response	6.05316306766993e-09	1.91764205983783e-05	29	significant_association
+ALS_vanrheenen2021_EUR	fine	Trachea | macrophage	BP	GO:0019884	antigen processing and presentation of exogenous antigen	2.2984115436197e-08	3.64068388509361e-05	10	significant_association
+ALS_vanrheenen2021_EUR	fine	Trachea | macrophage	BP	GO:0002399	MHC class II protein complex assembly	1.3998806622221e-07	9.22701569299872e-05	6	significant_association
+ALS_vanrheenen2021_EUR	fine	Trachea | macrophage	BP	GO:0002503	peptide antigen assembly with MHC class II protein complex	1.3998806622221e-07	9.22701569299872e-05	6	significant_association
+ALS_vanrheenen2021_EUR	fine	Trachea | macrophage	BP	GO:0002396	MHC protein complex assembly	1.74754085094673e-07	9.22701569299872e-05	7	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | non-classical monocyte	BP	GO:0140105	interleukin-10-mediated signaling pathway	7.18165062079348e-07	0.00209776014633377	5	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | non-classical monocyte	BP	GO:0071677	positive regulation of mononuclear cell migration	2.25684962213066e-06	0.00329612887312182	10	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | non-classical monocyte	BP	GO:0035751	regulation of lysosomal lumen pH	5.04067450728737e-06	0.00490793674526214	6	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | non-classical monocyte	BP	GO:0002250	adaptive immune response	6.7980613190261e-06	0.00496428427821881	21	significant_association
+ALS_vanrheenen2021_EUR	fine	Bone_Marrow | non-classical monocyte	BP	GO:0002495	antigen processing and presentation of peptide antigen via MHC class II	1.81473269841209e-05	0.00848546217596218	6	significant_association
+ALS_vanrheenen2021_EUR	fine	Trachea | endothelial cell	BP	GO:0001525	angiogenesis	6.91135027413626e-08	0.000194416283211453	25	significant_association
+ALS_vanrheenen2021_EUR	fine	Trachea | endothelial cell	BP	GO:0003170	heart valve development	1.21112308347801e-06	0.00170344461691182	9	significant_association
+ALS_vanrheenen2021_EUR	fine	Trachea | endothelial cell	BP	GO:0007389	pattern specification process	6.69254177042615e-06	0.00474685318928155	18	significant_association
+ALS_vanrheenen2021_EUR	fine	Trachea | endothelial cell	BP	GO:0003002	regionalization	6.74988011273594e-06	0.00474685318928155	17	significant_association
+ALS_vanrheenen2021_EUR	fine	Trachea | endothelial cell	BP	GO:0002009	morphogenesis of an epithelium	1.07748970452636e-05	0.00484152555564516	20	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | macrophage	BP	GO:0050867	positive regulation of cell activation	8.30374663919041e-07	0.0027169859003431	24	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | macrophage	BP	GO:0140105	interleukin-10-mediated signaling pathway	2.20813130206642e-06	0.00361250281018066	5	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | macrophage	BP	GO:0051251	positive regulation of lymphocyte activation	3.93942896603074e-06	0.00376416872963166	21	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | macrophage	BP	GO:0002696	positive regulation of leukocyte activation	4.60167326360838e-06	0.00376416872963166	22	significant_association
+ALS_vanrheenen2021_EUR	fine	Blood | macrophage	BP	GO:0050870	positive regulation of T cell activation	5.76275774423608e-06	0.00377114866782809	18	significant_association
