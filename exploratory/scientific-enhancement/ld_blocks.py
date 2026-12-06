@@ -51,7 +51,7 @@ def deleted_slopes(x, y, membership, selected=None):
     indicator = sparse.csr_matrix((np.ones(len(x)), (codes, np.arange(len(x)))),
                                   shape=(len(occupied), len(x)))
     if selected is not None:
-        take = np.isin(occupied, selected)
+        take = np.isin(occupied, tuple(selected))
         occupied, counts, indicator = occupied[take], counts[take], indicator[take]
     kept = (len(x) - counts)[:, None]
     sx = xc.sum(axis=0) - indicator @ xc
@@ -77,6 +77,8 @@ def validation(trait, cfg):
     anchors = {"first_chr1": 0, **{name: int(ids[gene]) for name, gene in (("HTT", "3064"), ("APOE", "348"))
                                    if gene in ids}}
     occupied, _, slopes = deleted_slopes(x, y, ids.to_numpy(), selected=set(anchors.values()))
+    require(len(occupied) > 0 and set(occupied) == set(anchors.values()).intersection(ids),
+            "Direct-refit selection lost an occupied block")
     checks = {}
     for name, block in anchors.items():
         if block not in occupied:
@@ -85,14 +87,11 @@ def validation(trait, cfg):
         keep = ids.ne(block).to_numpy()
         dx = x.to_numpy()[keep]
         dy = y[keep]
-        direct = np.linalg.lstsq(np.column_stack((np.ones(len(dx)), dx[:, 0])), dy, rcond=None)[0][1]
-        # Independent centered dot products across all labels plus an explicit intercept refit.
-        ref_x, ref_y = dx - dx.mean(0), dy - dy.mean()
-        refit = (ref_x.T @ ref_y) / np.einsum("ij,ij->j", ref_x, ref_x)
+        refit = np.array([np.linalg.lstsq(np.column_stack((np.ones(len(dx)), column)), dy, rcond=None)[0][1]
+                          for column in dx.T])
         expected = slopes[np.flatnonzero(occupied == block)[0]]
         delta = float(np.max(np.abs(expected - refit)))
-        require(delta <= EPS and abs(direct - expected[0]) <= EPS,
-                f"Block deletion differs from direct refit: {trait}/{name}/{delta}")
+        require(delta <= EPS, f"Block deletion differs from direct refit: {trait}/{name}/{delta}")
         checks[name] = {"status": "passed", "block": block, "labels": len(refit),
                         "genes_retained": int(keep.sum()), "max_beta_delta": delta}
     return {"passed": True, "genes": len(x), "labels": len(x.columns), "baseline_delta": deltas,

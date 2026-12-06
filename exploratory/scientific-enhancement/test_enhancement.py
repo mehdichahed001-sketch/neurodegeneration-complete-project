@@ -21,6 +21,9 @@ def test_block_deletion_matches_all_direct_refits():
         assert sizes[i] == (~keep).sum()
         direct = [sm.OLS(y[keep], sm.add_constant(column[keep])).fit().params[1] for column in x.T]
         np.testing.assert_allclose(fit[i], direct, atol=1e-10, rtol=0)
+    selected, _, subset = deleted_slopes(x, y, ids, selected={3, 40, 50})
+    np.testing.assert_array_equal(selected, [3, 40])
+    np.testing.assert_allclose(subset, fit[[1, 3]], atol=1e-10, rtol=0)
 
 
 def test_block_deletion_flags_constant():

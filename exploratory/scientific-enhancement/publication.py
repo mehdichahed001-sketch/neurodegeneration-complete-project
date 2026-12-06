@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-from common import load, sha, tsv
+from common import load, require, sha, tsv
 
 NAMES = dict(zip(["AD_bellenguez2022", "PD_nalls2019", "ALS_vanrheenen2021_EUR", "lbd", "ftd", "hd"],
                  ["AD", "PD", "ALS", "LBD", "FTD", "HD"], strict=True))
@@ -29,6 +29,11 @@ def publish(i, o, cfg):
     traits = cfg["endpoints"]
     alpha = cfg["shared"]["alpha"]
     ld_qc = [load(path) for path in i.ld_qc]
+    for status, path in zip(ld_qc, i.ld_gate, strict=True):
+        if status["passed"]:
+            gate = load(path)
+            require(gate["passed"] and any(row["status"] == "passed" for row in gate["direct_refits"].values()),
+                    "LD publication requires executed direct-refit evidence for each accepted endpoint")
     magma = tsv(i.magma)
     controls = tsv(i.control)
     cg = load(i.control_qc)
