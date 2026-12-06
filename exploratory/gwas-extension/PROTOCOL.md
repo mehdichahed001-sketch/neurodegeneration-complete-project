@@ -12,7 +12,7 @@ recorded before viewing extension outcomes.
 | Candidate | Frozen phenotype | Eligibility decision |
 | --- | --- | --- |
 | LBD GCST90001390 | Lewy body dementia case-control susceptibility | Candidate pending full intake, including the sample-size decision and LD gate. |
-| Sporadic FTD UCL 25600692 v1 | Discovery case-control susceptibility after excluding known Mendelian carriers | Held for artifact-level MAF confirmation. The discovery release, nominal N and GRCh37 overlap are documented in the [FTD evidence](FTD_EVIDENCE.md). |
+| Sporadic FTD UCL 25600692 v1 | Discovery case-control susceptibility after excluding known Mendelian carriers | Candidate under the [approved FTD frequency provenance amendment](FTD_AMENDMENT.md), pending remaining admission QC. |
 | HD GCST90565350 | CAG-adjusted age at estimated Total Functional Capacity score 6 in European-ancestry HTT expansion carriers | Separate clinical modifier endpoint, pending full intake including the sample-size decision and LD gate. |
 | Ataxias and 5q SMA | Separate molecularly defined subtypes, with susceptibility and within-disease modifiers specified separately | Held. Admission of a named dataset requires a dated, approved amendment before any scoring. |
 
@@ -38,7 +38,8 @@ bounded by tissue coverage, GWAS power, and the common SNP analysis.
    prevents a gate pass. Accept a frequency-free file only after the publisher
    verifies that the exact public artifact was already restricted to the
    required study MAF threshold, documented and approved before scoring.
-   EUR reference frequencies are a matching diagnostic. Require finite valid
+   The [FTD amendment](FTD_AMENDMENT.md) accepts published filtering for
+   the exact verified UCL file. EUR reference frequencies are a matching diagnostic. Require finite valid
    p in (0, 1], floor positive p below 1e-300, and log zero or invalid values,
    technical exclusions and ambiguous or conflicting duplicate records.
 3. Use verified per-SNP study N when available. For these headers without
