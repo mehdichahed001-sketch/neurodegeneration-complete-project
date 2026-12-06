@@ -30,9 +30,12 @@ atlas:
     - "Trachea_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
     - "Uterus_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
     - "Vasculature_TSP1_30_version2d_10X_smartseq_scvi_Nov122024.h5ad"
-  counts_layer: "AUTO"               # must be the DecontX-corrected counts
-  cols: {cell_type: AUTO, tissue: AUTO, donor: AUTO, assay: AUTO, sex: AUTO, gene_symbol: AUTO}
+  counts_layer: decontXcounts
+  cols: {cell_type: cell_ontology_class, tissue: tissue, donor: donor, assay: assay, sex: sex,
+         gene_symbol: gene_symbol, ensembl_id: ensembl_id}
   droplet_assays: "AUTO"             # exact obs values for 10x 3' and 5'
+  expected_droplet_cells: 1093048
+  g1_cells: 20000
   chunk_cells: 50000
   qc: {max_pct_mito: 10, min_cells_per_group: 20, min_donors_per_group: 2,
        gene_min_cells: 10, gene_min_mean_log: 0.01}
@@ -40,6 +43,7 @@ atlas:
 genes:
   universe: protein_coding_autosomal
   id_space: entrez
+  annotation: ref/gencode.v41.annotation.gtf.gz
   mapping: hgnc_complete_set         # dated file; record date and md5 in inputs.tsv
   regions_grch37:
     MHC:  {chr: 6,  start: 25000000, end: 34000000}

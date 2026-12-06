@@ -254,3 +254,94 @@ target still needs a documented source.
 The Ear file settles neither the full atlas' droplet cell count nor its
 total stored nnz. Atlas-wide schema fields, exact assay values, and
 control cell types remain pending in config.
+
+### M2 review source checks
+
+The [consortium reference tree](https://github.com/czbiohub-sf/tabula-sapiens/blob/master/README.md)
+identifies `gencode_v41_cellranger.tar.gz` for TS2. The
+[GENCODE v41 release](https://www.gencodegenes.org/human/release_41.html)
+identifies GRCh38, and the [official checksum ledger](https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_41/MD5SUMS)
+reports `707dc0ded2f7d583105797c742cb994a` for the comprehensive GTF.
+The [consortium H5AD documentation](https://tabula-sapiens.sf.czbiohub.org/organs)
+identifies `layers/decontXcounts`. Ear's sampled `obs.total_counts` match
+its raw layer. Corrected totals will be computed directly.
+
+The first three checksum-verified tissue files share exactly 61,806
+versioned feature IDs with the same symbols. GENCODE matches all 61,806
+exactly and there are no duplicate stable IDs after version stripping.
+No features required zero-filling. The inspection is a three-tissue
+checkpoint and will be repeated across all 28 inputs.
+
+| Tissue | Total cells | Droplet cells | Assays observed |
+| --- | ---: | ---: | --- |
+| Ear | 3,055 | 3,055 | `10X_3Prime_v3.1` |
+| Kidney | 11,376 | 11,024 | `10X_3Prime_v3.1`, `SS2` |
+| Testis | 7,513 | 7,513 | `10X_3Prime_v3.1` |
+
+The checked corrected layers hold 73,137,431 stored entries across these
+three tissues. In each tissue, raw row sums matched all 32 sampled
+`obs.total_counts` entries. The corrected row sums matched 2/32 in Ear
+and 0/32 in Kidney and Testis in this independently seeded review sample.
+
+The dated HGNC file includes 42,009 complete Ensembl–Entrez pairs with
+zero duplicate pairs. Eight pairs involve nonunique Ensembl or Entrez
+IDs, affecting four of the audited atlas features. Of the 61,806
+features, 41,686 have an unambiguous Entrez match and 20,120 lack one.
+GENCODE classifies 19,085 features as autosomal protein-coding, of
+which 18,519 have an unambiguous Entrez match (97.03%). These figures
+audit mapping coverage. The M2 audit retains all expression features.
+
+### MAGMA and sample sizes
+
+The [official MAGMA v1.10 manual](https://github.com/cadeleeuw/MAGMA/blob/main/documentation/manual_v1.10.pdf)
+allows the PLINK BIM directly with `--snp-loc` (page 5). Page 8
+recommends `ncol` when per-SNP sample sizes are available and describes
+total cases plus controls for a constant case–control `N`.
+
+| Trait | Planned sample-size source | Evidence and remaining checks |
+| --- | --- | --- |
+| AD | Per-variant `n_cas + n_con` via `ncol` | Harmonised header verified from the prefix. Stage I paper reports 39,106 clinical cases, 46,828 proxy cases and 401,577 controls. Their sum is the 487,511 participants in the accession metadata. Verify per-variant completeness and range on the complete payload. |
+| PD | Per-variant `N_cases + N_controls` via `ncol` | Public harmonised header verified from the prefix. Catalog reports 482,730 participants. Establish the public cohort counts and per-variant range from the complete payload. |
+| ALS | Original EUR per-variant `N_effective` via `ncol` is the review's preferred candidate | The submitter defines the field as the sum of `4 × Ncases × Ncontrols / (Ncases + Ncontrols)` across strata. It is an effective information measure. The MAGMA manual documents per-variant N but does not explicitly endorse this effective-size scale. Record that distinction before M4. The paper confirms 27,205 cases and 110,881 controls in the European analysis. No join is needed if using the original release directly. |
+
+[AD Stage I paper](https://www.nature.com/articles/s41588-022-01024-z)
+and [ALS European analysis](https://www.nature.com/articles/s41588-021-00973-1)
+independently corroborate the cohort counts above.
+
+### R warning investigation
+
+In a fresh R 4.5.3 process, loading the example via the package reproduced
+stack-imbalance warnings during lazy data/SingleCellExperiment loading.
+In a separate process that loaded the SingleCellExperiment 1.32.0
+namespace before the example, the stack warning did not occur. Both
+reproduced the tracked TSV byte-for-byte (SHA-256
+`64d6798994e5e7bee99708a6e57ad0e5041310247eef6425114c66f65a529698`).
+The sandbox also emitted a separate `timedatectl` warning during
+`sessionInfo()`. Session records are in
+`logs/m2_package_fresh_session.txt` and `logs/m2_package_session.txt`.
+The stack warning remains reproducible. The installed calc_specificity
+formals and body match the pinned local source checkout exactly.
+
+### M3 fixture checks
+
+The verified Ear fixture retained 3,006 of 3,055 droplet cells. The
+mitochondrial filter removed 49 cells, and all droplet libraries had
+positive corrected totals. The eligible corrected library counts had
+median 11,354.5, quartiles 6,243.25 and 18,586.75, minimum 2,526 and
+maximum 248,059. Both streaming passes covered 61,806 measured genes.
+The second pass returned 24 base groups. The fixture median is local to
+Ear. The production target remains the median of eligible cells from
+all 28 tissues.
+
+The small package comparison exercises identical named axes and
+missingness, a constant-expression gene, unequal group sizes, expression
+and detection filters, and rejection of a numerical mismatch. An isolated
+Snakemake run used 250 sampled cells from five synthetic tissues with
+1,300 genes and three scored groups to verify the end-to-end M3 path. The
+package comparison covered 3,900 finite values. Maximum absolute
+difference was `6.661338147750939e-16` and each group had Spearman 1.0.
+The fixture's scran comparison had median Spearman 0.9999436. Zarr 3
+requires local socket pairs for asynchronous I/O. The managed sandbox
+blocked socket pairs, and the isolated workflow completed with authorized
+execution outside that sandbox. The synthetic fixture outputs are
+software checks. The production TS2 G1 flag was not generated.

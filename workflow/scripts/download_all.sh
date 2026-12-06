@@ -6,6 +6,7 @@ python3 - "$@" <<'PY'
 import csv
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -27,7 +28,7 @@ unknown = set(keys) - manifest.keys()
 if unknown:
     sys.exit("Unknown input keys: " + ", ".join(sorted(unknown)))
 
-qc_path = Path("logs/download_all.qc.json")
+qc_path = Path(os.environ.get("TS2_DOWNLOAD_QC", "logs/download_all.qc.json"))
 qc_path.parent.mkdir(exist_ok=True)
 qc = {"files_requested": len(keys), "files_verified": 0, "files": []}
 try:
@@ -53,7 +54,8 @@ try:
             ):
                 subprocess.run([
                     "curl", "--fail", "--location", "--silent", "--show-error",
-                    "--retry", "3", "--connect-timeout", "20", "--continue-at", "-",
+                    "--retry", "3", "--connect-timeout", "20",
+                    "--speed-limit", "1", "--speed-time", "120", "--continue-at", "-",
                     "--output", str(partial), row["source_url"],
                 ], check=True)
             with output.open("rb") as handle:
@@ -72,7 +74,9 @@ try:
         except (OSError, ValueError, subprocess.CalledProcessError) as error:
             result["status"] = "failed"
             result["error"] = str(error)
-            sys.exit(result["error"])
+            print(result["error"], file=sys.stderr, flush=True)
 finally:
     qc_path.write_text(json.dumps(qc, indent=2) + "\n")
+if qc["files_verified"] != qc["files_requested"]:
+    sys.exit(1)
 PY
