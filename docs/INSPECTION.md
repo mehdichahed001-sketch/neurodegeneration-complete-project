@@ -688,3 +688,13 @@ exact EUR reference rsID, and one disagreed on chromosome.
 The 612,460 unmatched variants were 7.1773% of eligible variants
 and 2.9025% of all release rows. The accepted table SHA-256 is
 `e264847735fa2a6ddc753a315900d46dbdb2c28f60165c1d3bda8ce80a83891b`.
+
+## Atlas acquisition at 25 tissues
+
+Checksum and H5AD metadata inspection covered 25 tissue files.
+All 25 contain the same 61,806 genes. Their aggregate is 951,132
+droplet cells and 3,055,756,620 stored entries in the corrected
+layer. Bladder has 64,214 droplet cells and 260,140,721 corrected
+stored entries. Lymph Node has 126,119 droplet cells and
+318,061,656 corrected stored entries. The full-atlas checks and
+global normalization still require Eye, Spleen and Vasculature.

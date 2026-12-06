@@ -452,3 +452,12 @@ remains alongside the verified file. The full release passed the
 6 December common-variant input QC. The workflow issued the AD
 primary MAGMA input, and the production runner advanced to waiting
 for the full atlas. [AD audit](INSPECTION.md#full-ad-payload-and-input-qc)
+
+### Bladder and Lymph Node verified
+
+The staged Bladder and Lymph Node copies passed publisher MD5.
+The superseded sequential downloads were stopped after the verified
+copies were present. Both original partials were kept, and the
+main queue continued its other transfers. Partial atlas inspection
+reverified 25 tissues and both annotation inputs. Eye, Spleen and
+Vasculature are the remaining atlas transfers.

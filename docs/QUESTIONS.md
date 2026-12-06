@@ -33,8 +33,8 @@ since passed its publisher MD5 and ZIP CRC checks. The seismic archive
 is still required for the LDL control. Independent atlas and GWAS work
 may continue under the 6 December authorization.
 
-Can the seismic archive be acquired from another connection or provided
-with the publisher checksum?
+The resumed range transfer is now progressing. The complete archive
+remains an input to G2 and will be checked against the publisher MD5.
 
 | Local path | Bytes | Publisher MD5 |
 | --- | ---: | --- |
