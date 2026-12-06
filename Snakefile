@@ -568,7 +568,6 @@ rule disease_associations:
     output:
         associations="data/associations/track_a/{trait}.{variant}.tsv",
         influence="data/associations/influence/{trait}.{variant}.tsv",
-        go="results/influential/{trait}.{variant}.go.tsv",
     log:
         "logs/disease_associations/{trait}.{variant}.qc.json",
     resources:
@@ -608,3 +607,24 @@ rule disease_gene_tables:
         "logs/disease_gene_tables.qc.json",
     script:
         "workflow/scripts/disease_gene_tables.py"
+
+
+
+rule disease_go:
+    input:
+        gate=rules.mark_gates_passed.output[0],
+        specificity=expand("data/spec/{variant}.disease.tsv", variant=variants_m3),
+        influence=expand("data/associations/influence/{trait}.{variant}.tsv", trait=disease_traits, variant=variants_m3),
+    output:
+        "results/influential/go.tsv",
+    params:
+        traits=[trait for trait in disease_traits for variant in variants_m3],
+        variants=variants_m3 * len(disease_traits),
+        specificity_variants=variants_m3,
+    threads: 6
+    resources:
+        mem_mb=14000,
+    log:
+        "logs/disease_go.qc.json",
+    script:
+        "workflow/scripts/disease_go.R"

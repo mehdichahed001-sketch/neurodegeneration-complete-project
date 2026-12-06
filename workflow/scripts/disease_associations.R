@@ -42,10 +42,6 @@ setorder(result, p, cell_type)
 targets <- result[fdr < threshold, cell_type]
 fallback <- !length(targets) && variant == "primary"
 if (fallback) targets <- head(result$cell_type, 3L)
-go_template <- data.table(cell_type = character(), ontology = character(), term_id = character(),
-                          description = character(), p = numeric(), fdr = numeric(), count = integer(),
-                          reason = character())
-go <- list(go_template)
 influence <- list(data.table(cell_type = character(), gene = character(), specificity = numeric(),
                              zstat = numeric(), dfbetas = numeric(), is_influential = logical(),
                              descriptive_fallback = logical()))
@@ -58,20 +54,7 @@ for (label in targets) {
   flagged <- inf[is_influential == TRUE, gene]
   result[cell_type == label, `:=`(n_influential = length(flagged),
                                   top_influential = paste(head(flagged, 5L), collapse = "|"))]
-  if (length(flagged)) {
-    enriched <- suppressMessages(clusterProfiler::enrichGO(
-      gene = flagged, universe = rownames(mat), OrgDb = org.Hs.eg.db::org.Hs.eg.db,
-      keyType = "ENTREZID", ont = "BP", pAdjustMethod = "BH",
-      pvalueCutoff = threshold, qvalueCutoff = 0.2
-    ))
-    terms <- as.data.table(as.data.frame(enriched))
-    if (nrow(terms)) {
-      go[[length(go) + 1L]] <- head(terms[order(p.adjust),
-        .(cell_type = label, ontology = "BP", term_id = ID, description = Description,
-          p = pvalue, fdr = p.adjust, count = Count,
-          reason = if (fallback) "descriptive_top_three" else "significant_association")], 5L)
-    }
-  }
+
 }
 provenance <- jsonlite::read_json(snakemake@input[["provenance"]])
 result[, `:=`(config_sha256 = provenance$config_sha256, git_commit = provenance$git_commit,
@@ -82,7 +65,6 @@ setcolorder(result, c("trait", "trait_role", "accession", "atlas_release", "spec
                      "config_sha256", "git_commit", "inputs_digest", "utc"))
 fwrite(result, snakemake@output[["associations"]], sep = "\t", na = "NA")
 fwrite(rbindlist(influence, use.names = TRUE), snakemake@output[["influence"]], sep = "\t")
-fwrite(rbindlist(go), snakemake@output[["go"]], sep = "\t")
 jsonlite::write_json(list(genes = list(input = nrow(z), output = nrow(mat)),
                           groups = list(input = ncol(mat), output = nrow(result)),
                           significant = sum(result$fdr < threshold), influence_tests = length(targets),
