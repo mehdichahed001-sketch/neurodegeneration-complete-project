@@ -43,7 +43,7 @@ See the [FTD evidence and N justification](FTD_EVIDENCE.md).
 | HD original | `GCST90565350.tsv` | `895b0d13f03654964f1728345df6e039` | [Open GWAS Catalog directory, original metadata and checksum](https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90565001-GCST90566000/GCST90565350/) |
 | HD harmonized | `GCST90565350.h.tsv.gz` | `8a7aa92cda2b185df9c8e43cdec7cc0d` | [Open file, harmonized metadata and checksum](https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90565001-GCST90566000/GCST90565350/harmonised/) |
 
-## Reference matching checks
+## Initial reference matching checks
 
 | Release | Scope and denominator | Unique exact reference matches |
 | --- | --- | --- |
@@ -53,11 +53,10 @@ See the [FTD evidence and N justification](FTD_EVIDENCE.md).
 
 The UCL file's byte length and locally computed MD5 match the deposit. The
 EBI directories, original and harmonized headers, sidecar metadata and published
-digests were accessible. EBI transfers did not complete during this audit.
+digests were accessible. The initial audit ended before the EBI transfers completed.
 The EBI overlap counts are ordered-prefix checks from the harmonized files.
 They cannot establish full-release SNP coverage, completeness of harmonization,
-or the input gate. Full EBI checksums and the original-to-harmonized ledger
-remain pending. The FTD overlap uses the GRCh37 coordinate/allele keys across
+or the input gate. The complete harmonized-file verification is recorded below. The FTD overlap uses the GRCh37 coordinate/allele keys across
 the complete file and cannot certify the MAF-restricted denominator while
 study EAF is absent from the public file.
 
@@ -68,6 +67,36 @@ The exact-match diagnostic excludes complementary-only allele pairs. The
 [intake script](inspect_ld.py) takes the source and the frozen BIM and emits
 JSON counts. `--rows 100000` reproduces the prefix scope from the harmonized
 files. See [observed counts and checksum status](intake.qc.json).
+
+## Complete harmonized file verification
+
+Both EBI transfers finished on 6 December 2026. The local byte lengths,
+publisher MD5s and gzip integrity checks passed. Each file was then scanned
+to EOF and compared with the checksummed EUR BIM and gene locations.
+
+| File | Bytes | Rows | Autosomal biallelic SNVs | Eligible at study MAF >1% | Exact EUR LD matches | Technical loss in harmonized eligible rows |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| LBD | 391,918,252 | 7,654,310 | 7,248,250 | 7,126,421 | 6,969,721 | 2.20% |
+| HD | 406,505,151 | 14,770,928 | 14,040,609 | 8,065,590 | 7,875,161 | 2.36% |
+
+Both files had complete in-range study frequency values and no zero or invalid
+p-values within the autosomal biallelic SNVs with usable positions. The
+reference matching used unique same-chromosome rsIDs and exact unordered
+allele pairs. The records provide counts by chromosome, study MAF and loss
+reason, plus gene-window support. The technical loss check here applies to
+the harmonized eligible denominators. [LBD full QC](lbd.full.qc.json) ·
+[HD full QC](hd.full.qc.json)
+
+The HD Catalog log counts 15,109,981 input records and 339,053 failed
+harmonizations. The difference agrees with the verified file and all four
+success code counts agree independently. If every missing row had been an
+otherwise eligible technical loss, the combined loss would be at most
+6.30%. The original HD file's checksum and the study MAF
+eligibility of the omitted rows were outside this two-file verification.
+The LBD legacy harmonized release retained records with failed harmonization
+codes and its original-to-harmonized eligible row counts still require
+reconciliation. These checks do not authorize gene scoring or enrichment.
+[HD Catalog harmonization log](https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90565001-GCST90566000/GCST90565350/harmonised/GCST90565350.running.log)
 
 ## Ataxias and spinal muscular atrophy
 
@@ -86,9 +115,10 @@ genome-wide payload eligible for this protocol was identified.
 
 ## Decision
 
-LBD and HD are plausible candidates for separate analyses after full file and
-sample-size QC. FTD also needs frequency confirmation and coordinate/allele
-coverage. Ataxias and 5q SMA remain gated pending a named eligible dataset.
+LBD and HD passed the checks on their complete harmonized files. Remaining
+source-to-harmonized checks and analysis gates are separate. FTD has
+verified discovery identity and nominal N, with artifact-level MAF confirmation
+still required. Ataxias and 5q SMA remain gated pending a named eligible dataset.
 Ancestry metadata establish a plausible LD population for the three named
 files. The frozen threshold is applied only to independently eligible variants
 over the complete release, after resolving harmonization and identifiers.

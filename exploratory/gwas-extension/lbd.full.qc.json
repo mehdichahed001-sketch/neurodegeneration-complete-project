@@ -1,0 +1,216 @@
+{
+  "autosomal_biallelic_snv_rows": 7248250,
+  "autosomal_biallelic_snv_rows_without_usable_position": 0,
+  "autosomal_gene_windows_with_exact_common_snp": 18123,
+  "autosomal_rows": 7654310,
+  "by_chromosome": [
+    {
+      "eligible": 553156,
+      "exact": 540199,
+      "group": 1
+    },
+    {
+      "eligible": 601125,
+      "exact": 591269,
+      "group": 2
+    },
+    {
+      "eligible": 509670,
+      "exact": 500164,
+      "group": 3
+    },
+    {
+      "eligible": 522750,
+      "exact": 513700,
+      "group": 4
+    },
+    {
+      "eligible": 468655,
+      "exact": 450468,
+      "group": 5
+    },
+    {
+      "eligible": 466328,
+      "exact": 455473,
+      "group": 6
+    },
+    {
+      "eligible": 423723,
+      "exact": 413697,
+      "group": 7
+    },
+    {
+      "eligible": 391224,
+      "exact": 383972,
+      "group": 8
+    },
+    {
+      "eligible": 313475,
+      "exact": 305838,
+      "group": 9
+    },
+    {
+      "eligible": 364699,
+      "exact": 355224,
+      "group": 10
+    },
+    {
+      "eligible": 355168,
+      "exact": 348689,
+      "group": 11
+    },
+    {
+      "eligible": 336082,
+      "exact": 329647,
+      "group": 12
+    },
+    {
+      "eligible": 266099,
+      "exact": 261721,
+      "group": 13
+    },
+    {
+      "eligible": 226846,
+      "exact": 223256,
+      "group": 14
+    },
+    {
+      "eligible": 204575,
+      "exact": 199414,
+      "group": 15
+    },
+    {
+      "eligible": 217614,
+      "exact": 213333,
+      "group": 16
+    },
+    {
+      "eligible": 188442,
+      "exact": 182959,
+      "group": 17
+    },
+    {
+      "eligible": 206416,
+      "exact": 202342,
+      "group": 18
+    },
+    {
+      "eligible": 154166,
+      "exact": 150008,
+      "group": 19
+    },
+    {
+      "eligible": 162871,
+      "exact": 159044,
+      "group": 20
+    },
+    {
+      "eligible": 98171,
+      "exact": 96304,
+      "group": 21
+    },
+    {
+      "eligible": 95166,
+      "exact": 93000,
+      "group": 22
+    }
+  ],
+  "by_study_maf_bin": [
+    {
+      "eligible": 0,
+      "exact": 0,
+      "group": "(-0.001, 0.01]"
+    },
+    {
+      "eligible": 845121,
+      "exact": 822584,
+      "group": "(0.01, 0.02]"
+    },
+    {
+      "eligible": 1184398,
+      "exact": 1155655,
+      "group": "(0.02, 0.05]"
+    },
+    {
+      "eligible": 999083,
+      "exact": 977969,
+      "group": "(0.05, 0.1]"
+    },
+    {
+      "eligible": 1295579,
+      "exact": 1268096,
+      "group": "(0.1, 0.2]"
+    },
+    {
+      "eligible": 2802240,
+      "exact": 2745417,
+      "group": "(0.2, 0.5]"
+    }
+  ],
+  "eligible_before_technical_checks": 7126421,
+  "eligible_p_to_floor": 0,
+  "exact_ld_matches": 6969721,
+  "exceeds_twenty_percent_harmonized_eligible_loss": false,
+  "gene_windows_with_exact_common_snp": 18123,
+  "harmonization_code_counts": {
+    "5": 897397,
+    "6": 215396,
+    "10": 5272070,
+    "11": 1223333,
+    "12": 119,
+    "13": 24,
+    "15": 45969,
+    "16": 2
+  },
+  "header": [
+    "hm_variant_id",
+    "hm_rsid",
+    "hm_chrom",
+    "hm_pos",
+    "hm_other_allele",
+    "hm_effect_allele",
+    "hm_beta",
+    "hm_odds_ratio",
+    "hm_ci_lower",
+    "hm_ci_upper",
+    "hm_effect_allele_frequency",
+    "hm_code",
+    "variant_id",
+    "p_value",
+    "chromosome",
+    "base_pair_location",
+    "effect_allele",
+    "other_allele",
+    "effect_allele_frequency",
+    "odds_ratio",
+    "beta",
+    "standard_error",
+    "ci_lower",
+    "ci_upper"
+  ],
+  "invalid_or_zero_p_autosomal_snv": 0,
+  "maf_at_or_below_1pct": 121829,
+  "min_positive_p_autosomal_snv": 4.65376e-63,
+  "mutually_exclusive_technical_losses": {
+    "chromosome_disagreement": 1,
+    "complementary_alleles_only": 4264,
+    "duplicate_source_variant": 35,
+    "invalid_p": 0,
+    "missing_rsid": 15132,
+    "no_exact_reference_rsid": 136591,
+    "other_allele_mismatch_or_non_snv_panel_record": 80,
+    "repeated_reference_rsid": 0,
+    "repeated_release_rsid": 597,
+    "source_harmonized_chromosome_disagreement": 0
+  },
+  "nominal_n": 6618,
+  "per_snp_info_field": null,
+  "per_snp_n_field": null,
+  "rows": 7654310,
+  "scope": "full harmonized payload; original-to-harmonized and analysis gates separate",
+  "technical_loss_fraction_of_harmonized_eligible": 0.021988597081199664,
+  "unclassified_maf_autosomal_snv": 0,
+  "verified_bytes": 391918252,
+  "verified_md5": "e04988c46ee51f7a32c7e50e9978f782",
+  "zero_p_autosomal_snv": 0
+}
