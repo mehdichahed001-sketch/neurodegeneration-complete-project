@@ -203,3 +203,9 @@ pinned local environments. The production atlas attrition audit took
 13 min 23 s, independent MAGMA took 26 min 52 s, and the final Track A run
 including GO took 6 min 22 s. The production fit code is recorded in
 `86fa965` for Track A and `3b20e47` for the robustness runs.
+
+A fresh checkout of `88181f0` rebuilt the report tables and rendered the
+four-page PDF in 4.1 seconds using the released tables and figures. The
+rebuilt table source was byte-identical, and each PDF page had matching
+text and embedded figures. This check covered report rendering. A full
+clean-checkout replay from raw inputs with `--use-conda` remains unverified.
