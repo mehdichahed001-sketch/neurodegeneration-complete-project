@@ -504,3 +504,44 @@ The shared annotation axis had 19,085 protein-coding autosomal
 features, including 18,519 with an unambiguous HGNC Entrez mapping.
 This is input metadata QC. Production atlas totals, normalized
 expression statistics and G1 are pending the full atlas.
+
+## Common-variant diagnostic input contract
+
+The selected PD release exposes `chromosome`, `base_pair_location`,
+`effect_allele`, `other_allele`, `rsid`, `effect_allele_frequency`,
+`p_value`, `N_cases` and `N_controls`. The Catalog metadata lists
+European ancestry, GRCh38, and 482,730 participants. The public-release
+description in Dube et al. independently reports 33,674 diagnosed or
+UK Biobank proxy cases and 449,056 controls, with both 23andMe and
+Nalls et al. 2014 excluded. The 18,618 UK Biobank proxies reported for
+this public meta-analysis imply 15,056 diagnosed cases. Release-wide
+counts are distinct from each variant's contributing sample count.
+The audit reads the per-variant fields and uses their sum under the
+existing MAGMA input convention. [GCST009325](https://www.ebi.ac.uk/gwas/studies/GCST009325)
+· [Dube et al., public input provenance](https://pmc.ncbi.nlm.nih.gov/articles/PMC7379325/)
+· [Nalls et al., public-data statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC8422160/)
+· [Published proxy count](https://ddd.uab.cat/pub/artpub/2019/223586/223586.pdf#page=11)
+
+The original European ALS file has the same coordinate, allele, rsID and
+frequency field names as PD, plus submitter-provided `N_effective`.
+The submitter defines its frequency as pooled across cases and controls
+and its per-variant sample size as effective N summed over strata. The
+verified AD header prefix exposes `hm_rsid`, `hm_chrom`, `hm_pos`,
+`hm_effect_allele`, `hm_other_allele`, `hm_effect_allele_frequency`,
+`p_value`, `n_cas`, and `n_con`. The full AD file requires MD5 before
+the diagnostic. Harmonisation brings the AD alleles and frequency onto
+the same representation. The NCBI37.3 gene file has six tab-separated
+fields (Entrez ID, chromosome, start, end, strand, symbol).
+
+The published PD sentinel input is PGS Catalog `PGS000902` (Nalls
+`PRS90_PD`). Use its 90 `rsID` entries. The file reports an
+unspecified assembly and supplies effect weights. The diagnostic
+uses only exact IDs. The downloaded gzip SHA-256 is
+`575219c7939b256d1ce4b450c929840836ddf2cec164c51f41d6e6ec4b3c7c0b`.
+[PGS Catalog scoring file](https://www.pgscatalog.org/score/PGS000902/)
+
+The historical audit is archived byte-for-byte in
+`results/qc/PD_nalls2019.original_coverage.json` with SHA-256
+`2da3d2f941b3db912efcd6f9022ff328b4780bd6df86924f5bdfffcef91e20cb`.
+The existing prepared PD input SHA-256 is
+`1b101fcf5d495bb59c38c55081aef14ca8fe3b3b3c47fb521f6fa59a036579e2`.

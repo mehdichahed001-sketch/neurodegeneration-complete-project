@@ -1,0 +1,75 @@
+{
+  "trait": "PD_nalls2019",
+  "accession": "GCST009325",
+  "snps": {
+    "input": 17443094,
+    "prepared": 17443009,
+    "exact_id_present": 13456769,
+    "exact_unique": 13456769,
+    "ambiguous_exact_id": 0,
+    "synonyms": {
+      "accepted": 12938,
+      "ambiguous_reference": 1,
+      "with_reference_candidate": 12939
+    },
+    "coordinate_candidates": 3973301,
+    "dropped_at_harmonization": 85,
+    "unmatched_after_exact": 3986325,
+    "unmatched_after_synonyms": 3973387,
+    "coordinate_outcomes": {
+      "no_reference_position": 3972124,
+      "reverse_disagrees": 161,
+      "outside_target_autosomes": 8,
+      "forward_unmapped": 64,
+      "accepted": 924,
+      "target_already_claimed": 4,
+      "reverse_unmapped": 15,
+      "allele_mismatch": 1
+    },
+    "accepted_total": 13470631,
+    "final_unmatched": 3972463,
+    "loss_fraction": 0.22773843906362026
+  },
+  "harmonization": {
+    "input": 17443094,
+    "non_rsid": 41,
+    "duplicates": 44,
+    "invalid_p": 0,
+    "invalid_n": 0,
+    "info_below_0_8_or_missing": 0,
+    "zero_p_recomputed": 0,
+    "p_floored": 0,
+    "output": 17443009,
+    "loss_fraction": 4.872988702553371e-06
+  },
+  "coordinate_inputs": {
+    "raw_rows_read": 17443094,
+    "selected_rows_found": 3986704,
+    "eligible_snvs": 3986704
+  },
+  "max_loss_fraction": 0.2,
+  "status": "blocked",
+  "checksums": {
+    "gwas": {
+      "md5": "e7f2654a34931bb9996fb0927cece282"
+    },
+    "hg38_to_hg19": {
+      "md5": "ff3031d93792f4cbb86af44055efd903"
+    },
+    "hg19_to_hg38": {
+      "md5": "35887f73fe5e2231656504d1f6430900"
+    },
+    "liftOver": {
+      "sha256": "f6db0d9006f25f22b88184078526b84d74a846cf88a866282ce10df72b0dd73f"
+    }
+  },
+  "panel": {
+    "rows": 22665064,
+    "rsid_rows": 22665064
+  },
+  "exact_positive_controls": {
+    "recovered_exact_target": 13386,
+    "allele_mismatch": 16,
+    "reverse_disagrees": 1
+  }
+}

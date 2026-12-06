@@ -125,3 +125,22 @@ Use `data/magma/T2D_bundled.z.tsv` to standardize the packaged T2D scores.
 
 See [ACCESS_LOG.md](docs/ACCESS_LOG.md) for acquisition status and
 [QUESTIONS.md](docs/QUESTIONS.md) for items that need review before advancing.
+
+## Common-variant coverage review
+
+The review-only target is `data/gwas/common_coverage/TRAIT.json`,
+using a trait key from `config/analysis.yaml` for `TRAIT`. It
+produces chromosome and p-value summaries in JSON and per-gene counts
+in TSV. It uses the published PD 90-signal score only for the PD target.
+
+```bash
+mkdir -p data/raw/metadata/common_coverage
+curl -fL --retry 4 \
+  https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000902/ScoringFiles/PGS000902.txt.gz \
+  -o data/raw/metadata/common_coverage/PGS000902.txt.gz
+printf '%s  %s\n' 575219c7939b256d1ce4b450c929840836ddf2cec164c51f41d6e6ec4b3c7c0b \
+  data/raw/metadata/common_coverage/PGS000902.txt.gz | sha256sum -c -
+snakemake --use-conda --cores 2 --resources mem_mb=14000 -- \
+  data/gwas/common_coverage/PD_nalls2019.json \
+  data/gwas/common_coverage/ALS_vanrheenen2021_EUR.json
+```

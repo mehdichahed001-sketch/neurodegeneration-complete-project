@@ -63,3 +63,41 @@
   if loss exceeds 20% using the original denominator. Any later use of
   a remapped identifier requires review of the diagnostic and a
   documented workflow change before analysis.
+
+## Proposed common-variant GWAS diagnostic
+
+Use a strict GWAS-reported MAF greater than 0.01 for all three selected
+trait payloads. This threshold has published precedent for MAGMA SNP-wise
+mean tests in PD. It changes the target SNP universe and can omit genuine
+low-frequency signals, so this diagnostic requires review before any
+definitive PD MAGMA run. [Prioritizing Parkinson's disease risk genes in GWAS loci](https://doi.org/10.1038/s41531-025-00933-0)
+
+Establish eligibility before inspecting reference matches. Require a
+valid chromosome, positive base position and two distinct nucleotide
+sequence alleles. Remove every occurrence of a repeated build-specific
+chromosome/position/unordered allele pair. Audit repeated rsIDs separately
+and retain each independently eligible distinct variant in the denominator
+when an rsID is shared or missing. Exclude missing or invalid GWAS
+frequencies and require effect allele frequency strictly between 0.01
+and 0.99. Require valid summary p and sample size and INFO >= 0.8 where
+available. A reported zero p is eligible only with finite nonzero beta
+and finite positive standard error, as in the existing harmonization.
+Tabulate each exclusion and all remaining losses on the original and
+eligible denominators. Use the same rules for AD, PD and European ALS.
+
+For the common-variant coverage estimate, require one unique exact rsID
+in both release and EUR BIM on the same chromosome. Keep the
+20% unmatched threshold among every independently eligible common
+variant. Stratify exact coverage by chromosome and prespecified p-value
+bins. Audit the 90 published Nalls lead signals by exact rsID, with counts
+for release presence, frequency eligibility, reference overlap and
+p < 5e-8 in the public release. Keep the sentinel set fixed regardless
+of the coverage result.
+
+For gene-level SNP coverage use the fixed GRCh37 EUR BIM and NCBI37.3
+gene intervals, extended 35 kb upstream and 10 kb downstream by strand.
+Report full reference counts, all-frequency eligible exact counts and
+common eligible exact counts for each gene. These are positional
+coverage counts. The positional per-gene denominator for unmatched
+GRCh38 rows is unavailable. Diagnostic output paths are distinct from
+the prepared GWAS inputs and gate stamps.

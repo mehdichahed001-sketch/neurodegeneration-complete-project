@@ -150,6 +150,31 @@ rule audit_pd_coverage:
         "workflow/scripts/audit_pd_coverage.py"
 
 
+rule audit_common_coverage:
+    input:
+        raw=lambda wc: path_for(config["traits"][wc.trait]["input_key"]),
+        manifest="config/inputs.tsv",
+        bim="ref/g1000_eur.bim",
+        genes=path_for("NCBI37.3_gene_loc"),
+        leads=lambda wc: ["data/raw/metadata/common_coverage/PGS000902.txt.gz"]
+                         if wc.trait == "PD_nalls2019" else [],
+        original_pd_audit=lambda wc: ["results/qc/PD_nalls2019.original_coverage.json"]
+                                     if wc.trait == "PD_nalls2019" else [],
+        implementation="src/seismic_ts2/common_coverage.py",
+    output:
+        qc="data/gwas/common_coverage/{trait}.json",
+        genes="data/gwas/common_coverage/{trait}.genes.tsv",
+        loci="data/gwas/common_coverage/{trait}.loci.tsv",
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/common_coverage/{trait}.qc.json",
+    resources:
+        mem_mb=6500,
+    script:
+        "workflow/scripts/audit_common_coverage.py"
+
+
 rule prepare_t2d:
     output:
         "data/magma/T2D_bundled.z.tsv",
