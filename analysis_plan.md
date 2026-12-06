@@ -11,12 +11,15 @@ The planned GWAS inputs are Bellenguez 2022 Stage I (GCST90027158), the public
 Nalls 2019 PD release excluding 23andMe (GCST009325), and the European
 van Rheenen 2021 ALS release identified in the brief as GCST90027164. Verify
 cohort, Stage I status, ancestry, genome build and sample counts against the
-released files and their metadata before analysis. Use the harmonised files,
-rsIDs, MAGMA v1.10, European 1000 Genomes LD, and the reference-panel GRCh37
+released files and their metadata before analysis. Use the harmonised AD and PD files and the original European ALS file
+with per-variant `N_effective`. Verify the sample-size convention for each
+release against MAGMA v1.10. Use rsIDs, MAGMA v1.10, European 1000 Genomes LD, and the reference-panel GRCh37
 coordinates with a 35 kb upstream and 10 kb downstream window.
 
 Use continuous MAGMA gene-level z-scores over the common protein-coding,
-autosomal Entrez universe. Require presence after atlas filtering and in all
+autosomal Entrez universe. Use GENCODE v41 GRCh38 for gene biotype and
+autosomal status, and dated HGNC for Entrez. Audit versioned IDs, unmatched
+features and ambiguous mappings. Require presence after atlas filtering and in all
 three disease GWAS, using unambiguous versioned HGNC mapping. Record the
 gene count for each stage and each model. Report Bonferroni-significant
 MAGMA genes at p < 0.05/N separately as a descriptive list. Precomputed
@@ -27,10 +30,13 @@ controls can use trait-specific overlaps, with the universe recorded for each.
 The primary combination is specificity variant `primary` and association
 analysis `primary`. Include both droplet chemistries across all 28 tissues.
 Use the DecontX-corrected counts confirmed in M2. Exclude cells with more
-than 10% mitochondrial counts. Normalize library size to the global median
-and transform with log2(x + 1). Pool by cell-type label and require at least
+than 10% mitochondrial counts. Measure corrected library sizes over all measured genes during the first
+streaming pass. Freeze the median of eligible positive corrected library
+sizes across the atlas, then normalize to that target and transform with
+log2(x + 1) in the second pass. Audit cross-tissue feature coverage before
+merging the cube. Pool by cell-type label and require at least
 20 cells and two donors in each group. In retained cells keep genes detected
-in at least 10 cells with cell-weighted mean log-expression at least 0.01.
+in at least 10 cells with an unweighted mean of cell-type mean log-expressions of at least 0.01.
 Compute specificity across retained groups using the package source as the
 reference for G1. Record the differences between source behavior and the
 brief in [DEVIATIONS.md](docs/DEVIATIONS.md).
@@ -52,7 +58,8 @@ tested gene universe in a small descriptive table.
 
 - **G1.** Compare streaming and package specificity on the same seeded
   stratified set of 20,000 droplet cells drawn from at least five tissues,
-  using identical normalized values, labels, and filters. Require maximum
+  using identical normalized values, genes, labels, and filters. Apply the package's
+  pooled-complement denominator, zero-variance behavior, and order checks. Require maximum
   absolute difference below 1e-8 and Spearman above 0.9999 for each cell type.
   Document any float32 tolerance if applicable. Also report the median
   cell-type Spearman comparing scran and library-size normalization on this
