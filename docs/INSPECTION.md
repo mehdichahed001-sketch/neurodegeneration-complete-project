@@ -791,3 +791,14 @@ contains 20,000 cells across all 28 tissues before group eligibility.
 Both streaming passes recorded per-tissue benchmarks. The peak
 single-job resident memory was 4,774 MB in cell QC and 5,240 MB in
 tissue statistics.
+
+### Production G1 comparison
+
+After the sample's donor and group-size filtering, the comparison
+covered 19,193 cells, 19,267 genes and 71 cell types. Identical axes
+and masks and a maximum absolute difference of `5.55e-16` met their
+criteria. Three cell types missed the Spearman cutoff. The separate
+scran comparison had a median Spearman of 0.99714 across 71 shared
+groups. The scran computation completed despite the known R warning.
+The rank failure stopped production G1.
+[Rank diagnostic and stop condition](QUESTIONS.md#production-g1-stopped-on-normal-tail-rank-ties)

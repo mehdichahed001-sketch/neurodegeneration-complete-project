@@ -1,5 +1,23 @@
 # Questions for human review
 
+## Production G1 stopped on normal-tail rank ties
+
+The production G1 run used a 20,000-cell draw across 28 tissues.
+The package and streaming outputs have identical gene axes, cell-type
+axes and nonfinite masks. Their maximum absolute difference is
+`5.55e-16`. Spearman falls below the frozen >0.9999 cutoff in
+erythrocytes (0.99857464), acinar cells (0.99953023), and neutrophils
+(0.99982375). G1 therefore failed. Production stopped before full
+specificity outputs, definitive MAGMA gene analysis and G2.
+
+For these three types, the package returned positive subnormal scores
+where streaming returned zero for 93, 28 and 62 genes, respectively.
+This changes the ranks of the tied zeros. Direct evaluation in the
+actual environments returned `2.885428351e-316` for R's
+`pnorm(-38)` and zero for SciPy's `ndtr(-38)`. The frozen gate,
+eligibility rules, and expression data are preserved.
+[G1 QC evidence](../results/qc/g1_production_failure.json)
+
 ## Eye microglial annotation decision
 
 The publisher-verified TS2 Eye H5AD contains 349 droplets from four
@@ -82,7 +100,8 @@ See [ACCESS_LOG.md](ACCESS_LOG.md) for the retry outcomes.
   archived. Refetched metadata
   checksums differ from the sidecar ledgers, while the biological
   payload expectations agree. See [INSPECTION.md](INSPECTION.md).
-- Recheck the reproducible R stack-imbalance warning in the production
-  G1 run. The package smoke test and the fixture comparison completed.
+- The known R stack-imbalance warning recurred in production. Package
+  and scran computations both completed and the numerical comparison
+  issued the independent stop described above.
 - The fresh Heart, Bone Marrow and Pancreas transfers passed publisher
   MD5. Their earlier checksum-rejected copies remain retained.
