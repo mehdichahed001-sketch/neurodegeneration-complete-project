@@ -55,9 +55,9 @@ magma:
   gene_loc: ref/NCBI37.3.gene.loc
   p_floor: 1.0e-300
 traits:   # role: disease | control ; source: gwas | precomputed_z
-  AD_bellenguez2022:      {role: disease, source: gwas, accession: GCST90027158, ancestry: EUR}
-  PD_nalls2019:           {role: disease, source: gwas, accession: GCST009325,  ancestry: EUR}
-  ALS_vanrheenen2021_EUR: {role: disease, source: gwas, accession: GCST90027164, ancestry: EUR}
+  AD_bellenguez2022:      {role: disease, source: gwas, accession: GCST90027158, ancestry: EUR, input_key: AD_bellenguez2022, cohort_size_upper_bound: 487511}
+  PD_nalls2019:           {role: disease, source: gwas, accession: GCST009325, ancestry: EUR, input_key: PD_nalls2019, cohort_size_upper_bound: 482730}
+  ALS_vanrheenen2021_EUR: {role: disease, source: gwas, accession: GCST90027164, ancestry: EUR, input_key: ALS_vanrheenen2021_EUR_original, cohort_size_upper_bound: 138086}
   T2D_bundled:            {role: control, source: precomputed_z, expected_cell_type: AUTO}
   LDL_zenodo:             {role: control, source: precomputed_z, expected_cell_type: AUTO}
 variants:

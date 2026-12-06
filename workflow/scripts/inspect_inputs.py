@@ -16,17 +16,12 @@ import pandas as pd
 import yaml
 from anndata.io import read_elem
 
+from seismic_ts2.gwas import GWAS_COLUMNS
 from seismic_ts2.io import annotate_genes, inspect_atlas, read_gencode, write_json
 from seismic_ts2.stats_cube import task_seed
 
 DIRECTORIES = {"atlas": "data/raw/atlas", "gwas": "data/raw/gwas", "mapping": "ref",
                "reference": "ref", "zenodo": "data/raw/zenodo"}
-GWAS_COLUMNS = {
-    "AD_bellenguez2022": ("hm_rsid", ["n_cas", "n_con"]),
-    "PD_nalls2019": ("rsid", ["N_cases", "N_controls"]),
-    "ALS_vanrheenen2021_EUR": ("hm_rsid", []),
-    "ALS_vanrheenen2021_EUR_original": ("rsid", ["N_effective"]),
-}
 
 
 def manifest_rows(path):
@@ -34,7 +29,7 @@ def manifest_rows(path):
         return list(csv.DictReader(handle, delimiter="\t"))
 
 
-def verify(rows):
+def verify(rows, log="logs/verify_inputs.qc.json"):
     verified = []
     missing = []
     errors = []
@@ -57,7 +52,7 @@ def verify(rows):
         verified.append(row["key"])
     qc = {"files_requested": len(rows), "files_verified": len(verified), "verified": verified,
           "pending": missing, "mismatches": errors}
-    write_json("logs/verify_inputs.qc.json", qc)
+    write_json(log, qc)
     return set(verified), errors
 
 
@@ -106,7 +101,7 @@ def inspect_reference(path):
             with archive.open(members[name]) as stream:
                 result[name] = {"bytes": archive.getinfo(members[name]).file_size,
                                 "md5": hashlib.file_digest(stream, "md5").hexdigest()}
-        for ext in ("bed", "bim", "fam"):
+        for ext in ("bed", "bim", "fam", "synonyms"):
             name = f"g1000_eur.{ext}"
             out = Path("ref", name)
             with archive.open(members[name]) as source, out.with_suffix(f".{ext}.tmp").open("wb") as target:
@@ -134,21 +129,33 @@ def inspect_reference(path):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--manifest", type=Path, default=Path("config/inputs.tsv"))
+    parser.add_argument("--scope", choices=("all", "atlas", "ld"), default="all")
+    parser.add_argument("--checksums-only", action="store_true")
     parser.add_argument("--update-manifest", action="store_true")
     parser.add_argument("--partial", action="store_true", help="Inspect available inputs without granting M3 clearance")
     args = parser.parse_args()
     config = yaml.safe_load(Path("config/analysis.yaml").read_text())
-    rows = manifest_rows(args.manifest)
-    verified, errors = verify(rows)
+    manifest = manifest_rows(args.manifest)
+    rows = manifest
+    if args.scope == "atlas":
+        rows = [row for row in manifest if row["kind"] in ("atlas", "mapping")]
+    elif args.scope == "ld":
+        rows = [row for row in manifest if row["key"] in ("g1000_eur_archive", "NCBI37.3_gene_loc")]
+    prefix = "" if args.scope == "all" else f"{args.scope}_"
+    verified, errors = verify(rows, f"logs/verify_{prefix}inputs.qc.json")
     if args.update_manifest:
         temporary = args.manifest.with_suffix(".tmp")
         with temporary.open("w", newline="") as handle:
             writer = csv.DictWriter(handle, fieldnames=list(rows[0]), delimiter="\t", lineterminator="\n")
             writer.writeheader()
-            writer.writerows(rows)
+            writer.writerows(manifest)
         temporary.replace(args.manifest)
     if errors:
         raise ValueError(f"Payload checksum mismatch: {errors}")
+    if args.checksums_only:
+        if len(verified) != len(rows):
+            raise ValueError(f"Required {args.scope} input files are pending")
+        return
 
     result = {"files": {"input": len(rows), "verified": len(verified)}, "atlas": {}, "gwas": {}}
     gencode = hgnc = None
@@ -203,10 +210,14 @@ def main():
             result["atlas_totals"]["exceeds_int32_nnz"] = result["atlas_totals"]["corrected_stored_entries"] > 2**31 - 1
             if gencode is not None and hgnc is not None:
                 annotated, result["mapping"] = annotate_genes(union, gencode, hgnc)
-                annotated.to_parquet("data/raw/metadata/gene_annotations.parquet", index=False)
-        if not args.partial:
-            if len(verified) != len(rows):
-                raise ValueError("Required M2 files are pending")
+        if not args.partial and len(verified) != len(rows):
+            raise ValueError(f"Required {args.scope} input files are pending")
+        if not args.partial and args.scope in ("all", "atlas"):
+            if ({report["file"] for report in result["atlas"].values()} != set(config["atlas"]["files"])
+                    or len(result["atlas"]) != len(config["atlas"]["files"])):
+                raise ValueError("Verified tissue inputs differ from the configured full atlas")
+            if gencode is None or hgnc is None:
+                raise ValueError("Verified GENCODE and HGNC input files are required")
             if result["atlas_totals"]["droplet"] != config["atlas"]["expected_droplet_cells"]:
                 raise ValueError("Full-atlas droplet count differs from the brief")
             if any(result["atlas_totals"]["missing_features_per_tissue"]):
@@ -226,8 +237,11 @@ def main():
                 label = config["traits"][key]["expected_cell_type"]
                 if not any(label in report["droplet_labels"] for report in result["atlas"].values()):
                     raise ValueError(f"Verify the exact TS2 positive-control label for {key}")
+        if axes and gencode is not None and hgnc is not None:
+            filename = "gene_annotations.partial.parquet" if args.partial else "gene_annotations.parquet"
+            annotated.to_parquet(Path("data/raw/metadata", filename), index=False)
     finally:
-        write_json("logs/inspect_inputs.qc.json", result)
+        write_json(f"logs/inspect_{prefix}inputs.qc.json", result)
 
 
 if __name__ == "__main__":

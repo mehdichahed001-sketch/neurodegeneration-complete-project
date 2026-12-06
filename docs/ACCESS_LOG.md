@@ -148,3 +148,30 @@ The seismic archive still returns HTTP 504. Its expected checksum and
 download URL remain in the manifest. Figshare and GWAS Catalog transfers,
 full-atlas validation, and independent MAGMA input preparation are
 authorized to continue while seismic archive access is pending.
+
+### Independent acquisition and validation checkpoint
+
+Figshare and GWAS Catalog resumed with one writer per payload. At this
+checkpoint three of 28 tissue H5ADs matched the Figshare MD5s and seven
+tissues had 5,307,117,568 retained partial bytes. All four GWAS files
+had resumed and held 160,681,984 partial bytes in total. No GWAS payload
+had completed checksum and gzip validation. The AD payload endpoint
+reported 1,140,755,970 bytes and advertised byte ranges. Some EBI
+connections were refused and some Figshare requests stalled before
+resumption.
+
+The atlas scope reverified Ear, Kidney and Testis plus both gene
+annotation inputs. The 21,592 droplet cells and 73,137,431 corrected
+stored entries describe these three files. Production G1 remains
+pending the other 25 complete H5ADs and the full count, annotation and
+label checks. An isolated Snakemake dry run with all 28 tissue paths
+scheduled both passes and the G1 comparison without a Zenodo input.
+The real production dry run stopped on missing tissue paths.
+
+Snakemake reverified the two LD reference inputs and extracted the
+publisher's BIM, BED, FAM and synonym table. The T2D preparation rule
+wrote 17,460 valid, unique Entrez rows. The seven Python tests and
+three R package-example assertions passed. The R example still
+emitted stack-imbalance warnings. A synthetic PD payload verified the
+GWAS preparation rule and output schema. Full GWAS sample-size audits
+and LD coverage checks remain pending. MAGMA was not run.

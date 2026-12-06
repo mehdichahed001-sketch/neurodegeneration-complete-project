@@ -318,11 +318,29 @@ total cases plus controls for a constant case–control `N`.
 | --- | --- | --- |
 | AD | Per-variant `n_cas + n_con` via `ncol` | Harmonised header verified from the prefix. Stage I paper reports 39,106 clinical cases, 46,828 proxy cases and 401,577 controls. Their sum is the 487,511 participants in the accession metadata. Verify per-variant completeness and range on the complete payload. |
 | PD | Per-variant `N_cases + N_controls` via `ncol` | Public harmonised header verified from the prefix. Catalog reports 482,730 participants. Establish the public cohort counts and per-variant range from the complete payload. |
-| ALS | Original EUR per-variant `N_effective` via `ncol` is the review's preferred candidate | The submitter defines the field as the sum of `4 × Ncases × Ncontrols / (Ncases + Ncontrols)` across strata. It is an effective information measure. The MAGMA manual documents per-variant N but does not explicitly endorse this effective-size scale. Record that distinction before M4. The paper confirms 27,205 cases and 110,881 controls in the European analysis. No join is needed if using the original release directly. |
+| ALS | Original EUR per-variant `N_effective` via `ncol` | The submitter defines the field as the sum of `4 × Ncases × Ncontrols / (Ncases + Ncontrols)` across strata. The ALS paper reports effective N for its EUR downstream analyses and uses FUMA/MAGMA v1.6 for gene aggregation. The v1.10 manual documents `ncol` as a per-SNP sample-size input. It does not discuss the stratum-summed scale explicitly. Verify finite positive values and their range on the complete payload. The paper confirms 27,205 cases and 110,881 controls in the European analysis. |
 
 [AD Stage I paper](https://www.nature.com/articles/s41588-022-01024-z)
 and [ALS European analysis](https://www.nature.com/articles/s41588-021-00973-1)
 independently corroborate the cohort counts above.
+
+The MAGMA v1.10 manual describes a plain-text SNP and p-value table with
+per-SNP `ncol` (page 8). It also describes automatic loading of a
+`[DATA].synonyms` file (page 9) and specifies that each row contains a
+complete synonym group (page 26). The preflight counts direct BIM
+matches, synonym candidates and uncovered SNPs. MAGMA's own match and
+post-annotation counts will be needed to measure actual losses.
+
+The public PD cohort total in the Catalog is an upper bound for the
+sample-size audit. The input convention uses the two file columns for
+each SNP. The maximum observed case and control counts and their joint
+distribution still require the complete file. No cohort-level split
+was inferred from the full publication's sample counts. [PD accession](https://www.ebi.ac.uk/gwas/studies/GCST009325)
+
+The bundled T2D control was standardized from seismicGWAS 1.0.0.
+All 17,460 source rows had valid gene IDs, finite z-scores and positive
+SNP counts. There were no duplicate Entrez IDs. This prepares the
+control input for G2.
 
 ### R warning investigation
 

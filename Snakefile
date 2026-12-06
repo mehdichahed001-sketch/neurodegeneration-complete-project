@@ -9,12 +9,21 @@ with open("config/inputs.tsv") as manifest:
     manifest_rows = list(csv.DictReader(manifest, delimiter="\t"))
 input_directories = {"atlas": "data/raw/atlas", "gwas": "data/raw/gwas", "mapping": "ref",
                      "reference": "ref", "zenodo": "data/raw/zenodo"}
-all_inputs = [f"{input_directories[row['kind']]}/{row['filename']}" for row in manifest_rows]
+atlas_inputs = [f"{input_directories[row['kind']]}/{row['filename']}" for row in manifest_rows
+                if row["kind"] in ("atlas", "mapping")]
+manifest_by_key = {row["key"]: row for row in manifest_rows}
+disease_traits = [trait for trait, details in config["traits"].items() if details["source"] == "gwas"]
 tissues = {name.split("_TSP1_", 1)[0]: f"data/raw/atlas/{name}" for name in config["atlas"]["files"]}
 variants_m3 = ["primary", "paper_defaults", "fine"]
 wildcard_constraints:
     tissue="|".join(tissues),
-    variant="|".join(variants_m3)
+    variant="|".join(variants_m3),
+    trait="|".join(disease_traits)
+
+
+def path_for(key):
+    row = manifest_by_key[key]
+    return f"{input_directories[row['kind']]}/{row['filename']}"
 
 
 rule all:
@@ -25,27 +34,112 @@ rule all:
 
 rule verify_inputs:
     input:
-        files=all_inputs,
+        files=[path_for(key) for key in manifest_by_key],
+        manifest="config/inputs.tsv",
+        verifier="workflow/scripts/inspect_inputs.py",
+    output:
+        touch("data/raw/metadata/inputs_verified.flag"),
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/verify_inputs.qc.json",
+    shell:
+        "python {input.verifier:q} --manifest {input.manifest:q} --checksums-only"
+
+
+rule verify_atlas_inputs:
+    input:
+        files=atlas_inputs,
         manifest="config/inputs.tsv",
         configuration="config/analysis.yaml",
         verifier="workflow/scripts/inspect_inputs.py",
         review="docs/M2_REVIEW.md",
     output:
-        stamp=touch("data/raw/metadata/m2_verified.flag"),
+        stamp=touch("data/raw/metadata/atlas_verified.flag"),
         genes="data/raw/metadata/gene_annotations.parquet",
     conda:
         "envs/py-atlas.yaml"
     log:
-        "logs/verify_inputs.qc.json",
-        "logs/inspect_inputs.qc.json",
+        "logs/verify_atlas_inputs.qc.json",
+        "logs/inspect_atlas_inputs.qc.json",
     shell:
-        "python {input.verifier:q} --manifest {input.manifest:q}"
+        "python {input.verifier:q} --manifest {input.manifest:q} --scope atlas"
+
+
+rule verify_ld_inputs:
+    input:
+        archive=path_for("g1000_eur_archive"),
+        locations=path_for("NCBI37.3_gene_loc"),
+        manifest="config/inputs.tsv",
+        verifier="workflow/scripts/inspect_inputs.py",
+    output:
+        expand("ref/g1000_eur.{ext}", ext=["bed", "bim", "fam", "synonyms"]),
+        touch("data/raw/metadata/ld_verified.flag"),
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/verify_ld_inputs.qc.json",
+        "logs/inspect_ld_inputs.qc.json",
+    shell:
+        "python {input.verifier:q} --manifest {input.manifest:q} --scope ld"
+
+
+rule harmonize:
+    input:
+        raw=lambda wc: path_for(config["traits"][wc.trait]["input_key"]),
+        manifest="config/inputs.tsv",
+        preparer="workflow/scripts/prepare_gwas.py",
+        implementation="src/seismic_ts2/gwas.py",
+    output:
+        pval="data/gwas/{trait}.pval",
+        qc="data/gwas/{trait}.preparation.json",
+    params:
+        key=lambda wc: config["traits"][wc.trait]["input_key"],
+        cohort_size=lambda wc: config["traits"][wc.trait]["cohort_size_upper_bound"],
+        p_floor=config["magma"]["p_floor"],
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/harmonize/{trait}.qc.json",
+    resources:
+        mem_mb=5000,
+    shell:
+        "python {input.preparer:q} {params.key:q} {input.manifest:q} {input.raw:q} "
+        "{output.pval:q} {log:q} --p-floor {params.p_floor} --cohort-size {params.cohort_size} "
+        "&& cp {log:q} {output.qc:q}"
+
+
+rule verify_ld_overlap:
+    input:
+        pval=rules.harmonize.output.pval,
+        qc=rules.harmonize.output.qc,
+        reference=rules.verify_ld_inputs.output,
+        implementation="src/seismic_ts2/gwas.py",
+    output:
+        touch("data/gwas/{trait}.ld_checked.flag"),
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/verify_ld_overlap/{trait}.qc.json",
+    resources:
+        mem_mb=2500,
+    script:
+        "workflow/scripts/check_ld.py"
+
+
+rule prepare_t2d:
+    output:
+        "data/magma/T2D_bundled.z.tsv",
+    log:
+        "logs/prepare_t2d.qc.json",
+    script:
+        "workflow/scripts/prepare_t2d.R"
 
 
 rule cell_qc:
     input:
         atlas=lambda wc: tissues[wc.tissue],
-        verified=rules.verify_inputs.output.stamp,
+        verified=rules.verify_atlas_inputs.output.stamp,
     output:
         cells="data/stats/qc/{tissue}.cells.parquet",
     conda:
@@ -82,7 +176,7 @@ rule tissue_stats:
         cells=rules.cell_qc.output.cells,
         target=rules.global_target.output.target,
         sample=rules.global_target.output.sample,
-        genes=rules.verify_inputs.output.genes,
+        genes=rules.verify_atlas_inputs.output.genes,
     output:
         stats="data/stats/{tissue}.npz",
         sample_counts="data/stats/g1/{tissue}.counts.npz",
@@ -102,7 +196,7 @@ rule tissue_stats:
 rule merge_cube:
     input:
         stats=expand("data/stats/{tissue}.npz", tissue=tissues),
-        genes=rules.verify_inputs.output.genes,
+        genes=rules.verify_atlas_inputs.output.genes,
     output:
         cube=directory("data/stats/cube.zarr"),
     conda:
@@ -119,7 +213,7 @@ rule g1_prepare:
         cells=expand("data/stats/g1/{tissue}.cells.parquet", tissue=tissues),
         counts=expand("data/stats/g1/{tissue}.counts.npz", tissue=tissues),
         target=rules.global_target.output.target,
-        genes=rules.verify_inputs.output.genes,
+        genes=rules.verify_atlas_inputs.output.genes,
     output:
         cells="data/stats/g1/cells.tsv",
         genes="data/stats/g1/genes.txt",

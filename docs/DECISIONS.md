@@ -25,3 +25,15 @@
 - The review authorizes M3 implementation and fixture tests during M2
   acquisition. Full-atlas processing requires verified mandatory atlas inputs
   and resolved scientific decisions. Stop at G1 for human review.
+
+## Independent acquisition and preflight on 6 December
+
+- The current authorization allows the full-atlas M3 workflow to proceed
+  once its own 28 tissue files and annotation inputs are verified and the
+  full atlas checks pass. The all-input checksum rule remains available.
+  The seismic archive is still mandatory for obtaining LDL and finishing G2.
+- Prepare the MAGMA case/control sum for AD and PD and the published
+  per-variant effective N for the original European ALS file. Require
+  valid sample-size fields on the complete, checksum-verified GWAS file.
+  The MAGMA manual and the ALS publisher's methods support the selected
+  inputs with the qualification recorded in [INSPECTION.md](INSPECTION.md).

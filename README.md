@@ -51,17 +51,20 @@ conda deactivate
 
 The M3 workflow targets the verified Tabula Sapiens inputs, tissue-level
 QC and statistics, the merged cube, the G1 comparison and three baseline
-specificity tables. Full-atlas work remains blocked at M2. See
-[QUESTIONS.md](docs/QUESTIONS.md) for the archive access issue.
+specificity tables. Production G1 requires the 28 verified H5ADs and
+their GENCODE and HGNC annotation inputs. The seismic Zenodo archive
+remains required for the LDL control in G2. See
+[QUESTIONS.md](docs/QUESTIONS.md) for current access issues.
 
-After M2 is accepted, put the pinned R environment on `PATH` for its
+After all atlas inputs are verified and the observed labels have been
+recorded in config, put the pinned R environment on `PATH` for its
 seismicGWAS installation and run Snakemake with resource limits suitable
 for this host. The R rule uses that installed package. Python rules use
 the versioned Conda environment.
 
 ```bash
 conda activate ts2-r-seismic
-snakemake --use-conda --cores 6 --resources mem_mb=20000
+snakemake --use-conda --cores 6 --resources mem_mb=20000 results/qc/g1_passed.json
 ```
 
 `results/qc/g1_passed.json` records production equivalence. Logs and both
@@ -91,6 +94,14 @@ Python environment.
 ```bash
 PYTHONPATH=src python workflow/scripts/inspect_inputs.py --partial --update-manifest
 ```
+
+The `verify_inputs` target checks every manifest checksum. Independent
+M4 preparation can be requested per trait with
+`data/gwas/TRAIT.ld_checked.flag`, replacing `TRAIT` with a disease key
+from the config. This verifies the selected GWAS payload, prepares its
+SNP, p-value and sample-size columns, verifies and extracts the reference,
+and audits possible EUR LD coverage. The target prepares inputs for MAGMA.
+Use `data/magma/T2D_bundled.z.tsv` to standardize the packaged T2D scores.
 
 See [ACCESS_LOG.md](docs/ACCESS_LOG.md) for acquisition status and
 [QUESTIONS.md](docs/QUESTIONS.md) for items that need review before advancing.
