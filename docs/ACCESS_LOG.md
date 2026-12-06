@@ -217,3 +217,37 @@ shell reported a parse error after Skin's verified promotion. The
 current downloader passed Bash syntax validation, and the same queue
 advanced to Uterus. All nine complete manifest inputs passed their
 checksum recheck. The four GWAS payloads were still in progress.
+
+### Acquisition forecast at 10:44 UTC
+
+The byte counts use the Figshare, Zenodo and reference manifests and
+HTTP 200 Content-Length responses from the four exact GWAS Catalog
+payload URLs. The observed GWAS sizes are now in the manifest. Remaining
+bytes subtract complete payloads and current resumable partials, with
+checksum-rejected copies excluded. Rates use 12 consecutive 45-second
+samples from the existing queue.
+
+| Input | Remaining bytes | Observed rate | Estimated transfer time left |
+| --- | ---: | ---: | ---: |
+| TS2, all 28 tissues | 44,931,731,683 | 3.170 MiB/s aggregate | 3 h 45 min |
+| AD, GCST90027158 | 963,558,914 | 39.0 KiB/s | 6 h 42 min |
+| PD, GCST009325 | 336,564,395 | 38.3 KiB/s | 2 h 23 min |
+| ALS, GCST90027164 original European | 40,426,778 | 38.4 KiB/s | 17 min |
+| ALS, GCST90027164 harmonised companion | 175,353,585 | 38.6 KiB/s | 1 h 14 min |
+| Seismic Zenodo archive | 6,256,534,587 | No progress | Unavailable while HTTP 504 persists |
+| EUR LD ZIP, gene locations, GENCODE and HGNC | 0 | Complete | Verified |
+
+The three disease GWAS files had 1,340,550,087 bytes left at
+0.113 MiB/s combined. That represents about 3 h 8 min of transfer at
+the measured aggregate rate. The AD estimate is longer because early
+completions may leave the AD stream running at its observed per-file
+rate. Forecasts exclude checksum and scientific validation time and
+assume continued transfer at the sampled rates.
+
+Pancreas was about 11 min from completion at its measured rate, Liver
+about 17 min and Eye about 1 h 56 min. All three were already active,
+along with the three disease GWAS inputs. The queue retained its 12
+distinct writers. The Windows backing volume had about 228 GiB free,
+with about 22 GiB of RAM available and no swap in use. The exact per-file
+snapshot is in `logs/acquisition_eta.qc.json`. The validation watcher
+remains active for newly completed GWAS and full-atlas inputs.
