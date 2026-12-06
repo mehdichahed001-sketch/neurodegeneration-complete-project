@@ -390,3 +390,21 @@ European ALS payloads. The independent AD diagnostic worker is
 waiting for the existing downloader's checksum-verified file.
 Coverage results and the unchanged PD hold are recorded in
 [INSPECTION.md](INSPECTION.md).
+
+### Approved MAGMA preparation checkpoint
+
+The human approved the common-variant amendment before gene analysis
+and enrichment. The checksum-verified MAGMA v1.10 executable was
+restored and the shared EUR reference annotation completed.
+Primary PD and European ALS input QC passed. The common-variant AD
+audit and subsequent input gate are queued behind the full download.
+The idle validation watcher was switched to the full-atlas G1 target
+while the common-variant workers handle the approved disease inputs.
+Acquisition and Zenodo workers remained active through the change.
+
+Tongue completed and passed publisher MD5. Atlas-scope inspection
+reverified 20 tissues plus both annotation files. The verified
+tissues contain 542,943 droplet cells, 1,832,419,957 stored corrected
+entries and the same 61,806-feature axis. Full atlas G1 still needs
+all 28 tissues. The Zenodo transfer remains active, with LDL
+preparation and G2 pending.
