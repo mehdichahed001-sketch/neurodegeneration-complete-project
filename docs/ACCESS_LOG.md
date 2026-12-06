@@ -408,3 +408,37 @@ tissues contain 542,943 droplet cells, 1,832,419,957 stored corrected
 entries and the same 61,806-feature axis. Full atlas G1 still needs
 all 28 tissues. The Zenodo transfer remains active, with LDL
 preparation and G2 pending.
+
+### Frozen protocol execution checkpoint
+
+The staged production runner verified that the analysis plan and
+configuration match protocol commit `5a49484`. It waits for the
+complete AD payload, runs AD input QC, waits for the full atlas,
+then runs the atlas milestone, MAGMA, the common gene universe,
+and G2 in dependency order. Status is updated in
+`logs/frozen_protocol_status.tsv`, with workflow output in
+`logs/frozen_protocol_run.out`.
+
+Blood, Fat and Muscle completed and passed their publisher MD5
+checks. The refreshed dataset inspection verified 23 tissues and
+both annotation inputs. The tissue files inspected so far contain
+760,799 droplet cells and 2,477,554,243 stored corrected entries,
+already above the 32-bit sparse index limit. They have the same
+61,806 features. These figures are acquisition QC. Production atlas
+normalization awaits all 28 inputs.
+
+AD, the remaining atlas files and the seismic archive continue
+transferring. Bounded range workers use separate staging paths
+and require the full publisher checksum before a staged file
+can replace the need for a transfer. The existing primary partials
+were retained. Figshare's parallel aria2 requests returned HTTP
+403. A bounded curl request returned the exact HTTP 206 range
+using the primary downloader's user agent, so the supplemental
+atlas downloads use validated curl ranges.
+
+The report methods draft is in `report/report.qmd`. Both control
+members were inspected by byte range and CRC. Production LDL
+and lymphocyte preparation retain the full Zenodo archive
+MD5 prerequisite. G2's fixture tested ordinary positive controls,
+an eligible beta-cell control failure, and the lymphocyte
+fallback for an ineligible beta-cell group.
