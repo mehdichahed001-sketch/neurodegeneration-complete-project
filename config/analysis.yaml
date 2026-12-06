@@ -58,8 +58,8 @@ traits:   # role: disease | control ; source: gwas | precomputed_z
   AD_bellenguez2022:      {role: disease, source: gwas, accession: GCST90027158, ancestry: EUR, input_key: AD_bellenguez2022, cohort_size_upper_bound: 487511}
   PD_nalls2019:           {role: disease, source: gwas, accession: GCST009325, ancestry: EUR, input_key: PD_nalls2019, cohort_size_upper_bound: 482730}
   ALS_vanrheenen2021_EUR: {role: disease, source: gwas, accession: GCST90027164, ancestry: EUR, input_key: ALS_vanrheenen2021_EUR_original, cohort_size_upper_bound: 138086}
-  T2D_bundled:            {role: control, source: precomputed_z, expected_cell_type: AUTO}
-  LDL_zenodo:             {role: control, source: precomputed_z, expected_cell_type: AUTO}
+  T2D_bundled:            {role: control, source: precomputed_z, expected_cell_type: "type b pancreatic cell"}
+  LDL_zenodo:             {role: control, source: precomputed_z, expected_cell_type: hepatocyte}
 variants:
   primary:        {group_by: [cell_type], assays: droplet, min_donors: 2}
   paper_defaults: {group_by: [cell_type], assays: droplet, min_donors: 1}

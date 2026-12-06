@@ -263,6 +263,25 @@ CSR layer contains 44,056,413 stored entries and shares the verified
 verified tissues contain 70,039 droplet cells and 198,686,296 stored
 corrected-layer entries. These are partial acquisition counts.
 
+The verified Pancreas H5AD contains 14,140 droplet cells annotated
+`10X_3Prime_v3.1`. Its 61,806-feature DecontX CSR layer holds
+56,818,533 stored entries. All 32 sampled raw row sums matched
+`obs.total_counts` and none of the corrected sums matched. In
+`obs.cell_ontology_class`, the T2D target is exactly
+`type b pancreatic cell` and has `cell_ontology_id` `CL:0000169`.
+The verified file contains 102 droplet cells with that label from two
+donors before project QC. Gate eligibility and enrichment still
+require the full atlas. [Cell Ontology term in CZ CELLxGENE CellGuide](https://cellxgene.cziscience.com/cellguide/CL%3A0000169)
+
+The verified Liver H5AD contains 21,398 droplet cells among 22,214
+total cells and records GENCODE v41. The DecontX CSR layer holds
+62,769,831 stored entries on the same 61,806-feature axis. All 32
+sampled raw row sums matched `obs.total_counts` and none of the
+corrected sums matched. The LDL target is exactly `hepatocyte` in
+`obs.cell_ontology_class` with `cell_ontology_id` `CL:0000182`.
+There are 7,400 droplet cells from four donors with this label
+before project QC. The LDL MAGMA scores still require the Zenodo archive.
+
 ### M2 review source checks
 
 The [consortium reference tree](https://github.com/czbiohub-sf/tabula-sapiens/blob/master/README.md)
@@ -349,6 +368,16 @@ The bundled T2D control was standardized from seismicGWAS 1.0.0.
 All 17,460 source rows had valid gene IDs, finite z-scores and positive
 SNP counts. There were no duplicate Entrez IDs. This prepares the
 control input for G2.
+
+The complete original European ALS payload contained 10,461,755 rows.
+Every row had a positive per-variant `N_effective` between 40,949 and
+80,713. The minimum p-value was `9.979e-43`. No rows had missing or
+invalid p-values or sample sizes. The file includes frequency and has
+no INFO column. Harmonization removed 22,189 rows without a usable
+rsID and retained 10,439,566. The EUR LD audit found 9,448,623 direct
+BIM matches and 85 additional synonym candidates. The resulting lower
+bound on loss is 9.68% of the original rows, clearing the 20% preflight
+threshold. These counts precede MAGMA and gene annotation.
 
 ### R warning investigation
 

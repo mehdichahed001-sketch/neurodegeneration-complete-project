@@ -251,3 +251,32 @@ distinct writers. The Windows backing volume had about 228 GiB free,
 with about 22 GiB of RAM available and no swap in use. The exact per-file
 snapshot is in `logs/acquisition_eta.qc.json`. The validation watcher
 remains active for newly completed GWAS and full-atlas inputs.
+
+The eight atlas transfers included three temporary recovery slots.
+The five main queue slots contributed 1.924 MiB/s. A queue forecast
+using the per-slot rates and the existing size order projects about
+7.1 hours from the snapshot if the recovery slots go idle. Lymph Node,
+Fat and Lung are the three largest unstarted files at the snapshot.
+They are queued to reuse the three recovery slots after Heart, Bone
+Marrow and Pancreas verify. The forecast with that priority is about
+5.6 hours. The main queue stays active, and the priority launcher
+skips any file that has already started.
+
+At 10:55 UTC the fresh Pancreas file matched its publisher MD5
+`872196db64207435810028282d215dc8` at 865,149,287 bytes. The HDF5
+inspection verified its annotation and resolved the configured T2D
+control label from the file's Cell Ontology ID. See
+[INSPECTION.md](INSPECTION.md).
+
+The Liver transfer completed at 11:00 UTC and matched the publisher
+MD5 `e2a2f54237b8a3df8b17d0d0c5dd1be1` at 986,694,079 bytes.
+Its verified H5AD identifies the LDL target as `hepatocyte`.
+
+The original European ALS transfer completed at 11:00 UTC. Its
+197,291,290 bytes matched the publisher MD5
+`705fa6657d75163d313138798ce9a579`. Snakemake completed full-payload
+harmonization, EUR reference verification and LD overlap preflight.
+The legacy validation watcher rejected the placement of the Snakemake
+target after `--resources`. The corrected invocation used `--` before
+the target, and a replacement watcher uses that ordering for the
+remaining inputs. The acquisition workers continued throughout.

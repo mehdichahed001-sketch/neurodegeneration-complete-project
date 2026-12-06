@@ -32,15 +32,15 @@ See [ACCESS_LOG.md](ACCESS_LOG.md) for the retry outcomes.
   corrected nnz, feature coverage, and exact assay and positive-control
   labels against the H5ADs. The previous GENCODE and library-size decisions
   are recorded in [DECISIONS.md](DECISIONS.md).
-- Complete biological GWAS checksum and gzip validation and per-variant
-  sample-size QC. Refetched metadata checksums still differ from the
-  sidecar ledgers. The biological payload expectations agree.
-- Verify the finite, positive per-variant sample sizes and their ranges
-  before running MAGMA. The ALS input uses the publisher's per-variant
-  effective N with `ncol`. The manual and source-method distinction is
-  recorded in [INSPECTION.md](INSPECTION.md).
+- Complete the open AD, PD and harmonised ALS companion transfers and
+  biological payload audits. The original European ALS payload passed
+  checksum, gzip, sample-size and EUR LD preflight. AD and PD still need
+  their per-variant sample-size checks before MAGMA. Refetched metadata
+  checksums differ from the sidecar ledgers, while the biological
+  payload expectations agree. See [INSPECTION.md](INSPECTION.md).
 - Recheck the reproducible R stack-imbalance warning in the production
   G1 run. The package smoke test and the fixture comparison completed.
-- Heart, Bone Marrow and Pancreas copies failed publisher MD5. The
-  rejected bytes are retained beside the fresh transfers. These tissues
-  must pass verification before production atlas validation.
+- Heart and Bone Marrow copies failed publisher MD5. The rejected bytes
+  are retained beside the fresh transfers. Both tissues must pass
+  verification before production atlas validation. The fresh Pancreas
+  transfer passed and its control label was verified.
