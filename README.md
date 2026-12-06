@@ -31,19 +31,20 @@ conda run -n ts2-r-seismic Rscript workflow/scripts/package_example.R \
 ```
 
 MAGMA v1.10 is distributed separately by the [CTG lab](https://cncr.nl/research/magma/).
-Install the verified static Linux executable into the MAGMA environment.
+Install the verified static Linux executable at the reference path used by
+the workflow.
 
 ```bash
 conda activate ts2-magma
-magma_archive=$(mktemp)
-curl -fL --retry 3 -o "$magma_archive" \
+mkdir -p ref/bin
+magma_stage=$(mktemp -d)
+curl -fL --retry 3 -o "$magma_stage/magma.zip" \
   https://raw.githubusercontent.com/cadeleeuw/MAGMA/main/program/magma_v1.10_static.zip
-printf '%s  %s\n' e01c9ec24c7dd96d2f95477080bf7ad4 "$magma_archive" | md5sum -c - &&
-  unzip -p "$magma_archive" magma > "$CONDA_PREFIX/bin/magma" &&
-  printf '%s  %s\n' cd606493fbdce8c6c9e7374725b7d72d "$CONDA_PREFIX/bin/magma" | md5sum -c - &&
-  chmod 755 "$CONDA_PREFIX/bin/magma" &&
-  magma --version
-rm -f "$magma_archive"
+printf '%s  %s\n' e01c9ec24c7dd96d2f95477080bf7ad4 "$magma_stage/magma.zip" | md5sum -c - &&
+  unzip -p "$magma_stage/magma.zip" magma > "$magma_stage/magma" &&
+  printf '%s  %s\n' cd606493fbdce8c6c9e7374725b7d72d "$magma_stage/magma" | md5sum -c - &&
+  install -m 755 "$magma_stage/magma" ref/bin/magma &&
+  ref/bin/magma --version
 conda deactivate
 ```
 
@@ -144,3 +145,24 @@ snakemake --use-conda --cores 2 --resources mem_mb=14000 -- \
   data/gwas/common_coverage/PD_nalls2019.json \
   data/gwas/common_coverage/ALS_vanrheenen2021_EUR.json
 ```
+
+## Approved primary MAGMA inputs
+
+The dated amendment in [analysis_plan.md](analysis_plan.md) freezes
+GWAS-reported MAF > 0.01 and the 20% loss threshold across PD, AD and
+European ALS. With MAGMA v1.10 installed and verified at
+`ref/bin/magma`, the shared EUR reference annotation and the
+trait input gate can be run independently of atlas G1.
+
+```bash
+snakemake --use-conda --cores 3 --resources mem_mb=16000 -- \
+  data/magma/g1000_35_10.genes.annot \
+  data/gwas/PD_nalls2019.primary.pval \
+  data/gwas/ALS_vanrheenen2021_EUR.primary.pval
+```
+
+The AD target is `data/gwas/AD_bellenguez2022.primary.pval`. It uses
+the full checksum-verified release. The `data/magma/TRAIT.genes.out`
+target requires production G1, the verified reference annotation,
+and the trait's primary input QC. Disease enrichment requires G1
+and G2.

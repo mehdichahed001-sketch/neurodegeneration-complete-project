@@ -55,7 +55,7 @@ def read_release(path, key, cohort_size, maf=0.01):
         common = freq_ok & (ef > maf) & (ef < 1 - maf)
         id_num = raw[id_field].str.extract(r"^rs([1-9][0-9]{0,17})$", expand=False).fillna("0").astype("int64")
 
-        p = pd.to_numeric(raw["p_value"], errors="coerce").to_numpy(dtype=float)
+        p = pd.to_numeric(raw["p_value"], errors="coerce").to_numpy(dtype=float, copy=True)
         beta = pd.to_numeric(raw["beta"], errors="coerce").to_numpy(dtype=float)
         se = pd.to_numeric(raw["standard_error"], errors="coerce").to_numpy(dtype=float)
         recover = (p == 0) & np.isfinite(beta) & (beta != 0) & np.isfinite(se) & (se > 0)
@@ -65,6 +65,8 @@ def read_release(path, key, cohort_size, maf=0.01):
             recovered = np.log(2) + log_ndtr(-np.abs(beta[recover] / se[recover]))
         p_bin[recover] = np.searchsorted(np.log([5e-8, 1e-5, 0.05]), recovered, side="right")
         p_bin[~p_ok] = 4
+        zero_p = p == 0
+        p[recover] = np.exp(recovered)
         n = raw[n_fields].apply(pd.to_numeric, errors="coerce").to_numpy(dtype=float)
         valid_components = np.isfinite(n) & (n > 0)
         for j, field in enumerate(n_fields):
@@ -92,7 +94,8 @@ def read_release(path, key, cohort_size, maf=0.01):
             "chrom": ch.to_numpy(), "pos": pos.where(locus_ok, 0).astype("uint32").to_numpy(),
             "alleles": ids[codes], "rsid": id_num.to_numpy(), "freq_missing": freq.isna().to_numpy(),
             "freq_ok": freq_ok, "common": common, "p_bin": p_bin, "p_ok": p_ok,
-            "n_ok": n_ok, "info_ok": info_ok, "zero_p": p == 0,
+            "n_ok": n_ok, "info_ok": info_ok, "zero_p": zero_p,
+            "magma_p": p, "magma_n": total,
         }))
     data = pd.concat(chunks, ignore_index=True)
     locus_ok = data["pos"].ne(0).to_numpy()
@@ -125,7 +128,8 @@ def read_release(path, key, cohort_size, maf=0.01):
             [label for label, _ in failures] + ["missing_rsid", "duplicate_rsid_rows", "zero_p_rows"],
             [flag for _, flag in failures] + [~has_id, id_repeat, data["zero_p"].to_numpy()]),
         "excluded_sequentially": flow,
-        "sample_size": {"field_ranges": {k: v if np.isfinite(v[0]) else None for k, v in n_ranges.items()},
+        "sample_size": {"fields": n_fields,
+                        "field_ranges": {k: v if np.isfinite(v[0]) else None for k, v in n_ranges.items()},
                         "max_per_variant_sum": n_joint_max, "components_at_max": sorted(n_max_components)},
     }
     return data, keep, baseline, id_repeat, report
@@ -210,7 +214,8 @@ def published_leads(path, data, keep, matched):
     return statuses
 
 
-def audit(path, key, cohort_size, bim, gene_loc, window, maf, max_loss, leads=None):
+def audit(path, key, cohort_size, bim, gene_loc, window, maf, max_loss, leads=None,
+          candidate_path=None, p_floor=1e-300):
     data, keep, baseline, repeats, report = read_release(path, key, cohort_size, maf)
     panel = read_panel(bim)
     mapped, reasons = exact_matches(data, panel, repeats)
@@ -227,7 +232,7 @@ def audit(path, key, cohort_size, bim, gene_loc, window, maf, max_loss, leads=No
     report.update(eligible_common=int(keep.sum()), exact_matches=int((keep & matched).sum()),
                   unmatched_common=int(unmatched.sum()), unmatched_fraction=proportion, unmatched_reasons=losses,
                   all_frequency_eligible=int(baseline.sum()), all_frequency_exact=int((baseline & matched).sum()),
-                  status="blocked" if proportion > max_loss else "coverage_below_threshold_review_pending",
+                  status="blocked" if proportion > max_loss else "coverage_below_threshold",
                   maf_strictly_greater_than=maf, max_unmatched_fraction=max_loss, panel_rows=len(panel))
     label = {i: str(i) for i in range(1, 23)} | {0: "unknown", 23: "X", 24: "Y", 25: "MT"}
     chrom = distribution(data["chrom"], keep, matched)
@@ -248,4 +253,21 @@ def audit(path, key, cohort_size, bim, gene_loc, window, maf, max_loss, leads=No
         col: {"genes_with_snps": int(genes[col].gt(0).sum()), "snp_gene_pairs": int(genes[col].sum())}
         for col in columns
     }}
+    if candidate_path is not None:
+        selected = data.loc[keep & matched, ["rsid", "magma_p", "magma_n"]]
+        selected.columns = ["SNP", "P", "N"]
+        report["magma_candidate"] = {
+            "snps": len(selected),
+            "p_floored": int(selected["P"].lt(p_floor).sum()),
+            "n_below_magma_minimum": int(selected["N"].lt(50).sum()),
+            "n_min": float(selected["N"].min()) if len(selected) else None,
+            "n_max": float(selected["N"].max()) if len(selected) else None,
+        }
+        with Path(candidate_path).open("w") as handle:
+            handle.write("SNP\tP\tN\n")
+            for start in range(0, len(selected), 250_000):
+                block = selected.iloc[start:start + 250_000].copy()
+                block["SNP"] = "rs" + block["SNP"].astype(str)
+                block["P"] = block["P"].clip(lower=p_floor)
+                block.to_csv(handle, index=False, header=False, sep="\t")
     return report, genes, loci

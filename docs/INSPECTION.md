@@ -601,3 +601,34 @@ sum was 482,730 with components 33,674 and 449,056 in the same
 row. Both fields were positive integers for every row. The
 release-wide maximum remains an upper bound. Each variant uses
 its own counts. No study-wide effective N was substituted.
+
+## Approved primary MAGMA input checkpoint
+
+The checksum-verified Linux MAGMA v1.10 executable accepted the
+EUR BIM directly with `--snp-loc` and the fixed 35 kb upstream and
+10 kb downstream windows. The shared reference annotation mapped
+12,184,922 of 22,665,064 reference SNPs to 19,142 gene windows.
+The remaining reference SNPs lie outside the annotation windows.
+Reference annotation used no disease summary statistics.
+
+The approved protocol produced the following primary input tables.
+The denominator and coverage rates agree with the earlier diagnostic.
+Every retained p-value and sample size was independently compared
+with the original prepared table for its rsID and matched exactly.
+
+| Release | Independently eligible | Unmatched | Primary SNPs written | Exported per-variant N |
+| --- | ---: | ---: | ---: | --- |
+| PD GCST009325 | 8,286,389 | 145,797 (1.7595%) | 8,140,592 | `N_cases + N_controls`, 794–482,730 |
+| European ALS GCST90027164 | 7,143,348 | 67,905 (0.9506%) | 7,075,443 | `N_effective`, 40,949–80,713 |
+| AD GCST90027158 | Pending full payload | Pending | Pending | `n_cas + n_con`, full-release verification pending |
+
+MAGMA v1.10's decision to discard SNPs with submitted N < 50
+was observed in the isolated command check. Both prepared inputs
+have zero such rows. The production gene rule logs MAGMA's actual
+valid reference SNP count against the independently eligible
+denominator and applies the same 20% limit. A dry run showed that
+production gene analysis requires the G1 output. The isolated
+command check used synthetic genotypes and p-values. The original
+PD coverage JSON and prepared input retained their recorded hashes,
+and the new PD input excludes LRRK2 `rs34637584` and
+`rs76763715`. [MAGMA v1.10 manual](https://github.com/cadeleeuw/MAGMA/blob/main/documentation/manual_v1.10.pdf)

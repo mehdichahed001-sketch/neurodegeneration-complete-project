@@ -28,7 +28,9 @@ def test_common_denominator_precedes_reference_and_audits_duplicate_rows(tmp_pat
     bim.write_text("1 rs1 0 100 A C\n1 rs2 0 101 A G\n1 rs9 0 106 A G\n1 rs11 0 109 A T\n")
     genes = tmp_path / "gene.loc"
     genes.write_text("7\t1\t100\t101\t+\tGENE\n")
-    qc, intervals, loci = audit(raw, "PD_nalls2019", 100, bim, genes, [0, 0], .01, .2)
+    candidate = tmp_path / "candidate.tsv"
+    qc, intervals, loci = audit(raw, "PD_nalls2019", 100, bim, genes, [0, 0], .01, .2,
+                                candidate_path=candidate)
     assert qc["input_rows"] == 11
     assert qc["raw_qc_counts_overlap"]["missing_frequency"] == 1
     assert qc["excluded_sequentially"]["duplicate_variant_rows"] == 2
@@ -41,4 +43,53 @@ def test_common_denominator_precedes_reference_and_audits_duplicate_rows(tmp_pat
     assert qc["unmatched_fraction"] == pytest.approx(5 / 6)
     assert qc["status"] == "blocked"
     assert intervals.loc[0, ["eur_bim_snps", "all_frequency_exact_snps", "common_exact_snps"]].tolist() == [2, 2, 1]
+    assert candidate.read_text().splitlines() == ["SNP\tP\tN", "rs1\t5e-09\t60.0"]
+    assert qc["magma_candidate"]["snps"] == 1
+    assert qc["magma_candidate"]["n_min"] == qc["magma_candidate"]["n_max"] == 60
     assert loci is None
+
+
+@pytest.mark.parametrize("unmatched,should_pass", [(1, True), (2, False)])
+def test_primary_input_applies_inclusive_loss_limit(tmp_path, unmatched, should_pass):
+    import hashlib
+    import json
+    import runpy
+    from pathlib import Path
+    from types import SimpleNamespace
+
+    trait = "PD_nalls2019"
+    matched = 5 - unmatched
+    source = tmp_path / "candidate.tsv"
+    source.write_text("SNP\tP\tN\n" + "".join(f"rs{i}\t0.5\t100\n" for i in range(1, matched + 1)))
+    digest = hashlib.sha256(source.read_bytes()).hexdigest()
+    audit = tmp_path / "audit.json"
+    audit.write_text(json.dumps({
+        "trait": trait, "accession": "GCST009325", "ancestry": "EUR", "build": "GRCh38",
+        "status": "coverage_below_threshold" if should_pass else "blocked",
+        "eligible_common": 5, "exact_matches": matched, "unmatched_common": unmatched,
+        "magma_candidate": {"snps": matched, "sha256": digest, "n_below_magma_minimum": 0},
+        "sample_size": {"fields": ["N_cases", "N_controls"]},
+        "raw_qc_counts_overlap": {"invalid_n": 0}, "input_rows": 10,
+        "maf_strictly_greater_than": .01, "max_unmatched_fraction": .2,
+        "unmatched_fraction": unmatched / 5,
+    }))
+    product = tmp_path / "primary.pval"
+    log = tmp_path / "qc.json"
+    caller = SimpleNamespace(
+        config={"common_variant_diagnostic": {"maf_min_exclusive": .01, "max_unmatched_fraction": .2},
+                "traits": {trait: {"input_key": trait, "accession": "GCST009325", "ancestry": "EUR"}}},
+        input=SimpleNamespace(qc=audit, candidate=source),
+        output=SimpleNamespace(pval=product, qc=tmp_path / "primary.json"),
+        wildcards=SimpleNamespace(trait=trait),
+        log=[log],
+    )
+    script = Path(__file__).resolve().parents[1] / "workflow/scripts/prepare_primary_magma_input.py"
+    if should_pass:
+        runpy.run_path(str(script), init_globals={"snakemake": caller})
+        assert product.read_bytes() == source.read_bytes()
+        assert json.loads(log.read_text())["status"] == "input_qc_passed"
+    else:
+        with pytest.raises(ValueError, match="failed common-variant EUR reference coverage"):
+            runpy.run_path(str(script), init_globals={"snakemake": caller})
+        assert not product.exists()
+        assert json.loads(log.read_text())["snps"]["primary_input"] == 0

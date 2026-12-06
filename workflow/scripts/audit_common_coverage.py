@@ -47,8 +47,11 @@ try:
     window = [1000 * int(x) for x in snakemake.config["magma"]["window"].split(",")]
     result, genes, loci = audit(inputs.raw, key, details["cohort_size_upper_bound"], inputs.bim, inputs.genes,
                                 window, settings["maf_min_exclusive"], settings["max_unmatched_fraction"],
-                                inputs.leads[0] if inputs.leads else None)
+                                inputs.leads[0] if inputs.leads else None, output.candidate,
+                                snakemake.config["magma"]["p_floor"])
     report.update(result)
+    with Path(output.candidate).open("rb") as handle:
+        report["magma_candidate"]["sha256"] = hashlib.file_digest(handle, "sha256").hexdigest()
     genes.to_csv(output.genes, index=False, sep="\t")
     if loci is not None:
         loci.to_csv(output.loci, index=False, sep="\t")

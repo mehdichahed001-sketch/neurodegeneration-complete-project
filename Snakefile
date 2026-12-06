@@ -165,6 +165,7 @@ rule audit_common_coverage:
         qc="data/gwas/common_coverage/{trait}.json",
         genes="data/gwas/common_coverage/{trait}.genes.tsv",
         loci="data/gwas/common_coverage/{trait}.loci.tsv",
+        candidate="data/gwas/common_coverage/{trait}.candidate.tsv",
     conda:
         "envs/py-atlas.yaml"
     log:
@@ -173,6 +174,63 @@ rule audit_common_coverage:
         mem_mb=6500,
     script:
         "workflow/scripts/audit_common_coverage.py"
+
+
+rule prepare_primary_magma_input:
+    input:
+        candidate=rules.audit_common_coverage.output.candidate,
+        qc=rules.audit_common_coverage.output.qc,
+        amendment="analysis_plan.md",
+    output:
+        pval="data/gwas/{trait}.primary.pval",
+        qc="data/gwas/{trait}.primary_input.json",
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/primary_magma_input/{trait}.qc.json",
+    script:
+        "workflow/scripts/prepare_primary_magma_input.py"
+
+
+rule magma_annotate:
+    input:
+        bim="ref/g1000_eur.bim",
+        genes=path_for("NCBI37.3_gene_loc"),
+        binary="ref/bin/magma",
+    output:
+        annot="data/magma/g1000_35_10.genes.annot",
+        magma_log="data/magma/g1000_35_10.log",
+    conda:
+        "envs/py-atlas.yaml"
+    params:
+        gene_md5=manifest_by_key["NCBI37.3_gene_loc"]["md5_expected"],
+        window=config["magma"]["window"],
+    log:
+        "logs/magma_annotate.qc.json",
+    script:
+        "workflow/scripts/magma_annotate.py"
+
+
+rule magma_gene:
+    input:
+        pval=rules.prepare_primary_magma_input.output.pval,
+        preparation=rules.prepare_primary_magma_input.output.qc,
+        annotation=rules.magma_annotate.output.annot,
+        reference=rules.verify_ld_inputs.output,
+        binary="ref/bin/magma",
+        g1="results/qc/g1_passed.json",
+    output:
+        genes="data/magma/{trait}.genes.out",
+        raw="data/magma/{trait}.genes.raw",
+        magma_log="data/magma/{trait}.log",
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/magma_gene/{trait}.qc.json",
+    resources:
+        mem_mb=8000,
+    script:
+        "workflow/scripts/magma_gene.py"
 
 
 rule prepare_t2d:
