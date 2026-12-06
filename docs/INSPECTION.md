@@ -934,3 +934,12 @@ the paired influence TSV contains flagged genes. In the shared R wrapper,
 the result's `label` column shadows the loop variable of the same name in
 the update expression. The extension collector reads the saved influence
 TSVs by endpoint and variant to populate the summary fields without refitting.
+
+## Scientific-enhancement design inspection
+
+The separate design branch inspected the six MAGMA gene and correlation
+outputs, the primary cell-type and donor axes, the two control inputs, and
+the pinned EUR GRCh37 LD block catalog. The inventory records the file
+schemas, observed block and donor support, and the implementation checks
+pending for each proposed model. No enhancement fits were run.
+[Design asset review](../exploratory/scientific-enhancement/FEASIBILITY.md)

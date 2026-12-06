@@ -1,0 +1,70 @@
+revision: 1
+state: frozen_design_only
+release_refs:
+  anchor: 2e882f1f4072cb839326e4d443b41cbbc8999097
+  extension: fc3de2484842da2ec26f2fd350a55c81d98bf9b9
+  audit: 49150fcdc107f3138e5adb33402454e9da6728bd
+endpoints:
+  - AD_bellenguez2022
+  - PD_nalls2019
+  - ALS_vanrheenen2021_EUR
+  - lbd
+  - ftd
+  - hd
+shared:
+  atlas_variant: primary
+  planned_cell_types: 147
+  alpha: 0.05
+  fdr_method: benjamini_hochberg
+  unestimable_adjustment_p: 1.0
+  unestimable_report_value: NA
+  max_technical_snp_loss: 0.20
+  max_technical_gene_loss: 0.10
+  allowed_unexpected_changes_to_frozen_axes: 0
+  output_prefixes:
+    - data/scientific-enhancement/
+    - logs/scientific-enhancement/
+    - results/scientific-enhancement/
+ld_block_influence:
+  input_specificity: frozen_primary
+  input_gene_scores: frozen_magma_z
+  catalog: ref/scientific-enhancement/eur-grch37.ldetect.bed
+  catalog_revision: ac125e47bf7ff3e90be31f278a7b6a61daaba0dc
+  catalog_sha256: b6cb0a108b88bc56d4a4b19f3e5c5a4b75562e346d0e096d286c228d4d6a1561
+  catalog_intervals: zero_based_half_open
+  gene_assignment: unexpanded_strand_specific_tss
+  required_gene_assignment_fraction: 1.0
+  deletion: one_occupied_block_at_a_time
+  effect: full_beta_minus_deleted_beta_divided_by_full_se
+  descriptive_flag_absolute_effect_at_least: 1.0
+  inference: none
+conditional_magma:
+  magma_version: '1.10'
+  magma_md5: cd606493fbdce8c6c9e7374725b7d72d
+  input_specificity: frozen_primary
+  model_direction: greater
+  base_conditioner: mean_log_expr
+  reciprocal_pairs:
+    - [intermediate monocyte, macrophage]
+    - [myeloid dendritic cell, monocyte]
+    - [type i pneumocyte, type ii pneumocyte]
+  q_family: all_six_endpoints_by_all_six_directed_contrasts
+  planned_tests: 36
+  maximum_qc_vif: 10.0
+  preserve_magma_internal_covariates_and_truncation: true
+donor_balanced_seismic:
+  input_cube: data/stats/cube.zarr
+  expression_axis: full_frozen_mapped_primary_before_score_join
+  pairing: same_donor_target_vs_rest_within_frozen_primary_cell_axis
+  min_paired_donors: 2
+  min_cells_per_arm_per_donor: 1
+  min_target_cells_pooled: 20
+  score: student_t_cdf_of_paired_donor_mean_difference_times_equal_donor_detection
+  gene_normalization: sum_across_estimable_labels_once_before_score_join
+  association: one_sided_positive_ols
+  q_family: separate_for_each_endpoint_across_all_147_primary_labels
+  control_families:
+    T2D_bundled: type b pancreatic cell
+    LDL_zenodo: hepatocyte
+  reference_max_abs_delta: 1.0e-10
+  reference_association_max_abs_delta: 1.0e-10
