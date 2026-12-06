@@ -698,3 +698,36 @@ layer. Bladder has 64,214 droplet cells and 260,140,721 corrected
 stored entries. Lymph Node has 126,119 droplet cells and
 318,061,656 corrected stored entries. The full-atlas checks and
 global normalization still require Eye, Spleen and Vasculature.
+
+## Eye microglial annotation review
+
+The verified Figshare Eye file
+`Eye_TSP1_30_version2d_10X_smartseq_scvi_Nov122024_updated.h5ad`
+has publisher MD5 `2564899788688da63d8a4e560cf64df1` and
+33,723 droplet cells on the 61,806-feature GENCODE v41 axis.
+It has 107,119,118 corrected stored entries. Exact retinal labels
+include `eye photoreceptor cell`, `mueller cell`,
+`retina horizontal cell`, `retinal bipolar neuron`,
+and `retinal ganglion cell`. [Figshare release](https://doi.org/10.6084/m9.figshare.27921984)
+
+Reading only the source `obs` table showed 410 rows with
+`CL:0000129`, all with ontology label `microglial cell`. This
+includes 349 `10X_3Prime_v3.1` droplets and 61 Smart-seq2
+cells. The 349 droplets have tissue `Eye` and the same free
+annotation, `retina - microglia`. The droplet counts per
+donor are 176, 97, 62 and 14. Among the 61 Smart-seq2 cells,
+43 carry `retina - microglia`, 13 carry `microglial cell`,
+and five carry `lacrimal gland functional unit cell` as their
+free annotations.
+
+The droplet `anatomical_position` values are `NA` (111),
+`LacrimalGland` (71), `Eyelid` (56), `Anterior` (26),
+`CorneaEtc` (24), `NeuroretinaEtc` (22), `Posterior` (20),
+`ScleraEtc` (16), and `Orbital` (3). For comparison, the
+1,496 `eye photoreceptor cell` droplets have position `NA`
+(691), `Posterior` (468) or `NeuroretinaEtc` (337). The
+diffuse microglial provenance and the brief's stated absence
+of microglia require scientific review. Counts describe the
+consortium annotations before cell QC. Production labels,
+sample eligibility and the frozen protocol remain unchanged.
+[Aggregate metadata QC](../results/qc/eye_microglia_annotation.json)

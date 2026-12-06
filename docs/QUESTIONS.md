@@ -1,5 +1,27 @@
 # Questions for human review
 
+## Eye microglial annotation and anatomical provenance
+
+The publisher-verified TS2 Eye H5AD contains 349 droplets from four
+donors with `cell_ontology_class = microglial cell`,
+`cell_ontology_id = CL:0000129`, and
+`free_annotation = retina - microglia`. This conflicts with the
+brief's statement that microglia are absent. The anatomical field
+records 22 of these droplets as `NeuroretinaEtc`, 20 as
+`Posterior`, 111 as `NA`, and 196 across other positions, including
+71 as `LacrimalGland` and 56 as `Eyelid`. The annotations establish
+an Eye ontology group. Its anatomical provenance needs review
+before the full-atlas interpretation and group definitions can
+be finalized.
+
+Confirm how the consortium's ontology label and anatomical field
+should be used for this group. Record the decision before atlas
+normalization and interpretation. Every Eye cell and original
+annotation is preserved. The production runner stopped at M2
+under the brief's data-content and ambiguous-label stop conditions.
+Independent atlas and Zenodo acquisitions remain active. G1 and G2
+are pending. [Metadata audit](INSPECTION.md#eye-microglial-annotation-review)
+
 ## PD production prerequisites
 
 The completed PD Catalog payload (GCST009325) passed MD5 and gzip checks.

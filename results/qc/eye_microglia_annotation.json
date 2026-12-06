@@ -1,0 +1,69 @@
+{
+  "file": "Eye_TSP1_30_version2d_10X_smartseq_scvi_Nov122024_updated.h5ad",
+  "publisher_md5": "2564899788688da63d8a4e560cf64df1",
+  "eye_obs_rows": 34273,
+  "cells": {
+    "label_total": 410,
+    "label_droplet": 349
+  },
+  "droplet": {
+    "donor": {
+      "TSP21": 176,
+      "TSP5": 97,
+      "TSP15": 62,
+      "TSP3": 14
+    },
+    "assay": {
+      "10X_3Prime_v3.1": 349
+    },
+    "tissue": {
+      "Eye": 349
+    },
+    "free_annotation": {
+      "retina - microglia": 349
+    },
+    "anatomical_position": {
+      "NA": 111,
+      "LacrimalGland": 71,
+      "Eyelid": 56,
+      "Anterior": 26,
+      "CorneaEtc": 24,
+      "NeuroretinaEtc": 22,
+      "Posterior": 20,
+      "ScleraEtc": 16,
+      "Orbital": 3
+    }
+  },
+  "all": {
+    "cell_ontology_class": {
+      "microglial cell": 410
+    },
+    "free_annotation": {
+      "retina - microglia": 392,
+      "microglial cell": 13,
+      "lacrimal gland functional unit cell": 5
+    },
+    "method": {
+      "10X": 349,
+      "smartseq": 61
+    }
+  },
+  "droplet_retinal_label_positions": {
+    "eye photoreceptor cell": {
+      "NA": 691,
+      "Posterior": 468,
+      "NeuroretinaEtc": 337
+    },
+    "mueller cell": {
+      "NeuroretinaEtc": 330,
+      "Posterior": 109,
+      "NA": 54,
+      "Anterior": 1
+    },
+    "retinal bipolar neuron": {
+      "NA": 24,
+      "Posterior": 21,
+      "NeuroretinaEtc": 10
+    }
+  }
+}

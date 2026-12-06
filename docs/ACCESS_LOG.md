@@ -461,3 +461,12 @@ copies were present. Both original partials were kept, and the
 main queue continued its other transfers. Partial atlas inspection
 reverified 25 tissues and both annotation inputs. Eye, Spleen and
 Vasculature are the remaining atlas transfers.
+
+### Eye verified and atlas production held for review
+
+The updated Eye H5AD passed publisher MD5 and metadata
+inspection. The staged copy became the verified release input.
+The superseded sequential transfer was stopped with its partial
+preserved. The Eye annotation discrepancy stopped the production
+runner while it was waiting for atlas inputs. Spleen, Vasculature
+and Zenodo continue independently. [Scientific review](QUESTIONS.md#eye-microglial-annotation-and-anatomical-provenance)
