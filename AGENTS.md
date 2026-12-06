@@ -4,7 +4,8 @@ Single source of truth for this repository. Re-read it at the start of every ses
 ---------------------------------------------------------------------------------------------------
 ## 0. HOW YOU (CODEX) MUST WORK
 1. Work strictly milestone by milestone (M0 → M9, section 8). Do not start a milestone until the
-   previous milestone's acceptance criteria pass. Commit at the end of each one: `M<k>: <summary>`.
+   previous milestone's acceptance criteria pass. Commit at the end of each milestone using the
+   Git commit policy below.
 2. NEVER guess file names, column names, layer names, accession contents or package function
    signatures. Inspect first, write what you found in `docs/INSPECTION.md`, then code against it.
 3. Every script logs counts in/out (cells, genes, SNPs, groups) to `logs/<rule>.qc.json`.
@@ -31,6 +32,23 @@ Single source of truth for this repository. Re-read it at the start of every ses
    - using the cross-ancestry ALS file with the European LD panel;
    - workflow tools other than Snakemake (no ZenML, no Make);
    - any optimizer or metaheuristic (genetic algorithm, PSO, etc.).
+
+### 0.1 Git commit policy
+
+- Use Conventional Commits for every future commit, including milestone completions and stop
+  checkpoints. Write the subject as `type(scope): imperative technical description`. Choose a
+  type that describes the change and a scope that names the affected component. For example,
+  use `fix(atlas): Exclude cells with zero corrected counts`. Never use milestone-only subjects
+  such as `M2 checkpoint`. Record milestone identifiers in the body when relevant.
+- Keep each commit atomic and meaningful. Include changes that serve one purpose, along with
+  their relevant tests and documentation. Commit unrelated changes separately.
+- Leave a blank line after the subject and include a body. Describe what was implemented, why
+  it was needed, and the scientific rationale where applicable. Record the checks actually
+  performed, their scope and outcomes, and any unresolved limitations or pending checks.
+  State when validation was not performed. Claim scientific validation or a gate pass only
+  when the required checks were run and passed on the required inputs.
+- Preserve existing Git history. Apply this policy prospectively and leave existing commits
+  and their messages intact.
 
 ---------------------------------------------------------------------------------------------------
 ## 1. CONTEXT
