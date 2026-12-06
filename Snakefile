@@ -219,8 +219,6 @@ rule magma_gene:
         locations=path_for("NCBI37.3_gene_loc"),
         reference=rules.verify_ld_inputs.output,
         binary="ref/bin/magma",
-        g1="results/qc/g1_passed.json",
-        atlas_specificity=expand("data/spec/{variant}.parquet", variant=variants_m3),
     output:
         genes="data/magma/{trait}.genes.out",
         raw="data/magma/{trait}.genes.raw",

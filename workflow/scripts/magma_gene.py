@@ -1,4 +1,4 @@
-"""Run the M4 MAGMA gene model after production G1 and trait input checks."""
+"""Run the independent MAGMA gene model after trait input checks."""
 
 import hashlib
 import json
@@ -15,8 +15,6 @@ from seismic_ts2.io import write_json
 inputs, outputs = snakemake.input, snakemake.output
 qc = {"trait": snakemake.wildcards.trait, "status": "blocked"}
 try:
-    if json.loads(Path(inputs.g1).read_text()).get("passed") is not True:
-        raise ValueError("Production G1 must pass before MAGMA gene analysis")
     prep = json.loads(Path(inputs.preparation).read_text())
     if prep["status"] != "input_qc_passed" or prep["trait"] != snakemake.wildcards.trait:
         raise ValueError("Approved trait input QC has not passed")
