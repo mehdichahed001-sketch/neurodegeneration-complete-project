@@ -150,7 +150,7 @@ elif rule == "tissue_stats":
     sparse.save_npz(outputs.sample_counts, counts)
     obs_groups.iloc[rows].assign(total=cells.loc[rows, "total"].to_numpy()).to_parquet(outputs.sample_cells)
     genes = genes.join(annotation[["gene_type"]], on="ensembl_id")
-    save_stats(outputs.stats, groups, genes.fillna(""), stats)
+    save_stats(outputs.stats, groups, genes.astype("string").fillna(""), stats)
     report = {"cells": {"input": len(cells), "output": int(stats[0].sum()), "g1_sample": len(rows)},
               "genes": {"input": len(genes), "output": len(genes), "unannotated": int(genes["gene_type"].isna().sum())},
               "groups": {"output": len(groups)}}
