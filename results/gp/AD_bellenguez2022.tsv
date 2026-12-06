@@ -1,0 +1,148 @@
+VARIABLE	cell_type	TYPE	NGENES	BETA	BETA_STD	SE	P	fdr	trait
+ct_063	intermediate monocyte	COVAR	14857	4.001	0.049021	0.72984	2.1448e-08	3.152856e-06	AD_bellenguez2022
+ct_023	classical monocyte	COVAR	14857	3.4512	0.046225	0.6546	6.8546e-08	5.038131e-06	AD_bellenguez2022
+ct_084	monocyte	COVAR	14857	3.963	0.046085	0.76447	1.1031e-07	5.40519e-06	AD_bellenguez2022
+ct_083	microglial cell	COVAR	14857	4.2052	0.044323	0.82532	1.7673e-07	6.4948274999999994e-06	AD_bellenguez2022
+ct_055	granulocyte	COVAR	14857	4.8142	0.04187	0.98734	5.4835e-07	1.612149e-05	AD_bellenguez2022
+ct_075	macrophage	COVAR	14857	3.668	0.04181	0.7617	7.426e-07	1.726977e-05	AD_bellenguez2022
+ct_100	neutrophil	COVAR	14857	3.6789	0.04102	0.76722	8.2237e-07	1.726977e-05	AD_bellenguez2022
+ct_026	colon macrophage	COVAR	14857	3.0897	0.041064	0.65021	1.0194e-06	1.8731475e-05	AD_bellenguez2022
+ct_091	myeloid leukocyte	COVAR	14857	4.9347	0.041131	1.0732	2.1522e-06	3.515259999999999e-05	AD_bellenguez2022
+ct_101	non-classical monocyte	COVAR	14857	3.0006	0.034986	0.7564	3.6618e-05	0.0005382846	AD_bellenguez2022
+ct_058	hematopoietic precursor cell	COVAR	14857	2.2676	0.032881	0.58796	5.7732e-05	0.0007715094545454545	AD_bellenguez2022
+ct_090	myeloid dendritic cell	COVAR	14857	2.8555	0.03216	0.77884	0.00012357	0.0015137325000000002	AD_bellenguez2022
+ct_136	tissue-resident macrophage	COVAR	14857	3.3057	0.03035	0.95434	0.00026715	0.0030208500000000003	AD_bellenguez2022
+ct_085	mononuclear phagocyte	COVAR	14857	2.8116	0.030314	0.81769	0.00029354	0.00308217	AD_bellenguez2022
+ct_062	innate lymphoid cell	COVAR	14857	3.3363	0.028274	1.0382	0.00065708	0.006439384	AD_bellenguez2022
+ct_097	natural killer cell	COVAR	14857	2.6686	0.025686	0.91174	0.001715	0.015756562499999998	AD_bellenguez2022
+ct_053	gamma-delta t cell	COVAR	14857	3.0605	0.024908	1.0904	0.0025072	0.021679905882352937	AD_bellenguez2022
+ct_135	thymocyte	COVAR	14857	2.8893	0.023911	1.0608	0.0032325	0.02639875	AD_bellenguez2022
+ct_007	b cell	COVAR	14857	2.2355	0.02265	0.83465	0.0037042	0.028658810526315786	AD_bellenguez2022
+ct_130	t cell	COVAR	14857	3.6073	0.022463	1.4367	0.0060301	0.044321235	AD_bellenguez2022
+ct_020	cd8-positive, alpha-beta thymocyte	COVAR	14857	2.3953	0.019829	1.0627	0.012105	0.08371969565217391	AD_bellenguez2022
+ct_096	naive thymus-derived cd8-positive, alpha-beta t cell	COVAR	14857	2.0857	0.019716	0.93561	0.012907	0.08371969565217391	AD_bellenguez2022
+ct_077	mature nk t cell	COVAR	14857	2.1415	0.019624	0.96309	0.013099	0.08371969565217391	AD_bellenguez2022
+ct_113	regulatory t cell	COVAR	14857	2.3284	0.019088	1.0867	0.016085	0.09419873076923077	AD_bellenguez2022
+ct_019	cd8-positive, alpha-beta t cell	COVAR	14857	2.4458	0.019522	1.1419	0.01611	0.09419873076923077	AD_bellenguez2022
+ct_003	activated cd4-positive, alpha-beta t cell	COVAR	14857	2.4446	0.019026	1.1485	0.016661	0.09419873076923077	AD_bellenguez2022
+ct_070	langerhans cell	COVAR	14857	1.7016	0.018308	0.82877	0.020038	0.10909577777777778	AD_bellenguez2022
+ct_039	enterocyte of epithelium proper of duodenum	COVAR	14857	1.3572	0.016868	0.68809	0.024292	0.127533	AD_bellenguez2022
+ct_004	activated cd8-positive, alpha-beta t cell	COVAR	14857	2.2182	0.017468	1.1533	0.027234	0.13804820689655173	AD_bellenguez2022
+ct_066	intestinal tuft cell	COVAR	14857	1.4879	0.016307	0.79064	0.02994	0.14670600000000003	AD_bellenguez2022
+ct_010	basophil	COVAR	14857	1.9639	0.015218	1.1274	0.040763	0.19329551612903226	AD_bellenguez2022
+ct_095	naive thymus-derived cd4-positive, alpha-beta t cell	COVAR	14857	1.8268	0.014524	1.1108	0.050048	0.22594790909090906	AD_bellenguez2022
+ct_017	cd4-positive, alpha-beta t cell	COVAR	14857	2.0295	0.014605	1.239	0.050723	0.22594790909090906	AD_bellenguez2022
+ct_018	cd4-positive, alpha-beta thymocyte	COVAR	14857	1.725	0.013588	1.1133	0.060645	0.26220044117647057	AD_bellenguez2022
+ct_045	epithelial cell of uterus	COVAR	14857	0.9845	0.011665	0.72288	0.086626	0.3526768378378378	AD_bellenguez2022
+ct_071	large intestine goblet cell	COVAR	14857	1.4374	0.011664	1.0576	0.087075	0.3526768378378378	AD_bellenguez2022
+ct_057	hematopoietic cell	COVAR	14857	1.9336	0.011335	1.434	0.088769	0.3526768378378378	AD_bellenguez2022
+ct_124	small intestine goblet cell	COVAR	14857	1.1039	0.010937	0.84967	0.096943	0.37293899999999996	AD_bellenguez2022
+ct_038	enterocyte of epithelium of large intestine	COVAR	14857	1.3411	0.010953	1.0527	0.10134	0.37293899999999996	AD_bellenguez2022
+ct_011	best4+ intestinal epithelial cell, human	COVAR	14857	1.1266	0.010822	0.88479	0.10148	0.37293899999999996	AD_bellenguez2022
+ct_076	mast cell	COVAR	14857	1.8161	0.011154	1.4501	0.10522	0.3772521951219512	AD_bellenguez2022
+ct_061	hepatocyte	COVAR	14857	0.4824	0.0096532	0.42063	0.12573	0.44005500000000003	AD_bellenguez2022
+ct_040	enterocyte of epithelium proper of ileum	COVAR	14857	0.47278	0.0083189	0.47724	0.16093	0.5501560465116279	AD_bellenguez2022
+ct_106	paneth cell of epithelium of small intestine	COVAR	14857	0.30692	0.007069	0.37402	0.20595	0.6880602272727272	AD_bellenguez2022
+ct_109	plasmacytoid dendritic cell	COVAR	14857	0.51636	0.0063608	0.68755	0.22633	0.7233997826086956	AD_bellenguez2022
+ct_129	supporting cell of vestibular epithelium	COVAR	14857	0.62828	0.0065397	0.83672	0.22637	0.7233997826086956	AD_bellenguez2022
+ct_118	salivary gland cell	COVAR	14857	0.52643	0.0059718	0.76781	0.24648	0.7598675	AD_bellenguez2022
+ct_002	acinar cell of salivary gland	COVAR	14857	0.75675	0.0060602	1.1122	0.24812	0.7598675	AD_bellenguez2022
+ct_108	plasma cell	COVAR	14857	0.48262	0.0053833	0.76602	0.26434	0.7930200000000001	AD_bellenguez2022
+ct_121	serous cell of epithelium of trachea	COVAR	14857	0.58521	0.0050976	0.9884	0.2769	0.814086	AD_bellenguez2022
+ct_068	ionocyte	COVAR	14857	0.38753	0.0039012	0.8695	0.32791	0.9451523529411764	AD_bellenguez2022
+ct_141	type i pneumocyte	COVAR	14857	0.26067	0.0030602	0.7176	0.35821	0.9969589830508474	AD_bellenguez2022
+ct_126	stratified squamous epithelial cell	COVAR	14857	0.18074	0.0028923	0.54473	0.37003	0.9969589830508474	AD_bellenguez2022
+ct_028	conjunctival epithelial cell	COVAR	14857	0.29562	0.0027733	0.92746	0.37496	0.9969589830508474	AD_bellenguez2022
+ct_116	retinal blood vessel endothelial cell	COVAR	14857	0.33921	0.0025869	1.1624	0.38521	0.9969589830508474	AD_bellenguez2022
+ct_032	endothelial cell	COVAR	14857	0.27919	0.0024379	0.99798	0.38984	0.9969589830508474	AD_bellenguez2022
+ct_042	enteroendocrine cell of small intestine	COVAR	14857	0.16219	0.0022552	0.60826	0.39487	0.9969589830508474	AD_bellenguez2022
+ct_033	endothelial cell of arteriole	COVAR	14857	0.21711	0.002254	0.83464	0.39739	0.9969589830508474	AD_bellenguez2022
+ct_098	neuro-medullary thymic epithelial cell	COVAR	14857	0.090893	0.0023817	0.35929	0.40014	0.9969589830508474	AD_bellenguez2022
+ct_036	endothelial cell of vascular tree	COVAR	14857	0.30471	0.0019633	1.3476	0.41056	0.99998	AD_bellenguez2022
+ct_059	hematopoietic stem cell	COVAR	14857	0.13274	0.0017284	0.66895	0.42136	0.99998	AD_bellenguez2022
+ct_001	acinar cell	COVAR	14857	0.3839	0.0016271	1.9937	0.42366	0.99998	AD_bellenguez2022
+ct_048	eye photoreceptor cell	COVAR	14857	0.075709	0.0012594	0.51063	0.44107	0.99998	AD_bellenguez2022
+ct_031	duct epithelial cell	COVAR	14857	0.016483	0.00018426	0.7875	0.49165	0.99998	AD_bellenguez2022
+ct_047	erythroid progenitor cell	COVAR	14857	-0.01124	-0.00023144	0.42728	0.51049	0.99998	AD_bellenguez2022
+ct_142	type ii pneumocyte	COVAR	14857	-0.051533	-0.00072911	0.61634	0.53332	0.99998	AD_bellenguez2022
+ct_139	transit amplifying cell of colon	COVAR	14857	-0.099798	-0.00090382	0.93347	0.54257	0.99998	AD_bellenguez2022
+ct_025	colon endothelial cell	COVAR	14857	-0.17208	-0.001346	1.0985	0.56224	0.99998	AD_bellenguez2022
+ct_021	ciliated columnar cell of tracheobronchial tree	COVAR	14857	-0.053642	-0.0013747	0.32546	0.56546	0.99998	AD_bellenguez2022
+ct_117	retinal pigment epithelial cell	COVAR	14857	-0.13171	-0.0015214	0.73401	0.5712	0.99998	AD_bellenguez2022
+ct_145	vein endothelial cell	COVAR	14857	-0.15024	-0.0015663	0.83078	0.57175	0.99998	AD_bellenguez2022
+ct_073	luminal epithelial cell of mammary gland	COVAR	14857	-0.19855	-0.0016481	1.0388	0.57579	0.99998	AD_bellenguez2022
+ct_035	endothelial cell of lymphatic vessel	COVAR	14857	-0.21517	-0.0017298	1.0781	0.57909	0.99998	AD_bellenguez2022
+ct_046	erythrocyte	COVAR	14857	-0.62318	-0.0023894	2.4129	0.6019	0.99998	AD_bellenguez2022
+ct_143	type l enteroendocrine cell	COVAR	14857	-0.18963	-0.0024044	0.67443	0.61071	0.99998	AD_bellenguez2022
+ct_030	corneal epithelial cell	COVAR	14857	-0.18585	-0.0027057	0.58636	0.62436	0.99998	AD_bellenguez2022
+ct_037	endothelial cell of venule	COVAR	14857	-0.29918	-0.0028281	0.92807	0.62641	0.99998	AD_bellenguez2022
+ct_043	enteroglial cell	COVAR	14857	-0.56971	-0.0037343	1.3073	0.66851	0.99998	AD_bellenguez2022
+ct_147	vestibular dark cell	COVAR	14857	-0.5042	-0.0039959	1.073	0.68078	0.99998	AD_bellenguez2022
+ct_016	cardiac endothelial cell	COVAR	14857	-0.52178	-0.0042081	1.0742	0.68642	0.99998	AD_bellenguez2022
+ct_110	platelet	COVAR	14857	-0.41249	-0.004326	0.77272	0.70326	0.99998	AD_bellenguez2022
+ct_074	lung ciliated cell	COVAR	14857	-0.20793	-0.0045363	0.38068	0.70753	0.99998	AD_bellenguez2022
+ct_087	mueller cell	COVAR	14857	-0.3492	-0.0047168	0.61835	0.71386	0.99998	AD_bellenguez2022
+ct_022	ciliated epithelial cell	COVAR	14857	-0.19677	-0.0046342	0.34737	0.71446	0.99998	AD_bellenguez2022
+ct_065	intestinal crypt stem cell of small intestine	COVAR	14857	-0.44731	-0.0051318	0.73735	0.72795	0.99998	AD_bellenguez2022
+ct_012	bladder urothelial cell	COVAR	14857	-0.35264	-0.0052081	0.57599	0.72981	0.99998	AD_bellenguez2022
+ct_099	neuron	COVAR	14857	-0.64957	-0.0053319	1.0357	0.73472	0.99998	AD_bellenguez2022
+ct_064	intestinal crypt stem cell of colon	COVAR	14857	-0.58105	-0.0055255	0.88232	0.7449	0.99998	AD_bellenguez2022
+ct_114	respiratory goblet cell	COVAR	14857	-0.59691	-0.0060378	0.85127	0.7584	0.99998	AD_bellenguez2022
+ct_140	type b pancreatic cell	COVAR	14857	-0.29626	-0.0062276	0.41561	0.76202	0.99998	AD_bellenguez2022
+ct_119	schwann cell	COVAR	14857	-0.84298	-0.0066268	1.1102	0.77617	0.99998	AD_bellenguez2022
+ct_008	basal cell	COVAR	14857	-0.70271	-0.0068047	0.88638	0.78604	0.99998	AD_bellenguez2022
+ct_086	mucus secreting cell	COVAR	14857	-0.74326	-0.0069643	0.89838	0.79597	0.99998	AD_bellenguez2022
+ct_041	enteroendocrine cell	COVAR	14857	-0.73253	-0.0072824	0.85938	0.80299	0.99998	AD_bellenguez2022
+ct_120	sebum secreting cell	COVAR	14857	-0.93269	-0.0079274	1.0156	0.82078	0.99998	AD_bellenguez2022
+ct_027	common myeloid progenitor	COVAR	14857	-0.39938	-0.0085368	0.41073	0.83455	0.99998	AD_bellenguez2022
+ct_060	hepatic stellate cell	COVAR	14857	-1.0808	-0.0084342	1.0834	0.84076	0.99998	AD_bellenguez2022
+ct_024	club cell	COVAR	14857	-1.016	-0.0087316	1.0035	0.84433	0.99998	AD_bellenguez2022
+ct_034	endothelial cell of artery	COVAR	14857	-1.0149	-0.0088333	0.99122	0.84704	0.99998	AD_bellenguez2022
+ct_078	medullary thymic epithelial cell	COVAR	14857	-0.94744	-0.0088286	0.91488	0.84979	0.99998	AD_bellenguez2022
+ct_015	capillary endothelial cell	COVAR	14857	-1.3121	-0.0099129	1.1555	0.87191	0.99998	AD_bellenguez2022
+ct_056	granulosa cell	COVAR	14857	-0.62316	-0.010403	0.52227	0.88359	0.99998	AD_bellenguez2022
+ct_009	basal cell of prostate epithelium	COVAR	14857	-1.1218	-0.01061	0.92176	0.88819	0.99998	AD_bellenguez2022
+ct_051	fibroblast of breast	COVAR	14857	-1.4701	-0.010702	1.196	0.89048	0.99998	AD_bellenguez2022
+ct_067	intrahepatic cholangiocyte	COVAR	14857	-1.088	-0.010445	0.88403	0.89078	0.99998	AD_bellenguez2022
+ct_134	thymic fibroblast type 2	COVAR	14857	-1.0687	-0.010795	0.85163	0.89523	0.99998	AD_bellenguez2022
+ct_094	myometrial cell	COVAR	14857	-1.4251	-0.011721	1.0729	0.90795	0.99998	AD_bellenguez2022
+ct_088	mural cell	COVAR	14857	-1.6292	-0.01157	1.2214	0.90886	0.99998	AD_bellenguez2022
+ct_029	connective tissue cell	COVAR	14857	-1.4082	-0.011471	1.0515	0.90974	0.99998	AD_bellenguez2022
+ct_092	myoepithelial cell	COVAR	14857	-1.8017	-0.012087	1.3186	0.91407	0.99998	AD_bellenguez2022
+ct_104	pancreatic ductal cell	COVAR	14857	-0.82418	-0.012381	0.58354	0.92107	0.99998	AD_bellenguez2022
+ct_144	vascular associated smooth muscle cell	COVAR	14857	-2.0568	-0.01281	1.3782	0.93218	0.99998	AD_bellenguez2022
+ct_044	epithelial cell	COVAR	14857	-1.7033	-0.012252	1.1406	0.9323	0.99998	AD_bellenguez2022
+ct_079	melanocyte	COVAR	14857	-1.4173	-0.013397	0.92862	0.93652	0.99998	AD_bellenguez2022
+ct_103	pancreatic acinar cell	COVAR	14857	-1.2632	-0.015074	0.71314	0.96174	0.99998	AD_bellenguez2022
+ct_138	tracheal goblet cell	COVAR	14857	-3.7727	-0.01509	2.1193	0.96246	0.99998	AD_bellenguez2022
+ct_112	regular atrial cardiac myocyte	COVAR	14857	-0.95662	-0.015123	0.53698	0.96257	0.99998	AD_bellenguez2022
+ct_137	tongue muscle cell	COVAR	14857	-3.0709	-0.015974	1.6828	0.96598	0.99998	AD_bellenguez2022
+ct_006	alveolar type 2 fibroblast cell	COVAR	14857	-2.1485	-0.016503	1.14	0.97025	0.99998	AD_bellenguez2022
+ct_125	smooth muscle cell	COVAR	14857	-1.8558	-0.016489	0.96479	0.97278	0.99998	AD_bellenguez2022
+ct_049	fast muscle cell	COVAR	14857	-1.6538	-0.016439	0.84008	0.97549	0.99998	AD_bellenguez2022
+ct_123	slow muscle cell	COVAR	14857	-1.8598	-0.016214	0.93093	0.97712	0.99998	AD_bellenguez2022
+ct_072	luminal cell of prostate epithelium	COVAR	14857	-2.2756	-0.017231	1.1337	0.97763	0.99998	AD_bellenguez2022
+ct_069	keratocyte	COVAR	14857	-1.8289	-0.017509	0.89129	0.9799	0.99998	AD_bellenguez2022
+ct_146	ventricular cardiac muscle cell	COVAR	14857	-1.387	-0.017585	0.66742	0.98114	0.99998	AD_bellenguez2022
+ct_127	stromal cell	COVAR	14857	-2.0685	-0.017806	0.98825	0.98182	0.99998	AD_bellenguez2022
+ct_115	retinal bipolar neuron	COVAR	14857	-1.0951	-0.019109	0.50014	0.98571	0.99998	AD_bellenguez2022
+ct_122	skeletal muscle satellite stem cell	COVAR	14857	-2.5939	-0.019829	1.1643	0.98704	0.99998	AD_bellenguez2022
+ct_107	pericyte	COVAR	14857	-2.6531	-0.020489	1.1264	0.99074	0.99998	AD_bellenguez2022
+ct_111	progenitor cell of mammary luminal epithelium	COVAR	14857	-2.5566	-0.020912	1.0468	0.9927	0.99998	AD_bellenguez2022
+ct_089	muscle cell	COVAR	14857	-2.4604	-0.020421	0.98571	0.99372	0.99998	AD_bellenguez2022
+ct_132	theca cell	COVAR	14857	-1.6395	-0.02192	0.64729	0.99434	0.99998	AD_bellenguez2022
+ct_050	fibroblast	COVAR	14857	-2.6363	-0.022223	1.0317	0.99469	0.99998	AD_bellenguez2022
+ct_054	glandular epithelial cell	COVAR	14857	-2.6776	-0.021844	1.044	0.99483	0.99998	AD_bellenguez2022
+ct_080	mesenchymal stem cell	COVAR	14857	-2.3495	-0.02278	0.91389	0.99492	0.99998	AD_bellenguez2022
+ct_131	tendon cell	COVAR	14857	-3.2035	-0.022716	1.241	0.99507	0.99998	AD_bellenguez2022
+ct_013	blood vessel smooth muscle cell	COVAR	14857	-3.5125	-0.02263	1.343	0.99554	0.99998	AD_bellenguez2022
+ct_082	mesothelial cell	COVAR	14857	-1.7553	-0.023693	0.63236	0.99724	0.99998	AD_bellenguez2022
+ct_081	mesenchymal stem cell of adipose tissue	COVAR	14857	-2.6628	-0.024183	0.95265	0.9974	0.99998	AD_bellenguez2022
+ct_133	thymic fibroblast type 1	COVAR	14857	-2.6562	-0.02496	0.92904	0.99787	0.99998	AD_bellenguez2022
+ct_005	adventitial cell	COVAR	14857	-2.5808	-0.024908	0.89006	0.99813	0.99998	AD_bellenguez2022
+ct_014	bronchial smooth muscle cell	COVAR	14857	-4.2433	-0.025771	1.3961	0.99881	0.99998	AD_bellenguez2022
+ct_052	fibroblast of cardiac tissue	COVAR	14857	-3.2614	-0.027291	1.0424	0.99912	0.99998	AD_bellenguez2022
+ct_093	myofibroblast cell	COVAR	14857	-3.4902	-0.027534	1.1109	0.99916	0.99998	AD_bellenguez2022
+ct_105	pancreatic stellate cell	COVAR	14857	-2.8128	-0.027776	0.86731	0.99941	0.99998	AD_bellenguez2022
+ct_102	ovarian surface epithelial cell	COVAR	14857	-3.4212	-0.031961	0.90526	0.99992	0.99998	AD_bellenguez2022
+ct_128	stromal cell of ovary	COVAR	14857	-5.3451	-0.035456	1.2936	0.99998	0.99998	AD_bellenguez2022

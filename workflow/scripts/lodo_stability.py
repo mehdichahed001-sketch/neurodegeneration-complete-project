@@ -17,7 +17,7 @@ for hit in primary.itertuples(index=False):
         "trait": hit.trait, "cell_type": hit.cell_type, "primary_p": hit.p, "primary_fdr": hit.fdr,
         "primary_beta": hit.beta, "total_omissions": len(donors), "tested_omissions": len(tests),
         "significant_omissions": int(support.sum()), "fraction_significant": support.sum() / len(donors),
-        "missing_omissions": "|".join(sorted(donors - set(tests.spec_variant))),
+        "missing_omissions": "|".join(sorted(donors - set(tests.spec_variant))) or "none",
     })
 pd.DataFrame(rows, columns=["trait", "cell_type", "primary_p", "primary_fdr", "primary_beta",
                              "total_omissions", "tested_omissions", "significant_omissions",

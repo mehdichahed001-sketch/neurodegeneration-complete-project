@@ -904,3 +904,16 @@ tests positive gene-property slopes and adjusts for the mean-expression
 covariate without returning its own test row. Stable cell-type column
 identifiers will be joined back to the original labels.
 [MAGMA v1.10 manual](https://github.com/cadeleeuw/MAGMA/blob/main/documentation/manual_v1.10.pdf)
+
+### Production robustness checks
+
+The vectorized fit matched all 441 primary slopes within
+`1.25e-14`, all associated p-values within `6.78e-15`, and the
+compared DFBETAS within `4.0e-15`. All influence flags matched.
+The sensitivity data contain 16,098 tests in 103 BH families.
+Independent BH recomputation, association key uniqueness, 24 donor
+omissions, the TSP13 no-op, and the chromosome-shift p-value
+resolution were checked. Each MAGMA gene-property run tested the
+147 declared cell types using the 14,857 common genes. MAGMA retained
+its internal Z-score and covariate truncation defaults.
+[Track A–B verification](../results/qc/track_b_equivalence.json)

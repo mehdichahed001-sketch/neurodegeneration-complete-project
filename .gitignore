@@ -14,3 +14,8 @@ logs/*
 .snakemake/
 __pycache__/
 .pytest_cache/
+
+# Keep the compressed release table in Git and generate the full TSV locally.
+results/associations.tsv
+!results/associations.tsv.gz
+results/gp/*.log
