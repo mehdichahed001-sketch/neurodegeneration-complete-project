@@ -70,3 +70,39 @@ at the M2 stop and retained for resumption.
 | 1000 Genomes EUR LD archive | 395,186,176 |
 
 [Publisher seismic archive](https://zenodo.org/records/15582078)
+
+### 6 December resumption
+
+The mandatory seismic archive was retried from WSL and Windows. TLS
+completed on all six tested Zenodo IPv4 endpoints. Initial 1 KiB range
+requests timed out before receiving a response. A longer range request
+to the registered API endpoint returned an nginx HTTP 504 after 60.6
+seconds. It returned a 160-byte error page. The full archive GET and the
+resumed EUR LD reference GET also returned HTTP 504. The earlier
+versions of the seismic archive have different published checksums.
+
+Figshare and GWAS Catalog transfers advanced during the Zenodo diagnosis.
+The checksum-verifying helper now supplies a project User-Agent and
+retries connection refusals. The open input URLs and expected checksums
+remain in [the manifest](../config/inputs.tsv). Zenodo documents
+intermittent download failures and recommends identifiable User-Agents.
+[Zenodo performance update](https://blog.zenodo.org/2026/09/15/2026-09-15-stability-and-performance-updates/)
+
+A range request with the project-style User-Agent also returned HTTP 504
+after 60.2 seconds. The mandatory archive still had no payload bytes.
+Acquisition paused at the M2 stop. Rechecking local files verified 6 of 37
+manifest entries with no checksum mismatches among complete files. The
+partial payloads below were retained without passing them to inspection.
+
+| Manifest key | Retained bytes |
+| --- | ---: |
+| `TS2_50850798` | 1,514,520,576 |
+| `TS2_50850792` | 137,506,816 |
+| `TS2_50850783` | 136,757,248 |
+| `TS2_50850831` | 222,347,264 |
+| `TS2_50851329` | 211,320,832 |
+| `TS2_50851425` | 271,740,928 |
+| `AD_bellenguez2022` | 10,772,480 |
+| `ALS_vanrheenen2021_EUR` | 14,364,672 |
+| `g1000_eur_archive` | 395,186,176 |
+| `ALS_vanrheenen2021_EUR_original` | 26,947,584 |

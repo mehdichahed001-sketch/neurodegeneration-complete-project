@@ -54,7 +54,8 @@ try:
             ):
                 subprocess.run([
                     "curl", "--fail", "--location", "--silent", "--show-error",
-                    "--retry", "3", "--connect-timeout", "20",
+                    "--user-agent", "TS2-Enrichment-Research/1.0 (research input verification)",
+                    "--retry", "3", "--retry-connrefused", "--connect-timeout", "20",
                     "--speed-limit", "1", "--speed-time", "120", "--continue-at", "-",
                     "--output", str(partial), row["source_url"],
                 ], check=True)

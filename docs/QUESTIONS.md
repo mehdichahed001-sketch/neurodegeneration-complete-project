@@ -2,12 +2,12 @@
 
 ## M2 stop on the mandatory seismic archive
 
-The publisher record and its checksum ledger are reachable. A full
-download and bounded range requests to both official Zenodo file routes
-returned zero bytes in this session. The independent range requests
-timed out after 35 or 45 seconds. The archive is required to identify
-and verify the LDL control. M2 remains incomplete. Production atlas
-processing and G1 have not started.
+The 6 December retry confirmed an HTTP 504 from nginx on the required
+seismic archive endpoint, after TLS completed and approximately 60 seconds
+elapsed without an archive response. The full download also returned
+HTTP 504. The separate Zenodo-hosted EUR LD archive returned HTTP 504 when
+resumed. The underlying gateway failure remains unresolved. M2 remains
+incomplete, so production M3 and G1 have not started.
 
 The official archive is `all_data.zip` (6,256,534,587 bytes, MD5
 `cbb0b82b2ef0dfa4d7ebdfeed3930a28`). Can the publisher archive be
