@@ -1,6 +1,6 @@
 # Questions for human review
 
-## Stop after shutdown recovery
+## PD-only coverage hold
 
 The completed PD Catalog payload (GCST009325) passed MD5 and gzip checks.
 Pre-shutdown Snakemake preflight found at most 13,469,708 possible EUR LD
@@ -8,13 +8,13 @@ matches out of 17,443,094 input SNPs, even allowing every reference
 synonym candidate. The minimum loss was **22.78%**, above the brief's
 20% stop threshold. The PD LD preflight stamp is absent. Which
 documented PD input or EUR LD matching approach should be reviewed
-before work resumes?
+before PD analysis proceeds?
 
-The acquisition queue and validation watcher are paused under the
-repository stop rule. Production G1 and G2 remain pending. Bladder,
-Blood and Eye also need clean transfers after their full-sized
-partials failed publisher MD5. The retained files and recovery
-checks are recorded in [ACCESS_LOG.md](ACCESS_LOG.md).
+The recovery authorization allows independent acquisitions,
+atlas validation and AD and European ALS preflight. The PD
+coverage diagnostic leaves the PD LD preflight stamp absent.
+Production G1 and G2 remain pending. The retained inputs and
+recovery checks are recorded in [ACCESS_LOG.md](ACCESS_LOG.md).
 
 ## Seismic archive access
 

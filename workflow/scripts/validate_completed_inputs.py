@@ -36,16 +36,28 @@ def main():
     parser.add_argument("--cores", type=int, default=6)
     parser.add_argument("--mem-mb", type=int, default=20000)
     parser.add_argument("--use-conda", action="store_true")
+    parser.add_argument("--skip-trait", action="append", choices=TRAITS, default=[],
+                        help="leave a trait on hold while validating other inputs")
+    parser.add_argument("--audit-pd-coverage", action="store_true",
+                        help="schedule the PD coverage diagnostic without issuing its LD preflight stamp")
     args = parser.parse_args()
 
     os.chdir(ROOT)
     with open("config/inputs.tsv", newline="") as handle:
         rows = {row["key"]: row for row in csv.DictReader(handle, delimiter="\t")}
     pending = {f"data/gwas/{trait}.ld_checked.flag": [Path("data/raw/gwas", rows[key]["filename"])]
-               for trait, key in TRAITS.items()}
+               for trait, key in TRAITS.items() if trait not in args.skip_trait}
+    if args.audit_pd_coverage:
+        pending["data/gwas/PD_nalls2019.coverage.json"] = [
+            Path("data/raw/gwas", rows["PD_nalls2019"]["filename"]),
+            *(Path("ref/pd-coordinate-audit", name) for name in (
+                "hg38ToHg19.over.chain.gz", "hg19ToHg38.over.chain.gz", "lift-env/bin/liftOver"
+            )),
+        ]
     pending["results/qc/g1_passed.json"] = [Path("data/raw/atlas", row["filename"])
                                            for row in rows.values() if row["kind"] == "atlas"]
-    command = ["snakemake", "--cores", str(args.cores), "--resources", f"mem_mb={args.mem_mb}"]
+    command = ["snakemake", "--rerun-incomplete", "--cores", str(args.cores), "--resources",
+               f"mem_mb={args.mem_mb}"]
     if args.use_conda:
         command.append("--use-conda")
     outcomes = {}
@@ -71,7 +83,8 @@ def main():
                 break
             time.sleep(30)
         qc = {"targets_requested": requested, "targets_checked": len(outcomes),
-              "exit_status_by_target": outcomes, "pending": list(pending)}
+              "exit_status_by_target": outcomes, "pending": list(pending),
+              "held_traits": args.skip_trait}
         Path("logs/validate_completed_inputs.qc.json").write_text(json.dumps(qc, indent=2) + "\n")
     if pending:
         print("Waiting for complete inputs for " + ", ".join(pending), flush=True)

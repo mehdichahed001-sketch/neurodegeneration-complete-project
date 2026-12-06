@@ -127,6 +127,29 @@ rule verify_ld_overlap:
         "workflow/scripts/check_ld.py"
 
 
+rule audit_pd_coverage:
+    input:
+        raw=path_for("PD_nalls2019"),
+        manifest="config/inputs.tsv",
+        prepared="data/gwas/PD_nalls2019.pval",
+        preparation="data/gwas/PD_nalls2019.preparation.json",
+        reference=rules.verify_ld_inputs.output,
+        chain_38_to_37="ref/pd-coordinate-audit/hg38ToHg19.over.chain.gz",
+        chain_37_to_38="ref/pd-coordinate-audit/hg19ToHg38.over.chain.gz",
+        liftover="ref/pd-coordinate-audit/lift-env/bin/liftOver",
+        implementation="src/seismic_ts2/pd_coverage.py",
+    output:
+        "data/gwas/PD_nalls2019.coverage.json",
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/audit_pd_coverage.qc.json",
+    resources:
+        mem_mb=10000,
+    script:
+        "workflow/scripts/audit_pd_coverage.py"
+
+
 rule prepare_t2d:
     output:
         "data/magma/T2D_bundled.z.tsv",

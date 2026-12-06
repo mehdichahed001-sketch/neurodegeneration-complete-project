@@ -94,6 +94,13 @@ watcher uses the `snakemake` and `Rscript` available on `PATH`. The
 downloader locks each file through all retries and passes that lock to curl
 so it survives a parent interruption.
 
+Use `--skip-trait PD_nalls2019 --audit-pd-coverage` on the watcher
+while the PD LD preflight is on hold. The optional PD target
+`data/gwas/PD_nalls2019.coverage.json` audits the selected payload,
+including reciprocal assembly and allele checks. It leaves the MAGMA
+input and gate stamps untouched. See [INSPECTION.md](docs/INSPECTION.md)
+for the pinned chain and executable inputs.
+
 For a known checksum rejection, pass the affected manifest keys to
 `resume_open_inputs.py --restart-invalid`. It retains each complete-sized
 or oversized partial that fails the publisher MD5 and starts a fresh
