@@ -15,9 +15,13 @@ manifest_by_key = {row["key"]: row for row in manifest_rows}
 disease_traits = [trait for trait, details in config["traits"].items() if details["source"] == "gwas"]
 tissues = {name.split("_TSP1_", 1)[0]: f"data/raw/atlas/{name}" for name in config["atlas"]["files"]}
 variants_m3 = ["primary", "paper_defaults", "fine"]
+with open("results/qc/gene_attrition.tsv") as audit_table:
+    robustness_variants = [row["variant"] for row in csv.DictReader(audit_table, delimiter="\t")
+                           if row["variant"] not in variants_m3]
 wildcard_constraints:
     tissue="|".join(tissues),
     variant="|".join(variants_m3),
+    robust_variant="|".join(robustness_variants),
     trait="|".join(disease_traits)
 
 
@@ -29,7 +33,11 @@ def path_for(key):
 rule all:
     input:
         "results/qc/g1_passed.json",
-        expand("data/spec/{variant}.parquet", variant=variants_m3),
+        "results/associations.tsv",
+        "results/qc/lodo_stability.tsv",
+        "results/qc/risk_genes.tsv",
+        "results/influential/go.tsv",
+        expand("results/gp/{trait}.tsv", trait=disease_traits),
 
 
 rule verify_inputs:
@@ -580,7 +588,7 @@ rule collect_primary_associations:
     input:
         expand("data/associations/track_a/{trait}.{variant}.tsv", trait=disease_traits, variant=variants_m3),
     output:
-        "results/associations.tsv",
+        "data/associations/track_a.tsv",
     conda:
         "envs/py-atlas.yaml"
     log:
@@ -628,3 +636,178 @@ rule disease_go:
         "logs/disease_go.qc.json",
     script:
         "workflow/scripts/disease_go.R"
+
+
+rule verify_track_b:
+    input:
+        gate=rules.mark_gates_passed.output[0],
+        specificity="data/spec/primary.disease.tsv",
+        magma=expand("data/magma/{trait}.genes.out", trait=disease_traits),
+        track_a=expand("data/associations/track_a/{trait}.primary.tsv", trait=disease_traits),
+        influence=expand("data/associations/influence/{trait}.primary.tsv", trait=disease_traits),
+        implementation="src/seismic_ts2/ols.py",
+    output:
+        "results/qc/track_b_equivalence.json",
+    params:
+        traits=disease_traits,
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/verify_track_b.qc.json",
+    script:
+        "workflow/scripts/verify_track_b.py"
+
+
+rule robustness_provenance:
+    input:
+        gate=rules.mark_gates_passed.output[0],
+        config="config/analysis.yaml",
+        manifest="config/inputs.tsv",
+        code=["workflow/scripts/disease_robustness.py", "workflow/scripts/disease_spearman.R",
+              "src/seismic_ts2/ols.py"],
+    output:
+        "data/associations/robustness_provenance.json",
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/robustness_provenance.qc.json",
+    script:
+        "workflow/scripts/association_provenance.py"
+
+
+rule robustness_specificity:
+    input:
+        gate=rules.mark_gates_passed.output[0],
+        approval=rules.verify_gene_loss.output.gate,
+        equivalence=rules.verify_track_b.output[0],
+        cube=rules.merge_cube.output.cube,
+        universe=rules.build_gene_universe.output.universe,
+        audit=rules.audit_gene_attrition.output.summary,
+        implementation="src/seismic_ts2/specificity.py",
+    output:
+        specificity="data/spec/extra/{robust_variant}.parquet",
+        groups="data/spec/extra/{robust_variant}.groups.tsv",
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/robustness_specificity/{robust_variant}.qc.json",
+    resources:
+        mem_mb=3800,
+    script:
+        "workflow/scripts/robustness_specificity.py"
+
+
+rule gene_covariates:
+    input:
+        gate=rules.mark_gates_passed.output[0],
+        universe=rules.build_gene_universe.output.universe,
+        cube=rules.merge_cube.output.cube,
+        specificity="data/spec/primary.disease.tsv",
+        groups="data/spec/primary.groups.tsv",
+    output:
+        mean="data/gp/mean_log_expr.tsv",
+        labels="data/gp/cell_type_labels.tsv",
+        covar="data/gp/primary.tsv",
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/gene_covariates.qc.json",
+    script:
+        "workflow/scripts/gene_covariates.py"
+
+
+rule disease_robustness:
+    input:
+        gate=rules.mark_gates_passed.output[0],
+        equivalence=rules.verify_track_b.output[0],
+        primary="data/spec/primary.disease.tsv",
+        primary_groups="data/spec/primary.groups.tsv",
+        magma=rules.magma_gene.output.genes,
+        specificities=expand("data/spec/extra/{robust_variant}.parquet", robust_variant=robustness_variants),
+        groups=expand("data/spec/extra/{robust_variant}.groups.tsv", robust_variant=robustness_variants),
+        mean=rules.gene_covariates.output.mean,
+        provenance=rules.robustness_provenance.output[0],
+        track_a="data/associations/track_a/{trait}.primary.tsv",
+        implementation="src/seismic_ts2/ols.py",
+    output:
+        "data/associations/track_b/{trait}.tsv",
+    params:
+        variants=robustness_variants,
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/disease_robustness/{trait}.qc.json",
+    resources:
+        mem_mb=2200,
+    script:
+        "workflow/scripts/disease_robustness.py"
+
+
+rule disease_spearman:
+    input:
+        gate=rules.mark_gates_passed.output[0],
+        equivalence=rules.verify_track_b.output[0],
+        specificity="data/spec/primary.disease.tsv",
+        magma=rules.magma_gene.output.genes,
+        track_a="data/associations/track_a/{trait}.primary.tsv",
+        provenance=rules.robustness_provenance.output[0],
+    output:
+        "data/associations/spearman/{trait}.tsv",
+    log:
+        "logs/disease_spearman/{trait}.qc.json",
+    resources:
+        mem_mb=3500,
+    script:
+        "workflow/scripts/disease_spearman.R"
+
+
+rule magma_gene_property:
+    input:
+        gate=rules.mark_gates_passed.output[0],
+        genes_raw=rules.magma_gene.output.raw,
+        binary="ref/bin/magma",
+        covar=rules.gene_covariates.output.covar,
+        labels=rules.gene_covariates.output.labels,
+    output:
+        raw="results/gp/{trait}.gsa.out",
+        table="results/gp/{trait}.tsv",
+        magma_log="results/gp/{trait}.log",
+    conda:
+        "envs/py-atlas.yaml",
+    log:
+        "logs/magma_gene_property/{trait}.qc.json",
+    resources:
+        mem_mb=4500,
+    script:
+        "workflow/scripts/magma_gene_property.py"
+
+
+rule collect_all_associations:
+    input:
+        rules.collect_primary_associations.output[0],
+        expand("data/associations/track_b/{trait}.tsv", trait=disease_traits),
+        expand("data/associations/spearman/{trait}.tsv", trait=disease_traits),
+    output:
+        "results/associations.tsv",
+        "results/associations.tsv.gz",
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/collect_all_associations.qc.json",
+    script:
+        "workflow/scripts/collect_associations.py"
+
+
+rule lodo_stability:
+    input:
+        rules.collect_all_associations.output[0],
+    output:
+        "results/qc/lodo_stability.tsv",
+    params:
+        variants=robustness_variants,
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/lodo_stability.qc.json",
+    script:
+        "workflow/scripts/lodo_stability.py"

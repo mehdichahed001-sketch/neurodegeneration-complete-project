@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "traits": [
+    {
+      "trait": "AD_bellenguez2022",
+      "genes": 14857,
+      "groups": 147,
+      "max_beta_delta": 1.2434497875801753e-14,
+      "max_p_delta": 6.772360450213455e-15,
+      "max_dfbetas_delta": 3.9968028886505635e-15,
+      "flags_equal": true,
+      "passed": true
+    },
+    {
+      "trait": "PD_nalls2019",
+      "genes": 14857,
+      "groups": 147,
+      "max_beta_delta": 5.995204332975845e-15,
+      "max_p_delta": 5.051514762044462e-15,
+      "max_dfbetas_delta": 6.609296443471635e-16,
+      "flags_equal": true,
+      "passed": true
+    },
+    {
+      "trait": "ALS_vanrheenen2021_EUR",
+      "genes": 14857,
+      "groups": 147,
+      "max_beta_delta": 1.1546319456101628e-14,
+      "max_p_delta": 5.6066262743570405e-15,
+      "max_dfbetas_delta": 1.4988010832439613e-15,
+      "flags_equal": true,
+      "passed": true
+    }
+  ]
+}
