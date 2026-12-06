@@ -255,6 +255,14 @@ The Ear file settles neither the full atlas' droplet cell count nor its
 total stored nnz. Atlas-wide schema fields, exact assay values, and
 control cell types remain pending in config.
 
+The later Skin H5AD inspection confirmed GENCODE v41, 17,786 total cells
+and 15,757 droplet cells annotated `10X_3Prime_v3.1`. The corrected
+CSR layer contains 44,056,413 stored entries and shares the verified
+61,806-feature axis. All 32 sampled raw row sums matched
+`obs.total_counts`, while one corrected row sum matched. The five
+verified tissues contain 70,039 droplet cells and 198,686,296 stored
+corrected-layer entries. These are partial acquisition counts.
+
 ### M2 review source checks
 
 The [consortium reference tree](https://github.com/czbiohub-sf/tabula-sapiens/blob/master/README.md)

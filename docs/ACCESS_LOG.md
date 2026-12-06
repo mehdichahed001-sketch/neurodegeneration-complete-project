@@ -198,3 +198,22 @@ Stomach completed and matched the publisher MD5. A partial atlas-scope
 inspection reverified Stomach, Ear, Kidney, Testis and both annotation
 files. Its four tissues contain 54,282 droplet cells and 154,629,883
 stored corrected-layer entries. Full-atlas validation remains pending.
+
+### Queue and resource checkpoint
+
+The existing acquisition queue continued with 12 distinct active
+targets and zero duplicate writers during the sampled intervals. TS2
+advanced at 3.0–3.2 MiB/s and GWAS at 0.13–0.17 MiB/s. CPU utilization
+was below 6%, available RAM was about 22 GiB, and swap usage was zero.
+The Windows registry and volume query identified C: as the physical
+backing volume for the WSL distro. It had about 234 GiB available at the
+end of this check. The WSL workspace reported about 927 GiB free on its
+virtual filesystem. Live samples are in `logs/acquisition_monitor.qc.jsonl`.
+
+Skin completed with 615,423,037 bytes and the publisher MD5
+`fa9d2c42b77df3fdf76f0d378db5c969`. The atlas-scope inspection
+reverified it and the other four complete tissue files. The legacy
+shell reported a parse error after Skin's verified promotion. The
+current downloader passed Bash syntax validation, and the same queue
+advanced to Uterus. All nine complete manifest inputs passed their
+checksum recheck. The four GWAS payloads were still in progress.
