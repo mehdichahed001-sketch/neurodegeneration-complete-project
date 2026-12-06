@@ -1,0 +1,29 @@
+**Gates.** G1 passed in all 71 tested cell types (maximum absolute difference 5.55e-16). G2 passed for type b pancreatic cell (T2D, FDR 0.0001198, rank 1) and hepatocyte (LDL, FDR 1.305e-05, rank 5).
+
+**Primary gene flow.** 61,806 features → 20,609 expression-eligible → 15,260 autosomal protein-coding → 15,095 mapped → 14,857 with all three scores. Of the 238 exclusions at the last step, 135 lack a reference gene location and 103 lack an eligible SNP window for at least one trait.
+
+| Trait | Leading primary cell type | Slope | SE | One-sided p | BH FDR | R² | FDR < 0.05 |
+|:--|:--|--:|--:|--:|--:|--:|--:|
+| AD | intermediate monocyte | 6.950 | 0.805 | 3.42e-18 | 5.03e-16 | 0.0050 | 18/147 |
+| PD | hematopoietic stem cell | 1.675 | 0.620 | 0.00346 | 0.455 | 0.0005 | 0/147 |
+| ALS | erythroid progenitor cell | 1.335 | 0.406 | 0.0005 | 0.0735 | 0.0007 | 0/147 |
+
+Descriptive Bonferroni gene counts were 177 for AD, 61 for PD, 38 for ALS.
+
+| Model or grouping | AD | PD | ALS |
+|:--|--:|--:|--:|
+| One-donor groups allowed | 19 | 0 | 1 |
+| Tissue × cell type | 117 | 2 | 17 |
+| Exclude testis | 18 | 0 | 0 |
+| 3′ droplets only | 15 | 0 | 0 |
+| Exclude ocular microglia | 17 | 0 | 0 |
+| Exclude APOE region | 19 | — | — |
+| Exclude MHC | 13 | 0 | 0 |
+| Adjusted OLS | 16 | 0 | 0 |
+| Spearman | 36 | 75 | 48 |
+| Circular shifts (diagnostic) | 15 | 0 | 0 |
+| MAGMA gene property, LD-aware | 20 | 0 | 0 |
+
+Cells in the sensitivity table count FDR < 0.05 within each listed family. Circular-shift FDR is descriptive.
+
+16 of the 18 primary AD associations met FDR < 0.05 in all 24 donor omissions. TSP13 had no eligible droplets, so that omission repeated the primary analysis. The other two AD associations held in 23 of 24 omissions.

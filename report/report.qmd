@@ -1,6 +1,12 @@
 ---
 title: "Cell-type enrichment of neurodegenerative disease GWAS in Tabula Sapiens 2.0"
-format: pdf
+format:
+  typst:
+    papersize: a4
+    fontsize: 10pt
+    margin:
+      x: 20mm
+      y: 17mm
 ---
 
 ## 1. Data
@@ -17,7 +23,7 @@ The verified Eye input includes 349 droplet cells from four donors with ontology
 
 The open PD release excludes 23andMe and the Nalls 2014 contribution. AD used the harmonised Stage I release. Its largest observed per-variant N was 487,511, from 85,934 clinical and proxy cases combined and 401,577 controls. [AD study](https://www.nature.com/articles/s41588-022-01024-z) · [PD accession](https://www.ebi.ac.uk/gwas/studies/GCST009325) · [PD public cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC7379325/) · [ALS study](https://www.nature.com/articles/s41588-021-00973-1)
 
-Risk is represented by continuous MAGMA gene-level z-scores. The planned disease universe is the intersection of autosomal, protein-coding genes with retained atlas specificity, a unique HGNC Ensembl-to-Entrez mapping, and a score for each of the three traits. The descriptive Bonferroni list uses gene-level p < 0.05 divided by the size of that universe.
+Risk is represented by continuous MAGMA gene-level z-scores. The disease universe is the intersection of autosomal, protein-coding genes with retained atlas specificity, a unique HGNC Ensembl-to-Entrez mapping, and a score for each of the three traits. All three selected releases were openly downloadable. The descriptive Bonferroni list uses gene-level p < 0.05 divided by the size of the 14,857-gene universe.
 
 ## 2. Analysis setup
 
@@ -37,8 +43,22 @@ We use the pinned seismicGWAS 1.0.0 implementation as the reference for the spar
 
 The primary model regresses gene-level MAGMA z-score on cell-type specificity with an intercept. The analytic null is a non-positive slope. The alternative is a positive slope, evaluated by a one-sided t test with Benjamini–Hochberg adjustment within each trait, specificity variant and analysis. The primary significance criterion is FDR < 0.05. The MAGMA gene-property model conditioned on mean expression is a complementary LD-aware analysis.
 
-Production G1 passed after correcting normal-tail underflow. All 71 cell types met the rank threshold, and the maximum absolute difference was $5.55\times10^{-16}$. The subsequent full-atlas specificity QC stopped the workflow. The primary filters retained 20,609 of 61,806 features, a loss of 66.66% against the frozen 10% limit. Independent MAGMA gene scoring passed the trait-specific QC checks for AD, PD and European ALS. The primary audit found no missing cube features or nonfinite specificity vectors. Among 15,260 expression-eligible autosomal protein-coding genes, 15,095 mapped uniquely and 14,857 had scores for all three traits. These audit counts are provisional while the stage-specific loss denominators are under review. G2 and disease enrichment remain gated.
+{{< include _results.qmd >}}
+
+![Primary one-sided p-values for the four leading cell types per trait, with duplicate labels shown once.](figures/F4_primary_heatmap.png){width=92%}
 
 ## 4. Interpretation and follow-up
 
-Peripheral macrophage and monocyte signals would inform a peripheral myeloid hypothesis. Comparisons with a human brain atlas are needed to ask whether influential AD genes overlap a pan-myeloid program or concentrate in microglia. We will interpret PD and ALS results in light of missing brain and spinal-cord cell types, public-release GWAS power, and sensitivity to donor omission. AD interpretation will also account for proxy cases and sensitivity to removing the APOE region.
+**AD.** The strongest associations were in intermediate monocytes, macrophages and other myeloid groups. All 18 primary hits survived APOE-region exclusion. The leading myeloid groups also survived MHC exclusion, covariate-adjusted OLS, the restriction to 3′ droplets, and removal of the ocular microglial group. The mean-expression-conditioned MAGMA model also ranked intermediate monocytes first (FDR $3.15\times10^{-6}$). These are peripheral and ocular expression associations. Small R² values and correlated cell-type specificities leave the origin of the association unresolved.
+
+**PD and ALS.** Neither passed the primary FDR threshold. Both had zero significant cell types in every donor-omission OLS run and in the LD-aware model. The fine atlas grouping yielded two PD and 17 ALS associations. The package rank test yielded 75 PD and 48 ALS associations, with leading Spearman correlations about 0.04 for both. These additional associations depend on the grouping or statistical model. The public PD release omits 23andMe, the European ALS cohort has low SNP heritability (about 0.028 on the liability scale), and TS2 lacks the relevant brain and spinal cord populations. The AD Stage I cohort also includes proxy cases. [PD public-cohort description](https://pmc.ncbi.nlm.nih.gov/articles/PMC7379325/) · [European ALS study](https://www.nature.com/articles/s41588-021-00973-1)
+
+**What needs replication.** Treat hits limited to a single donor, small groups, one tissue stratum or one rank-based fit as exploratory. Check testis and borderline FDR separately. The ocular microglial label has mixed anatomical provenance, and comparisons with brain microglia require a brain atlas. The association model does not establish causality.
+
+**Follow-up.** Do the genes influential for AD in TS2 macrophages and intermediate monocytes overlap the AD-associated program in independently sampled human brain microglia? Compare the influential genes against a human brain atlas with a matched common gene universe, and test whether the overlap persists after APOE-region exclusion.
+
+## Data access and deviations
+
+All selected atlas, GWAS, LD and control payloads passed the manifest checks. The report uses the approved common-variant MAGMA input, the audited Eye annotation and the stage-specific 10% gene-loss amendment. The original full-axis failure remains archived. The primary analysis uses grouping-invariant library-size normalization and two-donor eligibility. On the G1 sample the median Spearman correlation between the scran and library-size specificity results was 0.99714. The vectorized engine matched the primary Track A slopes within $1.25\times10^{-14}$. The MAGMA gene-property complement uses MAGMA's default internal truncation and adjusts for mean log expression. [seismic reference](https://www.nature.com/articles/s41467-025-63753-z) · [MAGMA manual](https://github.com/cadeleeuw/MAGMA/blob/main/documentation/manual_v1.10.pdf)
+
+![Sensitivity slopes for the three leading AD cell types. Intervals show one standard error.](figures/F6_sensitivity.png){width=92%}

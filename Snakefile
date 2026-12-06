@@ -34,6 +34,9 @@ rule all:
     input:
         "results/qc/g1_passed.json",
         "results/associations.tsv",
+        "results/associations.tsv.gz",
+        "report/report.pdf",
+        "results/figures/F1_rulegraph.pdf",
         "results/qc/lodo_stability.tsv",
         "results/qc/risk_genes.tsv",
         "results/influential/go.tsv",
@@ -811,3 +814,71 @@ rule lodo_stability:
         "logs/lodo_stability.qc.json",
     script:
         "workflow/scripts/lodo_stability.py"
+
+
+rule workflow_graph:
+    input:
+        "Snakefile", "config/analysis.yaml",
+    output:
+        "results/figures/F1_rulegraph.pdf",
+    log:
+        "logs/workflow_graph.qc.json",
+    script:
+        "workflow/scripts/workflow_graph.py"
+
+
+rule enrichment_figures:
+    input:
+        associations=rules.collect_all_associations.output[0],
+        controls=rules.check_positive_controls.output.associations,
+        cube=rules.merge_cube.output.cube,
+        groups="data/spec/primary.groups.tsv",
+        influences=expand("data/associations/influence/{trait}.primary.tsv", trait=disease_traits),
+    output:
+        atlas="results/figures/F2_atlas_qc.png",
+        controls="results/figures/F3_positive_controls.png",
+        heatmap="results/figures/F4_primary_heatmap.png",
+        ranked="results/figures/F5_ranked_primary.png",
+        forest="results/figures/F6_sensitivity.png",
+        influence="results/figures/F7_influential_genes.png",
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/enrichment_figures.qc.json",
+    script:
+        "workflow/scripts/enrichment_figures.py"
+
+
+rule report_tables:
+    input:
+        associations=rules.collect_all_associations.output[1],
+        g1=rules.g1_compare.output[0],
+        g2=rules.check_positive_controls.output.qc,
+        control_tests=rules.check_positive_controls.output.associations,
+        attrition=rules.audit_gene_attrition.output.summary,
+        overlap=rules.build_gene_universe.output.overlap,
+        exclusions=rules.verify_gene_loss.output.exclusions,
+        lodo=rules.lodo_stability.output[0],
+        risk=rules.disease_gene_tables.output.risk,
+        gp=expand("results/gp/{trait}.tsv", trait=disease_traits),
+    output:
+        "report/_results.qmd",
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/report_tables.qc.json",
+    script:
+        "workflow/scripts/report_tables.py"
+
+
+rule render_report:
+    input:
+        source="report/report.qmd",
+        tables=rules.report_tables.output[0],
+        figures=rules.enrichment_figures.output,
+    output:
+        "report/report.pdf",
+    log:
+        "logs/render_report.qc.json",
+    script:
+        "workflow/scripts/render_report.py"

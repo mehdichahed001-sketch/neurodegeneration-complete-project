@@ -50,9 +50,9 @@ conda deactivate
 
 ## Workflow and data access
 
-The M3 workflow targets the verified Tabula Sapiens inputs, tissue-level
-QC and statistics, the merged cube, the G1 comparison and three baseline
-specificity tables. Production G1 requires the 28 verified H5ADs and
+The workflow verifies the Tabula Sapiens inputs, builds tissue-level
+statistics and the merged cube, and gates disease models on G1 and G2.
+Production G1 requires the 28 verified H5ADs and
 their GENCODE and HGNC annotation inputs. The seismic Zenodo archive
 remains required for the LDL control in G2. See
 [QUESTIONS.md](docs/QUESTIONS.md) for current access issues.
@@ -65,7 +65,7 @@ the versioned Conda environment.
 
 ```bash
 conda activate ts2-r-seismic
-snakemake --use-conda --cores 6 --resources mem_mb=20000 results/qc/g1_passed.json
+snakemake --use-conda --cores 6 --resources mem_mb=20000 -- results/qc/g1_passed.json
 ```
 
 `results/qc/g1_passed.json` records production equivalence. Logs and both
@@ -170,9 +170,9 @@ stop, G1 and G2 govern enrichment.
 
 ## Gene attrition and proposed denominators
 
-The [atlas stop record](docs/QUESTIONS.md#production-atlas-gene-loss-stop)
-and the [denominator proposal](docs/GENE_ATTRITION.md) describe the review
-checkpoint. The audit reads the verified atlas cube and writes aggregate
+The [approved amendment](docs/GENE_LOSS_AMENDMENT.md) records verification
+of all stage-specific denominators and the original failed audit. The
+attrition audit reads the verified atlas cube and writes aggregate
 counts for every prespecified specificity variant. The score-overlap
 target uses the completed independent MAGMA runs and reports counts only.
 
@@ -180,3 +180,26 @@ target uses the completed independent MAGMA runs and reports counts only.
 snakemake --use-conda --cores 1 -- results/qc/gene_attrition.tsv
 snakemake --use-conda --cores 3 --resources mem_mb=18000 -- results/qc/gene_attrition_score_overlap.tsv
 ```
+
+## Completed enrichment and report
+
+Install Quarto with its bundled Typst and Graphviz on `PATH`. In the pinned
+R environment, the default Snakemake target generates the report, figures,
+and all primary and sensitivity association tables.
+
+```bash
+snakemake --use-conda -j 8 -- all
+```
+
+The [report PDF](report/report.pdf) describes the prespecified tests and
+the PD and ALS primary null results, including the model-specific sensitivity
+findings. The [compressed association table](results/associations.tsv.gz)
+contains the complete results. The workflow generates its uncompressed
+counterpart locally. [Donor omission stability](results/qc/lodo_stability.tsv) ·
+[MAGMA gene-property tables](results/gp)
+
+Production ran on WSL2 with 23 GiB RAM and six available CPU cores, using the
+pinned local environments. The production atlas attrition audit took
+13 min 23 s, independent MAGMA took 26 min 52 s, and the final Track A run
+including GO took 6 min 22 s. The production fit code is recorded in
+`86fa965` for Track A and `3b20e47` for the robustness runs.
