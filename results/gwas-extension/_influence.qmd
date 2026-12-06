@@ -1,0 +1,9 @@
+| Endpoint | Cell type | MAGMA FDR | Flagged genes | Leading genes |
+| --- | --- | --- | --- | --- |
+| LBD | myeloid dendritic cell | 0.138 | 184 | KCNK13, PDE4A, EVI2B |
+| LBD | plasmacytoid dendritic cell | 0.160 | 121 | NIBAN3, CLEC4C, MZB1 |
+| LBD | langerhans cell | 0.138 | 160 | KCNK13, HLA-DOB, RASAL1 |
+| FTD | hematopoietic stem cell | 0.809 | 191 | CLEC9A, PRSS57, DYTN |
+| FTD | keratocyte | 0.357 | 235 | ARL17B, LCN1, PRDM6 |
+| FTD | pancreatic stellate cell | 0.869 | 220 | HIGD1B, ARL17B, NKD2 |
+| HD | type i pneumocyte | 0.585 | 150 | NAPSA, SFTPD, MS4A15 |

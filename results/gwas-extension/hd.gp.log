@@ -1,0 +1,39 @@
+Welcome to MAGMA v1.10 (linux/s)
+Using flags:
+	--gene-results data/gwas-extension/hd/magma.genes.raw
+	--gene-covar data/gwas-extension/hd/gp_covar.tsv
+	--model direction-covar=greater condition-hide=mean_log_expr
+	--out results/gwas-extension/hd.gp
+
+Start time is 22:54:22, Sunday 06 Dec 2026
+
+Reading file data/gwas-extension/hd/magma.genes.raw... 
+	18124 genes read from file
+Loading gene-level covariates...
+Reading file data/gwas-extension/hd/gp_covar.tsv... 
+	detected 148 variables in file (using all)
+	found 148 valid gene covariates, for 14891 genes defined in genotype data
+Processing missing values...
+	found 3233 genes not present in all input files: removing these from analysis
+	14891 genes remaining in analysis
+Preparing variables for analysis...
+	truncating Z-scores 3 points below zero or 6 standard deviations above the mean
+	truncating covariate values more than 5 standard deviations from the mean
+	total variables available for analysis: 148 gene covariates
+
+Parsing model specifications...
+Inverting gene-gene correlation matrix...
+Performing regression analysis...
+	testing direction: one-sided, positive (sets), one-sided, positive (covar)
+	conditioning on internal variables:
+		gene size, log(gene size)
+		gene density, log(gene density)
+		inverse mac, log(inverse mac)
+	conditioning on input variables (no output):
+		mean_log_expr (covar)
+	analysing individual variables
+
+	analysing single-variable models (number of models: 147)
+	writing results to file results/gwas-extension/hd.gp.gsa.out
+
+End time is 22:54:31, Sunday 06 Dec 2026 (elapsed: 00:00:09)

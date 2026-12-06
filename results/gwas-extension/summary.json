@@ -1,0 +1,112 @@
+{
+  "endpoint_summaries": [
+    {
+      "trait": "ftd",
+      "primary_tests": 147,
+      "primary_fdr_lt_0_05": 0,
+      "cross_endpoint_fdr_lt_0_05": 0,
+      "magma_gene_property_fdr_lt_0_05": 0,
+      "both_fdr_lt_0_05": 0,
+      "reported_primary_rows": [
+        {
+          "cell_type": "hematopoietic stem cell",
+          "n_genes": 14915,
+          "beta": 1.44791387708754,
+          "se": 0.556204005268766,
+          "p": 0.004622387822206,
+          "fdr": 0.327165187401367,
+          "r2": 0.000454208141358,
+          "n_influential": 191.0,
+          "top_influential": "283420|400668|391475|5657|3595"
+        },
+        {
+          "cell_type": "keratocyte",
+          "n_genes": 14915,
+          "beta": 1.94200244340427,
+          "se": 0.800608256344978,
+          "p": 0.007646208128037,
+          "fdr": 0.327165187401367,
+          "r2": 0.000394387446807,
+          "n_influential": 235.0,
+          "top_influential": "100506084|3933|93166|5308|114905"
+        },
+        {
+          "cell_type": "pancreatic stellate cell",
+          "n_genes": 14915,
+          "beta": 1.82782894693269,
+          "se": 0.782693831343421,
+          "p": 0.009770337592202,
+          "fdr": 0.327165187401367,
+          "r2": 0.000365564041786,
+          "n_influential": 220.0,
+          "top_influential": "51751|100506084|85409|9457|5739"
+        }
+      ]
+    },
+    {
+      "trait": "hd",
+      "primary_tests": 147,
+      "primary_fdr_lt_0_05": 1,
+      "cross_endpoint_fdr_lt_0_05": 0,
+      "magma_gene_property_fdr_lt_0_05": 0,
+      "both_fdr_lt_0_05": 0,
+      "reported_primary_rows": [
+        {
+          "cell_type": "type i pneumocyte",
+          "n_genes": 14891,
+          "beta": 2.01933344793047,
+          "se": 0.576245132096096,
+          "p": 0.000229580549044,
+          "fdr": 0.033748340709487,
+          "r2": 0.000824096293034,
+          "n_influential": 150.0,
+          "top_influential": "9476|6441|219995|1510|83850"
+        }
+      ]
+    },
+    {
+      "trait": "lbd",
+      "primary_tests": 147,
+      "primary_fdr_lt_0_05": 0,
+      "cross_endpoint_fdr_lt_0_05": 0,
+      "magma_gene_property_fdr_lt_0_05": 0,
+      "both_fdr_lt_0_05": 0,
+      "reported_primary_rows": [
+        {
+          "cell_type": "myeloid dendritic cell",
+          "n_genes": 14891,
+          "beta": 2.12114472640306,
+          "se": 0.651217162548146,
+          "p": 0.000563844367749,
+          "fdr": 0.053208459291579,
+          "r2": 0.000712055828733,
+          "n_influential": 184.0,
+          "top_influential": "56659|5141|2124|11314|11027"
+        },
+        {
+          "cell_type": "plasmacytoid dendritic cell",
+          "n_genes": 14891,
+          "beta": 1.5758634493095,
+          "se": 0.505187587698323,
+          "p": 0.000907942410688,
+          "fdr": 0.053208459291579,
+          "r2": 0.000653104325221,
+          "n_influential": 121.0,
+          "top_influential": "199786|170482|51237|946|6689"
+        },
+        {
+          "cell_type": "langerhans cell",
+          "n_genes": 14891,
+          "beta": 1.65988921174358,
+          "se": 0.555672716514592,
+          "p": 0.00141015582937,
+          "fdr": 0.053208459291579,
+          "r2": 0.000598955182245,
+          "n_influential": 160.0,
+          "top_influential": "56659|3112|8437|5141|155185"
+        }
+      ]
+    }
+  ],
+  "tests": 16101
+}
