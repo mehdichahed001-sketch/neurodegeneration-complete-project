@@ -1,0 +1,10 @@
+{
+  "trait": "lbd",
+  "genes": 14891,
+  "occupied_blocks": 1527,
+  "labels": 147,
+  "deletions": 224469,
+  "flagged": 3,
+  "unestimable": 0,
+  "passed": true
+}

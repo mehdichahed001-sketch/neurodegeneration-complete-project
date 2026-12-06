@@ -1,0 +1,10 @@
+{
+  "trait": "ftd",
+  "genes": 14915,
+  "occupied_blocks": 1531,
+  "labels": 147,
+  "deletions": 225057,
+  "flagged": 7,
+  "unestimable": 0,
+  "passed": true
+}

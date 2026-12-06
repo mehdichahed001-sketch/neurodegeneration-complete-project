@@ -1,0 +1,10 @@
+{
+  "trait": "hd",
+  "genes": 14891,
+  "occupied_blocks": 1531,
+  "labels": 147,
+  "deletions": 225057,
+  "flagged": 6,
+  "unestimable": 0,
+  "passed": true
+}

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "genes": 160,
+  "tests": 1,
+  "row": {
+    "VARIABLE": "target_spec",
+    "TYPE": "COVAR",
+    "NGENES": "160",
+    "BETA": "0.37157",
+    "BETA_STD": "0.39573",
+    "SE": "0.081559",
+    "P": "5.2317e-06"
+  },
+  "warnings": []
+}

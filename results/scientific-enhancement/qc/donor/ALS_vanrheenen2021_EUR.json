@@ -1,0 +1,8 @@
+{
+  "trait": "ALS_vanrheenen2021_EUR",
+  "passed": true,
+  "genes": 14857,
+  "tests": 147,
+  "estimated": 147,
+  "hits": 0
+}

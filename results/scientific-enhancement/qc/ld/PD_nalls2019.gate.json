@@ -1,0 +1,35 @@
+{
+  "trait": "PD_nalls2019",
+  "passed": true,
+  "genes": 14857,
+  "labels": 147,
+  "baseline_delta": {
+    "beta": 5.995204332975845e-15,
+    "se": 4.6629367034256575e-15,
+    "p": 5.051514762044462e-15
+  },
+  "window_crossing_genes": 916,
+  "direct_refits": {
+    "first_chr1": {
+      "status": "passed",
+      "block": 0,
+      "labels": 147,
+      "genes_retained": 14823,
+      "max_beta_delta": 2.4424906541753444e-15
+    },
+    "HTT": {
+      "status": "passed",
+      "block": 402,
+      "labels": 147,
+      "genes_retained": 14848,
+      "max_beta_delta": 2.4424906541753444e-15
+    },
+    "APOE": {
+      "status": "passed",
+      "block": 1608,
+      "labels": 147,
+      "genes_retained": 14821,
+      "max_beta_delta": 2.220446049250313e-15
+    }
+  }
+}

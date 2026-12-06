@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "suite": "exploratory/scientific-enhancement/test_enhancement.py",
+  "selection": "donor or family or adjustment",
+  "console": "logs/scientific-enhancement/unit/donor.qc.out"
+}

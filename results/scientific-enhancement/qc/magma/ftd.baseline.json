@@ -1,0 +1,34 @@
+{
+  "trait": "ftd",
+  "passed": true,
+  "genes": 14915,
+  "tests": 1,
+  "row": {
+    "VARIABLE": "target_spec",
+    "TYPE": "COVAR",
+    "NGENES": "14915",
+    "BETA": "-0.11248",
+    "BETA_STD": "-0.00138",
+    "SE": "0.62777",
+    "P": "0.5711"
+  },
+  "baseline_deltas": {
+    "BETA": {
+      "delta": 0.0,
+      "printed_precision": 1e-05
+    },
+    "BETA_STD": {
+      "delta": 0.0,
+      "printed_precision": 1e-05
+    },
+    "SE": {
+      "delta": 0.0,
+      "printed_precision": 1e-05
+    },
+    "P": {
+      "delta": 0.0,
+      "printed_precision": 0.0001
+    }
+  },
+  "warnings": []
+}

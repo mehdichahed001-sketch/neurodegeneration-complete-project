@@ -1,0 +1,35 @@
+{
+  "trait": "AD_bellenguez2022",
+  "passed": true,
+  "genes": 14857,
+  "labels": 147,
+  "baseline_delta": {
+    "beta": 1.2434497875801753e-14,
+    "se": 4.884981308350689e-15,
+    "p": 6.772360450213455e-15
+  },
+  "window_crossing_genes": 916,
+  "direct_refits": {
+    "first_chr1": {
+      "status": "passed",
+      "block": 0,
+      "labels": 147,
+      "genes_retained": 14823,
+      "max_beta_delta": 4.440892098500626e-15
+    },
+    "HTT": {
+      "status": "passed",
+      "block": 402,
+      "labels": 147,
+      "genes_retained": 14848,
+      "max_beta_delta": 6.217248937900877e-15
+    },
+    "APOE": {
+      "status": "passed",
+      "block": 1608,
+      "labels": 147,
+      "genes_retained": 14821,
+      "max_beta_delta": 4.440892098500626e-15
+    }
+  }
+}

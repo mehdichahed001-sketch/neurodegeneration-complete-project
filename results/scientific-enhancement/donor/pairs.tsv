@@ -1,0 +1,925 @@
+cell_type	donor	target_cells	rest_cells
+acinar cell	TSP15	107.0	5334.0
+acinar cell	TSP21	1171.0	147997.0
+acinar cell	TSP3	1.0	3732.0
+acinar cell	TSP5	12.0	2493.0
+acinar cell of salivary gland	TSP14	6605.0	181061.0
+acinar cell of salivary gland	TSP21	1365.0	147803.0
+acinar cell of salivary gland	TSP25	2009.0	151770.0
+acinar cell of salivary gland	TSP7	974.0	47198.0
+activated cd4-positive, alpha-beta t cell	TSP14	298.0	187368.0
+activated cd4-positive, alpha-beta t cell	TSP2	2.0	115968.0
+activated cd4-positive, alpha-beta t cell	TSP25	11.0	153768.0
+activated cd4-positive, alpha-beta t cell	TSP26	25.0	5653.0
+activated cd4-positive, alpha-beta t cell	TSP27	177.0	112895.0
+activated cd8-positive, alpha-beta t cell	TSP14	8.0	187658.0
+activated cd8-positive, alpha-beta t cell	TSP2	161.0	115809.0
+activated cd8-positive, alpha-beta t cell	TSP25	289.0	153490.0
+activated cd8-positive, alpha-beta t cell	TSP26	425.0	5253.0
+activated cd8-positive, alpha-beta t cell	TSP27	254.0	112818.0
+adventitial cell	TSP1	37.0	29752.0
+adventitial cell	TSP14	165.0	187501.0
+adventitial cell	TSP2	11.0	115959.0
+adventitial cell	TSP25	107.0	153672.0
+adventitial cell	TSP7	199.0	47973.0
+alveolar type 2 fibroblast cell	TSP1	151.0	29638.0
+alveolar type 2 fibroblast cell	TSP14	88.0	187578.0
+alveolar type 2 fibroblast cell	TSP2	170.0	115800.0
+alveolar type 2 fibroblast cell	TSP25	482.0	153297.0
+b cell	TSP1	622.0	29167.0
+b cell	TSP10	980.0	22200.0
+b cell	TSP11	58.0	1361.0
+b cell	TSP12	3.0	11755.0
+b cell	TSP14	12547.0	175119.0
+b cell	TSP15	44.0	5397.0
+b cell	TSP19	84.0	5676.0
+b cell	TSP2	10943.0	105027.0
+b cell	TSP20	1861.0	7211.0
+b cell	TSP21	25190.0	123978.0
+b cell	TSP25	26707.0	127072.0
+b cell	TSP26	65.0	5613.0
+b cell	TSP27	9694.0	103378.0
+b cell	TSP4	41.0	19885.0
+b cell	TSP5	42.0	2463.0
+b cell	TSP6	483.0	7191.0
+b cell	TSP7	12164.0	36008.0
+b cell	TSP8	75.0	19049.0
+b cell	TSP9	26.0	5969.0
+basal cell	TSP1	27.0	29762.0
+basal cell	TSP14	4546.0	183120.0
+basal cell	TSP2	10970.0	105000.0
+basal cell	TSP21	345.0	148823.0
+basal cell	TSP25	3537.0	150242.0
+basal cell	TSP27	4335.0	108737.0
+basal cell	TSP4	598.0	19328.0
+basal cell	TSP6	247.0	7427.0
+basal cell	TSP7	283.0	47889.0
+basal cell of prostate epithelium	TSP14	396.0	187270.0
+basal cell of prostate epithelium	TSP25	164.0	153615.0
+basal cell of prostate epithelium	TSP8	2838.0	16286.0
+basophil	TSP1	281.0	29508.0
+basophil	TSP14	74.0	187592.0
+basophil	TSP2	293.0	115677.0
+basophil	TSP21	9.0	149159.0
+basophil	TSP25	648.0	153131.0
+basophil	TSP27	2.0	113070.0
+basophil	TSP4	10.0	19916.0
+basophil	TSP5	1.0	2504.0
+basophil	TSP7	9.0	48163.0
+best4+ intestinal epithelial cell, human	TSP14	3.0	187663.0
+best4+ intestinal epithelial cell, human	TSP2	25.0	115945.0
+best4+ intestinal epithelial cell, human	TSP25	2.0	153777.0
+best4+ intestinal epithelial cell, human	TSP26	42.0	5636.0
+best4+ intestinal epithelial cell, human	TSP27	10.0	113062.0
+bladder urothelial cell	TSP1	32.0	29757.0
+bladder urothelial cell	TSP14	1007.0	186659.0
+bladder urothelial cell	TSP2	813.0	115157.0
+bladder urothelial cell	TSP21	9060.0	140108.0
+bladder urothelial cell	TSP25	3621.0	150158.0
+bladder urothelial cell	TSP27	6073.0	106999.0
+blood vessel smooth muscle cell	TSP27	461.0	112611.0
+blood vessel smooth muscle cell	TSP28	3237.0	15869.0
+blood vessel smooth muscle cell	TSP30	526.0	15246.0
+bronchial smooth muscle cell	TSP1	22.0	29767.0
+bronchial smooth muscle cell	TSP14	31.0	187635.0
+bronchial smooth muscle cell	TSP2	40.0	115930.0
+bronchial smooth muscle cell	TSP25	31.0	153748.0
+capillary endothelial cell	TSP1	966.0	28823.0
+capillary endothelial cell	TSP14	2930.0	184736.0
+capillary endothelial cell	TSP2	6054.0	109916.0
+capillary endothelial cell	TSP21	106.0	149062.0
+capillary endothelial cell	TSP25	3134.0	150645.0
+capillary endothelial cell	TSP27	596.0	112476.0
+cardiac endothelial cell	TSP12	3171.0	8587.0
+cardiac endothelial cell	TSP2	219.0	115751.0
+cardiac endothelial cell	TSP21	2844.0	146324.0
+cardiac endothelial cell	TSP25	1347.0	152432.0
+cardiac endothelial cell	TSP27	2248.0	110824.0
+cd4-positive, alpha-beta t cell	TSP1	1920.0	27869.0
+cd4-positive, alpha-beta t cell	TSP10	787.0	22393.0
+cd4-positive, alpha-beta t cell	TSP11	290.0	1129.0
+cd4-positive, alpha-beta t cell	TSP12	3.0	11755.0
+cd4-positive, alpha-beta t cell	TSP14	24137.0	163529.0
+cd4-positive, alpha-beta t cell	TSP15	55.0	5386.0
+cd4-positive, alpha-beta t cell	TSP19	157.0	5603.0
+cd4-positive, alpha-beta t cell	TSP2	9863.0	106107.0
+cd4-positive, alpha-beta t cell	TSP20	5396.0	3676.0
+cd4-positive, alpha-beta t cell	TSP21	16311.0	132857.0
+cd4-positive, alpha-beta t cell	TSP25	17091.0	136688.0
+cd4-positive, alpha-beta t cell	TSP26	468.0	5210.0
+cd4-positive, alpha-beta t cell	TSP27	9955.0	103117.0
+cd4-positive, alpha-beta t cell	TSP28	8.0	19098.0
+cd4-positive, alpha-beta t cell	TSP30	3.0	15769.0
+cd4-positive, alpha-beta t cell	TSP4	892.0	19034.0
+cd4-positive, alpha-beta t cell	TSP5	52.0	2453.0
+cd4-positive, alpha-beta t cell	TSP6	145.0	7529.0
+cd4-positive, alpha-beta t cell	TSP7	4715.0	43457.0
+cd4-positive, alpha-beta t cell	TSP8	66.0	19058.0
+cd4-positive, alpha-beta t cell	TSP9	33.0	5962.0
+cd4-positive, alpha-beta thymocyte	TSP14	3009.0	184657.0
+cd4-positive, alpha-beta thymocyte	TSP2	769.0	115201.0
+cd4-positive, alpha-beta thymocyte	TSP21	677.0	148491.0
+cd4-positive, alpha-beta thymocyte	TSP27	102.0	112970.0
+cd8-positive, alpha-beta t cell	TSP1	1832.0	27957.0
+cd8-positive, alpha-beta t cell	TSP10	1812.0	21368.0
+cd8-positive, alpha-beta t cell	TSP11	419.0	1000.0
+cd8-positive, alpha-beta t cell	TSP12	8.0	11750.0
+cd8-positive, alpha-beta t cell	TSP14	21515.0	166151.0
+cd8-positive, alpha-beta t cell	TSP15	117.0	5324.0
+cd8-positive, alpha-beta t cell	TSP19	658.0	5102.0
+cd8-positive, alpha-beta t cell	TSP2	7349.0	108621.0
+cd8-positive, alpha-beta t cell	TSP20	691.0	8381.0
+cd8-positive, alpha-beta t cell	TSP21	10665.0	138503.0
+cd8-positive, alpha-beta t cell	TSP25	8700.0	145079.0
+cd8-positive, alpha-beta t cell	TSP26	760.0	4918.0
+cd8-positive, alpha-beta t cell	TSP27	6446.0	106626.0
+cd8-positive, alpha-beta t cell	TSP28	51.0	19055.0
+cd8-positive, alpha-beta t cell	TSP30	2.0	15770.0
+cd8-positive, alpha-beta t cell	TSP4	2892.0	17034.0
+cd8-positive, alpha-beta t cell	TSP5	67.0	2438.0
+cd8-positive, alpha-beta t cell	TSP6	694.0	6980.0
+cd8-positive, alpha-beta t cell	TSP7	4498.0	43674.0
+cd8-positive, alpha-beta t cell	TSP8	1273.0	17851.0
+cd8-positive, alpha-beta t cell	TSP9	558.0	5437.0
+cd8-positive, alpha-beta thymocyte	TSP14	1.0	187665.0
+cd8-positive, alpha-beta thymocyte	TSP2	199.0	115771.0
+cd8-positive, alpha-beta thymocyte	TSP21	377.0	148791.0
+cd8-positive, alpha-beta thymocyte	TSP25	1.0	153778.0
+cd8-positive, alpha-beta thymocyte	TSP27	49.0	113023.0
+ciliated columnar cell of tracheobronchial tree	TSP2	55.0	115915.0
+ciliated columnar cell of tracheobronchial tree	TSP21	78.0	149090.0
+ciliated columnar cell of tracheobronchial tree	TSP25	6.0	153773.0
+ciliated columnar cell of tracheobronchial tree	TSP6	112.0	7562.0
+ciliated epithelial cell	TSP21	178.0	148990.0
+ciliated epithelial cell	TSP4	12.0	19914.0
+classical monocyte	TSP1	476.0	29313.0
+classical monocyte	TSP10	1519.0	21661.0
+classical monocyte	TSP11	8.0	1411.0
+classical monocyte	TSP14	3565.0	184101.0
+classical monocyte	TSP15	2.0	5439.0
+classical monocyte	TSP17	38.0	490.0
+classical monocyte	TSP19	173.0	5587.0
+classical monocyte	TSP2	2624.0	113346.0
+classical monocyte	TSP21	4063.0	145105.0
+classical monocyte	TSP25	380.0	153399.0
+classical monocyte	TSP27	446.0	112626.0
+classical monocyte	TSP30	3.0	15769.0
+classical monocyte	TSP5	5.0	2500.0
+classical monocyte	TSP6	32.0	7642.0
+classical monocyte	TSP7	2927.0	45245.0
+classical monocyte	TSP8	235.0	18889.0
+classical monocyte	TSP9	372.0	5623.0
+club cell	TSP1	46.0	29743.0
+club cell	TSP14	133.0	187533.0
+club cell	TSP2	1201.0	114769.0
+club cell	TSP25	304.0	153475.0
+colon endothelial cell	TSP14	55.0	187611.0
+colon endothelial cell	TSP2	21.0	115949.0
+colon endothelial cell	TSP25	3.0	153776.0
+colon endothelial cell	TSP26	48.0	5630.0
+colon endothelial cell	TSP27	119.0	112953.0
+colon macrophage	TSP14	4.0	187662.0
+colon macrophage	TSP2	1.0	115969.0
+colon macrophage	TSP26	60.0	5618.0
+colon macrophage	TSP27	226.0	112846.0
+common myeloid progenitor	TSP1	1.0	29788.0
+common myeloid progenitor	TSP11	2.0	1417.0
+common myeloid progenitor	TSP14	191.0	187475.0
+common myeloid progenitor	TSP2	75.0	115895.0
+common myeloid progenitor	TSP21	57.0	149111.0
+common myeloid progenitor	TSP25	54.0	153725.0
+common myeloid progenitor	TSP27	9.0	113063.0
+conjunctival epithelial cell	TSP15	1558.0	3883.0
+conjunctival epithelial cell	TSP21	3040.0	146128.0
+conjunctival epithelial cell	TSP3	3665.0	68.0
+conjunctival epithelial cell	TSP5	1118.0	1387.0
+connective tissue cell	TSP2	148.0	115822.0
+connective tissue cell	TSP21	1.0	149167.0
+connective tissue cell	TSP25	2.0	153777.0
+connective tissue cell	TSP27	1.0	113071.0
+corneal epithelial cell	TSP15	1454.0	3987.0
+corneal epithelial cell	TSP21	2657.0	146511.0
+corneal epithelial cell	TSP3	1.0	3732.0
+corneal epithelial cell	TSP5	48.0	2457.0
+duct epithelial cell	TSP14	731.0	186935.0
+duct epithelial cell	TSP21	220.0	148948.0
+duct epithelial cell	TSP25	537.0	153242.0
+duct epithelial cell	TSP7	154.0	48018.0
+endothelial cell	TSP1	537.0	29252.0
+endothelial cell	TSP10	3020.0	20160.0
+endothelial cell	TSP14	4025.0	183641.0
+endothelial cell	TSP17	16.0	512.0
+endothelial cell	TSP19	229.0	5531.0
+endothelial cell	TSP2	4258.0	111712.0
+endothelial cell	TSP21	4297.0	144871.0
+endothelial cell	TSP25	3326.0	150453.0
+endothelial cell	TSP27	2098.0	110974.0
+endothelial cell	TSP28	411.0	18695.0
+endothelial cell	TSP30	735.0	15037.0
+endothelial cell	TSP4	3011.0	16915.0
+endothelial cell	TSP6	846.0	6828.0
+endothelial cell	TSP7	452.0	47720.0
+endothelial cell	TSP8	821.0	18303.0
+endothelial cell	TSP9	1946.0	4049.0
+endothelial cell of arteriole	TSP14	13.0	187653.0
+endothelial cell of arteriole	TSP25	5.0	153774.0
+endothelial cell of arteriole	TSP26	16.0	5662.0
+endothelial cell of arteriole	TSP27	71.0	113001.0
+endothelial cell of artery	TSP1	335.0	29454.0
+endothelial cell of artery	TSP14	1001.0	186665.0
+endothelial cell of artery	TSP2	725.0	115245.0
+endothelial cell of artery	TSP21	407.0	148761.0
+endothelial cell of artery	TSP25	598.0	153181.0
+endothelial cell of artery	TSP27	39.0	113033.0
+endothelial cell of artery	TSP7	1.0	48171.0
+endothelial cell of lymphatic vessel	TSP1	82.0	29707.0
+endothelial cell of lymphatic vessel	TSP14	627.0	187039.0
+endothelial cell of lymphatic vessel	TSP2	135.0	115835.0
+endothelial cell of lymphatic vessel	TSP21	119.0	149049.0
+endothelial cell of lymphatic vessel	TSP25	675.0	153104.0
+endothelial cell of lymphatic vessel	TSP26	21.0	5657.0
+endothelial cell of lymphatic vessel	TSP27	321.0	112751.0
+endothelial cell of lymphatic vessel	TSP7	75.0	48097.0
+endothelial cell of vascular tree	TSP21	35.0	149133.0
+endothelial cell of vascular tree	TSP25	116.0	153663.0
+endothelial cell of venule	TSP14	3.0	187663.0
+endothelial cell of venule	TSP2	24.0	115946.0
+endothelial cell of venule	TSP25	1.0	153778.0
+endothelial cell of venule	TSP26	11.0	5667.0
+endothelial cell of venule	TSP27	10.0	113062.0
+enterocyte of epithelium of large intestine	TSP2	261.0	115709.0
+enterocyte of epithelium of large intestine	TSP27	6.0	113066.0
+enterocyte of epithelium proper of duodenum	TSP14	3.0	187663.0
+enterocyte of epithelium proper of duodenum	TSP2	2.0	115968.0
+enterocyte of epithelium proper of duodenum	TSP25	49.0	153730.0
+enterocyte of epithelium proper of duodenum	TSP26	247.0	5431.0
+enterocyte of epithelium proper of duodenum	TSP27	115.0	112957.0
+enterocyte of epithelium proper of ileum	TSP25	65.0	153714.0
+enterocyte of epithelium proper of ileum	TSP26	865.0	4813.0
+enterocyte of epithelium proper of ileum	TSP27	50.0	113022.0
+enteroendocrine cell	TSP25	5.0	153774.0
+enteroendocrine cell	TSP27	19.0	113053.0
+enteroendocrine cell of small intestine	TSP14	3.0	187663.0
+enteroendocrine cell of small intestine	TSP2	28.0	115942.0
+enteroendocrine cell of small intestine	TSP25	25.0	153754.0
+enteroendocrine cell of small intestine	TSP26	23.0	5655.0
+enteroendocrine cell of small intestine	TSP27	28.0	113044.0
+enteroglial cell	TSP14	736.0	186930.0
+enteroglial cell	TSP2	1.0	115969.0
+enteroglial cell	TSP26	41.0	5637.0
+enteroglial cell	TSP27	144.0	112928.0
+epithelial cell	TSP1	6.0	29783.0
+epithelial cell	TSP14	15.0	187651.0
+epithelial cell	TSP2	29.0	115941.0
+epithelial cell	TSP20	8.0	9064.0
+epithelial cell	TSP21	2.0	149166.0
+epithelial cell	TSP25	165.0	153614.0
+epithelial cell	TSP27	444.0	112628.0
+epithelial cell of uterus	TSP21	202.0	148966.0
+epithelial cell of uterus	TSP4	163.0	19763.0
+erythrocyte	TSP1	101.0	29688.0
+erythrocyte	TSP10	628.0	22552.0
+erythrocyte	TSP11	1.0	1418.0
+erythrocyte	TSP14	2289.0	185377.0
+erythrocyte	TSP15	23.0	5418.0
+erythrocyte	TSP19	186.0	5574.0
+erythrocyte	TSP2	532.0	115438.0
+erythrocyte	TSP21	776.0	148392.0
+erythrocyte	TSP25	437.0	153342.0
+erythrocyte	TSP27	866.0	112206.0
+erythrocyte	TSP5	9.0	2496.0
+erythrocyte	TSP7	7895.0	40277.0
+erythrocyte	TSP8	60.0	19064.0
+erythroid progenitor cell	TSP11	74.0	1345.0
+erythroid progenitor cell	TSP14	335.0	187331.0
+erythroid progenitor cell	TSP2	250.0	115720.0
+erythroid progenitor cell	TSP21	77.0	149091.0
+erythroid progenitor cell	TSP25	53.0	153726.0
+erythroid progenitor cell	TSP27	28.0	113044.0
+eye photoreceptor cell	TSP15	334.0	5107.0
+eye photoreceptor cell	TSP21	458.0	148710.0
+eye photoreceptor cell	TSP3	2.0	3731.0
+eye photoreceptor cell	TSP5	569.0	1936.0
+fast muscle cell	TSP1	200.0	29589.0
+fast muscle cell	TSP14	47.0	187619.0
+fast muscle cell	TSP2	21.0	115949.0
+fast muscle cell	TSP25	6.0	153773.0
+fast muscle cell	TSP27	135.0	112937.0
+fibroblast	TSP1	3390.0	26399.0
+fibroblast	TSP10	8089.0	15091.0
+fibroblast	TSP14	10687.0	176979.0
+fibroblast	TSP15	94.0	5347.0
+fibroblast	TSP17	2.0	526.0
+fibroblast	TSP2	5298.0	110672.0
+fibroblast	TSP21	15590.0	133578.0
+fibroblast	TSP25	21066.0	132713.0
+fibroblast	TSP26	277.0	5401.0
+fibroblast	TSP27	8425.0	104647.0
+fibroblast	TSP3	6.0	3727.0
+fibroblast	TSP4	1478.0	18448.0
+fibroblast	TSP5	50.0	2455.0
+fibroblast	TSP6	1413.0	6261.0
+fibroblast	TSP7	779.0	47393.0
+fibroblast	TSP8	302.0	18822.0
+fibroblast	TSP9	106.0	5889.0
+fibroblast of breast	TSP27	2414.0	110658.0
+fibroblast of breast	TSP4	2308.0	17618.0
+fibroblast of cardiac tissue	TSP12	249.0	11509.0
+fibroblast of cardiac tissue	TSP2	10.0	115960.0
+fibroblast of cardiac tissue	TSP21	238.0	148930.0
+fibroblast of cardiac tissue	TSP25	227.0	153552.0
+fibroblast of cardiac tissue	TSP27	1170.0	111902.0
+gamma-delta t cell	TSP14	601.0	187065.0
+gamma-delta t cell	TSP2	16.0	115954.0
+gamma-delta t cell	TSP25	48.0	153731.0
+gamma-delta t cell	TSP26	508.0	5170.0
+gamma-delta t cell	TSP27	702.0	112370.0
+glandular epithelial cell	TSP27	120.0	112952.0
+glandular epithelial cell	TSP28	10.0	19096.0
+glandular epithelial cell	TSP30	94.0	15678.0
+granulocyte	TSP11	1.0	1418.0
+granulocyte	TSP21	5.0	149163.0
+granulocyte	TSP25	487.0	153292.0
+granulocyte	TSP27	97.0	112975.0
+granulocyte	TSP4	1.0	19925.0
+granulocyte	TSP6	16.0	7658.0
+granulosa cell	TSP27	1.0	113071.0
+granulosa cell	TSP28	4.0	19102.0
+granulosa cell	TSP30	484.0	15288.0
+hematopoietic cell	TSP21	18.0	149150.0
+hematopoietic cell	TSP25	71.0	153708.0
+hematopoietic precursor cell	TSP10	13.0	23167.0
+hematopoietic precursor cell	TSP11	51.0	1368.0
+hematopoietic precursor cell	TSP14	744.0	186922.0
+hematopoietic precursor cell	TSP17	2.0	526.0
+hematopoietic precursor cell	TSP19	18.0	5742.0
+hematopoietic precursor cell	TSP2	208.0	115762.0
+hematopoietic precursor cell	TSP21	240.0	148928.0
+hematopoietic precursor cell	TSP25	461.0	153318.0
+hematopoietic precursor cell	TSP27	173.0	112899.0
+hematopoietic precursor cell	TSP28	1.0	19105.0
+hematopoietic precursor cell	TSP6	1.0	7673.0
+hematopoietic precursor cell	TSP7	38.0	48134.0
+hematopoietic precursor cell	TSP8	4.0	19120.0
+hematopoietic stem cell	TSP1	2.0	29787.0
+hematopoietic stem cell	TSP10	10.0	23170.0
+hematopoietic stem cell	TSP11	38.0	1381.0
+hematopoietic stem cell	TSP14	194.0	187472.0
+hematopoietic stem cell	TSP2	209.0	115761.0
+hematopoietic stem cell	TSP21	28.0	149140.0
+hematopoietic stem cell	TSP25	76.0	153703.0
+hematopoietic stem cell	TSP27	10.0	113062.0
+hematopoietic stem cell	TSP7	18.0	48154.0
+hepatic stellate cell	TSP14	1.0	187665.0
+hepatic stellate cell	TSP19	56.0	5704.0
+hepatic stellate cell	TSP6	1.0	7673.0
+hepatocyte	TSP14	1806.0	185860.0
+hepatocyte	TSP19	375.0	5385.0
+hepatocyte	TSP6	265.0	7409.0
+innate lymphoid cell	TSP14	50.0	187616.0
+innate lymphoid cell	TSP2	29.0	115941.0
+innate lymphoid cell	TSP21	21.0	149147.0
+innate lymphoid cell	TSP25	5.0	153774.0
+innate lymphoid cell	TSP26	4.0	5674.0
+innate lymphoid cell	TSP27	77.0	112995.0
+innate lymphoid cell	TSP7	27.0	48145.0
+intermediate monocyte	TSP1	240.0	29549.0
+intermediate monocyte	TSP10	20.0	23160.0
+intermediate monocyte	TSP11	34.0	1385.0
+intermediate monocyte	TSP14	999.0	186667.0
+intermediate monocyte	TSP15	2.0	5439.0
+intermediate monocyte	TSP17	26.0	502.0
+intermediate monocyte	TSP19	178.0	5582.0
+intermediate monocyte	TSP2	1933.0	114037.0
+intermediate monocyte	TSP21	1135.0	148033.0
+intermediate monocyte	TSP25	379.0	153400.0
+intermediate monocyte	TSP27	34.0	113038.0
+intermediate monocyte	TSP4	2.0	19924.0
+intermediate monocyte	TSP5	3.0	2502.0
+intermediate monocyte	TSP6	112.0	7562.0
+intermediate monocyte	TSP7	72.0	48100.0
+intermediate monocyte	TSP8	1.0	19123.0
+intermediate monocyte	TSP9	42.0	5953.0
+intestinal crypt stem cell of colon	TSP2	341.0	115629.0
+intestinal crypt stem cell of colon	TSP25	1.0	153778.0
+intestinal crypt stem cell of colon	TSP26	1.0	5677.0
+intestinal crypt stem cell of colon	TSP27	49.0	113023.0
+intestinal crypt stem cell of small intestine	TSP14	10.0	187656.0
+intestinal crypt stem cell of small intestine	TSP2	17.0	115953.0
+intestinal crypt stem cell of small intestine	TSP25	6.0	153773.0
+intestinal crypt stem cell of small intestine	TSP26	11.0	5667.0
+intestinal crypt stem cell of small intestine	TSP27	3.0	113069.0
+intestinal tuft cell	TSP14	9.0	187657.0
+intestinal tuft cell	TSP2	3.0	115967.0
+intestinal tuft cell	TSP25	9.0	153770.0
+intestinal tuft cell	TSP26	26.0	5652.0
+intestinal tuft cell	TSP27	5.0	113067.0
+intrahepatic cholangiocyte	TSP14	69.0	187597.0
+intrahepatic cholangiocyte	TSP19	402.0	5358.0
+intrahepatic cholangiocyte	TSP6	41.0	7633.0
+ionocyte	TSP14	58.0	187608.0
+ionocyte	TSP25	30.0	153749.0
+ionocyte	TSP6	2.0	7672.0
+ionocyte	TSP7	5.0	48167.0
+keratocyte	TSP15	448.0	4993.0
+keratocyte	TSP21	346.0	148822.0
+keratocyte	TSP3	5.0	3728.0
+keratocyte	TSP5	157.0	2348.0
+langerhans cell	TSP10	13.0	23167.0
+langerhans cell	TSP14	16.0	187650.0
+langerhans cell	TSP21	31.0	149137.0
+large intestine goblet cell	TSP14	369.0	187297.0
+large intestine goblet cell	TSP2	111.0	115859.0
+large intestine goblet cell	TSP27	5.0	113067.0
+luminal cell of prostate epithelium	TSP14	2075.0	185591.0
+luminal cell of prostate epithelium	TSP25	375.0	153404.0
+luminal cell of prostate epithelium	TSP8	7730.0	11394.0
+luminal epithelial cell of mammary gland	TSP27	10073.0	102999.0
+luminal epithelial cell of mammary gland	TSP4	4841.0	15085.0
+lung ciliated cell	TSP1	134.0	29655.0
+lung ciliated cell	TSP14	36.0	187630.0
+lung ciliated cell	TSP2	356.0	115614.0
+lung ciliated cell	TSP25	34.0	153745.0
+macrophage	TSP1	5042.0	24747.0
+macrophage	TSP10	2867.0	20313.0
+macrophage	TSP11	9.0	1410.0
+macrophage	TSP12	23.0	11735.0
+macrophage	TSP14	6130.0	181536.0
+macrophage	TSP15	83.0	5358.0
+macrophage	TSP17	275.0	253.0
+macrophage	TSP19	1891.0	3869.0
+macrophage	TSP2	9363.0	106607.0
+macrophage	TSP20	153.0	8919.0
+macrophage	TSP21	7327.0	141841.0
+macrophage	TSP25	14597.0	139182.0
+macrophage	TSP26	14.0	5664.0
+macrophage	TSP27	3256.0	109816.0
+macrophage	TSP28	86.0	19020.0
+macrophage	TSP30	119.0	15653.0
+macrophage	TSP4	907.0	19019.0
+macrophage	TSP5	28.0	2477.0
+macrophage	TSP6	695.0	6979.0
+macrophage	TSP7	780.0	47392.0
+macrophage	TSP8	399.0	18725.0
+macrophage	TSP9	1338.0	4657.0
+mast cell	TSP1	214.0	29575.0
+mast cell	TSP10	539.0	22641.0
+mast cell	TSP14	320.0	187346.0
+mast cell	TSP15	1.0	5440.0
+mast cell	TSP17	9.0	519.0
+mast cell	TSP19	2.0	5758.0
+mast cell	TSP2	526.0	115444.0
+mast cell	TSP20	18.0	9054.0
+mast cell	TSP21	1074.0	148094.0
+mast cell	TSP25	1201.0	152578.0
+mast cell	TSP26	120.0	5558.0
+mast cell	TSP27	414.0	112658.0
+mast cell	TSP30	2.0	15770.0
+mast cell	TSP4	67.0	19859.0
+mast cell	TSP5	1.0	2504.0
+mast cell	TSP6	41.0	7633.0
+mast cell	TSP7	149.0	48023.0
+mast cell	TSP8	2.0	19122.0
+mast cell	TSP9	1.0	5994.0
+mature nk t cell	TSP1	124.0	29665.0
+mature nk t cell	TSP10	120.0	23060.0
+mature nk t cell	TSP11	10.0	1409.0
+mature nk t cell	TSP14	402.0	187264.0
+mature nk t cell	TSP15	17.0	5424.0
+mature nk t cell	TSP19	199.0	5561.0
+mature nk t cell	TSP2	570.0	115400.0
+mature nk t cell	TSP20	6.0	9066.0
+mature nk t cell	TSP21	454.0	148714.0
+mature nk t cell	TSP25	917.0	152862.0
+mature nk t cell	TSP26	8.0	5670.0
+mature nk t cell	TSP27	312.0	112760.0
+mature nk t cell	TSP4	131.0	19795.0
+mature nk t cell	TSP5	13.0	2492.0
+mature nk t cell	TSP6	66.0	7608.0
+mature nk t cell	TSP7	716.0	47456.0
+mature nk t cell	TSP8	440.0	18684.0
+medullary thymic epithelial cell	TSP14	1.0	187665.0
+medullary thymic epithelial cell	TSP2	19.0	115951.0
+medullary thymic epithelial cell	TSP25	2.0	153777.0
+medullary thymic epithelial cell	TSP27	4.0	113068.0
+melanocyte	TSP10	43.0	23137.0
+melanocyte	TSP14	9.0	187657.0
+melanocyte	TSP21	12.0	149156.0
+melanocyte	TSP25	127.0	153652.0
+mesenchymal stem cell	TSP1	368.0	29421.0
+mesenchymal stem cell	TSP14	4840.0	182826.0
+mesenchymal stem cell	TSP2	7552.0	108418.0
+mesenchymal stem cell	TSP25	1748.0	152031.0
+mesenchymal stem cell	TSP27	7040.0	106032.0
+mesenchymal stem cell of adipose tissue	TSP10	45.0	23135.0
+mesenchymal stem cell of adipose tissue	TSP14	180.0	187486.0
+mesenchymal stem cell of adipose tissue	TSP2	1.0	115969.0
+mesenchymal stem cell of adipose tissue	TSP21	523.0	148645.0
+mesenchymal stem cell of adipose tissue	TSP25	2826.0	150953.0
+mesenchymal stem cell of adipose tissue	TSP27	91.0	112981.0
+mesothelial cell	TSP1	5.0	29784.0
+mesothelial cell	TSP12	7.0	11751.0
+mesothelial cell	TSP14	130.0	187536.0
+mesothelial cell	TSP2	13.0	115957.0
+mesothelial cell	TSP21	2.0	149166.0
+mesothelial cell	TSP25	148.0	153631.0
+mesothelial cell	TSP27	2.0	113070.0
+microglial cell	TSP15	58.0	5383.0
+microglial cell	TSP21	166.0	149002.0
+microglial cell	TSP3	10.0	3723.0
+microglial cell	TSP5	97.0	2408.0
+monocyte	TSP1	2693.0	27096.0
+monocyte	TSP10	57.0	23123.0
+monocyte	TSP11	154.0	1265.0
+monocyte	TSP12	13.0	11745.0
+monocyte	TSP14	1967.0	185699.0
+monocyte	TSP15	9.0	5432.0
+monocyte	TSP17	95.0	433.0
+monocyte	TSP19	533.0	5227.0
+monocyte	TSP2	9433.0	106537.0
+monocyte	TSP21	2253.0	146915.0
+monocyte	TSP25	3556.0	150223.0
+monocyte	TSP26	29.0	5649.0
+monocyte	TSP27	1496.0	111576.0
+monocyte	TSP28	2.0	19104.0
+monocyte	TSP3	1.0	3732.0
+monocyte	TSP30	1.0	15771.0
+monocyte	TSP4	13.0	19913.0
+monocyte	TSP5	17.0	2488.0
+monocyte	TSP6	356.0	7318.0
+monocyte	TSP7	439.0	47733.0
+monocyte	TSP8	1.0	19123.0
+monocyte	TSP9	7.0	5988.0
+mononuclear phagocyte	TSP20	16.0	9056.0
+mononuclear phagocyte	TSP25	3156.0	150623.0
+mononuclear phagocyte	TSP27	1889.0	111183.0
+mucus secreting cell	TSP2	113.0	115857.0
+mucus secreting cell	TSP21	39.0	149129.0
+mucus secreting cell	TSP25	15.0	153764.0
+mucus secreting cell	TSP27	12.0	113060.0
+mucus secreting cell	TSP6	20.0	7654.0
+mueller cell	TSP15	223.0	5218.0
+mueller cell	TSP21	109.0	149059.0
+mueller cell	TSP5	49.0	2456.0
+mural cell	TSP14	53.0	187613.0
+mural cell	TSP25	108.0	153671.0
+mural cell	TSP27	276.0	112796.0
+mural cell	TSP7	51.0	48121.0
+muscle cell	TSP15	9.0	5432.0
+muscle cell	TSP21	133.0	149035.0
+muscle cell	TSP25	260.0	153519.0
+muscle cell	TSP27	3.0	113069.0
+myeloid dendritic cell	TSP1	3.0	29786.0
+myeloid dendritic cell	TSP10	1.0	23179.0
+myeloid dendritic cell	TSP11	6.0	1413.0
+myeloid dendritic cell	TSP14	32.0	187634.0
+myeloid dendritic cell	TSP17	4.0	524.0
+myeloid dendritic cell	TSP2	79.0	115891.0
+myeloid dendritic cell	TSP21	41.0	149127.0
+myeloid dendritic cell	TSP25	21.0	153758.0
+myeloid dendritic cell	TSP26	7.0	5671.0
+myeloid dendritic cell	TSP27	66.0	113006.0
+myeloid dendritic cell	TSP28	1.0	19105.0
+myeloid dendritic cell	TSP6	17.0	7657.0
+myeloid dendritic cell	TSP7	32.0	48140.0
+myeloid leukocyte	TSP14	13.0	187653.0
+myeloid leukocyte	TSP2	1.0	115969.0
+myeloid leukocyte	TSP21	586.0	148582.0
+myeloid leukocyte	TSP25	2.0	153777.0
+myeloid leukocyte	TSP26	59.0	5619.0
+myeloid leukocyte	TSP27	30.0	113042.0
+myeloid leukocyte	TSP3	9.0	3724.0
+myeloid leukocyte	TSP5	4.0	2501.0
+myoepithelial cell	TSP14	117.0	187549.0
+myoepithelial cell	TSP25	2.0	153777.0
+myoepithelial cell	TSP27	264.0	112808.0
+myoepithelial cell	TSP7	3.0	48169.0
+myofibroblast cell	TSP1	828.0	28961.0
+myofibroblast cell	TSP10	518.0	22662.0
+myofibroblast cell	TSP14	614.0	187052.0
+myofibroblast cell	TSP2	987.0	114983.0
+myofibroblast cell	TSP21	418.0	148750.0
+myofibroblast cell	TSP25	608.0	153171.0
+myofibroblast cell	TSP26	14.0	5664.0
+myofibroblast cell	TSP27	98.0	112974.0
+myofibroblast cell	TSP4	49.0	19877.0
+myometrial cell	TSP21	705.0	148463.0
+myometrial cell	TSP4	148.0	19778.0
+naive thymus-derived cd4-positive, alpha-beta t cell	TSP10	71.0	23109.0
+naive thymus-derived cd4-positive, alpha-beta t cell	TSP14	2948.0	184718.0
+naive thymus-derived cd4-positive, alpha-beta t cell	TSP2	1407.0	114563.0
+naive thymus-derived cd4-positive, alpha-beta t cell	TSP21	1649.0	147519.0
+naive thymus-derived cd4-positive, alpha-beta t cell	TSP25	839.0	152940.0
+naive thymus-derived cd4-positive, alpha-beta t cell	TSP26	9.0	5669.0
+naive thymus-derived cd4-positive, alpha-beta t cell	TSP27	1514.0	111558.0
+naive thymus-derived cd4-positive, alpha-beta t cell	TSP7	868.0	47304.0
+naive thymus-derived cd4-positive, alpha-beta t cell	TSP8	6.0	19118.0
+naive thymus-derived cd8-positive, alpha-beta t cell	TSP14	181.0	187485.0
+naive thymus-derived cd8-positive, alpha-beta t cell	TSP2	588.0	115382.0
+naive thymus-derived cd8-positive, alpha-beta t cell	TSP21	60.0	149108.0
+naive thymus-derived cd8-positive, alpha-beta t cell	TSP25	11.0	153768.0
+naive thymus-derived cd8-positive, alpha-beta t cell	TSP27	108.0	112964.0
+naive thymus-derived cd8-positive, alpha-beta t cell	TSP7	71.0	48101.0
+natural killer cell	TSP1	204.0	29585.0
+natural killer cell	TSP10	513.0	22667.0
+natural killer cell	TSP11	69.0	1350.0
+natural killer cell	TSP12	7.0	11751.0
+natural killer cell	TSP14	2213.0	185453.0
+natural killer cell	TSP15	11.0	5430.0
+natural killer cell	TSP19	200.0	5560.0
+natural killer cell	TSP2	2609.0	113361.0
+natural killer cell	TSP20	75.0	8997.0
+natural killer cell	TSP21	1654.0	147514.0
+natural killer cell	TSP25	1888.0	151891.0
+natural killer cell	TSP26	5.0	5673.0
+natural killer cell	TSP27	998.0	112074.0
+natural killer cell	TSP4	10.0	19916.0
+natural killer cell	TSP5	5.0	2500.0
+natural killer cell	TSP6	113.0	7561.0
+natural killer cell	TSP7	2205.0	45967.0
+natural killer cell	TSP8	14.0	19110.0
+natural killer cell	TSP9	45.0	5950.0
+neuro-medullary thymic epithelial cell	TSP14	10.0	187656.0
+neuro-medullary thymic epithelial cell	TSP2	89.0	115881.0
+neuro-medullary thymic epithelial cell	TSP21	9.0	149159.0
+neuro-medullary thymic epithelial cell	TSP25	1.0	153778.0
+neuro-medullary thymic epithelial cell	TSP27	24.0	113048.0
+neuron	TSP21	3.0	149165.0
+neuron	TSP25	3.0	153776.0
+neuron	TSP27	75.0	112997.0
+neutrophil	TSP1	461.0	29328.0
+neutrophil	TSP10	279.0	22901.0
+neutrophil	TSP11	51.0	1368.0
+neutrophil	TSP12	2.0	11756.0
+neutrophil	TSP14	29458.0	158208.0
+neutrophil	TSP15	29.0	5412.0
+neutrophil	TSP17	1.0	527.0
+neutrophil	TSP19	5.0	5755.0
+neutrophil	TSP2	225.0	115745.0
+neutrophil	TSP21	12529.0	136639.0
+neutrophil	TSP25	8384.0	145395.0
+neutrophil	TSP26	12.0	5666.0
+neutrophil	TSP27	4138.0	108934.0
+neutrophil	TSP28	7.0	19099.0
+neutrophil	TSP30	10.0	15762.0
+neutrophil	TSP4	93.0	19833.0
+neutrophil	TSP6	1536.0	6138.0
+neutrophil	TSP7	5180.0	42992.0
+neutrophil	TSP8	4564.0	14560.0
+neutrophil	TSP9	7.0	5988.0
+non-classical monocyte	TSP1	194.0	29595.0
+non-classical monocyte	TSP10	5.0	23175.0
+non-classical monocyte	TSP11	5.0	1414.0
+non-classical monocyte	TSP14	67.0	187599.0
+non-classical monocyte	TSP15	1.0	5440.0
+non-classical monocyte	TSP17	44.0	484.0
+non-classical monocyte	TSP2	627.0	115343.0
+non-classical monocyte	TSP21	97.0	149071.0
+non-classical monocyte	TSP25	28.0	153751.0
+non-classical monocyte	TSP27	9.0	113063.0
+non-classical monocyte	TSP6	21.0	7653.0
+non-classical monocyte	TSP7	23.0	48149.0
+non-classical monocyte	TSP9	1.0	5994.0
+ovarian surface epithelial cell	TSP27	28.0	113044.0
+ovarian surface epithelial cell	TSP28	69.0	19037.0
+ovarian surface epithelial cell	TSP30	91.0	15681.0
+pancreatic acinar cell	TSP1	4401.0	25388.0
+pancreatic acinar cell	TSP9	713.0	5282.0
+pancreatic ductal cell	TSP1	773.0	29016.0
+pancreatic ductal cell	TSP27	12.0	113060.0
+pancreatic ductal cell	TSP9	402.0	5593.0
+pancreatic stellate cell	TSP1	34.0	29755.0
+pancreatic stellate cell	TSP27	8.0	113064.0
+pancreatic stellate cell	TSP9	369.0	5626.0
+paneth cell of epithelium of small intestine	TSP14	6.0	187660.0
+paneth cell of epithelium of small intestine	TSP2	33.0	115937.0
+paneth cell of epithelium of small intestine	TSP25	2.0	153777.0
+paneth cell of epithelium of small intestine	TSP26	221.0	5457.0
+paneth cell of epithelium of small intestine	TSP27	42.0	113030.0
+pericyte	TSP1	431.0	29358.0
+pericyte	TSP10	39.0	23141.0
+pericyte	TSP12	18.0	11740.0
+pericyte	TSP14	1388.0	186278.0
+pericyte	TSP2	1938.0	114032.0
+pericyte	TSP21	1907.0	147261.0
+pericyte	TSP25	2015.0	151764.0
+pericyte	TSP26	2.0	5676.0
+pericyte	TSP27	965.0	112107.0
+pericyte	TSP4	448.0	19478.0
+plasma cell	TSP1	629.0	29160.0
+plasma cell	TSP10	42.0	23138.0
+plasma cell	TSP11	134.0	1285.0
+plasma cell	TSP14	6329.0	181337.0
+plasma cell	TSP15	40.0	5401.0
+plasma cell	TSP17	16.0	512.0
+plasma cell	TSP19	397.0	5363.0
+plasma cell	TSP2	1401.0	114569.0
+plasma cell	TSP20	616.0	8456.0
+plasma cell	TSP21	2341.0	146827.0
+plasma cell	TSP25	3399.0	150380.0
+plasma cell	TSP26	1137.0	4541.0
+plasma cell	TSP27	6325.0	106747.0
+plasma cell	TSP28	6.0	19100.0
+plasma cell	TSP30	5.0	15767.0
+plasma cell	TSP4	212.0	19714.0
+plasma cell	TSP5	2.0	2503.0
+plasma cell	TSP6	264.0	7410.0
+plasma cell	TSP7	959.0	47213.0
+plasma cell	TSP8	9.0	19115.0
+plasma cell	TSP9	12.0	5983.0
+plasmacytoid dendritic cell	TSP1	34.0	29755.0
+plasmacytoid dendritic cell	TSP10	1.0	23179.0
+plasmacytoid dendritic cell	TSP11	3.0	1416.0
+plasmacytoid dendritic cell	TSP12	5.0	11753.0
+plasmacytoid dendritic cell	TSP14	5.0	187661.0
+plasmacytoid dendritic cell	TSP2	7.0	115963.0
+plasmacytoid dendritic cell	TSP21	6.0	149162.0
+plasmacytoid dendritic cell	TSP25	2.0	153777.0
+plasmacytoid dendritic cell	TSP30	5.0	15767.0
+plasmacytoid dendritic cell	TSP6	2.0	7672.0
+plasmacytoid dendritic cell	TSP7	17.0	48155.0
+platelet	TSP1	10.0	29779.0
+platelet	TSP10	8.0	23172.0
+platelet	TSP14	25.0	187641.0
+platelet	TSP2	83.0	115887.0
+platelet	TSP21	75.0	149093.0
+platelet	TSP25	24.0	153755.0
+platelet	TSP27	5.0	113067.0
+platelet	TSP7	47.0	48125.0
+progenitor cell of mammary luminal epithelium	TSP27	1634.0	111438.0
+progenitor cell of mammary luminal epithelium	TSP4	11.0	19915.0
+regular atrial cardiac myocyte	TSP12	5692.0	6066.0
+regular atrial cardiac myocyte	TSP21	1.0	149167.0
+regular atrial cardiac myocyte	TSP25	27.0	153752.0
+regular atrial cardiac myocyte	TSP27	36.0	113036.0
+regulatory t cell	TSP1	1.0	29788.0
+regulatory t cell	TSP10	72.0	23108.0
+regulatory t cell	TSP14	1030.0	186636.0
+regulatory t cell	TSP2	43.0	115927.0
+regulatory t cell	TSP20	219.0	8853.0
+regulatory t cell	TSP21	203.0	148965.0
+regulatory t cell	TSP25	93.0	153686.0
+regulatory t cell	TSP26	34.0	5644.0
+regulatory t cell	TSP27	536.0	112536.0
+regulatory t cell	TSP4	2.0	19924.0
+regulatory t cell	TSP6	11.0	7663.0
+regulatory t cell	TSP7	271.0	47901.0
+respiratory goblet cell	TSP1	194.0	29595.0
+respiratory goblet cell	TSP14	37.0	187629.0
+respiratory goblet cell	TSP2	475.0	115495.0
+respiratory goblet cell	TSP25	46.0	153733.0
+retinal bipolar neuron	TSP15	3.0	5438.0
+retinal bipolar neuron	TSP21	21.0	149147.0
+retinal bipolar neuron	TSP5	24.0	2481.0
+retinal blood vessel endothelial cell	TSP15	555.0	4886.0
+retinal blood vessel endothelial cell	TSP21	1381.0	147787.0
+retinal blood vessel endothelial cell	TSP3	31.0	3702.0
+retinal blood vessel endothelial cell	TSP5	33.0	2472.0
+retinal pigment epithelial cell	TSP21	15.0	149153.0
+retinal pigment epithelial cell	TSP5	49.0	2456.0
+salivary gland cell	TSP14	6.0	187660.0
+salivary gland cell	TSP25	27.0	153752.0
+salivary gland cell	TSP27	543.0	112529.0
+salivary gland cell	TSP7	1.0	48171.0
+schwann cell	TSP14	7.0	187659.0
+schwann cell	TSP15	64.0	5377.0
+schwann cell	TSP21	77.0	149091.0
+schwann cell	TSP27	17.0	113055.0
+schwann cell	TSP3	2.0	3731.0
+schwann cell	TSP5	46.0	2459.0
+sebum secreting cell	TSP10	38.0	23142.0
+sebum secreting cell	TSP14	5.0	187661.0
+sebum secreting cell	TSP21	14.0	149154.0
+serous cell of epithelium of trachea	TSP2	19.0	115951.0
+serous cell of epithelium of trachea	TSP21	1.0	149167.0
+serous cell of epithelium of trachea	TSP25	1.0	153778.0
+serous cell of epithelium of trachea	TSP27	1.0	113071.0
+serous cell of epithelium of trachea	TSP6	9.0	7665.0
+skeletal muscle satellite stem cell	TSP1	164.0	29625.0
+skeletal muscle satellite stem cell	TSP14	1632.0	186034.0
+skeletal muscle satellite stem cell	TSP2	2581.0	113389.0
+skeletal muscle satellite stem cell	TSP25	482.0	153297.0
+skeletal muscle satellite stem cell	TSP27	579.0	112493.0
+skeletal muscle satellite stem cell	TSP4	9.0	19917.0
+slow muscle cell	TSP1	60.0	29729.0
+slow muscle cell	TSP14	30.0	187636.0
+slow muscle cell	TSP2	21.0	115949.0
+slow muscle cell	TSP25	7.0	153772.0
+slow muscle cell	TSP27	6.0	113066.0
+small intestine goblet cell	TSP14	30.0	187636.0
+small intestine goblet cell	TSP2	8.0	115962.0
+small intestine goblet cell	TSP25	47.0	153732.0
+small intestine goblet cell	TSP26	63.0	5615.0
+small intestine goblet cell	TSP27	23.0	113049.0
+smooth muscle cell	TSP1	111.0	29678.0
+smooth muscle cell	TSP10	151.0	23029.0
+smooth muscle cell	TSP12	377.0	11381.0
+smooth muscle cell	TSP14	3075.0	184591.0
+smooth muscle cell	TSP15	95.0	5346.0
+smooth muscle cell	TSP2	1905.0	114065.0
+smooth muscle cell	TSP21	6041.0	143127.0
+smooth muscle cell	TSP25	1795.0	151984.0
+smooth muscle cell	TSP27	581.0	112491.0
+smooth muscle cell	TSP5	3.0	2502.0
+smooth muscle cell	TSP6	84.0	7590.0
+smooth muscle cell	TSP8	283.0	18841.0
+stratified squamous epithelial cell	TSP14	3616.0	184050.0
+stratified squamous epithelial cell	TSP25	856.0	152923.0
+stratified squamous epithelial cell	TSP27	3755.0	109317.0
+stratified squamous epithelial cell	TSP7	650.0	47522.0
+stromal cell	TSP14	103.0	187563.0
+stromal cell	TSP21	28.0	149140.0
+stromal cell	TSP25	1135.0	152644.0
+stromal cell	TSP7	3.0	48169.0
+stromal cell of ovary	TSP27	4650.0	108422.0
+stromal cell of ovary	TSP28	15210.0	3896.0
+stromal cell of ovary	TSP30	12775.0	2997.0
+supporting cell of vestibular epithelium	TSP21	256.0	148912.0
+supporting cell of vestibular epithelium	TSP25	11.0	153768.0
+t cell	TSP1	100.0	29689.0
+t cell	TSP10	880.0	22300.0
+t cell	TSP11	2.0	1417.0
+t cell	TSP14	682.0	186984.0
+t cell	TSP15	5.0	5436.0
+t cell	TSP19	17.0	5743.0
+t cell	TSP2	507.0	115463.0
+t cell	TSP20	13.0	9059.0
+t cell	TSP21	1216.0	147952.0
+t cell	TSP25	936.0	152843.0
+t cell	TSP27	220.0	112852.0
+t cell	TSP28	1.0	19105.0
+t cell	TSP4	73.0	19853.0
+t cell	TSP5	1.0	2504.0
+t cell	TSP6	11.0	7663.0
+t cell	TSP7	400.0	47772.0
+t cell	TSP8	1.0	19123.0
+t cell	TSP9	1.0	5994.0
+tendon cell	TSP1	45.0	29744.0
+tendon cell	TSP14	49.0	187617.0
+tendon cell	TSP2	114.0	115856.0
+tendon cell	TSP25	77.0	153702.0
+tendon cell	TSP27	18.0	113054.0
+theca cell	TSP28	2.0	19104.0
+theca cell	TSP30	917.0	14855.0
+thymic fibroblast type 1	TSP14	1385.0	186281.0
+thymic fibroblast type 1	TSP2	466.0	115504.0
+thymic fibroblast type 1	TSP21	267.0	148901.0
+thymic fibroblast type 1	TSP25	289.0	153490.0
+thymic fibroblast type 1	TSP27	158.0	112914.0
+thymic fibroblast type 2	TSP14	1127.0	186539.0
+thymic fibroblast type 2	TSP2	74.0	115896.0
+thymic fibroblast type 2	TSP21	172.0	148996.0
+thymic fibroblast type 2	TSP25	1673.0	152106.0
+thymic fibroblast type 2	TSP27	674.0	112398.0
+thymocyte	TSP14	31.0	187635.0
+thymocyte	TSP2	73.0	115897.0
+thymocyte	TSP21	302.0	148866.0
+thymocyte	TSP27	16.0	113056.0
+tissue-resident macrophage	TSP14	594.0	187072.0
+tissue-resident macrophage	TSP25	67.0	153712.0
+tissue-resident macrophage	TSP27	593.0	112479.0
+tongue muscle cell	TSP14	55.0	187611.0
+tongue muscle cell	TSP27	99.0	112973.0
+tongue muscle cell	TSP7	2.0	48170.0
+tracheal goblet cell	TSP2	10.0	115960.0
+tracheal goblet cell	TSP21	37.0	149131.0
+tracheal goblet cell	TSP25	60.0	153719.0
+tracheal goblet cell	TSP27	31.0	113041.0
+tracheal goblet cell	TSP6	18.0	7656.0
+transit amplifying cell of colon	TSP14	1.0	187665.0
+transit amplifying cell of colon	TSP2	26.0	115944.0
+transit amplifying cell of colon	TSP25	1.0	153778.0
+transit amplifying cell of colon	TSP27	39.0	113033.0
+type b pancreatic cell	TSP1	21.0	29768.0
+type b pancreatic cell	TSP9	16.0	5979.0
+type i pneumocyte	TSP1	135.0	29654.0
+type i pneumocyte	TSP14	2469.0	185197.0
+type i pneumocyte	TSP2	39.0	115931.0
+type i pneumocyte	TSP25	94.0	153685.0
+type ii pneumocyte	TSP1	878.0	28911.0
+type ii pneumocyte	TSP14	4255.0	183411.0
+type ii pneumocyte	TSP2	3890.0	112080.0
+type ii pneumocyte	TSP25	1308.0	152471.0
+type l enteroendocrine cell	TSP2	30.0	115940.0
+type l enteroendocrine cell	TSP27	1.0	113071.0
+vascular associated smooth muscle cell	TSP1	43.0	29746.0
+vascular associated smooth muscle cell	TSP14	100.0	187566.0
+vascular associated smooth muscle cell	TSP2	26.0	115944.0
+vascular associated smooth muscle cell	TSP21	1551.0	147617.0
+vascular associated smooth muscle cell	TSP25	156.0	153623.0
+vascular associated smooth muscle cell	TSP27	377.0	112695.0
+vascular associated smooth muscle cell	TSP4	1504.0	18422.0
+vascular associated smooth muscle cell	TSP7	20.0	48152.0
+vein endothelial cell	TSP1	149.0	29640.0
+vein endothelial cell	TSP14	1049.0	186617.0
+vein endothelial cell	TSP2	1195.0	114775.0
+vein endothelial cell	TSP21	637.0	148531.0
+vein endothelial cell	TSP25	715.0	153064.0
+vein endothelial cell	TSP27	39.0	113033.0
+ventricular cardiac muscle cell	TSP12	2180.0	9578.0
+ventricular cardiac muscle cell	TSP2	1.0	115969.0
+ventricular cardiac muscle cell	TSP21	317.0	148851.0
+ventricular cardiac muscle cell	TSP25	4.0	153775.0
+ventricular cardiac muscle cell	TSP27	7.0	113065.0
+vestibular dark cell	TSP21	20.0	149148.0
+vestibular dark cell	TSP25	14.0	153765.0

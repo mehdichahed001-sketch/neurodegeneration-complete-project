@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "design_commit": "3cc9a8e37e00051ed9c53b28326fdaf0ed7452d9",
+  "release_refs": {
+    "anchor": "2e882f1f4072cb839326e4d443b41cbbc8999097",
+    "extension": "fc3de2484842da2ec26f2fd350a55c81d98bf9b9",
+    "audit": "49150fcdc107f3138e5adb33402454e9da6728bd"
+  },
+  "implementation_commit": "c154ee8e4dad7bd00a9d6ed337cefc177e22f6d4",
+  "utc": "2026-12-06T22:56:36.387911+00:00",
+  "verified_files_by_ledger": {
+    "exploratory/scientific-enhancement/inputs.sha256": 59,
+    "exploratory/scientific-enhancement/cube-manifest.sha256": 3942,
+    "results/gwas-extension/checksums.sha256": 50
+  },
+  "input_ledgers": {
+    "exploratory/scientific-enhancement/inputs.sha256": "81f815e7754d30f2c3edd547531ede443f8a08a314cea8ecb1d755a87de00d87",
+    "exploratory/scientific-enhancement/cube-manifest.sha256": "a3a15de6fbe88bfd853599767a4a05b72e972e86f8a410ebe8c647414bf24f1b",
+    "results/gwas-extension/checksums.sha256": "0648f477cf6f99c04126c9a5dee8d86066884a91b01bc4899ce25ab2cb9c70e8"
+  },
+  "models_sha256": "9b80d6dbd7e283a417fbb4a965e493097a457d6fa138c43bd26832b9074c6c1b",
+  "atlas_crosswalk_sha256": "6fd1f296efbde6621f4b7efa360a0b88d63fb51a3929945d3ed6032edcc4fd7d",
+  "code_sha256": {
+    "exploratory/scientific-enhancement/common.py": "186cefa232071d57f03c475f9dba2b170dbbc12f2d9ad26596a34652b2cb826a",
+    "exploratory/scientific-enhancement/conditional.py": "99222cd5c2ffb735cdc465a2694629cdac967dc04ea60ca2b2d902ae193e6ff5",
+    "exploratory/scientific-enhancement/donor.py": "dd60ed56cf0bd1e6d4ee7d09b9a47480bc6fd79be4167d9bfd4d6826da6bc342",
+    "exploratory/scientific-enhancement/job.py": "b2476fe1b3a2a5c04cbaa45349095e0e72a01f68efeef1f70f76bf497c288559",
+    "exploratory/scientific-enhancement/ld_blocks.py": "0f0347ea95a19593f2c0ca838d8f250d3cbf0c1825f3f43edf055008e146dc2f",
+    "exploratory/scientific-enhancement/publication.py": "23fa0bb294c6e5e3250546b74fe3c48b0bc4f11494d165cd94055d43097e63c9",
+    "exploratory/scientific-enhancement/test_enhancement.py": "a63a7284787f548d161bf7139b86202d5359e5c6490778cee2737f80cb634851",
+    "exploratory/scientific-enhancement/Snakefile": "60bdda5859a60cfefd33582a64700c7ba233a3ba523063a9348f68d1f9949c53",
+    "src/seismic_ts2/ols.py": "4f6cf53026a7606c064f851598ebf92bc0aa4dca2f8a43e2a2068e0fea7dcfc8",
+    "src/seismic_ts2/specificity.py": "3bc3968ceed9c03139391bed869498dd766f0aba3e869203ccbfef4ffdb7d27f"
+  },
+  "software": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "2.3.3",
+    "pyarrow": "26.0.1",
+    "zarr": "3.1.6",
+    "snakemake": "9.27.2",
+    "matplotlib": "3.11.2"
+  },
+  "magma_md5": "cd606493fbdce8c6c9e7374725b7d72d"
+}

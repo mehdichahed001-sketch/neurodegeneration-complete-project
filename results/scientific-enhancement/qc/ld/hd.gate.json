@@ -1,0 +1,35 @@
+{
+  "trait": "hd",
+  "passed": true,
+  "genes": 14891,
+  "labels": 147,
+  "baseline_delta": {
+    "beta": 7.105427357601002e-15,
+    "se": 3.9968028886505635e-15,
+    "p": 1.8318679906315083e-15
+  },
+  "window_crossing_genes": 917,
+  "direct_refits": {
+    "first_chr1": {
+      "status": "passed",
+      "block": 0,
+      "labels": 147,
+      "genes_retained": 14853,
+      "max_beta_delta": 3.9968028886505635e-15
+    },
+    "HTT": {
+      "status": "passed",
+      "block": 402,
+      "labels": 147,
+      "genes_retained": 14882,
+      "max_beta_delta": 2.6645352591003757e-15
+    },
+    "APOE": {
+      "status": "passed",
+      "block": 1608,
+      "labels": 147,
+      "genes_retained": 14855,
+      "max_beta_delta": 2.220446049250313e-15
+    }
+  }
+}

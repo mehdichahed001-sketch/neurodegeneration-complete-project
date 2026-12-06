@@ -1,0 +1,3 @@
+# Complete matrices are delivered in the checksummed results archive.
+/ld/*.parquet
+/donor/specificity.parquet

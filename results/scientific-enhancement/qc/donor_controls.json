@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "tests": 294,
+  "controls": [
+    {
+      "trait": "T2D_bundled",
+      "target": "type b pancreatic cell",
+      "genes": 14302,
+      "family_slots": 147,
+      "beta": 1.999137678178074,
+      "p": 3.4054843896825225e-06,
+      "q": 0.0002503031026416654,
+      "donors": 2,
+      "passed": true
+    },
+    {
+      "trait": "LDL_zenodo",
+      "target": "hepatocyte",
+      "genes": 14950,
+      "family_slots": 147,
+      "beta": 2.2013462541548403,
+      "p": 1.5013306692277187e-08,
+      "q": 5.517390209411866e-07,
+      "donors": 3,
+      "passed": true
+    }
+  ]
+}

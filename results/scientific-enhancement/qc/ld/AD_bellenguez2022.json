@@ -1,0 +1,10 @@
+{
+  "trait": "AD_bellenguez2022",
+  "genes": 14857,
+  "occupied_blocks": 1528,
+  "labels": 147,
+  "deletions": 224616,
+  "flagged": 14,
+  "unestimable": 0,
+  "passed": true
+}

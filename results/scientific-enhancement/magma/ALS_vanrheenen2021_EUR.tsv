@@ -1,0 +1,7 @@
+trait	contrast	target	comparator	planned_genes	n_genes	beta	beta_std	se	p	target_vif	comparator_vif	mean_expr_vif	status	reason	warnings
+ALS_vanrheenen2021_EUR	1	intermediate monocyte	macrophage	14857	14857	1.4598	0.017885	1.0646	0.085175	2.513287850784629	2.466512217493991	1.032360434747795	estimated	NA	
+ALS_vanrheenen2021_EUR	2	macrophage	intermediate monocyte	14857	14857	-0.29202	-0.0033287	1.1331	0.60169	2.466512217493991	2.5132878507846286	1.032360434747795	estimated	NA	
+ALS_vanrheenen2021_EUR	3	myeloid dendritic cell	monocyte	14857	14857	-0.86065	-0.0096931	0.99273	0.80701	1.7120902661476818	1.736795697075991	1.0281656440579452	estimated	NA	
+ALS_vanrheenen2021_EUR	4	monocyte	myeloid dendritic cell	14857	14857	2.1282	0.024749	0.97105	0.014211	1.736795697075991	1.7120902661476813	1.0281656440579452	estimated	NA	
+ALS_vanrheenen2021_EUR	5	type i pneumocyte	type ii pneumocyte	14857	14857	-1.3584	-0.015947	0.76239	0.96259	1.2663312943023224	1.2664000499106254	1.000553570588598	estimated	NA	
+ALS_vanrheenen2021_EUR	6	type ii pneumocyte	type i pneumocyte	14857	14857	0.46821	0.0066244	0.64202	0.23292	1.2664000499106254	1.2663312943023224	1.000553570588598	estimated	NA	

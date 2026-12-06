@@ -1,0 +1,10 @@
+{
+  "trait": "PD_nalls2019",
+  "genes": 14857,
+  "occupied_blocks": 1528,
+  "labels": 147,
+  "deletions": 224616,
+  "flagged": 6,
+  "unestimable": 0,
+  "passed": true
+}
