@@ -19,3 +19,9 @@
 | Primary common-variant coverage | The human approved the strict GWAS-reported MAF > 0.01 rule for primary MAGMA across the selected PD, AD and European ALS releases after reviewing the coverage diagnostic. The original all-variant PD failure is archived. | Removes low-frequency variants before measuring LD coverage and excludes published rare signals such as LRRK2 rs34637584. The 20% threshold applies to the release-defined common denominator. |
 | Independent MAGMA after atlas stop | The human authorized running the GWAS-only MAGMA gene model after its own QC while the full-atlas specificity stop is under review. The attrition audit runs after the preserved G1 pass. | Gene scores become available for score-coverage QC. G2 and trait enrichment still depend on production specificity and its QC. |
 | Ocular microglial annotation | Retain the approved consortium Eye label with its anatomical-provenance caveat. Predeclare the `no_eye_microglia` sensitivity before disease enrichment. [Protocol clarification](OCULAR_MICROGLIA_PROTOCOL.md) | The ocular group contributes to primary specificity. The sensitivity quantifies its effect on the remaining cell types; brain microglial interpretation requires a brain atlas. |
+
+The owner approved the [stage-specific gene-loss amendment](GENE_LOSS_AMENDMENT.md)
+before G2 and disease enrichment. It separates predetermined expression,
+biotype and chromosome eligibility from technical loss and retains the
+10% limit for each technical or score-coverage transition. The earlier
+full-axis failure remains archived.

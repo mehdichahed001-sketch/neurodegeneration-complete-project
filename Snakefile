@@ -372,6 +372,8 @@ rule g1_compare:
 
 rule specificity:
     input:
+        loss_gate="results/qc/gene_loss_passed.json",
+        attrition="results/qc/gene_attrition.tsv",
         implementation="src/seismic_ts2/specificity.py",
         cube=rules.merge_cube.output.cube,
         gate=rules.g1_compare.output[0],
@@ -385,7 +387,7 @@ rule specificity:
     resources:
         mem_mb=6000,
     script:
-        "workflow/scripts/atlas.py"
+        "workflow/scripts/atlas_specificity.py"
 
 
 rule audit_gene_attrition:
@@ -427,6 +429,33 @@ rule audit_gene_score_overlap:
         "logs/audit_gene_score_overlap.qc.json",
     script:
         "workflow/scripts/audit_gene_score_overlap.py"
+
+
+rule verify_gene_loss:
+    input:
+        amendment="docs/GENE_LOSS_AMENDMENT.md",
+        g1=rules.g1_compare.output[0],
+        summary=rules.audit_gene_attrition.output.summary,
+        biotypes=rules.audit_gene_attrition.output.biotypes,
+        mapped=rules.audit_gene_attrition.output.mapped,
+        overlap=rules.audit_gene_score_overlap.output[0],
+        annotations=rules.verify_atlas_inputs.output.genes,
+        cube=rules.merge_cube.output.cube,
+        magma=expand("data/magma/{trait}.genes.out", trait=disease_traits),
+        windows=expand("data/gwas/common_coverage/{trait}.genes.tsv", trait=disease_traits),
+    output:
+        gate="results/qc/gene_loss_passed.json",
+        stages="results/qc/gene_loss_denominators.tsv",
+        exclusions="results/qc/primary_score_exclusions.tsv",
+    params:
+        traits=disease_traits,
+        limit=0.10,
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/verify_gene_loss.qc.json",
+    script:
+        "workflow/scripts/verify_gene_loss.py"
 
 
 rule prepare_zenodo_controls:
