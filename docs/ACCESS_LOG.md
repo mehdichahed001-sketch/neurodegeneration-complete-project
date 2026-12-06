@@ -280,3 +280,50 @@ The legacy validation watcher rejected the placement of the Snakemake
 target after `--resources`. The corrected invocation used `--` before
 the target, and a replacement watcher uses that ordering for the
 remaining inputs. The acquisition workers continued throughout.
+
+### Shutdown recovery and validation stop
+
+The last Git checkpoint was `16305e7` and the worktree was clean.
+The host process and file descriptor audit found no acquisition or
+Snakemake workers, no project locks held, and no visible writable
+descriptors for project partials. Lock files were retained. The prior
+logs ended with DNS failures from Figshare and EBI. The Python and R
+environment prefixes registered under `/tmp/ts2-env-*` were absent
+after the shutdown.
+
+The audit rehashed all 22 complete manifest inputs (15 of 28 TS2
+tissues, three GWAS payloads, two reference files and two mapping
+files). The three complete GWAS files also passed gzip integrity
+checks. The four extracted EUR LD files matched the checksums from
+the verified archive. Ten new verified digests were entered in the
+manifest, including the fresh Heart and Bone Marrow copies.
+
+Nine incomplete files (eight TS2 and AD) had the expected file
+signatures and sizes matching the final downloader logs. They retain
+16,430,589,844 bytes. The audit recorded their local first and last
+64 KiB fingerprints. Publisher MD5 verification remains pending
+until each transfer reaches its expected size.
+
+| Full-sized TS2 partial | Bytes | Publisher MD5 | Observed MD5 |
+| --- | ---: | --- | --- |
+| Bladder | 3,932,499,489 | `334e891b8f26f614d5e17f86616b3a52` | `a44f37950df28093b88f0a024c900d53` |
+| Blood | 3,037,527,756 | `ee5e2856c5e0173d280528cd0fa67cf7` | `00660463fca4dc776a1d3bdc4a999ac9` |
+| Eye | 4,374,025,850 | `2564899788688da63d8a4e560cf64df1` | `5df0067118cc237b400a41877a9cd329` |
+
+The three full-sized partials still match their pre-shutdown rejection
+digests. Their bytes and the three earlier timestamped rejects were
+preserved. Spleen, Vasculature and the seismic archive had no local
+payload bytes. The atlas and GWAS queue has 26,204,438,474 bytes left,
+excluding the seismic archive and counting each new checksum-rejected
+transfer from zero. Per-file evidence is in
+`logs/shutdown_recovery.qc.json` and
+`logs/shutdown_recovery_partials.qc.json`.
+
+PD tripped the 20% SNP-loss stop before shutdown. The queue and
+watcher remain paused, with production G1, G2 and disease analyses
+pending. After clearance, the locked downloader supports
+`--restart-invalid` for `TS2_50850798`, `TS2_50850792` and
+`TS2_50850831`. It retains rejected copies and starts those files
+from byte zero. The ordinary queue resumes the nine shorter
+partials at their retained offsets. Restore the pinned Python and R
+environments before running the validation watcher.

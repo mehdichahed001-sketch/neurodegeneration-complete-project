@@ -1,5 +1,21 @@
 # Questions for human review
 
+## Stop after shutdown recovery
+
+The completed PD Catalog payload (GCST009325) passed MD5 and gzip checks.
+Pre-shutdown Snakemake preflight found at most 13,469,708 possible EUR LD
+matches out of 17,443,094 input SNPs, even allowing every reference
+synonym candidate. The minimum loss was **22.78%**, above the brief's
+20% stop threshold. The PD LD preflight stamp is absent. Which
+documented PD input or EUR LD matching approach should be reviewed
+before work resumes?
+
+The acquisition queue and validation watcher are paused under the
+repository stop rule. Production G1 and G2 remain pending. Bladder,
+Blood and Eye also need clean transfers after their full-sized
+partials failed publisher MD5. The retained files and recovery
+checks are recorded in [ACCESS_LOG.md](ACCESS_LOG.md).
+
 ## Seismic archive access
 
 The seismic archive's public download returned HTTP 504. A file API
@@ -32,15 +48,14 @@ See [ACCESS_LOG.md](ACCESS_LOG.md) for the retry outcomes.
   corrected nnz, feature coverage, and exact assay and positive-control
   labels against the H5ADs. The previous GENCODE and library-size decisions
   are recorded in [DECISIONS.md](DECISIONS.md).
-- Complete the open AD, PD and harmonised ALS companion transfers and
-  biological payload audits. The original European ALS payload passed
-  checksum, gzip, sample-size and EUR LD preflight. AD and PD still need
-  their per-variant sample-size checks before MAGMA. Refetched metadata
+- Complete the open AD transfer and the biological payload audits still
+  pending. The original European ALS payload passed checksum, gzip,
+  sample-size and EUR LD preflight. The harmonised ALS companion passed
+  MD5 and gzip checks. PD passed its per-variant sample-size check and
+  failed the LD preflight. Refetched metadata
   checksums differ from the sidecar ledgers, while the biological
   payload expectations agree. See [INSPECTION.md](INSPECTION.md).
 - Recheck the reproducible R stack-imbalance warning in the production
   G1 run. The package smoke test and the fixture comparison completed.
-- Heart and Bone Marrow copies failed publisher MD5. The rejected bytes
-  are retained beside the fresh transfers. Both tissues must pass
-  verification before production atlas validation. The fresh Pancreas
-  transfer passed and its control label was verified.
+- The fresh Heart, Bone Marrow and Pancreas transfers passed publisher
+  MD5. Their earlier checksum-rejected copies remain retained.

@@ -416,3 +416,23 @@ requires local socket pairs for asynchronous I/O. The managed sandbox
 blocked socket pairs, and the isolated workflow completed with authorized
 execution outside that sandbox. The synthetic fixture outputs are
 software checks. The production TS2 G1 flag was not generated.
+
+## PD preflight recovered after shutdown
+
+The pre-shutdown Snakemake logs show that the completed public PD file
+contained 17,443,094 rows. It has `rsid`, `effect_allele_frequency`,
+`N_cases` and `N_controls` and no INFO field. The harmonised file is
+GRCh38. Minimum raw p was 3.007e-41. There were no zero or invalid
+p-values. Per-variant case and control sums ranged from 528 to 482,730.
+Cases ranged from 363 to 33,674 and controls from 165 to 449,056.
+These are ranges over variants in the public file. Harmonization removed
+41 rows without a usable rsID and 44 duplicate SNPs.
+
+Of the 17,443,009 prepared SNPs, 13,456,769 matched the EUR BIM directly
+and 12,939 were reference synonym candidates. The other 3,973,301
+prepared SNPs had neither kind of match. Even crediting all candidates,
+the lowest possible loss relative to the original payload is
+3,973,386 SNPs (22.78%). Snakemake stopped at `verify_ld_overlap`.
+The harmonization and LD JSON logs are under `logs/harmonize/` and
+`logs/verify_ld_overlap/`. The restart audit rechecked the raw PD
+payload and reference member hashes. This is a recovered preflight result.
