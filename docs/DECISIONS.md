@@ -112,3 +112,21 @@ and release-specific sample-size fields. The earlier 22.77% all-variant
 PD failure stays archived. Production G1, trait QC and the verified
 reference annotation are prerequisites for definitive gene analysis.
 G1 and G2 remain prerequisites for disease enrichment.
+
+## Production positive-control execution
+
+G2 uses the approved primary specificity variant and a trait-specific
+gene intersection for each precomputed control. Both intersections
+start from the uniquely mapped protein-coding autosomal atlas genes
+retained for primary specificity. The common disease gene universe is
+assembled first from the three completed MAGMA runs. The positive
+control test uses the pinned package's `get_ct_trait_associations`
+linear model and its within-control BH correction.
+
+If the prespecified pancreatic beta-cell label fails the group
+eligibility check, use the bundle's lymphocyte-count control as the
+second control alongside LDL. Require FDR < 0.05 for at least one
+of the exact eligible `b cell` and `t cell` labels. The fallback
+depends on group eligibility. A failed T2D test in an eligible beta-cell
+group remains a gate failure. Store the numeric control evidence
+before writing the separate G2 pass stamp.

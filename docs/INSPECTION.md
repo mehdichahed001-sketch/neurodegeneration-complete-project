@@ -632,3 +632,26 @@ command check used synthetic genotypes and p-values. The original
 PD coverage JSON and prepared input retained their recorded hashes,
 and the new PD input excludes LRRK2 `rs34637584` and
 `rs76763715`. [MAGMA v1.10 manual](https://github.com/cadeleeuw/MAGMA/blob/main/documentation/manual_v1.10.pdf)
+
+## Positive-control archive and package input schema
+
+A bounded byte-range request to the pinned Zenodo archive returned
+HTTP 206 with the expected 6,256,534,587-byte total. Its ZIP central
+directory identified these MAGMA gene tables.
+
+| Control | Exact ZIP member | Member CRC32 |
+| --- | --- | --- |
+| LDL | `all_data/processed_gwas/tm_gwas/zscore/LDL_q.genes.out` | `1f9853ca` |
+| Lymphocyte count | `all_data/processed_gwas/tm_gwas/zscore/Lymphocyte_count.genes.out` | `a6aeffe4` |
+
+Separate bounded requests read both members through ZIP
+decompression and CRC checking. Each header was
+`GENE CHR START STOP NSNPS NPARAM N ZSTAT P`. LDL had 19,233
+rows and lymphocyte count had 18,509. Both tables had unique gene IDs,
+finite z-scores and positive SNP counts. Production control preparation
+follows the full archive MD5 check. The package reads a named specificity
+matrix and a MAGMA data frame with the configured ID and z-score
+columns and returns `cell_type`, `pvalue` and `FDR` computed across
+its tested cell types. Atlas metadata already shows the exact
+labels `b cell` and `t cell` for the contingency lymphocyte control.
+[Published archive](https://zenodo.org/records/15582078)

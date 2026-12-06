@@ -56,6 +56,13 @@ try:
             raise ValueError("Missing or duplicate MAGMA gene scores")
         qc["genes"] = {"with_valid_snps": int(re.search(r"found (\d+) genes containing valid SNPs", text)[1]),
                        "scored": len(genes), "snp_gene_pairs": int(genes["NSNPS"].sum())}
+        symbols = pd.read_csv(inputs.locations, sep="\t", header=None, usecols=[0, 5],
+                              dtype={0: str}).drop_duplicates()
+        if symbols[0].duplicated().any():
+            raise ValueError("Ambiguous symbol in the MAGMA gene-location source")
+        top = genes.sort_values("P", kind="stable").head(10)[["GENE", "ZSTAT", "P"]].copy()
+        top["symbol"] = top["GENE"].map(symbols.set_index(0)[5]).fillna("")
+        qc["top_genes"] = top.to_dict("records")
         qc["status"] = "gene_analysis_complete"
         genes_out.replace(outputs.genes)
         prefix.with_suffix(".genes.raw").replace(outputs.raw)

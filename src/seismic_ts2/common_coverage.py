@@ -39,6 +39,7 @@ def read_release(path, key, cohort_size, maf=0.01):
     n_ranges = {field: [float("inf"), 0] for field in n_fields}
     n_joint_max = 0
     n_max_components = set()
+    min_reported_p = None
     for raw in pd.read_csv(path, sep="\t", usecols=cols + info_fields, chunksize=250_000,
                            dtype={field: "string" for field in [id_field, *coordinate]}):
         chrom, pos, a, b, freq = (raw[column] for column in coordinate)
@@ -56,6 +57,10 @@ def read_release(path, key, cohort_size, maf=0.01):
         id_num = raw[id_field].str.extract(r"^rs([1-9][0-9]{0,17})$", expand=False).fillna("0").astype("int64")
 
         p = pd.to_numeric(raw["p_value"], errors="coerce").to_numpy(dtype=float, copy=True)
+        finite_p = p[np.isfinite(p) & (p >= 0) & (p <= 1)]
+        if len(finite_p):
+            chunk_min = float(finite_p.min())
+            min_reported_p = chunk_min if min_reported_p is None else min(min_reported_p, chunk_min)
         beta = pd.to_numeric(raw["beta"], errors="coerce").to_numpy(dtype=float)
         se = pd.to_numeric(raw["standard_error"], errors="coerce").to_numpy(dtype=float)
         recover = (p == 0) & np.isfinite(beta) & (beta != 0) & np.isfinite(se) & (se > 0)
@@ -123,7 +128,9 @@ def read_release(path, key, cohort_size, maf=0.01):
         keep &= ~failed
     baseline = locus_ok & ~variant_repeat & p_ok & n_ok & info_ok
     report = {
-        "input_rows": len(data), "frequency_field": coordinate[-1], "info_fields": info_fields,
+        "input_rows": len(data), "header": header, "rsid_field": id_field,
+        "frequency_field": coordinate[-1], "info_fields": info_fields,
+        "min_reported_p": min_reported_p,
         "raw_qc_counts_overlap": summarize(
             [label for label, _ in failures] + ["missing_rsid", "duplicate_rsid_rows", "zero_p_rows"],
             [flag for _, flag in failures] + [~has_id, id_repeat, data["zero_p"].to_numpy()]),

@@ -216,9 +216,11 @@ rule magma_gene:
         pval=rules.prepare_primary_magma_input.output.pval,
         preparation=rules.prepare_primary_magma_input.output.qc,
         annotation=rules.magma_annotate.output.annot,
+        locations=path_for("NCBI37.3_gene_loc"),
         reference=rules.verify_ld_inputs.output,
         binary="ref/bin/magma",
         g1="results/qc/g1_passed.json",
+        atlas_specificity=expand("data/spec/{variant}.parquet", variant=variants_m3),
     output:
         genes="data/magma/{trait}.genes.out",
         raw="data/magma/{trait}.genes.raw",
@@ -384,3 +386,72 @@ rule specificity:
         mem_mb=6000,
     script:
         "workflow/scripts/atlas.py"
+
+
+rule prepare_zenodo_controls:
+    input:
+        archive=path_for("seismic_all_data"),
+    output:
+        ldl="data/magma/LDL_zenodo.z.tsv",
+        lymphocyte="data/magma/Lymphocyte_count_zenodo.z.tsv",
+    params:
+        md5=manifest_by_key["seismic_all_data"]["md5_expected"],
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/prepare_zenodo_controls.qc.json",
+    script:
+        "workflow/scripts/prepare_zenodo_controls.py"
+
+
+rule build_gene_universe:
+    input:
+        annotations=rules.verify_atlas_inputs.output.genes,
+        specificity="data/spec/primary.parquet",
+        magma=expand("data/magma/{trait}.genes.out", trait=disease_traits),
+    output:
+        universe="data/universe.tsv",
+        specificity="data/spec/primary.entrez.tsv",
+        overlap="results/qc/gene_overlap.tsv",
+    params:
+        traits=disease_traits,
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/build_gene_universe.qc.json",
+    script:
+        "workflow/scripts/build_gene_universe.py"
+
+
+rule check_positive_controls:
+    input:
+        g1=rules.g1_compare.output[0],
+        universe=rules.build_gene_universe.output.universe,
+        specificity=rules.build_gene_universe.output.specificity,
+        t2d=rules.prepare_t2d.output[0],
+        ldl=rules.prepare_zenodo_controls.output.ldl,
+        lymphocyte=rules.prepare_zenodo_controls.output.lymphocyte,
+    output:
+        associations="results/qc/control_associations.tsv",
+        qc="results/qc/g2_controls.json",
+        report="results/qc/gates_report.md",
+    log:
+        "logs/check_positive_controls.qc.json",
+    resources:
+        mem_mb=6000,
+    script:
+        "workflow/scripts/check_positive_controls.R"
+
+
+rule mark_gates_passed:
+    input:
+        g1=rules.g1_compare.output[0],
+        g2=rules.check_positive_controls.output.qc,
+    output:
+        "results/qc/gates_passed.flag",
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/mark_gates_passed.qc.json",
+    script:
+        "workflow/scripts/mark_gates_passed.py"
