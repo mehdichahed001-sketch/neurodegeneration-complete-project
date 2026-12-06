@@ -291,7 +291,7 @@ def schizophrenia_provenance():
             "compatibility_reason": "All three control inputs provide gene scores without matching gene correlations"}
 
 
-def run_magma(raw, matrix, target, config):
+def run_magma(raw, matrix, target, config, internal):
     target.parent.mkdir(parents=True, exist_ok=True)
     require(matrix.index.is_unique and set(matrix.index).issubset(raw_ids(raw))
             and np.isfinite(matrix).all().all(), "MAGMA covariate gene axis changed")
@@ -306,8 +306,9 @@ def run_magma(raw, matrix, target, config):
     headers = source.splitlines()
     required = [f"# TOTAL_GENES = {len(matrix)}", "# CONDITIONED_HIDDEN = mean_expr (covar)",
                 "# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)",
-                "# CONDITIONED_INTERNAL = gene size, gene density, inverse mac, log(gene size), log(gene density), log(inverse mac)"]
-    require(all(value in headers for value in required), f"MAGMA metadata changed for {target}")
+                internal]
+    require(all(value in headers for value in required),
+            f"MAGMA metadata differs for {target}: {[line for line in required if line not in headers]}")
     tests = indexed(read(output, sep=r"\s+", comment="#", dtype=str), "VARIABLE")
     require(set(tests.index) == set(matrix.columns) - {"mean_expr"} and tests.TYPE.eq("COVAR").all()
             and tests.NGENES.astype(int).eq(len(matrix)).all(), f"MAGMA test or gene count differs for {target}")
@@ -316,11 +317,19 @@ def run_magma(raw, matrix, target, config):
             f"MAGMA model could not be estimated for {target}")
     log = Path(f"{target}.log")
     log_text = log.read_text()
-    require("Welcome to MAGMA v1.10" in log_text, f"Unexpected MAGMA version for {target}")
+    require(all(item in log_text for item in ("Welcome to MAGMA v1.10",
+                "truncating Z-scores 3 points below zero or 6 standard deviations above the mean",
+                "truncating covariate values more than 5 standard deviations from the mean")),
+            f"Unexpected MAGMA version or truncation for {target}")
     warnings = [line.strip() for line in log_text.splitlines() if re.search("warn|collinear|singular", line, re.I)]
     return tests, {"command": cmd, "genes": len(matrix), "tests": len(tests), "header": required, "warnings": warnings,
                    "raw_sha256": sha(raw), "covariate_sha256": sha(covar), "magma_output_sha256": sha(output),
                    "magma_log_sha256": sha(log)}
+
+
+def frozen_internal(trait):
+    file = Path(f"results/gwas-extension/{trait}.gp.gsa.out" if trait in EXT else f"results/gp/{trait}.gsa.out")
+    return next(line for line in file.read_text().splitlines() if line.startswith("# CONDITIONED_INTERNAL ="))
 
 
 def smoke(config):
@@ -338,7 +347,8 @@ def smoke(config):
             lo = 100001 + 10000000*(i%8)
             handle.write(f"{gene} {1+i//8} {lo} {lo+1000} {10+i%7} {3+i%4} 10000 {50+i%37} {z[i]:.17g}\n")
     x = pd.DataFrame(x, index=ids, columns=["target_property", "mean_expr"])
-    tests, qc = run_magma(raw, x, where / "positive", config)
+    tests, qc = run_magma(raw, x, where / "positive", config,
+                          "# CONDITIONED_INTERNAL = gene size, gene density, inverse mac, log(gene size), log(gene density), log(inverse mac)")
     row = tests.loc["target_property"].to_dict()
     require(float(row["BETA"]) > 0 and float(row["P"]) < .05, "Synthetic MAGMA direction check failed")
     return {**qc, "passed": True, "row": row}
@@ -351,7 +361,8 @@ def baseline(config):
     expected = read("data/spec/primary.disease.tsv", usecols=["entrez"], dtype=str).entrez
     require(len(x) == 14857 and set(x.index) == set(expected), "Unexpected AD baseline gene axis")
     x = x[[key, "mean_log_expr"]].rename(columns={"mean_log_expr": "mean_expr"})
-    tests, qc = run_magma(Path(f"{prefix('AD_bellenguez2022')}.genes.raw"), x, DATA / "magma/baseline/ad", config)
+    tests, qc = run_magma(Path(f"{prefix('AD_bellenguez2022')}.genes.raw"), x, DATA / "magma/baseline/ad",
+                          config, frozen_internal("AD_bellenguez2022"))
     actual = tests.loc[key].to_dict()
     deltas = {}
     for col in ("BETA", "BETA_STD", "SE", "P"):
@@ -390,7 +401,8 @@ def fit(trait, atlas, predictor, inputs, config):
     keys = [key for key in labels.VARIABLE if np.linalg.matrix_rank(np.column_stack((design, x[key]))) == 3]
     qc = {}
     if keys:
-        values, qc = run_magma(raw, x[[*keys, "mean_expr"]], DATA / "magma/families" / family, config)
+        values, qc = run_magma(raw, x[[*keys, "mean_expr"]], DATA / "magma/families" / family,
+                               config, frozen_internal(trait))
         values = values.loc[keys, ["NGENES", "BETA", "BETA_STD", "SE", "P"]].astype(float)
         mask = result.VARIABLE.isin(keys)
         result.loc[mask, ["n_genes", "beta", "beta_std", "se", "p"]] = values.to_numpy()
