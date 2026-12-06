@@ -1,5 +1,6 @@
 # Production Track A from the frozen gene universe and approved G1/G2.
 suppressPackageStartupMessages(library(data.table))
+setDTthreads(1L)
 stopifnot(identical(readLines(snakemake@input[["gate"]]), "G1 and G2 passed"))
 s <- fread(snakemake@input[["specificity"]], colClasses = c(entrez = "character"), check.names = FALSE)
 z <- fread(snakemake@input[["magma"]], colClasses = c(GENE = "character"))
@@ -48,8 +49,9 @@ go <- list(go_template)
 influence <- list(data.table(cell_type = character(), gene = character(), specificity = numeric(),
                              zstat = numeric(), dfbetas = numeric(), is_influential = logical(),
                              descriptive_fallback = logical()))
+message("Fitted ", nrow(result), " groups with ", length(targets), " influence analyses")
 for (label in targets) {
-  inf <- seismicGWAS::find_inf_genes(label, mat, z)
+  inf <- seismicGWAS::find_inf_genes(label, mat[, label, drop = FALSE], z)
   stopifnot(setequal(inf$gene, s$entrez), all(is.finite(inf$dfbetas)))
   inf[, `:=`(cell_type = label, descriptive_fallback = fallback)]
   influence[[length(influence) + 1L]] <- inf

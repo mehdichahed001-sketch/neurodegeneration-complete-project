@@ -885,3 +885,22 @@ The symbols are those from the MAGMA gene-location file. These are
 descriptive gene-model checks. The independent run finished in
 26 minutes 52 seconds on the existing pinned Python environment.
 [QC counts](../results/qc/independent_magma.tsv)
+
+### Disease association API and MAGMA gene-property syntax
+
+The pinned seismicGWAS linear routine returns cell-type p-values and BH
+FDR, without coefficients. The gated Track A report supplements these
+with coefficients, standard errors and R² from base R's OLS on the same
+complete rows and checks agreement of the one-sided p-values.
+`find_inf_genes` returns signed slope DFBETAS and the package's positive
+threshold flag. The local R environment contains `clusterProfiler` and
+`org.Hs.eg.db` for GO biological process analyses.
+
+The local MAGMA v1.10 manual specifies a header and one Entrez ID
+column in a gene-covariate file (p. 19). Genes absent from the covariate
+file are excluded by default. Pages 20–21 specify
+`--model direction-covar=greater condition-hide=mean_log_expr`, which
+tests positive gene-property slopes and adjusts for the mean-expression
+covariate without returning its own test row. Stable cell-type column
+identifiers will be joined back to the original labels.
+[MAGMA v1.10 manual](https://github.com/cadeleeuw/MAGMA/blob/main/documentation/manual_v1.10.pdf)

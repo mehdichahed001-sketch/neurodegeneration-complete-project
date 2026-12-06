@@ -547,6 +547,7 @@ rule association_provenance:
         gate=rules.mark_gates_passed.output[0],
         config="config/analysis.yaml",
         manifest="config/inputs.tsv",
+        association_code="workflow/scripts/disease_associations.R",
     output:
         "data/associations/provenance.json",
     conda:
@@ -587,3 +588,23 @@ rule collect_primary_associations:
         "logs/collect_primary_associations.qc.json",
     script:
         "workflow/scripts/collect_associations.py"
+
+
+rule disease_gene_tables:
+    input:
+        gate=rules.mark_gates_passed.output[0],
+        universe=rules.build_gene_universe.output.universe,
+        magma=expand("data/magma/{trait}.genes.out", trait=disease_traits),
+        influence=expand("data/associations/influence/{trait}.{variant}.tsv", trait=disease_traits, variant=variants_m3),
+    output:
+        risk="results/qc/risk_genes.tsv",
+        influence="results/influential/genes.tsv",
+    params:
+        traits=disease_traits,
+        fits=[(trait, variant) for trait in disease_traits for variant in variants_m3],
+    conda:
+        "envs/py-atlas.yaml"
+    log:
+        "logs/disease_gene_tables.qc.json",
+    script:
+        "workflow/scripts/disease_gene_tables.py"
