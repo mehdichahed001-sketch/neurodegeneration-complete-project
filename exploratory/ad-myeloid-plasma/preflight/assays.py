@@ -84,7 +84,7 @@ def main(locus_path,meta,result,qc):
     with result.open("w") as handle:
         writer=csv.DictWriter(handle,records[0].keys(),delimiter="\t",lineterminator="\n")
         writer.writeheader()
-        writer.writerows(records)
+        writer.writerows({key: value if value != '' else 'NA' for key, value in row.items()} for row in records)
     d={"eligible_genes":len(genes),"primary_assays":{source:sum(r["source"]==source and r["assay_role"]=="primary"
           for r in records) for source in ("ukb_ppp","decode")},
        "additional_assays":{source:sum(r["source"]==source and r["assay_role"]=="sensitivity"

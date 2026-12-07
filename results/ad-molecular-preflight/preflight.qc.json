@@ -34,7 +34,7 @@
         "data/ad-molecular-preflight/meta/uniprot_36.tsv": "81a5052e157922a2873872c8b11fb2eb70fd815a668bb39eafa7dafd9ebf4e42",
         "data/ad-molecular-preflight/meta/uniprot_54.tsv": "c7d43233a51c858bcd9b2e329ea4fc127b3da662f04395b2b74e04e5661634e9"
       },
-      "mapping_output_sha256": "f79fe1d6bf0a9270bbb703d8e8a54c41c7ebc7e89db4d54e62e6dda096f609d8",
+      "mapping_output_sha256": "2a616f273e992bdbcf423bc9d99d1110244a08ba7a3c8444744be187feaf3f1a",
       "primary_assays": {
         "decode": 16,
         "ukb_ppp": 14
