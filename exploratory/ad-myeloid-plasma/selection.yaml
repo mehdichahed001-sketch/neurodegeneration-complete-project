@@ -1,0 +1,19 @@
+state: frozen_before_candidate_extraction
+central_peripheral: c8bc535bf951a87730a911376096290dbb508a31
+enhancement_audit: 2b76f2515b3a696dd9f896352661c2415609e7e2
+endpoint: AD_bellenguez2022
+frozen_gene_list: results/qc/risk_genes.tsv
+published_gene_filter: "membership in the frozen AD descriptive Bonferroni list (P < 0.05 / 14857)"
+central_labels: [microglia, "macrophages & monocytes"]
+body_labels: [intermediate monocyte, macrophage]
+label_call: "positive beta and q < 0.05 under both frozen properties"
+candidate_property: "centered expression > 0 and centered fractional midrank > 0 in the same qualifying label"
+candidate_membership: "frozen AD gene list AND exact common gene axis AND at least one qualifying label per panel"
+peripheral_influence: "existing positive DFBETAS flag in either fixed TS2 label, annotation only"
+gene_order: numeric_entrez
+region_flags_build: GRCh37
+cis_flank_bp: 1000000
+region_flags:
+  APOE: [19, 44400000, 46500000]
+  MHC: [6, 25000000, 34000000]
+molecular_inputs_allowed_for_selection: []
