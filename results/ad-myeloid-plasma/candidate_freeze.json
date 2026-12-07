@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "body_expression": 89,
+    "central_expression": 114,
+    "common_axis": 176,
+    "complex_region_hold": 11,
+    "frozen_gene_list": 177,
+    "primary_eligible": 64,
+    "selected": 75
+  },
+  "design_commits": {
+    "exploratory/ad-myeloid-plasma/PROTOCOL.md": "ce82aced4d1ed590c620d594fab616585e8853f3",
+    "exploratory/ad-myeloid-plasma/selection.yaml": "55cc82c7faf0cb3c0b77bada413344003380ece7"
+  },
+  "frozen_release": "c8bc535bf951a87730a911376096290dbb508a31",
+  "input_sha256": {
+    "data/central-peripheral/hpa_brain.primary.parquet": "301ced12319c112316e11725767f489d3a11251aec55c2f9e023701a3986eafa",
+    "data/central-peripheral/hpa_brain.rank_sensitivity.parquet": "7019b450b36aefd7562e654f1413025fe0d8701bb50a3c3ac3f2fb3056647a7a",
+    "data/central-peripheral/ts2_body_ocular.primary.parquet": "117ae5dd98a43acb80253a5e0faa92a6c5816d141c03dce9cc8a0bc48d1cd86a",
+    "data/central-peripheral/ts2_body_ocular.rank_sensitivity.parquet": "fbcacf1448c7ec5bcf037f7b77269027c09670486e2f03bcd4a28b8404a70896",
+    "exploratory/ad-myeloid-plasma/PROTOCOL.md": "090de13b38a74ad2b8a6d0e444b13f8a55c20de3a4b1a58114b76cfc6c40e57d",
+    "exploratory/ad-myeloid-plasma/select_candidates.py": "f19f01b04ee415590587607eb9232542cd3661e08d5294d75af6bb8da8cfa7d5",
+    "exploratory/ad-myeloid-plasma/selection.yaml": "4fe6399d7cc5c1ab769dd2e340fbbbb7dbe102a5508588a5911c7a5b31127daa",
+    "exploratory/central-peripheral/common_genes.tsv": "7af9b9da004b37900160dfad5a72439026c1de48d8e2691ee77e693a17209a03",
+    "results/central-peripheral/effects.tsv": "25cb53c976e98c252c0c6c95be4c9da0dc1eb07b0a4f3e20b872c13f5ae71a6d",
+    "results/influential/genes.tsv": "ba633da6e8b0ae47c2f02544f8f3ba6ffd73622709c6508a702e2f96420792e5",
+    "results/qc/risk_genes.tsv": "eced7c39a18ff3088ca2e6bf47646d035cb56e19b7af10cb788dec28f4c52a80",
+    "results/scientific-enhancement/ld/AD_bellenguez2022.genes.tsv": "1ff0e250f19971524fa074fc0ca3be4a146607f6b6d9693166d02d00adb52147"
+  },
+  "label_columns": {
+    "body_1": {
+      "eligible": true,
+      "label": "intermediate monocyte"
+    },
+    "body_2": {
+      "eligible": true,
+      "label": "macrophage"
+    },
+    "central_1": {
+      "eligible": true,
+      "label": "microglia"
+    },
+    "central_2": {
+      "eligible": true,
+      "label": "macrophages & monocytes"
+    }
+  },
+  "molecular_inputs_read": [],
+  "molecular_tests_run": 0,
+  "output_sha256": {
+    "candidates.tsv": "af688594054c418460b53a0cc3e335f4a70a06acb7fa7e82b2e67adda4557a73",
+    "selection_decisions.tsv": "511e076bbde470e76db1cf89de7dfffb66f00cdecac3129ae806cd3741b4fb15"
+  }
+}
