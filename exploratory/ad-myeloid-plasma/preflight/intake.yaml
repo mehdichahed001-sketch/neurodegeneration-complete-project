@@ -1,0 +1,75 @@
+phase: preflight_only
+candidate_freeze: 80beae0
+production_fitting_allowed: false
+coordinate_system: GRCh38_1_based_inclusive
+window: reciprocal_UCSC_lift_of_frozen_GRCh37_TSS_plus_or_minus_1000000
+held_genes: excluded_from_all_query_gene_lists
+sources:
+  bellenguez:
+    dataset: GCST90027158_Stage_I
+    cohort: European_with_UK_Biobank_proxies
+    nominal_n: 487511
+    n_meaning: study_metadata_total_not_per_SNP
+    md5: e2c8be73b5aa7698c5e8878ae607fe85
+    file: 35379992-GCST90027158-MONDO_0004975.h.tsv.gz
+  blueprint:
+    dataset: r7_QTS000002_QTD000021
+    quantification: monocyte_naive_ge
+    n: 191
+    ancestry: UK_recruited_subset_ancestry_not_certified
+    nominal_url: https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000002/QTD000021/QTD000021.all.tsv.gz
+    index_sha256: 9e1da70c6e0c2a51459bcde4284a71f8a0cef040a3ec739ddcabeeece145cfcd
+  alasoo:
+    dataset: r7_QTS000001_QTD000001
+    quantification: iPSC_macrophage_naive_ge
+    n: 84
+    ancestry: HipSci_subset_ancestry_not_certified
+    nominal_url: https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000001/QTD000001/QTD000001.all.tsv.gz
+    index_sha256: ae3540bda2377b00c2f47d2aef35cb57bdca06d54ebcb774ec566aeef37e1439
+  miga_mfg: {dataset: "4118605", n: 63, ancestry: EUR, file: MFG_eur_expression_peer10.cis_qtl_nominal.txt.gz, md5: cff567e35de074a96f63dab33c1e12ed}
+  miga_stg: {dataset: "4118605", n: 55, ancestry: EUR, file: STG_eur_expression_peer10.cis_qtl_nominal.txt.gz, md5: d4d3e68519561876bfdb657c550e21a2}
+  miga_tha: {dataset: "4118605", n: 53, ancestry: EUR, file: THA_eur_expression_peer10.cis_qtl_nominal.txt.gz, md5: "042d7e71f9f4221eeaf0321900283543"}
+  miga_svz: {dataset: "4118605", n: 45, ancestry: EUR, file: SVZ_eur_expression_peer5.cis_qtl_nominal.txt.gz, md5: 8b70d6291710a0842cb7fe46dbb41af1}
+  ukb_ppp:
+    dataset: syn51365303_European_discovery
+    annotation: Sun_2023_ST3_and_Synapse_inventory
+    n: 34557
+    ancestry: EUR
+    overlap_with_AD: potential_UKB_overlap
+  decode:
+    dataset: Ferkingstad_2021_SomaScan_v4
+    n: 35559
+    ancestry: Icelandic
+    overlap_with_AD: unresolved
+reference:
+  source: UCSC_hg38_2bit
+  publisher_md5: dcc3ea27079aa6dc3f9deccd7275e0f8
+  etag: '"31cb17b0-514f9499d2180"'
+ld:
+  reference: frozen_503_sample_1000_Genomes_Phase_3_EUR_GRCh37
+  provisional_external_ld: true
+  accepted_in_sample: requires_certified_ancestry_and_aligned_signed_ALT_GENOTYPES
+  no_strong_Icelandic_confirmation_with_EUR_panel: true
+colocalization:
+  independence: certified_publisher_independent_cis_leads_or_certified_single_signal
+  standardization: AD_log_odds_or_quantitative_phenotype_SD
+  maf_min: 0.01
+  info_min_if_available: 0.8
+  drop_palindromic: true
+  allele_frequency_max_delta: 0.15
+  shared_snp_min: 100
+  shared_smaller_source_fraction_min: 0.80
+  expected_technical_snp_loss_max: 0.20
+  both_leads_retained: true
+  per_variant_n_relative_deviation_max: 0.05
+  conditional_ld_condition_number_max: 100000
+  residual_variance_min: 0.01
+  prior_sd_ad: 0.20
+  prior_sd_quantitative: 0.15
+  p1: 0.0001
+  p2: 0.0001
+  p12_primary: 0.00001
+  p12_sensitivity: [0.000001, 0.00005]
+  pp4_min: 0.80
+  pp4_given_3_or_4_min: 0.90
+  credible_set_mass: 0.95
