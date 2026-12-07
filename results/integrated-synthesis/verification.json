@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "numerical_values_checked": 329,
+  "fdr_families_checked": 244,
+  "aggregate_MAGMA_outputs_compared": 24,
+  "frozen_ledgers": 7,
+  "frozen_checksum_entries_checked": 185
+}

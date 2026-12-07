@@ -1,0 +1,330 @@
+claim_key	verified_value	frozen_source	verification
+n_anchor_rows	16098	results/associations.tsv.gz	independent reconciliation
+n_extension_rows	16101	results/gwas-extension/associations.tsv.gz	independent reconciliation
+n_evidence_atlas	1170	results/central-peripheral-audit/evidence_atlas.tsv	independent reconciliation
+n_ts2_historical	882	results/central-peripheral-audit/evidence_atlas.tsv	independent reconciliation
+n_hpa_only	288	results/central-peripheral-audit/evidence_atlas.tsv	independent reconciliation
+n_aggregate_rows	2340	results/central-peripheral/effects.tsv	independent reconciliation
+n_aggregate_families	24	results/central-peripheral/effects.tsv	independent reconciliation
+AD_bellenguez2022.lead.beta	6.94968721344029	results/associations.tsv.gz	independent reconciliation
+AD_bellenguez2022.lead.se	0.805436405716263	results/associations.tsv.gz	independent reconciliation
+AD_bellenguez2022.lead.p	3.42017392050926e-18	results/associations.tsv.gz	independent reconciliation
+AD_bellenguez2022.lead.fdr	5.02765566314861e-16	results/associations.tsv.gz	independent reconciliation
+AD_bellenguez2022.lead.r2	0.004986825602311	results/associations.tsv.gz	independent reconciliation
+AD_bellenguez2022.lead.n_genes	14857	results/associations.tsv.gz	independent reconciliation
+AD_bellenguez2022.lead.cell_type	"""intermediate monocyte"""	results/associations.tsv.gz	independent reconciliation
+AD_bellenguez2022.fine	117	results/associations.tsv.gz	independent reconciliation
+AD_bellenguez2022.spearman	36	results/associations.tsv.gz	independent reconciliation
+AD_bellenguez2022.discoveries.primary	18	results/associations.tsv.gz	count of q < 0.05
+AD_bellenguez2022.slots.primary	147	results/associations.tsv.gz	independent reconciliation
+AD_bellenguez2022.discoveries.gene_property	20	results/gp/AD_bellenguez2022.tsv	count of q < 0.05
+AD_bellenguez2022.slots.gene_property	147	results/gp/AD_bellenguez2022.tsv	independent reconciliation
+AD_bellenguez2022.discoveries.donor_balanced	21	results/scientific-enhancement/donor/AD_bellenguez2022.tsv	count of q < 0.05
+AD_bellenguez2022.slots.donor_balanced	147	results/scientific-enhancement/donor/AD_bellenguez2022.tsv	independent reconciliation
+AD_bellenguez2022.discoveries.hpa_centered	3	results/central-peripheral/effects.tsv	count of q < 0.05
+AD_bellenguez2022.slots.hpa_centered	48	results/central-peripheral/effects.tsv	independent reconciliation
+AD_bellenguez2022.discoveries.hpa_rank	3	results/central-peripheral/effects.tsv	count of q < 0.05
+AD_bellenguez2022.slots.hpa_rank	48	results/central-peripheral/effects.tsv	independent reconciliation
+AD_bellenguez2022.discoveries.ts2_centered	13	results/central-peripheral/effects.tsv	count of q < 0.05
+AD_bellenguez2022.slots.ts2_centered	147	results/central-peripheral/effects.tsv	independent reconciliation
+AD_bellenguez2022.discoveries.ts2_rank	19	results/central-peripheral/effects.tsv	count of q < 0.05
+AD_bellenguez2022.slots.ts2_rank	147	results/central-peripheral/effects.tsv	independent reconciliation
+ALS_vanrheenen2021_EUR.lead.beta	1.33544532690036	results/associations.tsv.gz	independent reconciliation
+ALS_vanrheenen2021_EUR.lead.se	0.405741664921982	results/associations.tsv.gz	independent reconciliation
+ALS_vanrheenen2021_EUR.lead.p	0.000499668576445	results/associations.tsv.gz	independent reconciliation
+ALS_vanrheenen2021_EUR.lead.fdr	0.073451280737458	results/associations.tsv.gz	independent reconciliation
+ALS_vanrheenen2021_EUR.lead.r2	0.000728725150672	results/associations.tsv.gz	independent reconciliation
+ALS_vanrheenen2021_EUR.lead.n_genes	14857	results/associations.tsv.gz	independent reconciliation
+ALS_vanrheenen2021_EUR.lead.cell_type	"""erythroid progenitor cell"""	results/associations.tsv.gz	independent reconciliation
+ALS_vanrheenen2021_EUR.fine	17	results/associations.tsv.gz	independent reconciliation
+ALS_vanrheenen2021_EUR.spearman	48	results/associations.tsv.gz	independent reconciliation
+ALS_vanrheenen2021_EUR.discoveries.primary	0	results/associations.tsv.gz	count of q < 0.05
+ALS_vanrheenen2021_EUR.slots.primary	147	results/associations.tsv.gz	independent reconciliation
+ALS_vanrheenen2021_EUR.discoveries.gene_property	0	results/gp/ALS_vanrheenen2021_EUR.tsv	count of q < 0.05
+ALS_vanrheenen2021_EUR.slots.gene_property	147	results/gp/ALS_vanrheenen2021_EUR.tsv	independent reconciliation
+ALS_vanrheenen2021_EUR.discoveries.donor_balanced	0	results/scientific-enhancement/donor/ALS_vanrheenen2021_EUR.tsv	count of q < 0.05
+ALS_vanrheenen2021_EUR.slots.donor_balanced	147	results/scientific-enhancement/donor/ALS_vanrheenen2021_EUR.tsv	independent reconciliation
+ALS_vanrheenen2021_EUR.discoveries.hpa_centered	0	results/central-peripheral/effects.tsv	count of q < 0.05
+ALS_vanrheenen2021_EUR.slots.hpa_centered	48	results/central-peripheral/effects.tsv	independent reconciliation
+ALS_vanrheenen2021_EUR.discoveries.hpa_rank	0	results/central-peripheral/effects.tsv	count of q < 0.05
+ALS_vanrheenen2021_EUR.slots.hpa_rank	48	results/central-peripheral/effects.tsv	independent reconciliation
+ALS_vanrheenen2021_EUR.discoveries.ts2_centered	0	results/central-peripheral/effects.tsv	count of q < 0.05
+ALS_vanrheenen2021_EUR.slots.ts2_centered	147	results/central-peripheral/effects.tsv	independent reconciliation
+ALS_vanrheenen2021_EUR.discoveries.ts2_rank	0	results/central-peripheral/effects.tsv	count of q < 0.05
+ALS_vanrheenen2021_EUR.slots.ts2_rank	147	results/central-peripheral/effects.tsv	independent reconciliation
+PD_nalls2019.lead.beta	1.67549358169027	results/associations.tsv.gz	independent reconciliation
+PD_nalls2019.lead.se	0.620216410370944	results/associations.tsv.gz	independent reconciliation
+PD_nalls2019.lead.p	0.003455643125046	results/associations.tsv.gz	independent reconciliation
+PD_nalls2019.lead.fdr	0.454972139561926	results/associations.tsv.gz	independent reconciliation
+PD_nalls2019.lead.r2	0.000491035700291	results/associations.tsv.gz	independent reconciliation
+PD_nalls2019.lead.n_genes	14857	results/associations.tsv.gz	independent reconciliation
+PD_nalls2019.lead.cell_type	"""hematopoietic stem cell"""	results/associations.tsv.gz	independent reconciliation
+PD_nalls2019.fine	2	results/associations.tsv.gz	independent reconciliation
+PD_nalls2019.spearman	75	results/associations.tsv.gz	independent reconciliation
+PD_nalls2019.discoveries.primary	0	results/associations.tsv.gz	count of q < 0.05
+PD_nalls2019.slots.primary	147	results/associations.tsv.gz	independent reconciliation
+PD_nalls2019.discoveries.gene_property	0	results/gp/PD_nalls2019.tsv	count of q < 0.05
+PD_nalls2019.slots.gene_property	147	results/gp/PD_nalls2019.tsv	independent reconciliation
+PD_nalls2019.discoveries.donor_balanced	0	results/scientific-enhancement/donor/PD_nalls2019.tsv	count of q < 0.05
+PD_nalls2019.slots.donor_balanced	147	results/scientific-enhancement/donor/PD_nalls2019.tsv	independent reconciliation
+PD_nalls2019.discoveries.hpa_centered	0	results/central-peripheral/effects.tsv	count of q < 0.05
+PD_nalls2019.slots.hpa_centered	48	results/central-peripheral/effects.tsv	independent reconciliation
+PD_nalls2019.discoveries.hpa_rank	0	results/central-peripheral/effects.tsv	count of q < 0.05
+PD_nalls2019.slots.hpa_rank	48	results/central-peripheral/effects.tsv	independent reconciliation
+PD_nalls2019.discoveries.ts2_centered	15	results/central-peripheral/effects.tsv	count of q < 0.05
+PD_nalls2019.slots.ts2_centered	147	results/central-peripheral/effects.tsv	independent reconciliation
+PD_nalls2019.discoveries.ts2_rank	0	results/central-peripheral/effects.tsv	count of q < 0.05
+PD_nalls2019.slots.ts2_rank	147	results/central-peripheral/effects.tsv	independent reconciliation
+ftd.lead.beta	1.44791387708754	results/gwas-extension/associations.tsv.gz	independent reconciliation
+ftd.lead.se	0.556204005268766	results/gwas-extension/associations.tsv.gz	independent reconciliation
+ftd.lead.p	0.004622387822206	results/gwas-extension/associations.tsv.gz	independent reconciliation
+ftd.lead.fdr	0.327165187401367	results/gwas-extension/associations.tsv.gz	independent reconciliation
+ftd.lead.r2	0.000454208141358	results/gwas-extension/associations.tsv.gz	independent reconciliation
+ftd.lead.n_genes	14915	results/gwas-extension/associations.tsv.gz	independent reconciliation
+ftd.lead.cell_type	"""hematopoietic stem cell"""	results/gwas-extension/associations.tsv.gz	independent reconciliation
+ftd.fine	0	results/gwas-extension/associations.tsv.gz	independent reconciliation
+ftd.spearman	31	results/gwas-extension/associations.tsv.gz	independent reconciliation
+ftd.discoveries.primary	0	results/gwas-extension/associations.tsv.gz	count of q < 0.05
+ftd.slots.primary	147	results/gwas-extension/associations.tsv.gz	independent reconciliation
+ftd.discoveries.gene_property	0	results/gwas-extension/ftd.gp.tsv	count of q < 0.05
+ftd.slots.gene_property	147	results/gwas-extension/ftd.gp.tsv	independent reconciliation
+ftd.discoveries.donor_balanced	0	results/scientific-enhancement/donor/ftd.tsv	count of q < 0.05
+ftd.slots.donor_balanced	147	results/scientific-enhancement/donor/ftd.tsv	independent reconciliation
+ftd.discoveries.hpa_centered	0	results/central-peripheral/effects.tsv	count of q < 0.05
+ftd.slots.hpa_centered	48	results/central-peripheral/effects.tsv	independent reconciliation
+ftd.discoveries.hpa_rank	0	results/central-peripheral/effects.tsv	count of q < 0.05
+ftd.slots.hpa_rank	48	results/central-peripheral/effects.tsv	independent reconciliation
+ftd.discoveries.ts2_centered	0	results/central-peripheral/effects.tsv	count of q < 0.05
+ftd.slots.ts2_centered	147	results/central-peripheral/effects.tsv	independent reconciliation
+ftd.discoveries.ts2_rank	0	results/central-peripheral/effects.tsv	count of q < 0.05
+ftd.slots.ts2_rank	147	results/central-peripheral/effects.tsv	independent reconciliation
+hd.lead.beta	2.01933344793047	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.lead.se	0.576245132096096	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.lead.p	0.000229580549044	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.lead.fdr	0.033748340709487	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.lead.r2	0.000824096293034	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.lead.n_genes	14891	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.lead.cell_type	"""type i pneumocyte"""	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.fine	0	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.spearman	0	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.discoveries.primary	1	results/gwas-extension/associations.tsv.gz	count of q < 0.05
+hd.slots.primary	147	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.discoveries.gene_property	0	results/gwas-extension/hd.gp.tsv	count of q < 0.05
+hd.slots.gene_property	147	results/gwas-extension/hd.gp.tsv	independent reconciliation
+hd.discoveries.donor_balanced	1	results/scientific-enhancement/donor/hd.tsv	count of q < 0.05
+hd.slots.donor_balanced	147	results/scientific-enhancement/donor/hd.tsv	independent reconciliation
+hd.discoveries.hpa_centered	0	results/central-peripheral/effects.tsv	count of q < 0.05
+hd.slots.hpa_centered	48	results/central-peripheral/effects.tsv	independent reconciliation
+hd.discoveries.hpa_rank	0	results/central-peripheral/effects.tsv	count of q < 0.05
+hd.slots.hpa_rank	48	results/central-peripheral/effects.tsv	independent reconciliation
+hd.discoveries.ts2_centered	0	results/central-peripheral/effects.tsv	count of q < 0.05
+hd.slots.ts2_centered	147	results/central-peripheral/effects.tsv	independent reconciliation
+hd.discoveries.ts2_rank	0	results/central-peripheral/effects.tsv	count of q < 0.05
+hd.slots.ts2_rank	147	results/central-peripheral/effects.tsv	independent reconciliation
+lbd.lead.beta	2.12114472640306	results/gwas-extension/associations.tsv.gz	independent reconciliation
+lbd.lead.se	0.651217162548146	results/gwas-extension/associations.tsv.gz	independent reconciliation
+lbd.lead.p	0.000563844367749	results/gwas-extension/associations.tsv.gz	independent reconciliation
+lbd.lead.fdr	0.053208459291579	results/gwas-extension/associations.tsv.gz	independent reconciliation
+lbd.lead.r2	0.000712055828733	results/gwas-extension/associations.tsv.gz	independent reconciliation
+lbd.lead.n_genes	14891	results/gwas-extension/associations.tsv.gz	independent reconciliation
+lbd.lead.cell_type	"""myeloid dendritic cell"""	results/gwas-extension/associations.tsv.gz	independent reconciliation
+lbd.fine	31	results/gwas-extension/associations.tsv.gz	independent reconciliation
+lbd.spearman	9	results/gwas-extension/associations.tsv.gz	independent reconciliation
+lbd.discoveries.primary	0	results/gwas-extension/associations.tsv.gz	count of q < 0.05
+lbd.slots.primary	147	results/gwas-extension/associations.tsv.gz	independent reconciliation
+lbd.discoveries.gene_property	0	results/gwas-extension/lbd.gp.tsv	count of q < 0.05
+lbd.slots.gene_property	147	results/gwas-extension/lbd.gp.tsv	independent reconciliation
+lbd.discoveries.donor_balanced	0	results/scientific-enhancement/donor/lbd.tsv	count of q < 0.05
+lbd.slots.donor_balanced	147	results/scientific-enhancement/donor/lbd.tsv	independent reconciliation
+lbd.discoveries.hpa_centered	0	results/central-peripheral/effects.tsv	count of q < 0.05
+lbd.slots.hpa_centered	48	results/central-peripheral/effects.tsv	independent reconciliation
+lbd.discoveries.hpa_rank	0	results/central-peripheral/effects.tsv	count of q < 0.05
+lbd.slots.hpa_rank	48	results/central-peripheral/effects.tsv	independent reconciliation
+lbd.discoveries.ts2_centered	0	results/central-peripheral/effects.tsv	count of q < 0.05
+lbd.slots.ts2_centered	147	results/central-peripheral/effects.tsv	independent reconciliation
+lbd.discoveries.ts2_rank	2	results/central-peripheral/effects.tsv	count of q < 0.05
+lbd.slots.ts2_rank	147	results/central-peripheral/effects.tsv	independent reconciliation
+cohort.AD_bellenguez2022.accession	"""GCST90027158"""	config/inputs.tsv	independent reconciliation
+cohort.AD_bellenguez2022.cases	39106	config/inputs.tsv	independent reconciliation
+cohort.AD_bellenguez2022.controls	401577	config/inputs.tsv	independent reconciliation
+cohort.AD_bellenguez2022.proxy	46828	config/inputs.tsv	independent reconciliation
+cohort.PD_nalls2019.accession	"""GCST009325"""	config/inputs.tsv	independent reconciliation
+cohort.PD_nalls2019.cases	15056	config/inputs.tsv	independent reconciliation
+cohort.PD_nalls2019.controls	449056	config/inputs.tsv	independent reconciliation
+cohort.PD_nalls2019.proxy	18618	config/inputs.tsv	independent reconciliation
+cohort.ALS_vanrheenen2021_EUR.accession	"""GCST90027164"""	config/inputs.tsv	independent reconciliation
+cohort.ALS_vanrheenen2021_EUR.cases	27205	config/inputs.tsv	independent reconciliation
+cohort.ALS_vanrheenen2021_EUR.controls	110881	config/inputs.tsv	independent reconciliation
+cohort.lbd.accession	"""GCST90001390"""	exploratory/gwas-extension/admission_manifest.json	independent reconciliation
+cohort.lbd.nominal	6618	exploratory/gwas-extension/admission_manifest.json	independent reconciliation
+cohort.ftd.accession	"""10.5522/04/25600692.v1"""	exploratory/gwas-extension/admission_manifest.json	independent reconciliation
+cohort.ftd.nominal	14989	exploratory/gwas-extension/admission_manifest.json	independent reconciliation
+cohort.hd.accession	"""GCST90565350"""	exploratory/gwas-extension/admission_manifest.json	independent reconciliation
+cohort.hd.nominal	11185	exploratory/gwas-extension/admission_manifest.json	independent reconciliation
+common_genes	14746	exploratory/central-peripheral/common_genes.tsv	independent reconciliation
+common_hpa_zero	77	exploratory/central-peripheral/common_genes.tsv	independent reconciliation
+hpa_labels	48	results/central-peripheral/effects.tsv	independent reconciliation
+ts2.labels	147	results/associations.tsv.gz	independent reconciliation
+ts2.cells	954287	results/associations.tsv.gz	independent reconciliation
+ts2.donors	23	exploratory/central-peripheral/intake.qc.json	independent reconciliation
+g1_labels	71	results/qc/g1_passed.json	independent reconciliation
+g1_delta	5.551115123125783e-16	results/qc/g1_passed.json	exact source field
+T2D_bundled.FDR	0.000119805410899	results/qc/control_associations.tsv	independent reconciliation
+LDL_zenodo.FDR	1.3048205853e-05	results/qc/control_associations.tsv	independent reconciliation
+ad.primary_and_gp	15	results/associations.tsv.gz; results/gp/AD_bellenguez2022.tsv	independent reconciliation
+ad.primary_and_donor	17	results/associations.tsv.gz; results/scientific-enhancement/donor/AD_bellenguez2022.tsv	independent reconciliation
+ad.primary_apoe_retained	18	results/associations.tsv.gz	independent reconciliation
+ad.perfect_scheduled_lodo	16	results/associations.tsv.gz	independent reconciliation
+ad.scheduled_lodo_slots	24	results/associations.tsv.gz	independent reconciliation
+ad.ad_hpa_both	3	results/central-peripheral/effects.tsv	independent reconciliation
+ad.ad_ts2_both	12	results/central-peripheral/effects.tsv	independent reconciliation
+plot.AD.hpa_brain.macrophages & monocytes.primary.beta_std	0.044151	results/central-peripheral/effects.tsv	independent reconciliation
+plot.AD.hpa_brain.macrophages & monocytes.primary.q	2.315448e-05	results/central-peripheral/effects.tsv	independent reconciliation
+plot.AD.hpa_brain.microglia.primary.beta_std	0.042944	results/central-peripheral/effects.tsv	independent reconciliation
+plot.AD.hpa_brain.microglia.primary.q	2.315448e-05	results/central-peripheral/effects.tsv	independent reconciliation
+plot.AD.hpa_brain.macrophages & monocytes.rank_sensitivity.beta_std	0.035529	results/central-peripheral/effects.tsv	independent reconciliation
+plot.AD.hpa_brain.macrophages & monocytes.rank_sensitivity.q	0.00045252	results/central-peripheral/effects.tsv	independent reconciliation
+plot.AD.hpa_brain.microglia.rank_sensitivity.beta_std	0.037475	results/central-peripheral/effects.tsv	independent reconciliation
+plot.AD.hpa_brain.microglia.rank_sensitivity.q	0.0003345936	results/central-peripheral/effects.tsv	independent reconciliation
+plot.AD.ts2_body_ocular.intermediate monocyte.primary.beta_std	0.026392	results/central-peripheral/effects.tsv	independent reconciliation
+plot.AD.ts2_body_ocular.intermediate monocyte.primary.q	0.02282322	results/central-peripheral/effects.tsv	independent reconciliation
+plot.AD.ts2_body_ocular.macrophage.primary.beta_std	0.024548	results/central-peripheral/effects.tsv	independent reconciliation
+plot.AD.ts2_body_ocular.macrophage.primary.q	0.037350027272727	results/central-peripheral/effects.tsv	independent reconciliation
+plot.AD.ts2_body_ocular.intermediate monocyte.rank_sensitivity.beta_std	0.03522	results/central-peripheral/effects.tsv	independent reconciliation
+plot.AD.ts2_body_ocular.intermediate monocyte.rank_sensitivity.q	0.00126489825	results/central-peripheral/effects.tsv	independent reconciliation
+plot.AD.ts2_body_ocular.macrophage.rank_sensitivity.beta_std	0.033682	results/central-peripheral/effects.tsv	independent reconciliation
+plot.AD.ts2_body_ocular.macrophage.rank_sensitivity.q	0.0015859585	results/central-peripheral/effects.tsv	independent reconciliation
+hd.lodo.retained_fdr	21	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.lodo.planned_donors	24	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.non_noop	20	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.primary.beta	2.01933344793047	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.primary.fdr	0.033748340709487	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.primary.n_genes	14891	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.primary.p	0.000229580549044	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.primary.r2	0.000824096293034	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.primary.se	0.576245132096096	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.no_MHC.beta	2.378353448803645	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.no_MHC.fdr	0.006153325222014	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.no_MHC.n_genes	14691	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.no_MHC.p	4.1859355252e-05	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.no_MHC.r2	0.001052813854958	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.no_MHC.se	0.604471387726779	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.no_HTT_region.beta	1.98255249877559	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.no_HTT_region.fdr	0.041021726108827	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.no_HTT_region.n_genes	14865	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.no_HTT_region.p	0.000279059361284	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.no_HTT_region.r2	0.000801072971245	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.no_HTT_region.se	0.574329861931152	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.covariate_adj.beta	2.034964917024995	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.covariate_adj.fdr	0.030601144834624	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.covariate_adj.n_genes	14891	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.covariate_adj.p	0.000208171053297	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.covariate_adj.r2	0.001157738005158	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.covariate_adj.se	0.576428302057115	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.spearman.fdr	0.171072654744454	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.spearman.n_genes	14891	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.mask.spearman.p	0.016143814011129	results/gwas-extension/associations.tsv.gz	independent reconciliation
+hd.gp_q	0.5851243125	results/gwas-extension/hd.gp.tsv	independent reconciliation
+hd.donor_q	0.043977176920471	results/scientific-enhancement/donor/hd.tsv	independent reconciliation
+hd.extension_pooled_primary_q	0.101245022128448	results/gwas-extension/primary.tsv	independent reconciliation
+hd.aggregate_primary_q	0.839049272727273	results/central-peripheral/effects.tsv	independent reconciliation
+hd.aggregate_rank_q	0.873707692307692	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.capillary endothelial cell.primary_beta_std	0.025917	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.capillary endothelial cell.primary_q	0.016118305	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.capillary endothelial cell.rank_beta_std	0.010453	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.capillary endothelial cell.rank_q	0.527250888888889	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.cardiac endothelial cell.primary_beta_std	0.027425	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.cardiac endothelial cell.primary_q	0.01368423	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.cardiac endothelial cell.rank_beta_std	0.017586	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.cardiac endothelial cell.rank_q	0.26022675	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.colon endothelial cell.primary_beta_std	0.022916	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.colon endothelial cell.primary_q	0.026047175	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.colon endothelial cell.rank_beta_std	0.016629	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.colon endothelial cell.rank_q	0.26022675	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.endothelial cell.primary_beta_std	0.023632	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.endothelial cell.primary_q	0.026047175	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.endothelial cell.rank_beta_std	0.005205	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.endothelial cell.rank_q	0.737241147540984	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.endothelial cell of arteriole.primary_beta_std	0.023132	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.endothelial cell of arteriole.primary_q	0.026047175	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.endothelial cell of arteriole.rank_beta_std	0.022916	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.endothelial cell of arteriole.rank_q	0.25909485	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.endothelial cell of vascular tree.primary_beta_std	0.028098	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.endothelial cell of vascular tree.primary_q	0.01368423	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.endothelial cell of vascular tree.rank_beta_std	0.01603	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.endothelial cell of vascular tree.rank_q	0.26022675	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.hepatocyte.primary_beta_std	0.024536	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.hepatocyte.primary_q	0.026047175	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.hepatocyte.rank_beta_std	0.016813	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.hepatocyte.rank_q	0.26022675	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.intestinal tuft cell.primary_beta_std	0.021058	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.intestinal tuft cell.primary_q	0.04477032	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.intestinal tuft cell.rank_beta_std	0.013344	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.intestinal tuft cell.rank_q	0.351666	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.neuron.primary_beta_std	0.024823	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.neuron.primary_q	0.026047175	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.neuron.rank_beta_std	0.01324	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.neuron.rank_q	0.351666	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.pericyte.primary_beta_std	0.02291	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.pericyte.primary_q	0.026047175	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.pericyte.rank_beta_std	0.003046	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.pericyte.rank_q	0.790926818181818	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.retinal bipolar neuron.primary_beta_std	0.022331	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.retinal bipolar neuron.primary_q	0.04477032	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.retinal bipolar neuron.rank_beta_std	0.01423	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.retinal bipolar neuron.rank_q	0.3453716	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.retinal blood vessel endothelial cell.primary_beta_std	0.028797	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.retinal blood vessel endothelial cell.primary_q	0.01368423	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.retinal blood vessel endothelial cell.rank_beta_std	0.013695	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.retinal blood vessel endothelial cell.rank_q	0.351666	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.type b pancreatic cell.primary_beta_std	0.030139	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.type b pancreatic cell.primary_q	0.016118305	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.type b pancreatic cell.rank_beta_std	0.0069623	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.type b pancreatic cell.rank_q	0.737241147540984	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.type l enteroendocrine cell.primary_beta_std	0.020993	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.type l enteroendocrine cell.primary_q	0.042299815384615	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.type l enteroendocrine cell.rank_beta_std	0.017243	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.type l enteroendocrine cell.rank_q	0.26022675	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.vestibular dark cell.primary_beta_std	0.027056	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.vestibular dark cell.primary_q	0.016118305	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.vestibular dark cell.rank_beta_std	0.012845	results/central-peripheral/effects.tsv	independent reconciliation
+plot.PD.vestibular dark cell.rank_q	0.351666	results/central-peripheral/effects.tsv	independent reconciliation
+pd.ts2_discoveries_retaining_positive	15	results/central-peripheral/effects.tsv	independent reconciliation
+conditional.slots	36	results/scientific-enhancement/conditional_magma.tsv	independent reconciliation
+conditional.q_lt	2	results/scientific-enhancement/conditional_magma.tsv	independent reconciliation
+conditional.max_vif	2.523448880098205	results/scientific-enhancement/conditional_magma.tsv	independent reconciliation
+conditional.intermediate monocyte.beta	3.1783	results/scientific-enhancement/conditional_magma.tsv	independent reconciliation
+conditional.intermediate monocyte.se	1.1438	results/scientific-enhancement/conditional_magma.tsv	independent reconciliation
+conditional.intermediate monocyte.q	0.049185	results/scientific-enhancement/conditional_magma.tsv	independent reconciliation
+conditional.intermediate monocyte.reciprocal_q	0.450334285714286	results/scientific-enhancement/conditional_magma.tsv	independent reconciliation
+conditional.monocyte.beta	3.9052	results/scientific-enhancement/conditional_magma.tsv	independent reconciliation
+conditional.monocyte.se	1.0659	results/scientific-enhancement/conditional_magma.tsv	independent reconciliation
+conditional.monocyte.q	0.00449388	results/scientific-enhancement/conditional_magma.tsv	independent reconciliation
+conditional.monocyte.reciprocal_q	0.70347	results/scientific-enhancement/conditional_magma.tsv	independent reconciliation
+ld.primary_ad_driver.standardized_change	1.027077653046164	results/scientific-enhancement-audit/ld_drivers.tsv	independent reconciliation
+ld.primary_ad_driver.genes_removed	37	results/scientific-enhancement-audit/ld_drivers.tsv	independent reconciliation
+ld.primary_ad_driver.chr	19	results/scientific-enhancement-audit/ld_drivers.tsv	independent reconciliation
+ld.primary_ad_driver.start	54602362	results/scientific-enhancement-audit/ld_drivers.tsv	independent reconciliation
+ld.primary_ad_driver.stop	55728080	results/scientific-enhancement-audit/ld_drivers.tsv	independent reconciliation
+ld.hd_ht_tss.standardized_change	0.094890455144136	results/scientific-enhancement-audit/ld_drivers.tsv	independent reconciliation
+ld.hd_ht_tss.genes_removed	9	results/scientific-enhancement-audit/ld_drivers.tsv	independent reconciliation
+ld.hd_ht_tss.chr	4	results/scientific-enhancement-audit/ld_drivers.tsv	independent reconciliation
+ld.hd_ht_tss.start	2842979	results/scientific-enhancement-audit/ld_drivers.tsv	independent reconciliation
+ld.hd_ht_tss.stop	3846040	results/scientific-enhancement-audit/ld_drivers.tsv	independent reconciliation
+hd.leading_block_gene.symbol	"""NAPSA"""	results/scientific-enhancement-audit/ld_driver_genes.tsv	independent reconciliation
+hd.leading_block_gene.published_primary_dfbetas	0.80238048595183	results/scientific-enhancement-audit/ld_driver_genes.tsv	independent reconciliation
+molecular.candidate_counts.frozen_gene_list	177	results/ad-myeloid-plasma/selection_decisions.tsv	independent reconciliation
+molecular.candidate_counts.selected	75	results/ad-myeloid-plasma/candidates.tsv	independent reconciliation
+molecular.candidate_counts.complex_region_hold	11	results/ad-myeloid-plasma/candidates.tsv	independent reconciliation
+molecular.candidate_counts.primary_eligible	64	results/ad-myeloid-plasma/candidates.tsv	independent reconciliation
+molecular.held	1	results/ad-molecular-gates/decisions.tsv	independent reconciliation
+molecular.unavailable	511	results/ad-molecular-gates/decisions.tsv	independent reconciliation
+molecular.prod	0	results/ad-molecular-gates/decisions.tsv	independent reconciliation
+molecular.alasoo_eur	83	results/ad-molecular-gates/ancestry.tsv	independent reconciliation
+molecular.matched_adam10	2833	results/ad-molecular-gates/gate_audit.qc.json	exact source field
+molecular.ad_nominal_median	487511	results/ad-molecular-gates/gate_audit.qc.json	exact source field
+molecular.n_outlier.n_ad	91222	results/ad-molecular-gates/gate_audit.qc.json	exact source field
+molecular.alasoo_n	84	results/ad-molecular-gates/gate_audit.qc.json	exact source field
+molecular.adam10_lead	"""rs602602"""	results/ad-molecular-gates/gate_audit.qc.json	exact source field
+molecular.assays.decode	16	results/ad-molecular-preflight/assays.tsv	independent reconciliation
+molecular.assays.ukb_ppp	14	results/ad-molecular-preflight/assays.tsv	independent reconciliation

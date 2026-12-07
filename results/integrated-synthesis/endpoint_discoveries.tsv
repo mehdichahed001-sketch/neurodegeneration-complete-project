@@ -1,0 +1,7 @@
+endpoint	trait	primary	gene_property	donor_balanced	hpa_centered	hpa_rank	ts2_centered	ts2_rank
+AD	AD_bellenguez2022	18	20	21	3	3	13	19
+PD	PD_nalls2019	0	0	0	0	0	15	0
+ALS	ALS_vanrheenen2021_EUR	0	0	0	0	0	0	0
+LBD	lbd	0	0	0	0	0	0	2
+FTD	ftd	0	0	0	0	0	0	0
+HD modifier	hd	1	0	1	0	0	0	0

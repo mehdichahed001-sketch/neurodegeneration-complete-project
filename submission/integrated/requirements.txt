@@ -1,0 +1,8 @@
+# Versions exercised by the release replay under CPython 3.11.
+matplotlib==3.11.2
+numpy==2.4.6
+pandas==2.3.3
+pyarrow==26.0.1
+pypdf==6.9.2
+reportlab==4.4.10
+snakemake==9.27.2
