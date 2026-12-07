@@ -1,0 +1,41 @@
+{
+  "alternative_association_payloads_read": 0,
+  "fenland_inventory_count": 9958,
+  "fenland_mapping_object": "syn53008643",
+  "interval_box_folder_id": 49418655258,
+  "metadata_files_sha256": {
+    "fenland_children.json": "7ae31ddc6a382ad4088765f69eeead90a21b8913fc837385f9f168f3440c8bb6",
+    "fenland_metadata.json": "6f1640a29432342ba66b2fb304a8d1fca06cc52a084da8a8fbf6161032de8a1e",
+    "fenland_summary_inventory_sample.json": "7e763705b38b7db70490b0d89c7545d357add0472ec00c45b0c6b4258d307133",
+    "interval_box.html": "66f35152d83c47ca1a4f87b76de451934b1e32cbccb24f7a8293caa8f1537400",
+    "scallop_box.html": "0ff055c5fed22c3de95740e7aef95ebe4b8eec143b7e24ef5132819b5e18b27a",
+    "scallop_gwas_meta.json": "635d9a4bfa6e32ef9cc548237f683394fba1d6f8b31056dcdbcb2c6a64a31738"
+  },
+  "scallop_box_folder_id": 221119218496,
+  "scallop_catalog_metadata_fields": [
+    "_links",
+    "accession_id",
+    "array_manufacturer",
+    "bg_efo_traits",
+    "cohort",
+    "discovery_ancestry",
+    "disease_trait",
+    "efo_traits",
+    "full_summary_stats",
+    "full_summary_stats_available",
+    "genotyping_technologies",
+    "gxe",
+    "gxg",
+    "imputed",
+    "initial_sample_size",
+    "platforms",
+    "pooled",
+    "pubmed_id",
+    "replication_ancestry",
+    "replication_sample_size",
+    "snp_count",
+    "terms_of_license"
+  ],
+  "sources_admitted": 0,
+  "sources_audited": 3
+}

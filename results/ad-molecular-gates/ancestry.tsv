@@ -1,0 +1,3 @@
+source	dataset	study_donors	dataset_donors	EUR	AFR	SAS	EAS	unassigned	ancestry_gate	source_link
+alasoo	QTD000001	84	84	83	0	0	0	1	held_incomplete_ancestry_assignment	https://doi.org/10.1038/s41588-021-00924-w
+blueprint	QTD000021	197	191	197	0	0	0	0	supported_eur_cohort	https://doi.org/10.1038/s41588-021-00924-w

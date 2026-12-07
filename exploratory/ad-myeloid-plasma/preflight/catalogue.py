@@ -117,13 +117,14 @@ class RemoteBgzf:
             position += i
 
 
-def fetch(source,loci,fasta,staging,output):
+def fetch(source,loci,fasta,staging,output,remote=None):
     cfg = yaml.safe_load(PLAN.read_text())["sources"][source]
     uri = cfg["nominal_url"]
     idx = staging / (uri.rsplit("/",1)[-1]+".tbi")
     require(digest(idx) == cfg["index_sha256"],"Tabix checksum differs")
     column_positions, data_index = read_index(idx)
-    f = RemoteBgzf(uri)
+    f = remote if remote is not None else RemoteBgzf(uri)
+    require(f.uri == uri, 'Unexpected transport source')
     header = zlib.decompressobj(31).decompress(f.ranged(0,65535)).splitlines()[0].decode().split("\t")
     require(set(FIELDS).issubset(header) and [header[i] for i in column_positions] == ["chromosome","position"],
             "eQTL header does not match published columns")

@@ -1,0 +1,93 @@
+{
+  "ad_n_max": 487511,
+  "ad_n_median": 487511,
+  "ad_n_min": 91222,
+  "additional_published_conditional_rows_within_window": 0,
+  "alasoo_lead_certificate": {
+    "ADAM10_rows": null,
+    "bytes": 1423750,
+    "failure": "Compressed file ended before the end-of-stream marker was reached",
+    "independent_leads_certified": false,
+    "table_status": "incomplete_or_unverified"
+  },
+  "alasoo_n_max": 84,
+  "alasoo_n_min": 84,
+  "conditional_axis_tested": false,
+  "matched_snps": 2833,
+  "production_fits": 0,
+  "production_ready": false,
+  "published_AD_sentinel": {
+    "alleles": "A/T",
+    "chrom": "15",
+    "eligible_under_frozen_alleles": false,
+    "entrez": "102",
+    "is_palindromic": true,
+    "kind": "published_sentinel",
+    "position": "58764824",
+    "publisher_locus": "ADAM10",
+    "rsid": "rs602602",
+    "source_alt": "A",
+    "source_n": 487511,
+    "source_ref": "T",
+    "symbol": "ADAM10",
+    "workbook_table": "5"
+  },
+  "retrieval": {
+    "alasoo": {
+      "blocked": "curl: (7) Failed to connect to ftp.ebi.ac.uk port 443 after 1483 ms: Couldn't connect to server",
+      "bytes_served_from_cache": 524288,
+      "cache_hits": 2,
+      "completed_loci": 1,
+      "host_spacing_seconds": 3,
+      "http_attempts": 18,
+      "payload_bytes_from_http": 3145728,
+      "planned_loci": 64,
+      "release_etag": "\"81ef974c-5f8aafb16c306\"",
+      "sha256s_verified_for_prior_loci": 1,
+      "source": "alasoo"
+    },
+    "blueprint": {
+      "blocked": "curl: (7) Failed to connect to ftp.ebi.ac.uk port 443 after 182 ms: Couldn't connect to server",
+      "bytes_served_from_cache": 262144,
+      "cache_hits": 1,
+      "completed_loci": 0,
+      "host_spacing_seconds": 3,
+      "http_attempts": 2,
+      "payload_bytes_from_http": 0,
+      "planned_loci": 64,
+      "release_etag": "\"b24f3b3a-5f8ab0190fe13\"",
+      "sha256s_verified_for_prior_loci": 0,
+      "source": "blueprint"
+    }
+  },
+  "shared_fraction": 0.9297669839186085,
+  "source_evidence_sha256": {
+    "ad_frozen_source_variants.json": "04ccd63c012348b7502ad9d480cad04e8c0237d6e30b11f09068477f644d0c0d",
+    "bellenguez_supp.xlsx": "6fdf437222b307fdfb7a5d1a6fbf7cfd725f92daabb2a5a9106553a01b74f83b",
+    "catalogue_supp.xlsx": "11a0d4fe2818c78a5eb7c7ce9654c04664dead8c34ba0a48d88eb6afe76d4840"
+  },
+  "unconditioned_axis_n_outlier_variants": [
+    {
+      "cases": 35190,
+      "controls": 56032,
+      "grch38": "chr15:59274068:C:T",
+      "n_ad": 91222,
+      "n_alasoo": 84,
+      "rsid": "rs75277548"
+    }
+  ],
+  "verified_release_refs": {
+    "ad-molecular-preflight-b86410a^{}": "b86410a",
+    "ad-myeloid-plasma-candidates-v1^{}": "80beae0",
+    "audit/extension-fc3de24": "49150fcdc107f3138e5adb33402454e9da6728bd",
+    "audit/scientific-enhancement-35ec08f": "2b76f2515b3a696dd9f896352661c2415609e7e2",
+    "central-peripheral-c8bc535^{}": "c8bc535bf951a87730a911376096290dbb508a31",
+    "central-peripheral-design-v1^{}": "ebfebba8478b5cdc5aa2cddc901002db2282dd65",
+    "central-peripheral/design": "c8bc535bf951a87730a911376096290dbb508a31",
+    "exploratory/ad-molecular-preflight": "b86410a",
+    "extension-fc3de24^{}": "fc3de2484842da2ec26f2fd350a55c81d98bf9b9",
+    "master": "2e882f1f4072cb839326e4d443b41cbbc8999097",
+    "scientific-enhancement-design-v1^{}": "3cc9a8e37e00051ed9c53b28326fdaf0ed7452d9",
+    "scientific-enhancement/design": "35ec08f68da4e8ada7117724d454e18ceb3c3d5c"
+  }
+}

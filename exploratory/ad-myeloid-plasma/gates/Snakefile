@@ -1,0 +1,47 @@
+D = "exploratory/ad-myeloid-plasma/gates"
+P = "exploratory/ad-myeloid-plasma/preflight"
+W = "data/ad-molecular-gates"
+O = "results/ad-molecular-gates"
+L = "logs/ad-molecular-gates"
+export_path = f'PYTHONPATH="{P}:{D}"'
+
+rule all:
+    input:
+        f"{O}/checksums.sha256"
+
+rule cached_regions:
+    input:
+        f"{D}/cache.py", f"{P}/catalogue.py", f"{D}/ACCESS_PLAN.md", "results/ad-molecular-preflight/loci.tsv"
+    output:
+        f"{L}/{{source,blueprint|alasoo}}.qc.json"
+    resources:
+        ebi_requests=1
+    shell:
+        "{export_path} python {D}/cache.py {wildcards.source} {W}/{wildcards.source} {output} {W}"
+
+rule audit:
+    input:
+        f"{D}/gate_audit.py", f"{W}/meta/bellenguez_supp.xlsx", f"{W}/meta/catalogue_supp.xlsx",
+        f"{W}/meta/ad_frozen_source_variants.json", f"{L}/blueprint.qc.json", f"{L}/alasoo.qc.json"
+    output:
+        expand(f"{O}/{{name}}", name=["decisions.tsv","published_ad_leads.tsv","ancestry.tsv","gate_audit.qc.json"])
+    shell:
+        "{export_path} python {D}/gate_audit.py {O} {L}"
+
+rule metadata:
+    input:
+        f"{D}/plasma_metadata.py", f"{W}/meta/interval_box.html", f"{W}/meta/scallop_box.html",
+        f"{W}/meta/fenland_summary_inventory_sample.json", f"{W}/meta/fenland_metadata.json",
+        f"{W}/meta/fenland_children.json", f"{W}/meta/scallop_gwas_meta.json"
+    output:
+        f"{O}/alternative_plasma_metadata.tsv", f"{O}/alternative_plasma_metadata.qc.json"
+    shell:
+        "{export_path} python {D}/plasma_metadata.py {W}/meta {output}"
+
+rule report:
+    input:
+        f"{D}/report.py", rules.audit.output, rules.metadata.output
+    output:
+        f"{O}/GATE_REPORT.md", f"{O}/checksums.sha256"
+    shell:
+        "{export_path} python {D}/report.py {O}"
