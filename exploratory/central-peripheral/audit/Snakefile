@@ -1,0 +1,37 @@
+D = "exploratory/central-peripheral/audit"
+M = "exploratory/ad-myeloid-plasma"
+O = "results/central-peripheral-audit"
+C = "results/ad-myeloid-plasma"
+P = "data/central-peripheral"
+L = "logs/central-peripheral-audit"
+
+rule all:
+    input:
+        f"{O}/checksums.sha256", f"{C}/candidate_freeze.json", f"{C}/candidates.tsv", f"{C}/selection_decisions.tsv"
+
+rule candidates:
+    input:
+        f"{M}/select_candidates.py", f"{M}/selection.yaml", f"{M}/PROTOCOL.md",
+        f"{O}/checksums.sha256", "results/qc/risk_genes.tsv", "results/influential/genes.tsv",
+        expand(f"{P}/{{atlas}}.{{kind}}.parquet", atlas=["hpa_brain", "ts2_body_ocular"],
+               kind=["primary", "rank_sensitivity"])
+    output:
+        f"{C}/candidate_freeze.json", f"{C}/candidates.tsv", f"{C}/selection_decisions.tsv"
+    log:
+        f"{L}/candidates.qc.json"
+    shell:
+        "python {M}/select_candidates.py {C} {log}"
+
+rule audit:
+    input:
+        f"{D}/audit.py", "results/central-peripheral/checksums.sha256",
+        "results/scientific-enhancement-audit/checksums.sha256",
+        "data/central-peripheral/provenance/supp-data-1.xlsx", "data/raw/zenodo/all_data.zip"
+    output:
+        [f"{O}/{file}" for file in ("AUDIT.md", "family_audit.tsv", "ad_intersections.tsv", "pd_properties.tsv",
+                                   "control_provenance.tsv", "control_targets.tsv", "evidence_atlas.tsv",
+                                   "audit.qc.json", "checksums.sha256")]
+    log:
+        f"{L}/audit.qc.json"
+    shell:
+        "python {D}/audit.py {O} {log}"

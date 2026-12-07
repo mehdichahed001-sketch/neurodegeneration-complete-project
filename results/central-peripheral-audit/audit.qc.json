@@ -1,0 +1,29 @@
+{
+  "audit_code_sha256": "a2e0ffa02a53e29ffabd64f43b73d4adf4f0d6946c8dd2fd5d7e1c365f3ab64b",
+  "controls": 3,
+  "evidence_atlas_rows": 1170,
+  "families": 24,
+  "ledger_files_verified": {
+    "exploratory/central-peripheral/inputs.sha256": 59,
+    "results/central-peripheral/checksums.sha256": 35,
+    "results/gwas-extension/checksums.sha256": 50,
+    "results/scientific-enhancement-audit/checksums.sha256": 9,
+    "results/scientific-enhancement/checksums.sha256": 66
+  },
+  "new_association_models": 0,
+  "null_families": 18,
+  "passed": true,
+  "prior_ts2_rows_preserved": 882,
+  "refs": {
+    "audit/extension-fc3de24": "49150fcdc107f3138e5adb33402454e9da6728bd",
+    "audit/scientific-enhancement-35ec08f": "2b76f2515b3a696dd9f896352661c2415609e7e2",
+    "central-peripheral-c8bc535^{}": "c8bc535bf951a87730a911376096290dbb508a31",
+    "central-peripheral-design-v1^{}": "ebfebba8478b5cdc5aa2cddc901002db2282dd65",
+    "central-peripheral/design": "c8bc535bf951a87730a911376096290dbb508a31",
+    "extension-fc3de24^{}": "fc3de2484842da2ec26f2fd350a55c81d98bf9b9",
+    "master": "2e882f1f4072cb839326e4d443b41cbbc8999097",
+    "scientific-enhancement-design-v1^{}": "3cc9a8e37e00051ed9c53b28326fdaf0ed7452d9",
+    "scientific-enhancement/design": "35ec08f68da4e8ada7117724d454e18ceb3c3d5c"
+  },
+  "slots": 2340
+}
