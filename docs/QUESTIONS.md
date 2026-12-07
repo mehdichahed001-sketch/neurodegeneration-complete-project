@@ -127,3 +127,9 @@ See [ACCESS_LOG.md](ACCESS_LOG.md) for the retry outcomes.
   computations both completed in the successful G1 rerun.
 - The fresh Heart, Bone Marrow and Pancreas transfers passed publisher
   MD5. Their earlier checksum-rejected copies remain retained.
+
+## AD molecular preflight stop
+
+The candidate freeze at 80beae0 is preserved. The new branch completed local AD, assay metadata, ancestry-panel and synthetic checks. Production fitting is held. Both exact eQTL Catalogue indexes were checksummed, but the regional HTTPS connection could not complete from this workspace. Run the regional-only retry with bash workflow/scripts/download_all.sh ad_molecular_regions. It checks the two exact TBI hashes and requests only the frozen eligible windows.
+
+The MiGA per-region nominal files have no verified coordinate index. Request region-limited extracts before acquisition. UKB-PPP requires authorized Discovery EUR regional access and the deCODE portal requires a publisher token or authorized regional extract. Platform annotations are pinned even where raw objects remain unavailable. A regional copy must include signed nominal statistics, exact object checksums, independent lead definitions and sample or allele metadata. These blockers and applicable LD and cohort-overlap requirements are detailed in the [preflight report](../results/ad-molecular-preflight/PREFLIGHT.md) and [intake configuration](../exploratory/ad-myeloid-plasma/preflight/intake.yaml).

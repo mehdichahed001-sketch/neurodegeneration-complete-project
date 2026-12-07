@@ -1,0 +1,26 @@
+{
+  "IGSR_panel_sha256": "b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858",
+  "coverage_counts": {
+    "BIM_A1_matches_hg38_ALT": 106454,
+    "ad_variants": 132483,
+    "matched": 130405,
+    "no_unique_allele_orientation": 1687,
+    "no_unique_same_chr_lift": 391
+  },
+  "fraction_AD_eligible_matching_LD": 0.984314968712967,
+  "ld_role": "provisional_external_only",
+  "molecular_pair_LD_ready": false,
+  "orientation_sha256": "71ea84f899fc9c7701d5344a26104b73097691f35057f1ca0122d0d48136df60",
+  "reference_sha256": {
+    "bed": "fadce7321e622ed20e3cb7798b3e54699c7f342752c642a14ddb982d93d8e08c",
+    "bim": "b7dfeb30cef0573059ae43dd85a6924e46e418d6fe03df6b0ff1166c79cfa131",
+    "fam": "79dee21226fd04b5a889cbbeacd08079e1740e7d63b0a4dea115527e8fea4dae"
+  },
+  "sample_populations": {
+    "CEU": 99,
+    "FIN": 99,
+    "GBR": 91,
+    "IBS": 107,
+    "TSI": 107
+  }
+}

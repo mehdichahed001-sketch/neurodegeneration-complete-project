@@ -1,0 +1,153 @@
+{
+  "checks": {
+    "ad": {
+      "counts": {
+        "accepted_direct": 132483,
+        "eligible_loci": 64,
+        "in_scope_rows": 398720,
+        "invalid_effect": 372,
+        "loci_with_retained_rows": 64,
+        "maf": 186166,
+        "not_biallelic_snp": 23106,
+        "palindromic": 56593,
+        "retained_unique": 132483,
+        "scanned_source_rows": 21101022
+      },
+      "passed": true,
+      "source_md5": "e2c8be73b5aa7698c5e8878ae607fe85",
+      "technical_denominator_after_prespecified_variant_eligibility": 132855,
+      "technical_filtered_rows": 372,
+      "technical_loss_fraction": 0.0028000451620187423
+    },
+    "assays": {
+      "additional_assays": {
+        "decode": 1,
+        "ukb_ppp": 0
+      },
+      "eligible_genes": 64,
+      "input_sha256": {
+        "data/ad-molecular-preflight/meta/decode_sheet_0.json": "0b4fc2ad50e8dc73c1656696ccb6a5f897e7c298b10ce13df05e83674663b90a",
+        "data/ad-molecular-preflight/meta/ukb_inventory.json": "f977bd9346bc527427d06d22d3d4ab48149fecf31f8d457fa7b9e8064a776c1e",
+        "data/ad-molecular-preflight/meta/ukb_supp.xlsx": "e174964b81e0d16f84e485593d4b349e9c24790f60983724d4f9f37681938cc7",
+        "data/ad-molecular-preflight/meta/uniprot_0.tsv": "9b43236afdd194d23957e88a96ae4d4ae917634eb8d4cba690720ae2db28a9cf",
+        "data/ad-molecular-preflight/meta/uniprot_18.tsv": "d271960a80acc11e271290f685eb269af19c70695ef3e11713307b3799637b5e",
+        "data/ad-molecular-preflight/meta/uniprot_36.tsv": "81a5052e157922a2873872c8b11fb2eb70fd815a668bb39eafa7dafd9ebf4e42",
+        "data/ad-molecular-preflight/meta/uniprot_54.tsv": "c7d43233a51c858bcd9b2e329ea4fc127b3da662f04395b2b74e04e5661634e9"
+      },
+      "mapping_output_sha256": "f79fe1d6bf0a9270bbb703d8e8a54c41c7ebc7e89db4d54e62e6dda096f609d8",
+      "primary_assays": {
+        "decode": 16,
+        "ukb_ppp": 14
+      }
+    },
+    "ld": {
+      "IGSR_panel_sha256": "b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858",
+      "coverage_counts": {
+        "BIM_A1_matches_hg38_ALT": 106454,
+        "ad_variants": 132483,
+        "matched": 130405,
+        "no_unique_allele_orientation": 1687,
+        "no_unique_same_chr_lift": 391
+      },
+      "fraction_AD_eligible_matching_LD": 0.984314968712967,
+      "ld_role": "provisional_external_only",
+      "molecular_pair_LD_ready": false,
+      "orientation_sha256": "71ea84f899fc9c7701d5344a26104b73097691f35057f1ca0122d0d48136df60",
+      "reference_sha256": {
+        "bed": "fadce7321e622ed20e3cb7798b3e54699c7f342752c642a14ddb982d93d8e08c",
+        "bim": "b7dfeb30cef0573059ae43dd85a6924e46e418d6fe03df6b0ff1166c79cfa131",
+        "fam": "79dee21226fd04b5a889cbbeacd08079e1740e7d63b0a4dea115527e8fea4dae"
+      },
+      "sample_populations": {
+        "CEU": 99,
+        "FIN": 99,
+        "GBR": 91,
+        "IBS": 107,
+        "TSI": 107
+      }
+    },
+    "loci": {
+      "eligible": 64,
+      "held_excluded": 11,
+      "loci_pinned": 64,
+      "source_sha256": {
+        "ref/gencode.v41.annotation.gtf.gz": "b7c4e40968a74f1e2237995dc0d5eb22658f968440e76ae25e202b1355fb71d9",
+        "ref/pd-coordinate-audit/hg19ToHg38.over.chain.gz": "5c0598e500ceb5a78c73086929e8ef993aec309bcafb595139b53d440b125a1d",
+        "ref/pd-coordinate-audit/hg38ToHg19.over.chain.gz": "14a712e8e147d9fc8e9d87d51977b46f6f8ddb93efbe5d0843d86b6205f587b1",
+        "ref/pd-coordinate-audit/lift-env/bin/liftOver": "f6db0d9006f25f22b88184078526b84d74a846cf88a866282ce10df72b0dd73f"
+      }
+    },
+    "reference": {
+      "bases": 52024503,
+      "full_object_downloaded": false,
+      "publisher_object_md5": "dcc3ea27079aa6dc3f9deccd7275e0f8",
+      "regional_fasta_sha256": "5675ad8f5e765f31250b21e6f05b01b00192bd60c2ab805594d2709e8cbd4429",
+      "source_etag": "\"31cb17b0-514f9499d2180\"",
+      "source_uri": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/bigZips/hg38.2bit",
+      "windows": 23
+    }
+  },
+  "frozen_holds_excluded": 11,
+  "intake_config_sha256": "3e955d5710668084d0db6b0d48ad17ab7b2e9530d5e782aeee9c8c4388201200",
+  "local_gwas_regions_sha256": "0758d74cdb5ffc1f70689bb61d54550037f57b760668b39451f2cfbb07bc5e91",
+  "metadata_sha256": {
+    "QTD000001.all.tsv.gz.tbi": "ae3540bda2377b00c2f47d2aef35cb57bdca06d54ebcb774ec566aeef37e1439",
+    "QTD000021.all.tsv.gz.tbi": "9e1da70c6e0c2a51459bcde4284a71f8a0cef040a3ec739ddcabeeece145cfcd",
+    "decode_sheet_0.json": "0b4fc2ad50e8dc73c1656696ccb6a5f897e7c298b10ce13df05e83674663b90a",
+    "ebimeta_r7.tsv": "70b0b6eac8a607568d11b3f2d8ad6cf6e9bb430ffafa4883627797d8967785ea",
+    "eqtl_columns.md": "4bff8a760616c57238ad00eb5ace76817cc367ab7c26449efdf96cbb067de994",
+    "phase3.panel": "b4023dc6ee2d62ee89c8d4d347db4d348e65518d66d346574cdae7a4bbd76858",
+    "ukb_inventory.json": "f977bd9346bc527427d06d22d3d4ab48149fecf31f8d457fa7b9e8064a776c1e"
+  },
+  "molecular_locus_source_slots": 512,
+  "preserved_refs": {
+    "ad-myeloid-plasma-candidates-v1^{}": "80beae0",
+    "audit/extension-fc3de24": "49150fcdc107f3138e5adb33402454e9da6728bd",
+    "audit/scientific-enhancement-35ec08f": "2b76f2515b3a696dd9f896352661c2415609e7e2",
+    "central-peripheral-c8bc535^{}": "c8bc535bf951a87730a911376096290dbb508a31",
+    "central-peripheral-design-v1^{}": "ebfebba8478b5cdc5aa2cddc901002db2282dd65",
+    "central-peripheral/design": "c8bc535bf951a87730a911376096290dbb508a31",
+    "extension-fc3de24^{}": "fc3de2484842da2ec26f2fd350a55c81d98bf9b9",
+    "master": "2e882f1f4072cb839326e4d443b41cbbc8999097",
+    "scientific-enhancement-design-v1^{}": "3cc9a8e37e00051ed9c53b28326fdaf0ed7452d9",
+    "scientific-enhancement/design": "35ec08f68da4e8ada7117724d454e18ceb3c3d5c"
+  },
+  "primary_conditioned_coverage_assessed": false,
+  "production_fits": 0,
+  "production_ready": false,
+  "retrieved_region_checksums_and_qc": {
+    "alasoo": {
+      "102": {
+        "counts": {
+          "accepted_before_dedup": 3047,
+          "info": 784,
+          "not_biallelic_snp": 1936,
+          "palindromic": 898,
+          "raw_target_rows": 6665,
+          "retained": 3047
+        },
+        "etag": "\"81ef974c-5f8aafb16c306\"",
+        "gate_passed": true,
+        "sha256": "c875776c0295624d5aa1f5c2de672d0650acdf171c099c9f1b89877cba8a773a",
+        "technical_loss_fraction": 0.0,
+        "url": "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000001/QTD000001/QTD000001.all.tsv.gz"
+      }
+    },
+    "blueprint": {}
+  },
+  "scope_loci": 64,
+  "source_status": {
+    "alasoo": {
+      "blocked": "EBI regional byte ranges unavailable: <urlopen error [Errno 101] Network is unreachable>",
+      "completed_loci": 1,
+      "planned_loci": 64
+    },
+    "blueprint": {
+      "blocked": "EBI regional byte ranges unavailable: <urlopen error [Errno 101] Network is unreachable>",
+      "completed_loci": 0,
+      "planned_loci": 64
+    }
+  },
+  "synthetic_tests_passed": true,
+  "unconditioned_molecular_pairs_checked": 1
+}

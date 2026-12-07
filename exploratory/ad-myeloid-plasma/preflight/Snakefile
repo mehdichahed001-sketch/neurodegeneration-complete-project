@@ -1,0 +1,88 @@
+D = "exploratory/ad-myeloid-plasma/preflight"
+W = "data/ad-molecular-preflight"
+O = "results/ad-molecular-preflight"
+L = "logs/ad-molecular-preflight"
+META = f"{W}/meta"
+AD = "data/raw/gwas/35379992-GCST90027158-MONDO_0004975.h.tsv.gz"
+TBI = {"blueprint": "QTD000021", "alasoo": "QTD000001"}
+
+rule all:
+    input:
+        f"{O}/checksums.sha256"
+
+rule loci:
+    input:
+        f"{D}/loci.py", "results/ad-myeloid-plasma/candidates.tsv",
+        "ref/pd-coordinate-audit/hg19ToHg38.over.chain.gz",
+        "ref/pd-coordinate-audit/hg38ToHg19.over.chain.gz", "ref/gencode.v41.annotation.gtf.gz"
+    output:
+        f"{O}/loci.tsv", f"{L}/loci.qc.json"
+    shell:
+        "python {D}/loci.py {output}"
+
+rule reference:
+    input:
+        f"{D}/reference.py", rules.loci.output[0]
+    output:
+        f"{W}/GRCh38.required.fa.gz", f"{L}/reference.qc.json"
+    shell:
+        "python {D}/reference.py {input[1]} {output}"
+
+rule ad_regions:
+    input:
+        f"{D}/local_ad.py", f"{D}/harmonize.py", rules.loci.output[0], rules.reference.output[0], AD
+    output:
+        f"{W}/ad_cis_regions.tsv.gz", f"{O}/ad_coverage.tsv", f"{L}/ad.qc.json"
+    shell:
+        "python {D}/local_ad.py {input[2]} {input[3]} {input[4]} {output}"
+
+rule ld_preflight:
+    input:
+        f"{D}/ld_audit.py", rules.ad_regions.output[0], f"{META}/phase3.panel",
+        "ref/g1000_eur.bed", "ref/g1000_eur.bim", "ref/g1000_eur.fam"
+    output:
+        f"{O}/ld.qc.json", f"{L}/ld.qc.json", f"{W}/ld_orientation.tsv.gz"
+    shell:
+        "python {D}/ld_audit.py {input[1]} {output}"
+
+rule synth:
+    input:
+        f"{D}/synthetic.py", f"{D}/harmonize.py"
+    output:
+        f"{O}/synthetic.qc.json"
+    shell:
+        "python {D}/synthetic.py {output}"
+
+rule assays:
+    input:
+        f"{D}/assays.py", f"{D}/synthetic.py", rules.loci.output[0], f"{META}/ukb_inventory.json",
+        f"{META}/ukb_supp.xlsx", f"{META}/decode_sheet_0.json",
+        expand(f"{META}/uniprot_{{index}}.tsv", index=[0,18,36,54])
+    output:
+        f"{O}/assays.tsv", f"{L}/assays.qc.json"
+    shell:
+        "python {D}/assays.py {input[2]} {META} {output}"
+
+rule catalogue_regions:
+    input:
+        script=f"{D}/catalogue.py",
+        config=f"{D}/intake.yaml",
+        loci=rules.loci.output[0],
+        fasta=rules.reference.output[0],
+        index=lambda wc: f"{META}/{TBI[wc.source]}.all.tsv.gz.tbi"
+    output:
+        f"{L}/{{source,blueprint|alasoo}}.qc.json"
+    resources:
+        ebi_requests=1
+    shell:
+        "python {input.script} {wildcards.source} {input.loci} {input.fasta} {META} {W}/{wildcards.source} {output}"
+
+rule report:
+    input:
+        f"{D}/report.py", f"{D}/paired_qc.py", rules.loci.output, rules.reference.output[1], rules.ad_regions.output[1:],
+        rules.ld_preflight.output, rules.synth.output, rules.assays.output,
+        f"{L}/blueprint.qc.json", f"{L}/alasoo.qc.json"
+    output:
+        expand(f"{O}/{{file}}", file=["PREFLIGHT.md","source_access.tsv","coverage.tsv","paired_harmonization.tsv","preflight.qc.json","checksums.sha256"])
+    shell:
+        "python {D}/report.py {O} {L}"

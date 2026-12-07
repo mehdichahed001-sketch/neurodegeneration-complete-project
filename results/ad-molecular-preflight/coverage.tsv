@@ -1,0 +1,577 @@
+source	entrez	symbol	locus	assay_id	regional_status	retained_variants	production_ready
+bellenguez	102	ADAM10	chr15:57749978-59749978		local_regional_harmonization	5037	False
+bellenguez	1145	CHRNE	chr17:3903074-5903074		local_regional_harmonization	6052	False
+bellenguez	1265	CNN2	chr19:26299-2026299		local_regional_harmonization	6058	False
+bellenguez	1378	CR1	chr1:206496128-208496128		local_regional_harmonization	4404	False
+bellenguez	1477	CSTF1	chr20:55392371-57392371		local_regional_harmonization	6129	False
+bellenguez	1604	CD55	chr1:206321472-208321472		local_regional_harmonization	4256	False
+bellenguez	2207	FCER1G	chr1:160215297-162215297		local_regional_harmonization	4980	False
+bellenguez	2521	FUS	chr16:30180110-32180110		local_regional_harmonization	2203	False
+bellenguez	3425	IDUA	chr4:1-1986997		local_regional_harmonization	5209	False
+bellenguez	4607	MYBPC3	chr11:46352702-48352702		local_regional_harmonization	3074	False
+bellenguez	4720	NDUFS2	chr1:160199315-162199315		local_regional_harmonization	4939	False
+bellenguez	5336	PLCG2	chr16:80779325-82779325		local_regional_harmonization	7831	False
+bellenguez	5345	SERPINF2	chr17:742836-2742836		local_regional_harmonization	6056	False
+bellenguez	5531	PPP4C	chr16:29076064-31076064		local_regional_harmonization	2239	False
+bellenguez	6653	SORL1	chr11:120452203-122452203		local_regional_harmonization	4396	False
+bellenguez	6688	SPI1	chr11:46378576-48378576		local_regional_harmonization	3083	False
+bellenguez	6810	STX4	chr16:30033582-32033582		local_regional_harmonization	2341	False
+bellenguez	6827	SUPT4H1	chr17:57352202-59352202		local_regional_harmonization	3764	False
+bellenguez	8301	PICALM	chr11:85069881-87069881		local_regional_harmonization	4980	False
+bellenguez	8448	DOC2A	chr16:29011080-31011080		local_regional_harmonization	2209	False
+bellenguez	9135	RABEP1	chr17:4282263-6282263		local_regional_harmonization	6325	False
+bellenguez	9191	DEDD	chr1:160132688-162132688		local_regional_harmonization	4898	False
+bellenguez	9552	SPAG7	chr17:3967837-5967837		local_regional_harmonization	6130	False
+bellenguez	9726	ZNF646	chr16:30074422-32074422		local_regional_harmonization	2309	False
+bellenguez	9842	PLEKHM1	chr17:44490780-46490780		local_regional_harmonization	4566	False
+bellenguez	10295	BCKDK	chr16:30108341-32108341		local_regional_harmonization	2278	False
+bellenguez	10658	CELF1	chr11:46553240-48553240		local_regional_harmonization	3504	False
+bellenguez	10859	LILRB1	chr19:53617175-55617175		local_regional_harmonization	6213	False
+bellenguez	10990	LILRB5	chr19:53257304-55257304		local_regional_harmonization	6815	False
+bellenguez	23526	ARHGAP45	chr19:67175-2067175		local_regional_harmonization	6183	False
+bellenguez	50488	MINK1	chr17:3833340-5833340		local_regional_harmonization	5981	False
+bellenguez	51338	MS4A4A	chr11:59280666-61280666		local_regional_harmonization	4332	False
+bellenguez	51762	RAB8B	chr15:62189529-64189529		local_regional_harmonization	4975	False
+bellenguez	54209	TREM2	chr6:40163184-42163184		local_regional_harmonization	5747	False
+bellenguez	55262	TRAPPC14	chr7:99158679-101158679		local_regional_harmonization	3293	False
+bellenguez	57091	CASS4	chr20:55412112-57412112		local_regional_harmonization	6156	False
+bellenguez	57455	REXO1	chr19:848453-2848453		local_regional_harmonization	6321	False
+bellenguez	64231	MS4A6A	chr11:59183201-61183201		local_regional_harmonization	4444	False
+bellenguez	79001	VKORC1	chr16:30094955-32094955		local_regional_harmonization	2291	False
+bellenguez	79168	LILRA6	chr19:53242875-55242875		local_regional_harmonization	6855	False
+bellenguez	79690	GAL3ST4	chr7:99168750-101168750		local_regional_harmonization	3280	False
+bellenguez	79811	SLTM	chr15:57933653-59933653		local_regional_harmonization	4986	False
+bellenguez	79890	RIN3	chr14:91513781-93513781		local_regional_harmonization	5678	False
+bellenguez	81619	TSPAN14	chr10:79454282-81454282		local_regional_harmonization	6333	False
+bellenguez	83464	APH1B	chr15:62277550-64277550		local_regional_harmonization	4959	False
+bellenguez	83855	KLF16	chr19:863565-2863565		local_regional_harmonization	6328	False
+bellenguez	84148	KAT8	chr16:30117664-32117664		local_regional_harmonization	2267	False
+bellenguez	84959	UBASH3B	chr11:121655690-123655690		local_regional_harmonization	5065	False
+bellenguez	91304	TMEM259	chr19:21142-2021142		local_regional_harmonization	6023	False
+bellenguez	114971	PTPMT1	chr11:46565430-48565430		local_regional_harmonization	3574	False
+bellenguez	123041	SLC24A4	chr14:91322581-93322581		local_regional_harmonization	5746	False
+bellenguez	124446	TMEM219	chr16:28962030-30962030		local_regional_harmonization	2237	False
+bellenguez	124997	WDR81	chr17:716523-2716523		local_regional_harmonization	6095	False
+bellenguez	140885	SIRPA	chr20:894167-2894167		local_regional_harmonization	5823	False
+bellenguez	146547	PRSS36	chr16:30150094-32150094		local_regional_harmonization	2236	False
+bellenguez	148229	ATP8B3	chr19:812271-2812271		local_regional_harmonization	6333	False
+bellenguez	253980	KCTD13	chr16:28926224-30926224		local_regional_harmonization	2250	False
+bellenguez	283899	INO80E	chr16:28996210-30996210		local_regional_harmonization	2213	False
+bellenguez	284058	KANSL1	chr17:45225374-47225374		local_regional_harmonization	4178	False
+bellenguez	387694	SH2D4B	chr10:79537902-81537902		local_regional_harmonization	6399	False
+bellenguez	388325	SCIMP	chr17:4234788-6234788		local_regional_harmonization	6196	False
+bellenguez	389541	LAMTOR4	chr7:99148907-101148907		local_regional_harmonization	3293	False
+bellenguez	643680	MS4A4E	chr11:59243088-61243088		local_regional_harmonization	4379	False
+bellenguez	100130311	C17orf107	chr17:3899653-5899653		local_regional_harmonization	6047	False
+blueprint	102	ADAM10	chr15:57749978-59749978		indexed_regional_access_blocked		False
+blueprint	1145	CHRNE	chr17:3903074-5903074		indexed_regional_access_blocked		False
+blueprint	1265	CNN2	chr19:26299-2026299		indexed_regional_access_blocked		False
+blueprint	1378	CR1	chr1:206496128-208496128		indexed_regional_access_blocked		False
+blueprint	1477	CSTF1	chr20:55392371-57392371		indexed_regional_access_blocked		False
+blueprint	1604	CD55	chr1:206321472-208321472		indexed_regional_access_blocked		False
+blueprint	2207	FCER1G	chr1:160215297-162215297		indexed_regional_access_blocked		False
+blueprint	2521	FUS	chr16:30180110-32180110		indexed_regional_access_blocked		False
+blueprint	3425	IDUA	chr4:1-1986997		indexed_regional_access_blocked		False
+blueprint	4607	MYBPC3	chr11:46352702-48352702		indexed_regional_access_blocked		False
+blueprint	4720	NDUFS2	chr1:160199315-162199315		indexed_regional_access_blocked		False
+blueprint	5336	PLCG2	chr16:80779325-82779325		indexed_regional_access_blocked		False
+blueprint	5345	SERPINF2	chr17:742836-2742836		indexed_regional_access_blocked		False
+blueprint	5531	PPP4C	chr16:29076064-31076064		indexed_regional_access_blocked		False
+blueprint	6653	SORL1	chr11:120452203-122452203		indexed_regional_access_blocked		False
+blueprint	6688	SPI1	chr11:46378576-48378576		indexed_regional_access_blocked		False
+blueprint	6810	STX4	chr16:30033582-32033582		indexed_regional_access_blocked		False
+blueprint	6827	SUPT4H1	chr17:57352202-59352202		indexed_regional_access_blocked		False
+blueprint	8301	PICALM	chr11:85069881-87069881		indexed_regional_access_blocked		False
+blueprint	8448	DOC2A	chr16:29011080-31011080		indexed_regional_access_blocked		False
+blueprint	9135	RABEP1	chr17:4282263-6282263		indexed_regional_access_blocked		False
+blueprint	9191	DEDD	chr1:160132688-162132688		indexed_regional_access_blocked		False
+blueprint	9552	SPAG7	chr17:3967837-5967837		indexed_regional_access_blocked		False
+blueprint	9726	ZNF646	chr16:30074422-32074422		indexed_regional_access_blocked		False
+blueprint	9842	PLEKHM1	chr17:44490780-46490780		indexed_regional_access_blocked		False
+blueprint	10295	BCKDK	chr16:30108341-32108341		indexed_regional_access_blocked		False
+blueprint	10658	CELF1	chr11:46553240-48553240		indexed_regional_access_blocked		False
+blueprint	10859	LILRB1	chr19:53617175-55617175		indexed_regional_access_blocked		False
+blueprint	10990	LILRB5	chr19:53257304-55257304		indexed_regional_access_blocked		False
+blueprint	23526	ARHGAP45	chr19:67175-2067175		indexed_regional_access_blocked		False
+blueprint	50488	MINK1	chr17:3833340-5833340		indexed_regional_access_blocked		False
+blueprint	51338	MS4A4A	chr11:59280666-61280666		indexed_regional_access_blocked		False
+blueprint	51762	RAB8B	chr15:62189529-64189529		indexed_regional_access_blocked		False
+blueprint	54209	TREM2	chr6:40163184-42163184		indexed_regional_access_blocked		False
+blueprint	55262	TRAPPC14	chr7:99158679-101158679		indexed_regional_access_blocked		False
+blueprint	57091	CASS4	chr20:55412112-57412112		indexed_regional_access_blocked		False
+blueprint	57455	REXO1	chr19:848453-2848453		indexed_regional_access_blocked		False
+blueprint	64231	MS4A6A	chr11:59183201-61183201		indexed_regional_access_blocked		False
+blueprint	79001	VKORC1	chr16:30094955-32094955		indexed_regional_access_blocked		False
+blueprint	79168	LILRA6	chr19:53242875-55242875		indexed_regional_access_blocked		False
+blueprint	79690	GAL3ST4	chr7:99168750-101168750		indexed_regional_access_blocked		False
+blueprint	79811	SLTM	chr15:57933653-59933653		indexed_regional_access_blocked		False
+blueprint	79890	RIN3	chr14:91513781-93513781		indexed_regional_access_blocked		False
+blueprint	81619	TSPAN14	chr10:79454282-81454282		indexed_regional_access_blocked		False
+blueprint	83464	APH1B	chr15:62277550-64277550		indexed_regional_access_blocked		False
+blueprint	83855	KLF16	chr19:863565-2863565		indexed_regional_access_blocked		False
+blueprint	84148	KAT8	chr16:30117664-32117664		indexed_regional_access_blocked		False
+blueprint	84959	UBASH3B	chr11:121655690-123655690		indexed_regional_access_blocked		False
+blueprint	91304	TMEM259	chr19:21142-2021142		indexed_regional_access_blocked		False
+blueprint	114971	PTPMT1	chr11:46565430-48565430		indexed_regional_access_blocked		False
+blueprint	123041	SLC24A4	chr14:91322581-93322581		indexed_regional_access_blocked		False
+blueprint	124446	TMEM219	chr16:28962030-30962030		indexed_regional_access_blocked		False
+blueprint	124997	WDR81	chr17:716523-2716523		indexed_regional_access_blocked		False
+blueprint	140885	SIRPA	chr20:894167-2894167		indexed_regional_access_blocked		False
+blueprint	146547	PRSS36	chr16:30150094-32150094		indexed_regional_access_blocked		False
+blueprint	148229	ATP8B3	chr19:812271-2812271		indexed_regional_access_blocked		False
+blueprint	253980	KCTD13	chr16:28926224-30926224		indexed_regional_access_blocked		False
+blueprint	283899	INO80E	chr16:28996210-30996210		indexed_regional_access_blocked		False
+blueprint	284058	KANSL1	chr17:45225374-47225374		indexed_regional_access_blocked		False
+blueprint	387694	SH2D4B	chr10:79537902-81537902		indexed_regional_access_blocked		False
+blueprint	388325	SCIMP	chr17:4234788-6234788		indexed_regional_access_blocked		False
+blueprint	389541	LAMTOR4	chr7:99148907-101148907		indexed_regional_access_blocked		False
+blueprint	643680	MS4A4E	chr11:59243088-61243088		indexed_regional_access_blocked		False
+blueprint	100130311	C17orf107	chr17:3899653-5899653		indexed_regional_access_blocked		False
+alasoo	102	ADAM10	chr15:57749978-59749978		retrieved_passed_source_qc	3047	False
+alasoo	1145	CHRNE	chr17:3903074-5903074		indexed_regional_access_blocked		False
+alasoo	1265	CNN2	chr19:26299-2026299		indexed_regional_access_blocked		False
+alasoo	1378	CR1	chr1:206496128-208496128		indexed_regional_access_blocked		False
+alasoo	1477	CSTF1	chr20:55392371-57392371		indexed_regional_access_blocked		False
+alasoo	1604	CD55	chr1:206321472-208321472		indexed_regional_access_blocked		False
+alasoo	2207	FCER1G	chr1:160215297-162215297		indexed_regional_access_blocked		False
+alasoo	2521	FUS	chr16:30180110-32180110		indexed_regional_access_blocked		False
+alasoo	3425	IDUA	chr4:1-1986997		indexed_regional_access_blocked		False
+alasoo	4607	MYBPC3	chr11:46352702-48352702		indexed_regional_access_blocked		False
+alasoo	4720	NDUFS2	chr1:160199315-162199315		indexed_regional_access_blocked		False
+alasoo	5336	PLCG2	chr16:80779325-82779325		indexed_regional_access_blocked		False
+alasoo	5345	SERPINF2	chr17:742836-2742836		indexed_regional_access_blocked		False
+alasoo	5531	PPP4C	chr16:29076064-31076064		indexed_regional_access_blocked		False
+alasoo	6653	SORL1	chr11:120452203-122452203		indexed_regional_access_blocked		False
+alasoo	6688	SPI1	chr11:46378576-48378576		indexed_regional_access_blocked		False
+alasoo	6810	STX4	chr16:30033582-32033582		indexed_regional_access_blocked		False
+alasoo	6827	SUPT4H1	chr17:57352202-59352202		indexed_regional_access_blocked		False
+alasoo	8301	PICALM	chr11:85069881-87069881		indexed_regional_access_blocked		False
+alasoo	8448	DOC2A	chr16:29011080-31011080		indexed_regional_access_blocked		False
+alasoo	9135	RABEP1	chr17:4282263-6282263		indexed_regional_access_blocked		False
+alasoo	9191	DEDD	chr1:160132688-162132688		indexed_regional_access_blocked		False
+alasoo	9552	SPAG7	chr17:3967837-5967837		indexed_regional_access_blocked		False
+alasoo	9726	ZNF646	chr16:30074422-32074422		indexed_regional_access_blocked		False
+alasoo	9842	PLEKHM1	chr17:44490780-46490780		indexed_regional_access_blocked		False
+alasoo	10295	BCKDK	chr16:30108341-32108341		indexed_regional_access_blocked		False
+alasoo	10658	CELF1	chr11:46553240-48553240		indexed_regional_access_blocked		False
+alasoo	10859	LILRB1	chr19:53617175-55617175		indexed_regional_access_blocked		False
+alasoo	10990	LILRB5	chr19:53257304-55257304		indexed_regional_access_blocked		False
+alasoo	23526	ARHGAP45	chr19:67175-2067175		indexed_regional_access_blocked		False
+alasoo	50488	MINK1	chr17:3833340-5833340		indexed_regional_access_blocked		False
+alasoo	51338	MS4A4A	chr11:59280666-61280666		indexed_regional_access_blocked		False
+alasoo	51762	RAB8B	chr15:62189529-64189529		indexed_regional_access_blocked		False
+alasoo	54209	TREM2	chr6:40163184-42163184		indexed_regional_access_blocked		False
+alasoo	55262	TRAPPC14	chr7:99158679-101158679		indexed_regional_access_blocked		False
+alasoo	57091	CASS4	chr20:55412112-57412112		indexed_regional_access_blocked		False
+alasoo	57455	REXO1	chr19:848453-2848453		indexed_regional_access_blocked		False
+alasoo	64231	MS4A6A	chr11:59183201-61183201		indexed_regional_access_blocked		False
+alasoo	79001	VKORC1	chr16:30094955-32094955		indexed_regional_access_blocked		False
+alasoo	79168	LILRA6	chr19:53242875-55242875		indexed_regional_access_blocked		False
+alasoo	79690	GAL3ST4	chr7:99168750-101168750		indexed_regional_access_blocked		False
+alasoo	79811	SLTM	chr15:57933653-59933653		indexed_regional_access_blocked		False
+alasoo	79890	RIN3	chr14:91513781-93513781		indexed_regional_access_blocked		False
+alasoo	81619	TSPAN14	chr10:79454282-81454282		indexed_regional_access_blocked		False
+alasoo	83464	APH1B	chr15:62277550-64277550		indexed_regional_access_blocked		False
+alasoo	83855	KLF16	chr19:863565-2863565		indexed_regional_access_blocked		False
+alasoo	84148	KAT8	chr16:30117664-32117664		indexed_regional_access_blocked		False
+alasoo	84959	UBASH3B	chr11:121655690-123655690		indexed_regional_access_blocked		False
+alasoo	91304	TMEM259	chr19:21142-2021142		indexed_regional_access_blocked		False
+alasoo	114971	PTPMT1	chr11:46565430-48565430		indexed_regional_access_blocked		False
+alasoo	123041	SLC24A4	chr14:91322581-93322581		indexed_regional_access_blocked		False
+alasoo	124446	TMEM219	chr16:28962030-30962030		indexed_regional_access_blocked		False
+alasoo	124997	WDR81	chr17:716523-2716523		indexed_regional_access_blocked		False
+alasoo	140885	SIRPA	chr20:894167-2894167		indexed_regional_access_blocked		False
+alasoo	146547	PRSS36	chr16:30150094-32150094		indexed_regional_access_blocked		False
+alasoo	148229	ATP8B3	chr19:812271-2812271		indexed_regional_access_blocked		False
+alasoo	253980	KCTD13	chr16:28926224-30926224		indexed_regional_access_blocked		False
+alasoo	283899	INO80E	chr16:28996210-30996210		indexed_regional_access_blocked		False
+alasoo	284058	KANSL1	chr17:45225374-47225374		indexed_regional_access_blocked		False
+alasoo	387694	SH2D4B	chr10:79537902-81537902		indexed_regional_access_blocked		False
+alasoo	388325	SCIMP	chr17:4234788-6234788		indexed_regional_access_blocked		False
+alasoo	389541	LAMTOR4	chr7:99148907-101148907		indexed_regional_access_blocked		False
+alasoo	643680	MS4A4E	chr11:59243088-61243088		indexed_regional_access_blocked		False
+alasoo	100130311	C17orf107	chr17:3899653-5899653		indexed_regional_access_blocked		False
+miga_mfg	102	ADAM10	chr15:57749978-59749978		unindexed_publisher_nominal		False
+miga_mfg	1145	CHRNE	chr17:3903074-5903074		unindexed_publisher_nominal		False
+miga_mfg	1265	CNN2	chr19:26299-2026299		unindexed_publisher_nominal		False
+miga_mfg	1378	CR1	chr1:206496128-208496128		unindexed_publisher_nominal		False
+miga_mfg	1477	CSTF1	chr20:55392371-57392371		unindexed_publisher_nominal		False
+miga_mfg	1604	CD55	chr1:206321472-208321472		unindexed_publisher_nominal		False
+miga_mfg	2207	FCER1G	chr1:160215297-162215297		unindexed_publisher_nominal		False
+miga_mfg	2521	FUS	chr16:30180110-32180110		unindexed_publisher_nominal		False
+miga_mfg	3425	IDUA	chr4:1-1986997		unindexed_publisher_nominal		False
+miga_mfg	4607	MYBPC3	chr11:46352702-48352702		unindexed_publisher_nominal		False
+miga_mfg	4720	NDUFS2	chr1:160199315-162199315		unindexed_publisher_nominal		False
+miga_mfg	5336	PLCG2	chr16:80779325-82779325		unindexed_publisher_nominal		False
+miga_mfg	5345	SERPINF2	chr17:742836-2742836		unindexed_publisher_nominal		False
+miga_mfg	5531	PPP4C	chr16:29076064-31076064		unindexed_publisher_nominal		False
+miga_mfg	6653	SORL1	chr11:120452203-122452203		unindexed_publisher_nominal		False
+miga_mfg	6688	SPI1	chr11:46378576-48378576		unindexed_publisher_nominal		False
+miga_mfg	6810	STX4	chr16:30033582-32033582		unindexed_publisher_nominal		False
+miga_mfg	6827	SUPT4H1	chr17:57352202-59352202		unindexed_publisher_nominal		False
+miga_mfg	8301	PICALM	chr11:85069881-87069881		unindexed_publisher_nominal		False
+miga_mfg	8448	DOC2A	chr16:29011080-31011080		unindexed_publisher_nominal		False
+miga_mfg	9135	RABEP1	chr17:4282263-6282263		unindexed_publisher_nominal		False
+miga_mfg	9191	DEDD	chr1:160132688-162132688		unindexed_publisher_nominal		False
+miga_mfg	9552	SPAG7	chr17:3967837-5967837		unindexed_publisher_nominal		False
+miga_mfg	9726	ZNF646	chr16:30074422-32074422		unindexed_publisher_nominal		False
+miga_mfg	9842	PLEKHM1	chr17:44490780-46490780		unindexed_publisher_nominal		False
+miga_mfg	10295	BCKDK	chr16:30108341-32108341		unindexed_publisher_nominal		False
+miga_mfg	10658	CELF1	chr11:46553240-48553240		unindexed_publisher_nominal		False
+miga_mfg	10859	LILRB1	chr19:53617175-55617175		unindexed_publisher_nominal		False
+miga_mfg	10990	LILRB5	chr19:53257304-55257304		unindexed_publisher_nominal		False
+miga_mfg	23526	ARHGAP45	chr19:67175-2067175		unindexed_publisher_nominal		False
+miga_mfg	50488	MINK1	chr17:3833340-5833340		unindexed_publisher_nominal		False
+miga_mfg	51338	MS4A4A	chr11:59280666-61280666		unindexed_publisher_nominal		False
+miga_mfg	51762	RAB8B	chr15:62189529-64189529		unindexed_publisher_nominal		False
+miga_mfg	54209	TREM2	chr6:40163184-42163184		unindexed_publisher_nominal		False
+miga_mfg	55262	TRAPPC14	chr7:99158679-101158679		unindexed_publisher_nominal		False
+miga_mfg	57091	CASS4	chr20:55412112-57412112		unindexed_publisher_nominal		False
+miga_mfg	57455	REXO1	chr19:848453-2848453		unindexed_publisher_nominal		False
+miga_mfg	64231	MS4A6A	chr11:59183201-61183201		unindexed_publisher_nominal		False
+miga_mfg	79001	VKORC1	chr16:30094955-32094955		unindexed_publisher_nominal		False
+miga_mfg	79168	LILRA6	chr19:53242875-55242875		unindexed_publisher_nominal		False
+miga_mfg	79690	GAL3ST4	chr7:99168750-101168750		unindexed_publisher_nominal		False
+miga_mfg	79811	SLTM	chr15:57933653-59933653		unindexed_publisher_nominal		False
+miga_mfg	79890	RIN3	chr14:91513781-93513781		unindexed_publisher_nominal		False
+miga_mfg	81619	TSPAN14	chr10:79454282-81454282		unindexed_publisher_nominal		False
+miga_mfg	83464	APH1B	chr15:62277550-64277550		unindexed_publisher_nominal		False
+miga_mfg	83855	KLF16	chr19:863565-2863565		unindexed_publisher_nominal		False
+miga_mfg	84148	KAT8	chr16:30117664-32117664		unindexed_publisher_nominal		False
+miga_mfg	84959	UBASH3B	chr11:121655690-123655690		unindexed_publisher_nominal		False
+miga_mfg	91304	TMEM259	chr19:21142-2021142		unindexed_publisher_nominal		False
+miga_mfg	114971	PTPMT1	chr11:46565430-48565430		unindexed_publisher_nominal		False
+miga_mfg	123041	SLC24A4	chr14:91322581-93322581		unindexed_publisher_nominal		False
+miga_mfg	124446	TMEM219	chr16:28962030-30962030		unindexed_publisher_nominal		False
+miga_mfg	124997	WDR81	chr17:716523-2716523		unindexed_publisher_nominal		False
+miga_mfg	140885	SIRPA	chr20:894167-2894167		unindexed_publisher_nominal		False
+miga_mfg	146547	PRSS36	chr16:30150094-32150094		unindexed_publisher_nominal		False
+miga_mfg	148229	ATP8B3	chr19:812271-2812271		unindexed_publisher_nominal		False
+miga_mfg	253980	KCTD13	chr16:28926224-30926224		unindexed_publisher_nominal		False
+miga_mfg	283899	INO80E	chr16:28996210-30996210		unindexed_publisher_nominal		False
+miga_mfg	284058	KANSL1	chr17:45225374-47225374		unindexed_publisher_nominal		False
+miga_mfg	387694	SH2D4B	chr10:79537902-81537902		unindexed_publisher_nominal		False
+miga_mfg	388325	SCIMP	chr17:4234788-6234788		unindexed_publisher_nominal		False
+miga_mfg	389541	LAMTOR4	chr7:99148907-101148907		unindexed_publisher_nominal		False
+miga_mfg	643680	MS4A4E	chr11:59243088-61243088		unindexed_publisher_nominal		False
+miga_mfg	100130311	C17orf107	chr17:3899653-5899653		unindexed_publisher_nominal		False
+miga_stg	102	ADAM10	chr15:57749978-59749978		unindexed_publisher_nominal		False
+miga_stg	1145	CHRNE	chr17:3903074-5903074		unindexed_publisher_nominal		False
+miga_stg	1265	CNN2	chr19:26299-2026299		unindexed_publisher_nominal		False
+miga_stg	1378	CR1	chr1:206496128-208496128		unindexed_publisher_nominal		False
+miga_stg	1477	CSTF1	chr20:55392371-57392371		unindexed_publisher_nominal		False
+miga_stg	1604	CD55	chr1:206321472-208321472		unindexed_publisher_nominal		False
+miga_stg	2207	FCER1G	chr1:160215297-162215297		unindexed_publisher_nominal		False
+miga_stg	2521	FUS	chr16:30180110-32180110		unindexed_publisher_nominal		False
+miga_stg	3425	IDUA	chr4:1-1986997		unindexed_publisher_nominal		False
+miga_stg	4607	MYBPC3	chr11:46352702-48352702		unindexed_publisher_nominal		False
+miga_stg	4720	NDUFS2	chr1:160199315-162199315		unindexed_publisher_nominal		False
+miga_stg	5336	PLCG2	chr16:80779325-82779325		unindexed_publisher_nominal		False
+miga_stg	5345	SERPINF2	chr17:742836-2742836		unindexed_publisher_nominal		False
+miga_stg	5531	PPP4C	chr16:29076064-31076064		unindexed_publisher_nominal		False
+miga_stg	6653	SORL1	chr11:120452203-122452203		unindexed_publisher_nominal		False
+miga_stg	6688	SPI1	chr11:46378576-48378576		unindexed_publisher_nominal		False
+miga_stg	6810	STX4	chr16:30033582-32033582		unindexed_publisher_nominal		False
+miga_stg	6827	SUPT4H1	chr17:57352202-59352202		unindexed_publisher_nominal		False
+miga_stg	8301	PICALM	chr11:85069881-87069881		unindexed_publisher_nominal		False
+miga_stg	8448	DOC2A	chr16:29011080-31011080		unindexed_publisher_nominal		False
+miga_stg	9135	RABEP1	chr17:4282263-6282263		unindexed_publisher_nominal		False
+miga_stg	9191	DEDD	chr1:160132688-162132688		unindexed_publisher_nominal		False
+miga_stg	9552	SPAG7	chr17:3967837-5967837		unindexed_publisher_nominal		False
+miga_stg	9726	ZNF646	chr16:30074422-32074422		unindexed_publisher_nominal		False
+miga_stg	9842	PLEKHM1	chr17:44490780-46490780		unindexed_publisher_nominal		False
+miga_stg	10295	BCKDK	chr16:30108341-32108341		unindexed_publisher_nominal		False
+miga_stg	10658	CELF1	chr11:46553240-48553240		unindexed_publisher_nominal		False
+miga_stg	10859	LILRB1	chr19:53617175-55617175		unindexed_publisher_nominal		False
+miga_stg	10990	LILRB5	chr19:53257304-55257304		unindexed_publisher_nominal		False
+miga_stg	23526	ARHGAP45	chr19:67175-2067175		unindexed_publisher_nominal		False
+miga_stg	50488	MINK1	chr17:3833340-5833340		unindexed_publisher_nominal		False
+miga_stg	51338	MS4A4A	chr11:59280666-61280666		unindexed_publisher_nominal		False
+miga_stg	51762	RAB8B	chr15:62189529-64189529		unindexed_publisher_nominal		False
+miga_stg	54209	TREM2	chr6:40163184-42163184		unindexed_publisher_nominal		False
+miga_stg	55262	TRAPPC14	chr7:99158679-101158679		unindexed_publisher_nominal		False
+miga_stg	57091	CASS4	chr20:55412112-57412112		unindexed_publisher_nominal		False
+miga_stg	57455	REXO1	chr19:848453-2848453		unindexed_publisher_nominal		False
+miga_stg	64231	MS4A6A	chr11:59183201-61183201		unindexed_publisher_nominal		False
+miga_stg	79001	VKORC1	chr16:30094955-32094955		unindexed_publisher_nominal		False
+miga_stg	79168	LILRA6	chr19:53242875-55242875		unindexed_publisher_nominal		False
+miga_stg	79690	GAL3ST4	chr7:99168750-101168750		unindexed_publisher_nominal		False
+miga_stg	79811	SLTM	chr15:57933653-59933653		unindexed_publisher_nominal		False
+miga_stg	79890	RIN3	chr14:91513781-93513781		unindexed_publisher_nominal		False
+miga_stg	81619	TSPAN14	chr10:79454282-81454282		unindexed_publisher_nominal		False
+miga_stg	83464	APH1B	chr15:62277550-64277550		unindexed_publisher_nominal		False
+miga_stg	83855	KLF16	chr19:863565-2863565		unindexed_publisher_nominal		False
+miga_stg	84148	KAT8	chr16:30117664-32117664		unindexed_publisher_nominal		False
+miga_stg	84959	UBASH3B	chr11:121655690-123655690		unindexed_publisher_nominal		False
+miga_stg	91304	TMEM259	chr19:21142-2021142		unindexed_publisher_nominal		False
+miga_stg	114971	PTPMT1	chr11:46565430-48565430		unindexed_publisher_nominal		False
+miga_stg	123041	SLC24A4	chr14:91322581-93322581		unindexed_publisher_nominal		False
+miga_stg	124446	TMEM219	chr16:28962030-30962030		unindexed_publisher_nominal		False
+miga_stg	124997	WDR81	chr17:716523-2716523		unindexed_publisher_nominal		False
+miga_stg	140885	SIRPA	chr20:894167-2894167		unindexed_publisher_nominal		False
+miga_stg	146547	PRSS36	chr16:30150094-32150094		unindexed_publisher_nominal		False
+miga_stg	148229	ATP8B3	chr19:812271-2812271		unindexed_publisher_nominal		False
+miga_stg	253980	KCTD13	chr16:28926224-30926224		unindexed_publisher_nominal		False
+miga_stg	283899	INO80E	chr16:28996210-30996210		unindexed_publisher_nominal		False
+miga_stg	284058	KANSL1	chr17:45225374-47225374		unindexed_publisher_nominal		False
+miga_stg	387694	SH2D4B	chr10:79537902-81537902		unindexed_publisher_nominal		False
+miga_stg	388325	SCIMP	chr17:4234788-6234788		unindexed_publisher_nominal		False
+miga_stg	389541	LAMTOR4	chr7:99148907-101148907		unindexed_publisher_nominal		False
+miga_stg	643680	MS4A4E	chr11:59243088-61243088		unindexed_publisher_nominal		False
+miga_stg	100130311	C17orf107	chr17:3899653-5899653		unindexed_publisher_nominal		False
+miga_tha	102	ADAM10	chr15:57749978-59749978		unindexed_publisher_nominal		False
+miga_tha	1145	CHRNE	chr17:3903074-5903074		unindexed_publisher_nominal		False
+miga_tha	1265	CNN2	chr19:26299-2026299		unindexed_publisher_nominal		False
+miga_tha	1378	CR1	chr1:206496128-208496128		unindexed_publisher_nominal		False
+miga_tha	1477	CSTF1	chr20:55392371-57392371		unindexed_publisher_nominal		False
+miga_tha	1604	CD55	chr1:206321472-208321472		unindexed_publisher_nominal		False
+miga_tha	2207	FCER1G	chr1:160215297-162215297		unindexed_publisher_nominal		False
+miga_tha	2521	FUS	chr16:30180110-32180110		unindexed_publisher_nominal		False
+miga_tha	3425	IDUA	chr4:1-1986997		unindexed_publisher_nominal		False
+miga_tha	4607	MYBPC3	chr11:46352702-48352702		unindexed_publisher_nominal		False
+miga_tha	4720	NDUFS2	chr1:160199315-162199315		unindexed_publisher_nominal		False
+miga_tha	5336	PLCG2	chr16:80779325-82779325		unindexed_publisher_nominal		False
+miga_tha	5345	SERPINF2	chr17:742836-2742836		unindexed_publisher_nominal		False
+miga_tha	5531	PPP4C	chr16:29076064-31076064		unindexed_publisher_nominal		False
+miga_tha	6653	SORL1	chr11:120452203-122452203		unindexed_publisher_nominal		False
+miga_tha	6688	SPI1	chr11:46378576-48378576		unindexed_publisher_nominal		False
+miga_tha	6810	STX4	chr16:30033582-32033582		unindexed_publisher_nominal		False
+miga_tha	6827	SUPT4H1	chr17:57352202-59352202		unindexed_publisher_nominal		False
+miga_tha	8301	PICALM	chr11:85069881-87069881		unindexed_publisher_nominal		False
+miga_tha	8448	DOC2A	chr16:29011080-31011080		unindexed_publisher_nominal		False
+miga_tha	9135	RABEP1	chr17:4282263-6282263		unindexed_publisher_nominal		False
+miga_tha	9191	DEDD	chr1:160132688-162132688		unindexed_publisher_nominal		False
+miga_tha	9552	SPAG7	chr17:3967837-5967837		unindexed_publisher_nominal		False
+miga_tha	9726	ZNF646	chr16:30074422-32074422		unindexed_publisher_nominal		False
+miga_tha	9842	PLEKHM1	chr17:44490780-46490780		unindexed_publisher_nominal		False
+miga_tha	10295	BCKDK	chr16:30108341-32108341		unindexed_publisher_nominal		False
+miga_tha	10658	CELF1	chr11:46553240-48553240		unindexed_publisher_nominal		False
+miga_tha	10859	LILRB1	chr19:53617175-55617175		unindexed_publisher_nominal		False
+miga_tha	10990	LILRB5	chr19:53257304-55257304		unindexed_publisher_nominal		False
+miga_tha	23526	ARHGAP45	chr19:67175-2067175		unindexed_publisher_nominal		False
+miga_tha	50488	MINK1	chr17:3833340-5833340		unindexed_publisher_nominal		False
+miga_tha	51338	MS4A4A	chr11:59280666-61280666		unindexed_publisher_nominal		False
+miga_tha	51762	RAB8B	chr15:62189529-64189529		unindexed_publisher_nominal		False
+miga_tha	54209	TREM2	chr6:40163184-42163184		unindexed_publisher_nominal		False
+miga_tha	55262	TRAPPC14	chr7:99158679-101158679		unindexed_publisher_nominal		False
+miga_tha	57091	CASS4	chr20:55412112-57412112		unindexed_publisher_nominal		False
+miga_tha	57455	REXO1	chr19:848453-2848453		unindexed_publisher_nominal		False
+miga_tha	64231	MS4A6A	chr11:59183201-61183201		unindexed_publisher_nominal		False
+miga_tha	79001	VKORC1	chr16:30094955-32094955		unindexed_publisher_nominal		False
+miga_tha	79168	LILRA6	chr19:53242875-55242875		unindexed_publisher_nominal		False
+miga_tha	79690	GAL3ST4	chr7:99168750-101168750		unindexed_publisher_nominal		False
+miga_tha	79811	SLTM	chr15:57933653-59933653		unindexed_publisher_nominal		False
+miga_tha	79890	RIN3	chr14:91513781-93513781		unindexed_publisher_nominal		False
+miga_tha	81619	TSPAN14	chr10:79454282-81454282		unindexed_publisher_nominal		False
+miga_tha	83464	APH1B	chr15:62277550-64277550		unindexed_publisher_nominal		False
+miga_tha	83855	KLF16	chr19:863565-2863565		unindexed_publisher_nominal		False
+miga_tha	84148	KAT8	chr16:30117664-32117664		unindexed_publisher_nominal		False
+miga_tha	84959	UBASH3B	chr11:121655690-123655690		unindexed_publisher_nominal		False
+miga_tha	91304	TMEM259	chr19:21142-2021142		unindexed_publisher_nominal		False
+miga_tha	114971	PTPMT1	chr11:46565430-48565430		unindexed_publisher_nominal		False
+miga_tha	123041	SLC24A4	chr14:91322581-93322581		unindexed_publisher_nominal		False
+miga_tha	124446	TMEM219	chr16:28962030-30962030		unindexed_publisher_nominal		False
+miga_tha	124997	WDR81	chr17:716523-2716523		unindexed_publisher_nominal		False
+miga_tha	140885	SIRPA	chr20:894167-2894167		unindexed_publisher_nominal		False
+miga_tha	146547	PRSS36	chr16:30150094-32150094		unindexed_publisher_nominal		False
+miga_tha	148229	ATP8B3	chr19:812271-2812271		unindexed_publisher_nominal		False
+miga_tha	253980	KCTD13	chr16:28926224-30926224		unindexed_publisher_nominal		False
+miga_tha	283899	INO80E	chr16:28996210-30996210		unindexed_publisher_nominal		False
+miga_tha	284058	KANSL1	chr17:45225374-47225374		unindexed_publisher_nominal		False
+miga_tha	387694	SH2D4B	chr10:79537902-81537902		unindexed_publisher_nominal		False
+miga_tha	388325	SCIMP	chr17:4234788-6234788		unindexed_publisher_nominal		False
+miga_tha	389541	LAMTOR4	chr7:99148907-101148907		unindexed_publisher_nominal		False
+miga_tha	643680	MS4A4E	chr11:59243088-61243088		unindexed_publisher_nominal		False
+miga_tha	100130311	C17orf107	chr17:3899653-5899653		unindexed_publisher_nominal		False
+miga_svz	102	ADAM10	chr15:57749978-59749978		unindexed_publisher_nominal		False
+miga_svz	1145	CHRNE	chr17:3903074-5903074		unindexed_publisher_nominal		False
+miga_svz	1265	CNN2	chr19:26299-2026299		unindexed_publisher_nominal		False
+miga_svz	1378	CR1	chr1:206496128-208496128		unindexed_publisher_nominal		False
+miga_svz	1477	CSTF1	chr20:55392371-57392371		unindexed_publisher_nominal		False
+miga_svz	1604	CD55	chr1:206321472-208321472		unindexed_publisher_nominal		False
+miga_svz	2207	FCER1G	chr1:160215297-162215297		unindexed_publisher_nominal		False
+miga_svz	2521	FUS	chr16:30180110-32180110		unindexed_publisher_nominal		False
+miga_svz	3425	IDUA	chr4:1-1986997		unindexed_publisher_nominal		False
+miga_svz	4607	MYBPC3	chr11:46352702-48352702		unindexed_publisher_nominal		False
+miga_svz	4720	NDUFS2	chr1:160199315-162199315		unindexed_publisher_nominal		False
+miga_svz	5336	PLCG2	chr16:80779325-82779325		unindexed_publisher_nominal		False
+miga_svz	5345	SERPINF2	chr17:742836-2742836		unindexed_publisher_nominal		False
+miga_svz	5531	PPP4C	chr16:29076064-31076064		unindexed_publisher_nominal		False
+miga_svz	6653	SORL1	chr11:120452203-122452203		unindexed_publisher_nominal		False
+miga_svz	6688	SPI1	chr11:46378576-48378576		unindexed_publisher_nominal		False
+miga_svz	6810	STX4	chr16:30033582-32033582		unindexed_publisher_nominal		False
+miga_svz	6827	SUPT4H1	chr17:57352202-59352202		unindexed_publisher_nominal		False
+miga_svz	8301	PICALM	chr11:85069881-87069881		unindexed_publisher_nominal		False
+miga_svz	8448	DOC2A	chr16:29011080-31011080		unindexed_publisher_nominal		False
+miga_svz	9135	RABEP1	chr17:4282263-6282263		unindexed_publisher_nominal		False
+miga_svz	9191	DEDD	chr1:160132688-162132688		unindexed_publisher_nominal		False
+miga_svz	9552	SPAG7	chr17:3967837-5967837		unindexed_publisher_nominal		False
+miga_svz	9726	ZNF646	chr16:30074422-32074422		unindexed_publisher_nominal		False
+miga_svz	9842	PLEKHM1	chr17:44490780-46490780		unindexed_publisher_nominal		False
+miga_svz	10295	BCKDK	chr16:30108341-32108341		unindexed_publisher_nominal		False
+miga_svz	10658	CELF1	chr11:46553240-48553240		unindexed_publisher_nominal		False
+miga_svz	10859	LILRB1	chr19:53617175-55617175		unindexed_publisher_nominal		False
+miga_svz	10990	LILRB5	chr19:53257304-55257304		unindexed_publisher_nominal		False
+miga_svz	23526	ARHGAP45	chr19:67175-2067175		unindexed_publisher_nominal		False
+miga_svz	50488	MINK1	chr17:3833340-5833340		unindexed_publisher_nominal		False
+miga_svz	51338	MS4A4A	chr11:59280666-61280666		unindexed_publisher_nominal		False
+miga_svz	51762	RAB8B	chr15:62189529-64189529		unindexed_publisher_nominal		False
+miga_svz	54209	TREM2	chr6:40163184-42163184		unindexed_publisher_nominal		False
+miga_svz	55262	TRAPPC14	chr7:99158679-101158679		unindexed_publisher_nominal		False
+miga_svz	57091	CASS4	chr20:55412112-57412112		unindexed_publisher_nominal		False
+miga_svz	57455	REXO1	chr19:848453-2848453		unindexed_publisher_nominal		False
+miga_svz	64231	MS4A6A	chr11:59183201-61183201		unindexed_publisher_nominal		False
+miga_svz	79001	VKORC1	chr16:30094955-32094955		unindexed_publisher_nominal		False
+miga_svz	79168	LILRA6	chr19:53242875-55242875		unindexed_publisher_nominal		False
+miga_svz	79690	GAL3ST4	chr7:99168750-101168750		unindexed_publisher_nominal		False
+miga_svz	79811	SLTM	chr15:57933653-59933653		unindexed_publisher_nominal		False
+miga_svz	79890	RIN3	chr14:91513781-93513781		unindexed_publisher_nominal		False
+miga_svz	81619	TSPAN14	chr10:79454282-81454282		unindexed_publisher_nominal		False
+miga_svz	83464	APH1B	chr15:62277550-64277550		unindexed_publisher_nominal		False
+miga_svz	83855	KLF16	chr19:863565-2863565		unindexed_publisher_nominal		False
+miga_svz	84148	KAT8	chr16:30117664-32117664		unindexed_publisher_nominal		False
+miga_svz	84959	UBASH3B	chr11:121655690-123655690		unindexed_publisher_nominal		False
+miga_svz	91304	TMEM259	chr19:21142-2021142		unindexed_publisher_nominal		False
+miga_svz	114971	PTPMT1	chr11:46565430-48565430		unindexed_publisher_nominal		False
+miga_svz	123041	SLC24A4	chr14:91322581-93322581		unindexed_publisher_nominal		False
+miga_svz	124446	TMEM219	chr16:28962030-30962030		unindexed_publisher_nominal		False
+miga_svz	124997	WDR81	chr17:716523-2716523		unindexed_publisher_nominal		False
+miga_svz	140885	SIRPA	chr20:894167-2894167		unindexed_publisher_nominal		False
+miga_svz	146547	PRSS36	chr16:30150094-32150094		unindexed_publisher_nominal		False
+miga_svz	148229	ATP8B3	chr19:812271-2812271		unindexed_publisher_nominal		False
+miga_svz	253980	KCTD13	chr16:28926224-30926224		unindexed_publisher_nominal		False
+miga_svz	283899	INO80E	chr16:28996210-30996210		unindexed_publisher_nominal		False
+miga_svz	284058	KANSL1	chr17:45225374-47225374		unindexed_publisher_nominal		False
+miga_svz	387694	SH2D4B	chr10:79537902-81537902		unindexed_publisher_nominal		False
+miga_svz	388325	SCIMP	chr17:4234788-6234788		unindexed_publisher_nominal		False
+miga_svz	389541	LAMTOR4	chr7:99148907-101148907		unindexed_publisher_nominal		False
+miga_svz	643680	MS4A4E	chr11:59243088-61243088		unindexed_publisher_nominal		False
+miga_svz	100130311	C17orf107	chr17:3899653-5899653		unindexed_publisher_nominal		False
+ukb_ppp	102	ADAM10	chr15:57749978-59749978		no_assay_meets_metadata_mapping		False
+ukb_ppp	1145	CHRNE	chr17:3903074-5903074		no_assay_meets_metadata_mapping		False
+ukb_ppp	1265	CNN2	chr19:26299-2026299		no_assay_meets_metadata_mapping		False
+ukb_ppp	1378	CR1	chr1:206496128-208496128	OID30697	controlled_access_no_regional_payload		False
+ukb_ppp	1477	CSTF1	chr20:55392371-57392371		no_assay_meets_metadata_mapping		False
+ukb_ppp	1604	CD55	chr1:206321472-208321472	OID20377	controlled_access_no_regional_payload		False
+ukb_ppp	2207	FCER1G	chr1:160215297-162215297		no_assay_meets_metadata_mapping		False
+ukb_ppp	2521	FUS	chr16:30180110-32180110	OID21256	controlled_access_no_regional_payload		False
+ukb_ppp	3425	IDUA	chr4:1-1986997	OID21468	controlled_access_no_regional_payload		False
+ukb_ppp	4607	MYBPC3	chr11:46352702-48352702		no_assay_meets_metadata_mapping		False
+ukb_ppp	4720	NDUFS2	chr1:160199315-162199315		no_assay_meets_metadata_mapping		False
+ukb_ppp	5336	PLCG2	chr16:80779325-82779325		no_assay_meets_metadata_mapping		False
+ukb_ppp	5345	SERPINF2	chr17:742836-2742836	OID30779	controlled_access_no_regional_payload		False
+ukb_ppp	5531	PPP4C	chr16:29076064-31076064		no_assay_meets_metadata_mapping		False
+ukb_ppp	6653	SORL1	chr11:120452203-122452203		no_assay_meets_metadata_mapping		False
+ukb_ppp	6688	SPI1	chr11:46378576-48378576		no_assay_meets_metadata_mapping		False
+ukb_ppp	6810	STX4	chr16:30033582-32033582	OID21326	controlled_access_no_regional_payload		False
+ukb_ppp	6827	SUPT4H1	chr17:57352202-59352202		no_assay_meets_metadata_mapping		False
+ukb_ppp	8301	PICALM	chr11:85069881-87069881		no_assay_meets_metadata_mapping		False
+ukb_ppp	8448	DOC2A	chr16:29011080-31011080		no_assay_meets_metadata_mapping		False
+ukb_ppp	9135	RABEP1	chr17:4282263-6282263	OID30647	controlled_access_no_regional_payload		False
+ukb_ppp	9191	DEDD	chr1:160132688-162132688		no_assay_meets_metadata_mapping		False
+ukb_ppp	9552	SPAG7	chr17:3967837-5967837		no_assay_meets_metadata_mapping		False
+ukb_ppp	9726	ZNF646	chr16:30074422-32074422		no_assay_meets_metadata_mapping		False
+ukb_ppp	9842	PLEKHM1	chr17:44490780-46490780		no_assay_meets_metadata_mapping		False
+ukb_ppp	10295	BCKDK	chr16:30108341-32108341		no_assay_meets_metadata_mapping		False
+ukb_ppp	10658	CELF1	chr11:46553240-48553240		no_assay_meets_metadata_mapping		False
+ukb_ppp	10859	LILRB1	chr19:53617175-55617175	OID20323	controlled_access_no_regional_payload		False
+ukb_ppp	10990	LILRB5	chr19:53257304-55257304	OID20324	controlled_access_no_regional_payload		False
+ukb_ppp	23526	ARHGAP45	chr19:67175-2067175	OID30653	controlled_access_no_regional_payload		False
+ukb_ppp	50488	MINK1	chr17:3833340-5833340	OID31156	controlled_access_no_regional_payload		False
+ukb_ppp	51338	MS4A4A	chr11:59280666-61280666		no_assay_meets_metadata_mapping		False
+ukb_ppp	51762	RAB8B	chr15:62189529-64189529		no_assay_meets_metadata_mapping		False
+ukb_ppp	54209	TREM2	chr6:40163184-42163184	OID20731	controlled_access_no_regional_payload		False
+ukb_ppp	55262	TRAPPC14	chr7:99158679-101158679		no_assay_meets_metadata_mapping		False
+ukb_ppp	57091	CASS4	chr20:55412112-57412112		no_assay_meets_metadata_mapping		False
+ukb_ppp	57455	REXO1	chr19:848453-2848453		no_assay_meets_metadata_mapping		False
+ukb_ppp	64231	MS4A6A	chr11:59183201-61183201		no_assay_meets_metadata_mapping		False
+ukb_ppp	79001	VKORC1	chr16:30094955-32094955		no_assay_meets_metadata_mapping		False
+ukb_ppp	79168	LILRA6	chr19:53242875-55242875	OID30346	controlled_access_no_regional_payload		False
+ukb_ppp	79690	GAL3ST4	chr7:99168750-101168750		no_assay_meets_metadata_mapping		False
+ukb_ppp	79811	SLTM	chr15:57933653-59933653		no_assay_meets_metadata_mapping		False
+ukb_ppp	79890	RIN3	chr14:91513781-93513781		no_assay_meets_metadata_mapping		False
+ukb_ppp	81619	TSPAN14	chr10:79454282-81454282		no_assay_meets_metadata_mapping		False
+ukb_ppp	83464	APH1B	chr15:62277550-64277550		no_assay_meets_metadata_mapping		False
+ukb_ppp	83855	KLF16	chr19:863565-2863565		no_assay_meets_metadata_mapping		False
+ukb_ppp	84148	KAT8	chr16:30117664-32117664		no_assay_meets_metadata_mapping		False
+ukb_ppp	84959	UBASH3B	chr11:121655690-123655690		no_assay_meets_metadata_mapping		False
+ukb_ppp	91304	TMEM259	chr19:21142-2021142		no_assay_meets_metadata_mapping		False
+ukb_ppp	114971	PTPMT1	chr11:46565430-48565430		no_assay_meets_metadata_mapping		False
+ukb_ppp	123041	SLC24A4	chr14:91322581-93322581		no_assay_meets_metadata_mapping		False
+ukb_ppp	124446	TMEM219	chr16:28962030-30962030		no_assay_meets_metadata_mapping		False
+ukb_ppp	124997	WDR81	chr17:716523-2716523		no_assay_meets_metadata_mapping		False
+ukb_ppp	140885	SIRPA	chr20:894167-2894167	OID20304	controlled_access_no_regional_payload		False
+ukb_ppp	146547	PRSS36	chr16:30150094-32150094		no_assay_meets_metadata_mapping		False
+ukb_ppp	148229	ATP8B3	chr19:812271-2812271		no_assay_meets_metadata_mapping		False
+ukb_ppp	253980	KCTD13	chr16:28926224-30926224		no_assay_meets_metadata_mapping		False
+ukb_ppp	283899	INO80E	chr16:28996210-30996210		no_assay_meets_metadata_mapping		False
+ukb_ppp	284058	KANSL1	chr17:45225374-47225374		no_assay_meets_metadata_mapping		False
+ukb_ppp	387694	SH2D4B	chr10:79537902-81537902		no_assay_meets_metadata_mapping		False
+ukb_ppp	388325	SCIMP	chr17:4234788-6234788		no_assay_meets_metadata_mapping		False
+ukb_ppp	389541	LAMTOR4	chr7:99148907-101148907		no_assay_meets_metadata_mapping		False
+ukb_ppp	643680	MS4A4E	chr11:59243088-61243088		no_assay_meets_metadata_mapping		False
+ukb_ppp	100130311	C17orf107	chr17:3899653-5899653		no_assay_meets_metadata_mapping		False
+decode	102	ADAM10	chr15:57749978-59749978	8405_108	token_and_region_endpoint_required		False
+decode	1145	CHRNE	chr17:3903074-5903074		no_assay_meets_metadata_mapping		False
+decode	1265	CNN2	chr19:26299-2026299	18877_15	token_and_region_endpoint_required		False
+decode	1378	CR1	chr1:206496128-208496128	19556_12	token_and_region_endpoint_required		False
+decode	1477	CSTF1	chr20:55392371-57392371		no_assay_meets_metadata_mapping		False
+decode	1604	CD55	chr1:206321472-208321472	5069_9	token_and_region_endpoint_required		False
+decode	2207	FCER1G	chr1:160215297-162215297		no_assay_meets_metadata_mapping		False
+decode	2521	FUS	chr16:30180110-32180110		no_assay_meets_metadata_mapping		False
+decode	3425	IDUA	chr4:1-1986997	3169_70	token_and_region_endpoint_required		False
+decode	4607	MYBPC3	chr11:46352702-48352702		no_assay_meets_metadata_mapping		False
+decode	4720	NDUFS2	chr1:160199315-162199315		no_assay_meets_metadata_mapping		False
+decode	5336	PLCG2	chr16:80779325-82779325	10070_22	token_and_region_endpoint_required		False
+decode	5345	SERPINF2	chr17:742836-2742836		no_assay_meets_metadata_mapping		False
+decode	5531	PPP4C	chr16:29076064-31076064		no_assay_meets_metadata_mapping		False
+decode	6653	SORL1	chr11:120452203-122452203		no_assay_meets_metadata_mapping		False
+decode	6688	SPI1	chr11:46378576-48378576		no_assay_meets_metadata_mapping		False
+decode	6810	STX4	chr16:30033582-32033582	10668_5	token_and_region_endpoint_required		False
+decode	6827	SUPT4H1	chr17:57352202-59352202		no_assay_meets_metadata_mapping		False
+decode	8301	PICALM	chr11:85069881-87069881		no_assay_meets_metadata_mapping		False
+decode	8448	DOC2A	chr16:29011080-31011080		no_assay_meets_metadata_mapping		False
+decode	9135	RABEP1	chr17:4282263-6282263		no_assay_meets_metadata_mapping		False
+decode	9191	DEDD	chr1:160132688-162132688		no_assay_meets_metadata_mapping		False
+decode	9552	SPAG7	chr17:3967837-5967837		no_assay_meets_metadata_mapping		False
+decode	9726	ZNF646	chr16:30074422-32074422		no_assay_meets_metadata_mapping		False
+decode	9842	PLEKHM1	chr17:44490780-46490780		no_assay_meets_metadata_mapping		False
+decode	10295	BCKDK	chr16:30108341-32108341		no_assay_meets_metadata_mapping		False
+decode	10658	CELF1	chr11:46553240-48553240		no_assay_meets_metadata_mapping		False
+decode	10859	LILRB1	chr19:53617175-55617175	5090_49	token_and_region_endpoint_required		False
+decode	10990	LILRB5	chr19:53257304-55257304	7015_8	token_and_region_endpoint_required		False
+decode	23526	ARHGAP45	chr19:67175-2067175	13544_9	token_and_region_endpoint_required		False
+decode	50488	MINK1	chr17:3833340-5833340		no_assay_meets_metadata_mapping		False
+decode	51338	MS4A4A	chr11:59280666-61280666		no_assay_meets_metadata_mapping		False
+decode	51762	RAB8B	chr15:62189529-64189529		no_assay_meets_metadata_mapping		False
+decode	54209	TREM2	chr6:40163184-42163184	16300_4	token_and_region_endpoint_required		False
+decode	55262	TRAPPC14	chr7:99158679-101158679		no_assay_meets_metadata_mapping		False
+decode	57091	CASS4	chr20:55412112-57412112	12855_16	token_and_region_endpoint_required		False
+decode	57455	REXO1	chr19:848453-2848453		no_assay_meets_metadata_mapping		False
+decode	64231	MS4A6A	chr11:59183201-61183201		no_assay_meets_metadata_mapping		False
+decode	79001	VKORC1	chr16:30094955-32094955		no_assay_meets_metadata_mapping		False
+decode	79168	LILRA6	chr19:53242875-55242875		no_assay_meets_metadata_mapping		False
+decode	79690	GAL3ST4	chr7:99168750-101168750		no_assay_meets_metadata_mapping		False
+decode	79811	SLTM	chr15:57933653-59933653	8320_5	token_and_region_endpoint_required		False
+decode	79890	RIN3	chr14:91513781-93513781		no_assay_meets_metadata_mapping		False
+decode	81619	TSPAN14	chr10:79454282-81454282		no_assay_meets_metadata_mapping		False
+decode	83464	APH1B	chr15:62277550-64277550		no_assay_meets_metadata_mapping		False
+decode	83855	KLF16	chr19:863565-2863565		no_assay_meets_metadata_mapping		False
+decode	84148	KAT8	chr16:30117664-32117664		no_assay_meets_metadata_mapping		False
+decode	84959	UBASH3B	chr11:121655690-123655690	12558_3	token_and_region_endpoint_required		False
+decode	91304	TMEM259	chr19:21142-2021142		no_assay_meets_metadata_mapping		False
+decode	114971	PTPMT1	chr11:46565430-48565430		no_assay_meets_metadata_mapping		False
+decode	123041	SLC24A4	chr14:91322581-93322581		no_assay_meets_metadata_mapping		False
+decode	124446	TMEM219	chr16:28962030-30962030		no_assay_meets_metadata_mapping		False
+decode	124997	WDR81	chr17:716523-2716523		no_assay_meets_metadata_mapping		False
+decode	140885	SIRPA	chr20:894167-2894167	5430_66	token_and_region_endpoint_required		False
+decode	146547	PRSS36	chr16:30150094-32150094		no_assay_meets_metadata_mapping		False
+decode	148229	ATP8B3	chr19:812271-2812271		no_assay_meets_metadata_mapping		False
+decode	253980	KCTD13	chr16:28926224-30926224		no_assay_meets_metadata_mapping		False
+decode	283899	INO80E	chr16:28996210-30996210		no_assay_meets_metadata_mapping		False
+decode	284058	KANSL1	chr17:45225374-47225374		no_assay_meets_metadata_mapping		False
+decode	387694	SH2D4B	chr10:79537902-81537902		no_assay_meets_metadata_mapping		False
+decode	388325	SCIMP	chr17:4234788-6234788	10510_62	token_and_region_endpoint_required		False
+decode	389541	LAMTOR4	chr7:99148907-101148907		no_assay_meets_metadata_mapping		False
+decode	643680	MS4A4E	chr11:59243088-61243088		no_assay_meets_metadata_mapping		False
+decode	100130311	C17orf107	chr17:3899653-5899653		no_assay_meets_metadata_mapping		False

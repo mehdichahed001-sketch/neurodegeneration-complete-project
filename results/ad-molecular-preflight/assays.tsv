@@ -1,0 +1,130 @@
+source	entrez	symbol	assay_id	reviewed_uniprot	assay_role	object_id	object_version	filename
+ukb_ppp	102	ADAM10			no_eligible_assay_from_metadata			
+ukb_ppp	1145	CHRNE			no_eligible_assay_from_metadata			
+ukb_ppp	1265	CNN2			no_eligible_assay_from_metadata			
+ukb_ppp	1378	CR1	OID30697	P17927	primary	syn52363649	1	CR1_P17927_OID30697_v1_Inflammation_II.tar
+ukb_ppp	1477	CSTF1			no_eligible_assay_from_metadata			
+ukb_ppp	1604	CD55	OID20377	P08174	primary	syn51470988	1	CD55_P08174_OID20377_v1_Cardiometabolic.tar
+ukb_ppp	2207	FCER1G			no_eligible_assay_from_metadata			
+ukb_ppp	2521	FUS	OID21256	P35637	primary	syn51468622	1	FUS_P35637_OID21256_v1_Oncology.tar
+ukb_ppp	3425	IDUA	OID21468	P35475	primary	syn51470923	1	IDUA_P35475_OID21468_v1_Oncology.tar
+ukb_ppp	4607	MYBPC3			no_eligible_assay_from_metadata			
+ukb_ppp	4720	NDUFS2			no_eligible_assay_from_metadata			
+ukb_ppp	5336	PLCG2			no_eligible_assay_from_metadata			
+ukb_ppp	5345	SERPINF2	OID30779	P08697	primary	syn52362020	1	SERPINF2_P08697_OID30779_v1_Inflammation_II.tar
+ukb_ppp	5531	PPP4C			no_eligible_assay_from_metadata			
+ukb_ppp	6653	SORL1			no_eligible_assay_from_metadata			
+ukb_ppp	6688	SPI1			no_eligible_assay_from_metadata			
+ukb_ppp	6810	STX4	OID21326	Q12846	primary	syn51470474	1	STX4_Q12846_OID21326_v1_Oncology.tar
+ukb_ppp	6827	SUPT4H1			no_eligible_assay_from_metadata			
+ukb_ppp	8301	PICALM			no_eligible_assay_from_metadata			
+ukb_ppp	8448	DOC2A			no_eligible_assay_from_metadata			
+ukb_ppp	9135	RABEP1	OID30647	Q15276	primary	syn52362981	1	RABEP1_Q15276_OID30647_v1_Inflammation_II.tar
+ukb_ppp	9191	DEDD			no_eligible_assay_from_metadata			
+ukb_ppp	9552	SPAG7			no_eligible_assay_from_metadata			
+ukb_ppp	9726	ZNF646			no_eligible_assay_from_metadata			
+ukb_ppp	9842	PLEKHM1			no_eligible_assay_from_metadata			
+ukb_ppp	10295	BCKDK			no_eligible_assay_from_metadata			
+ukb_ppp	10658	CELF1			no_eligible_assay_from_metadata			
+ukb_ppp	10859	LILRB1	OID20323	Q8NHL6	primary	syn51469086	1	LILRB1_Q8NHL6_OID20323_v1_Cardiometabolic.tar
+ukb_ppp	10990	LILRB5	OID20324	O75023	primary	syn51469508	1	LILRB5_O75023_OID20324_v1_Cardiometabolic.tar
+ukb_ppp	23526	ARHGAP45	OID30653	Q92619	primary	syn52363652	1	ARHGAP45_Q92619_OID30653_v1_Inflammation_II.tar
+ukb_ppp	50488	MINK1	OID31156	Q8N4C8	primary	syn52363016	1	MINK1_Q8N4C8_OID31156_v1_Neurology_II.tar
+ukb_ppp	51338	MS4A4A			no_eligible_assay_from_metadata			
+ukb_ppp	51762	RAB8B			no_eligible_assay_from_metadata			
+ukb_ppp	54209	TREM2	OID20731	Q9NZC2	primary	syn51468784	1	TREM2_Q9NZC2_OID20731_v1_Inflammation.tar
+ukb_ppp	55262	TRAPPC14			no_eligible_assay_from_metadata			
+ukb_ppp	57091	CASS4			no_eligible_assay_from_metadata			
+ukb_ppp	57455	REXO1			no_eligible_assay_from_metadata			
+ukb_ppp	64231	MS4A6A			no_eligible_assay_from_metadata			
+ukb_ppp	79001	VKORC1			no_eligible_assay_from_metadata			
+ukb_ppp	79168	LILRA6	OID30346	Q6PI73	primary	syn52363586	1	LILRA6_Q6PI73_OID30346_v1_Cardiometabolic_II.tar
+ukb_ppp	79690	GAL3ST4			no_eligible_assay_from_metadata			
+ukb_ppp	79811	SLTM			no_eligible_assay_from_metadata			
+ukb_ppp	79890	RIN3			no_eligible_assay_from_metadata			
+ukb_ppp	81619	TSPAN14			no_eligible_assay_from_metadata			
+ukb_ppp	83464	APH1B			no_eligible_assay_from_metadata			
+ukb_ppp	83855	KLF16			no_eligible_assay_from_metadata			
+ukb_ppp	84148	KAT8			no_eligible_assay_from_metadata			
+ukb_ppp	84959	UBASH3B			no_eligible_assay_from_metadata			
+ukb_ppp	91304	TMEM259			no_eligible_assay_from_metadata			
+ukb_ppp	114971	PTPMT1			no_eligible_assay_from_metadata			
+ukb_ppp	123041	SLC24A4			no_eligible_assay_from_metadata			
+ukb_ppp	124446	TMEM219			no_eligible_assay_from_metadata			
+ukb_ppp	124997	WDR81			no_eligible_assay_from_metadata			
+ukb_ppp	140885	SIRPA	OID20304	P78324	primary	syn51469925	1	SIRPA_P78324_OID20304_v1_Cardiometabolic.tar
+ukb_ppp	146547	PRSS36			no_eligible_assay_from_metadata			
+ukb_ppp	148229	ATP8B3			no_eligible_assay_from_metadata			
+ukb_ppp	253980	KCTD13			no_eligible_assay_from_metadata			
+ukb_ppp	283899	INO80E			no_eligible_assay_from_metadata			
+ukb_ppp	284058	KANSL1			no_eligible_assay_from_metadata			
+ukb_ppp	387694	SH2D4B			no_eligible_assay_from_metadata			
+ukb_ppp	388325	SCIMP			no_eligible_assay_from_metadata			
+ukb_ppp	389541	LAMTOR4			no_eligible_assay_from_metadata			
+ukb_ppp	643680	MS4A4E			no_eligible_assay_from_metadata			
+ukb_ppp	100130311	C17orf107			no_eligible_assay_from_metadata			
+decode	102	ADAM10	8405_108	O14672	primary			
+decode	102	ADAM10	8654_13	O14672	sensitivity			
+decode	1145	CHRNE			no_eligible_assay_from_metadata			
+decode	1265	CNN2	18877_15	Q99439	primary			
+decode	1378	CR1	19556_12	P17927	primary			
+decode	1477	CSTF1			no_eligible_assay_from_metadata			
+decode	1604	CD55	5069_9	P08174	primary			
+decode	2207	FCER1G			no_eligible_assay_from_metadata			
+decode	2521	FUS			no_eligible_assay_from_metadata			
+decode	3425	IDUA	3169_70	P35475	primary			
+decode	4607	MYBPC3			no_eligible_assay_from_metadata			
+decode	4720	NDUFS2			no_eligible_assay_from_metadata			
+decode	5336	PLCG2	10070_22	P16885	primary			
+decode	5345	SERPINF2			no_eligible_assay_from_metadata			
+decode	5531	PPP4C			no_eligible_assay_from_metadata			
+decode	6653	SORL1			no_eligible_assay_from_metadata			
+decode	6688	SPI1			no_eligible_assay_from_metadata			
+decode	6810	STX4	10668_5	Q12846	primary			
+decode	6827	SUPT4H1			no_eligible_assay_from_metadata			
+decode	8301	PICALM			no_eligible_assay_from_metadata			
+decode	8448	DOC2A			no_eligible_assay_from_metadata			
+decode	9135	RABEP1			no_eligible_assay_from_metadata			
+decode	9191	DEDD			no_eligible_assay_from_metadata			
+decode	9552	SPAG7			no_eligible_assay_from_metadata			
+decode	9726	ZNF646			no_eligible_assay_from_metadata			
+decode	9842	PLEKHM1			no_eligible_assay_from_metadata			
+decode	10295	BCKDK			no_eligible_assay_from_metadata			
+decode	10658	CELF1			no_eligible_assay_from_metadata			
+decode	10859	LILRB1	5090_49	Q8NHL6	primary			
+decode	10990	LILRB5	7015_8	O75023	primary			
+decode	23526	ARHGAP45	13544_9	Q92619	primary			
+decode	50488	MINK1			no_eligible_assay_from_metadata			
+decode	51338	MS4A4A			no_eligible_assay_from_metadata			
+decode	51762	RAB8B			no_eligible_assay_from_metadata			
+decode	54209	TREM2	16300_4	Q9NZC2	primary			
+decode	55262	TRAPPC14			no_eligible_assay_from_metadata			
+decode	57091	CASS4	12855_16	Q9NQ75	primary			
+decode	57455	REXO1			no_eligible_assay_from_metadata			
+decode	64231	MS4A6A			no_eligible_assay_from_metadata			
+decode	79001	VKORC1			no_eligible_assay_from_metadata			
+decode	79168	LILRA6			no_eligible_assay_from_metadata			
+decode	79690	GAL3ST4			no_eligible_assay_from_metadata			
+decode	79811	SLTM	8320_5	Q9NWH9	primary			
+decode	79890	RIN3			no_eligible_assay_from_metadata			
+decode	81619	TSPAN14			no_eligible_assay_from_metadata			
+decode	83464	APH1B			no_eligible_assay_from_metadata			
+decode	83855	KLF16			no_eligible_assay_from_metadata			
+decode	84148	KAT8			no_eligible_assay_from_metadata			
+decode	84959	UBASH3B	12558_3	Q8TF42	primary			
+decode	91304	TMEM259			no_eligible_assay_from_metadata			
+decode	114971	PTPMT1			no_eligible_assay_from_metadata			
+decode	123041	SLC24A4			no_eligible_assay_from_metadata			
+decode	124446	TMEM219			no_eligible_assay_from_metadata			
+decode	124997	WDR81			no_eligible_assay_from_metadata			
+decode	140885	SIRPA	5430_66	P78324	primary			
+decode	146547	PRSS36			no_eligible_assay_from_metadata			
+decode	148229	ATP8B3			no_eligible_assay_from_metadata			
+decode	253980	KCTD13			no_eligible_assay_from_metadata			
+decode	283899	INO80E			no_eligible_assay_from_metadata			
+decode	284058	KANSL1			no_eligible_assay_from_metadata			
+decode	387694	SH2D4B			no_eligible_assay_from_metadata			
+decode	388325	SCIMP	10510_62	Q6UWF3	primary			
+decode	389541	LAMTOR4			no_eligible_assay_from_metadata			
+decode	643680	MS4A4E			no_eligible_assay_from_metadata			
+decode	100130311	C17orf107			no_eligible_assay_from_metadata			

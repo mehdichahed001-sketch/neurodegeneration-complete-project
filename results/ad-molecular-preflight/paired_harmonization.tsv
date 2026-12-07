@@ -1,0 +1,2 @@
+source	entrez	symbol	ad_eligible	qtl_eligible	shared_keys	frequency_dropped	shared_freq_and_ld	shared_fraction_smaller_axis	coverage_count_pass	ad_n_outside_5pct	qtl_n_outside_5pct	production_ready
+alasoo	102	ADAM10	5037	3047	2865	0	2833	0.9297669839186085	True	1	0	False
