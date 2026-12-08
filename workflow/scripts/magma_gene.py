@@ -11,12 +11,15 @@ import numpy as np
 import pandas as pd
 
 from seismic_ts2.io import write_json
+from seismic_ts2.stats_cube import task_seed
 
 inputs, outputs = snakemake.input, snakemake.output
-qc = {"trait": snakemake.wildcards.trait, "status": "blocked"}
+trait = snakemake.wildcards.trait
+seed = 1 + task_seed(snakemake.params.project_seed, f"magma_gene:{trait}") % (2**31 - 1)
+qc = {"trait": trait, "status": "blocked", "magma_seed": seed}
 try:
     prep = json.loads(Path(inputs.preparation).read_text())
-    if prep["status"] != "input_qc_passed" or prep["trait"] != snakemake.wildcards.trait:
+    if prep["status"] != "input_qc_passed" or prep["trait"] != trait:
         raise ValueError("Approved trait input QC has not passed")
     for path, method, expected in ((inputs.binary, "md5", "cd606493fbdce8c6c9e7374725b7d72d"),
                                    (inputs.pval, "sha256", prep["sha256"])):
@@ -28,7 +31,8 @@ try:
     with TemporaryDirectory(prefix="magma-gene-", dir=output_dir) as directory:
         prefix = Path(directory, "trait")
         result = subprocess.run([inputs.binary, "--bfile", reference, "--pval", inputs.pval,
-                                 "use=SNP,P", "ncol=N", "--gene-annot", inputs.annotation, "--out", str(prefix)],
+                                 "use=SNP,P", "ncol=N", "--gene-annot", inputs.annotation,
+                                 "--out", str(prefix), "--seed", str(seed)],
                                 stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
         console_log = Path(snakemake.log[0]).with_suffix(".out")
         console_log.parent.mkdir(parents=True, exist_ok=True)

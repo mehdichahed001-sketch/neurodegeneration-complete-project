@@ -16,6 +16,10 @@ __pycache__/
 .pytest_cache/
 
 # Keep the compressed release table in Git and generate the full TSV locally.
-results/associations.tsv
-!results/associations.tsv.gz
-results/gp/*.log
+results/core/associations.tsv
+!results/core/associations.tsv.gz
+!results/extensions/additional-gwas/associations.tsv.gz
+results/core/gp/*.log
+
+.replay-work/
+.replay/

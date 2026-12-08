@@ -1,0 +1,39 @@
+Scientific tables, denominators, tissue statistics and 3,942 cube entries matched.
+report.pdf matched text and pixels on 4 pages.
+F1_rulegraph.pdf matched text and pixels on 1 pages.
+research-software-v1.0.0.zip: OK
+integrated-review.zip: OK
+integrated-reproducibility.zip: OK
+research-software-v1.0.0-mit-source.zip: OK
+{
+  "additional_exact_files": 27,
+  "different_files": [],
+  "gene_property_raw_tables_exact_without_comments": 3,
+  "different_gene_property_raw_tables": []
+}
+
+resolved-seeds.json: OK
+{
+  "passed": true,
+  "commit": "ab34ac32a40e5a4261c20794e6a7876408299720",
+  "independent_magma_repeats_exact": 3,
+  "workflow_jobs": 147,
+  "verified_manifest_files": 37,
+  "association_equivalence": {
+    "association_rows": 16098,
+    "families": 103,
+    "identical_files": 36,
+    "rows_below_fdr_0_05": 878
+  },
+  "cube_manifest_entries": 3942,
+  "tissue_matrix_stats_exact": 28,
+  "specificity_variants_exact": 30,
+  "pdf_render_dpi": 96,
+  "pdf_pages_exact": {
+    "original_report": 4,
+    "rule_graph": 1
+  },
+  "wording_commit_subjects_checked": 14,
+  "elapsed": "1:05:09",
+  "peak_process_rss_kib": 7373492
+}

@@ -1,29 +1,55 @@
-**Gates.** G1 passed in all 71 tested cell types (maximum absolute difference 5.55e-16). G2 passed for type b pancreatic cell (T2D, FDR 0.0001198, rank 1) and hepatocyte (LDL, FDR 1.305e-05, rank 5).
+The sparse specificity implementation agreed with seismicGWAS across 71 tested cell types (maximum absolute difference 5.55e-16). Both prespecified controls passed: T2D pancreatic beta cell (rank 1, q = 0.00012) and LDL hepatocyte (rank 5, q = 1.3e-05). The leading LDL cell was the duodenal enterocyte. Intestinal synthesis of apolipoprotein B48 makes this ranking biologically plausible. [Human enterocyte study](https://pubmed.ncbi.nlm.nih.gov/1472017/)
 
-**Primary gene flow.** 61,806 features → 20,609 expression-eligible → 15,260 autosomal protein-coding → 15,095 mapped → 14,857 with all three scores. Of the 238 exclusions at the last step, 135 lack a reference gene location and 103 lack an eligible SNP window for at least one trait.
+**Predictions recorded before analysis and observed primary results**
 
-| Trait | Leading primary cell type | Slope | SE | One-sided p | BH FDR | R² | FDR < 0.05 |
-|:--|:--|--:|--:|--:|--:|--:|--:|
-| AD | intermediate monocyte | 6.950 | 0.805 | 3.42e-18 | 5.03e-16 | 0.0050 | 18/147 |
-| PD | hematopoietic stem cell | 1.675 | 0.620 | 0.00346 | 0.455 | 0.0005 | 0/147 |
-| ALS | erythroid progenitor cell | 1.335 | 0.406 | 0.0005 | 0.0735 | 0.0007 | 0/147 |
+| Trait | Prediction | Hits / tested | Leading cell type | Slope (SE) | One-sided p | BH q |
+|:---|:--------------------|:------|:--------------------------|------:|-----:|-----:|
+| AD | Myeloid enrichment | 18/147 | intermediate monocyte | 6.95 (0.81) | 3.42e-18 | 5.03e-16 |
+| PD | Weak or null enrichment | 0/147 | hematopoietic stem cell | 1.68 (0.62) | 0.00346 | 0.455 |
+| ALS | Likely null in TS2 | 0/147 | erythroid progenitor cell | 1.34 (0.41) | 0.0005 | 0.0735 |
 
-Descriptive Bonferroni gene counts were 177 for AD, 61 for PD, 38 for ALS.
+**All primary AD associations**, ranked by one-sided p. Cell and donor counts describe the tested TS2 group. R² is the fraction of variance in gene-level MAGMA scores explained by specificity.
 
-| Model or grouping | AD | PD | ALS |
-|:--|--:|--:|--:|
-| One-donor groups allowed | 19 | 0 | 1 |
-| Tissue × cell type | 117 | 2 | 17 |
-| Exclude testis | 18 | 0 | 0 |
-| 3′ droplets only | 15 | 0 | 0 |
-| Exclude ocular microglia | 17 | 0 | 0 |
-| Exclude APOE region | 19 | — | — |
-| Exclude MHC | 13 | 0 | 0 |
-| Adjusted OLS | 16 | 0 | 0 |
-| Spearman | 36 | 75 | 48 |
-| Circular shifts (diagnostic) | 15 | 0 | 0 |
-| MAGMA gene property, LD-aware | 20 | 0 | 0 |
+| Rank | Cell type | Cells | Donors | BH q | R² (%) |
+|---:|:----------------------------------|--------:|-----:|--------:|-----:|
+| 1 | intermediate monocyte | 5,212 | 17 | 5.03e-16 | 0.499 |
+| 2 | macrophage | 55,382 | 22 | 8.85e-16 | 0.482 |
+| 3 | monocyte | 23,125 | 22 | 2.45e-14 | 0.433 |
+| 4 | ocular microglial cell | 331 | 4 | 2.47e-14 | 0.429 |
+| 5 | classical monocyte | 16,868 | 17 | 7.76e-14 | 0.411 |
+| 6 | non-classical monocyte | 1,122 | 13 | 1.66e-12 | 0.368 |
+| 7 | colon macrophage | 291 | 4 | 1.67e-12 | 0.366 |
+| 8 | myeloid leukocyte | 704 | 8 | 4.99e-11 | 0.319 |
+| 9 | myeloid dendritic cell | 310 | 13 | 4.99e-11 | 0.318 |
+| 10 | hematopoietic precursor cell | 1,954 | 13 | 1.09e-07 | 0.216 |
+| 11 | mononuclear phagocyte | 5,061 | 3 | 4.07e-07 | 0.197 |
+| 12 | tissue-resident macrophage | 1,254 | 3 | 9.68e-05 | 0.125 |
+| 13 | neutrophil | 66,971 | 20 | 0.00146 | 0.090 |
+| 14 | Langerhans cell | 60 | 3 | 0.00256 | 0.082 |
+| 15 | B cell | 101,629 | 19 | 0.0161 | 0.058 |
+| 16 | regulatory T cell | 2,515 | 12 | 0.0161 | 0.057 |
+| 17 | natural killer cell | 12,838 | 19 | 0.0269 | 0.050 |
+| 18 | CD4-positive, alpha-beta thymocyte | 4,557 | 4 | 0.0296 | 0.049 |
 
-Cells in the sensitivity table count FDR < 0.05 within each listed family. Circular-shift FDR is descriptive.
+{{< pagebreak >}}
 
-16 of the 18 primary AD associations met FDR < 0.05 in all 24 donor omissions. TSP13 had no eligible droplets, so that omission repeated the primary analysis. The other two AD associations held in 23 of 24 omissions.
+### Which genes contribute to the AD slopes?
+
+A positive DFBETAS measures how much the fitted slope falls when one gene is removed, in standard-error units. The table ranks ten distinct genes by their largest positive DFBETAS in either of the two leading cell types. MAGMA z is shared across cells. The influence threshold is $2/\sqrt{N}$.
+
+| Gene | MAGMA z | Intermediate monocyte DFBETAS | Macrophage DFBETAS |
+|:---------|------:|------------------:|------------------:|
+| TREM2 | 7.18 | 0.112 | 0.349 |
+| LILRB5 | 5.16 | 0.073 | 0.324 |
+| MS4A4A | 7.73 | 0.215 | 0.290 |
+| CR1 | 8.11 | 0.252 | 0.286 |
+| LILRA6 | 5.55 | 0.230 | 0.158 |
+| MS4A6A | 7.19 | 0.222 | 0.213 |
+| SCIMP | 5.46 | 0.191 | 0.137 |
+| LILRA1 | 4.41 | 0.191 | 0.056 |
+| SLC24A4 | 7.31 | 0.183 | 0.091 |
+| MS4A4E | 6.87 | 0.157 | 0.164 |
+
+Several of these genes lie at established AD loci, including *CR1*, *TREM2*, the *MS4A* cluster and *SLC24A4*. A high influence value identifies a contributor to this regression. Correlated neighbours can share the same GWAS signal, so the table alone cannot resolve causal genes. [Bellenguez et al.](https://doi.org/10.1038/s41588-022-01024-z)
+
+![Primary TS2 expression specificity for the ten genes above, across the 18 AD-associated groups and three non-immune comparisons. The score measures concentration of expression across the primary atlas groups.](figures/F8_gene_specificity.png){width=72%}

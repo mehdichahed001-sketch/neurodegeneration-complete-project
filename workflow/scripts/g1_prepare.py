@@ -45,7 +45,8 @@ add_chunk(stats, logcounts[size_keep], codes)
 scores, keep, detected = specificity(*stats, qc["gene_min_cells"], qc["gene_min_mean_log"])
 
 for key, matrix in (("counts", counts), ("logcounts", logcounts)):
-    with gzip.open(outputs[key], "wb") as handle:
+    # Level 6 shortens serialization while retaining the same Matrix Market text.
+    with gzip.open(outputs[key], "wb", compresslevel=6) as handle:
         mmwrite(handle, matrix.T, precision=17)
 genes.to_series(index=None).to_csv(outputs.genes, header=False, index=False)
 obs.to_csv(outputs.cells, sep="\t", index=False)

@@ -1,0 +1,78 @@
+{
+  "trait": "AD_bellenguez2022",
+  "status": "gene_analysis_complete",
+  "magma_seed": 1819860813,
+  "snps": {
+    "eligible_common": 8533294,
+    "submitted": 7920834,
+    "magma_valid_reference": 7920834
+  },
+  "total_loss_fraction": 0.07177298707861232,
+  "genes": {
+    "with_valid_snps": 18201,
+    "scored": 18201,
+    "snp_gene_pairs": 5310425
+  },
+  "top_genes": [
+    {
+      "GENE": "5819",
+      "ZSTAT": 8.7209,
+      "P": 1.3804e-18,
+      "symbol": "PVRL2"
+    },
+    {
+      "GENE": "274",
+      "ZSTAT": 8.6727,
+      "P": 2.1107e-18,
+      "symbol": "BIN1"
+    },
+    {
+      "GENE": "1378",
+      "ZSTAT": 8.1073,
+      "P": 2.5886e-16,
+      "symbol": "CR1"
+    },
+    {
+      "GENE": "10347",
+      "ZSTAT": 7.9547,
+      "P": 8.9785e-16,
+      "symbol": "ABCA7"
+    },
+    {
+      "GENE": "23526",
+      "ZSTAT": 7.8996,
+      "P": 1.3986e-15,
+      "symbol": "HMHA1"
+    },
+    {
+      "GENE": "1209",
+      "ZSTAT": 7.7352,
+      "P": 5.1625e-15,
+      "symbol": "CLPTM1"
+    },
+    {
+      "GENE": "51338",
+      "ZSTAT": 7.7325,
+      "P": 5.2736e-15,
+      "symbol": "MS4A4A"
+    },
+    {
+      "GENE": "284353",
+      "ZSTAT": 7.7006,
+      "P": 6.7724e-15,
+      "symbol": "NKPD1"
+    },
+    {
+      "GENE": "2041",
+      "ZSTAT": 7.6776,
+      "P": 8.1046e-15,
+      "symbol": "EPHA1"
+    },
+    {
+      "GENE": "1636",
+      "ZSTAT": 7.6699,
+      "P": 8.6042e-15,
+      "symbol": "ACE"
+    }
+  ]
+}

@@ -1,8 +1,30 @@
 import gzip
 
+import numpy as np
+import pandas as pd
 import pytest
 
-from seismic_ts2.common_coverage import audit
+from seismic_ts2.common_coverage import audit, exact_matches, read_panel
+
+
+def test_exact_matches_distinguishes_missing_repeated_and_discordant_ids(tmp_path):
+    bim = tmp_path / "panel.bim"
+    bim.write_text("1 rs5 0 100 A C\n1 rs1 0 101 A G\n2 rs5 0 102 A G\n2 rs9 0 103 A T\n")
+    panel = read_panel(bim)
+    data = pd.DataFrame({"rsid": [0, 1, 3, 5, 9, 10, 1], "chrom": [1, 1, 1, 1, 1, 2, 1]})
+    repeated = np.array([False, False, False, False, False, False, True])
+    aligned, reasons = exact_matches(data, panel, repeated)
+    assert aligned.tolist() == [-1, 1, -1, -1, -1, -1, -1]
+    assert {name: np.flatnonzero(mask).tolist() for name, mask in reasons} == {
+        "missing_rsid": [0],
+        "repeated_release_rsid": [6],
+        "no_exact_reference_rsid": [0, 2, 5],
+        "repeated_reference_rsid": [3],
+        "chromosome_disagreement": [4],
+    }
+    aligned, reasons = exact_matches(data, panel[:0], repeated)
+    assert (aligned == -1).all()
+    assert dict(reasons)["no_exact_reference_rsid"].all()
 
 
 def test_common_denominator_precedes_reference_and_audits_duplicate_rows(tmp_path):

@@ -22,6 +22,11 @@ def chunk_ranges(size, chunk_cells):
 
 
 def library_sizes(handle, obs_groups, genes, config):
+    """Measure corrected library sizes and mitochondrial percentages by atlas row.
+
+    QC retains the original cell order. Cells from other assays have missing
+    totals and mitochondrial percentages, and cannot enter the second pass.
+    """
     matrix = count_matrix(handle, config["counts_layer"])
     droplet = obs_groups["assay"].isin(config["droplet_assays"]).to_numpy()
     mito = genes["symbol"].str.startswith("MT-").to_numpy(dtype=bool)
@@ -47,14 +52,21 @@ def library_sizes(handle, obs_groups, genes, config):
 
 
 def normalize(x, totals, target):
+    """Replace CSR counts in place with log2(1 + count × target / library size)."""
     if not np.all(np.isfinite(totals) & (totals > 0)) or not np.isfinite(target) or target <= 0:
         raise ValueError("Nonpositive or nonfinite normalization totals")
     x.data *= np.repeat(target / totals, np.diff(x.indptr))
-    np.log2(x.data + 1, out=x.data)
+    x.data += 1
+    np.log2(x.data, out=x.data)
     return x
 
 
 def add_chunk(destination, x, codes):
+    """Add cells × genes to group counts and float64 group × gene statistics.
+
+    The indicator maps each cell to one base group. NZ counts cells with
+    strictly positive expression for each gene.
+    """
     unique, local_codes = np.unique(codes, return_inverse=True)
     indicator = sparse.csr_matrix((np.ones(len(codes)), (local_codes, np.arange(len(codes)))),
                                   shape=(len(unique), len(codes)))
@@ -71,6 +83,7 @@ def new_stats(n_groups, n_genes):
 
 
 def tissue_stats(handle, obs_groups, config, cells, target, sample_rows):
+    """Aggregate eligible cells and copy sampled raw counts before normalization."""
     selected = cells.loc[cells["eligible"]]
     rows = selected["row"].to_numpy()
     if not np.array_equal(obs_groups.index.to_numpy()[rows], selected["cell_id"].to_numpy()):
@@ -79,12 +92,12 @@ def tissue_stats(handle, obs_groups, config, cells, target, sample_rows):
     matrix = count_matrix(handle, config["counts_layer"])
     stats = new_stats(len(groups), matrix.shape[1])
     totals = selected["total"].to_numpy()
+    sampled = np.isin(rows, sample_rows)
     sample_chunks = []
     for chunk in chunk_ranges(len(rows), config["chunk_cells"]):
         x = count_rows(matrix, rows[chunk])
-        selected_in_chunk = np.isin(rows[chunk], sample_rows)
-        if selected_in_chunk.any():
-            sample_chunks.append(x[selected_in_chunk])
+        if sampled[chunk].any():
+            sample_chunks.append(x[sampled[chunk]])
         add_chunk(stats, normalize(x, totals[chunk], target), codes[chunk])
     sample = sparse.vstack(sample_chunks, format="csr") if sample_chunks else sparse.csr_matrix((0, matrix.shape[1]))
     return groups.to_frame(index=False, name=GROUP_COLUMNS), stats, sample

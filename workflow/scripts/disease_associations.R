@@ -46,13 +46,13 @@ influence <- list(data.table(cell_type = character(), gene = character(), specif
                              zstat = numeric(), dfbetas = numeric(), is_influential = logical(),
                              descriptive_fallback = logical()))
 message("Fitted ", nrow(result), " groups with ", length(targets), " influence analyses")
-for (label in targets) {
-  inf <- seismicGWAS::find_inf_genes(label, mat[, label, drop = FALSE], z)
+for (target_cell in targets) {
+  inf <- seismicGWAS::find_inf_genes(target_cell, mat[, target_cell, drop = FALSE], z)
   stopifnot(setequal(inf$gene, s$entrez), all(is.finite(inf$dfbetas)))
-  inf[, `:=`(cell_type = label, descriptive_fallback = fallback)]
+  inf[, `:=`(cell_type = target_cell, descriptive_fallback = fallback)]
   influence[[length(influence) + 1L]] <- inf
   flagged <- inf[is_influential == TRUE, gene]
-  result[cell_type == label, `:=`(n_influential = length(flagged),
+  result[cell_type == target_cell, `:=`(n_influential = length(flagged),
                                   top_influential = paste(head(flagged, 5L), collapse = "|"))]
 
 }

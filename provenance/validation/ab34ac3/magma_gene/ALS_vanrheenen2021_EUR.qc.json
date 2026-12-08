@@ -1,0 +1,78 @@
+{
+  "trait": "ALS_vanrheenen2021_EUR",
+  "status": "gene_analysis_complete",
+  "magma_seed": 587634674,
+  "snps": {
+    "eligible_common": 7143348,
+    "submitted": 7075443,
+    "magma_valid_reference": 7075443
+  },
+  "total_loss_fraction": 0.00950604674446772,
+  "genes": {
+    "with_valid_snps": 18047,
+    "scored": 18047,
+    "snp_gene_pairs": 4708530
+  },
+  "top_genes": [
+    {
+      "GENE": "79817",
+      "ZSTAT": 8.5406,
+      "P": 6.6735e-18,
+      "symbol": "MOB3B"
+    },
+    {
+      "GENE": "23256",
+      "ZSTAT": 7.8212,
+      "P": 2.6171e-15,
+      "symbol": "SCFD1"
+    },
+    {
+      "GENE": "56832",
+      "ZSTAT": 7.1372,
+      "P": 4.7634e-13,
+      "symbol": "IFNK"
+    },
+    {
+      "GENE": "203228",
+      "ZSTAT": 6.4403,
+      "P": 5.9621e-11,
+      "symbol": "C9orf72"
+    },
+    {
+      "GENE": "55632",
+      "ZSTAT": 6.1094,
+      "P": 5e-10,
+      "symbol": "G2E3"
+    },
+    {
+      "GENE": "10318",
+      "ZSTAT": 5.9168,
+      "P": 1.6409e-09,
+      "symbol": "TNIP1"
+    },
+    {
+      "GENE": "7916",
+      "ZSTAT": 5.4027,
+      "P": 3.282e-08,
+      "symbol": "PRRC2A"
+    },
+    {
+      "GENE": "58496",
+      "ZSTAT": 5.3721,
+      "P": 3.8918e-08,
+      "symbol": "LY6G5B"
+    },
+    {
+      "GENE": "79631",
+      "ZSTAT": 5.3483,
+      "P": 4.4401e-08,
+      "symbol": "EFTUD1"
+    },
+    {
+      "GENE": "7917",
+      "ZSTAT": 5.3247,
+      "P": 5.0551e-08,
+      "symbol": "BAG6"
+    }
+  ]
+}

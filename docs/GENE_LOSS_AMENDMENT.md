@@ -2,7 +2,7 @@
 
 Approved by the project owner on 6 December 2026 after reviewing the
 atlas attrition and independent MAGMA QC, before G2 or disease
-enrichment. The [original full-axis QC](../results/qc/original_specificity)
+enrichment. The [original full-axis QC](../results/core/qc/original_specificity)
 remains a failed historical check. Production now applies the
 following stage-specific denominators independently to each variant.
 
@@ -25,8 +25,8 @@ eligibility losses and biotype and chromosome exclusions separately.
 G1 and both prespecified G2 checks must pass before disease enrichment.
 The existing G2 control-specific overlap and complete-case checks apply.
 
-[Original proposal and audit](GENE_ATTRITION.md) ·
-[Original G1 pass](../results/qc/g1_passed.json)
+[Original failed QC](../results/core/qc/original_specificity) ·
+[Original G1 pass](../results/core/qc/g1_passed.json)
 
 ## Verification and G2
 
@@ -41,6 +41,6 @@ G2 passed for pancreatic beta cells with T2D (FDR 0.0001198, rank 1)
 and for hepatocytes with LDL (FDR 0.00001305, rank 5), among 147 tested
 cell types. The gate stamp records both G1 and G2.
 
-[All denominators](../results/qc/gene_loss_denominators.tsv) ·
-[Excluded gene ledger](../results/qc/primary_score_exclusions.tsv) ·
-[G2 results](../results/qc/gates_report.md)
+[All denominators](../results/core/qc/gene_loss_denominators.tsv) ·
+[Excluded gene ledger](../results/core/qc/primary_score_exclusions.tsv) ·
+[G2 results](../results/core/qc/gates_report.md)

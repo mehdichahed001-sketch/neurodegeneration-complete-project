@@ -1,0 +1,8 @@
+{
+  "config_sha256": "b37aea0d0a941711d714613b25b3b582eb3edf274eaae5c188257a36638c9147",
+  "git_commit": "ab34ac32a40e5a4261c20794e6a7876408299720",
+  "inputs_digest": "4a98b5dd865c309b33091c7081f67c4d98079c1a6c432be5042a8b75bcb2479f",
+  "legacy_spearman_rows_missing_utc": 441,
+  "rows": 16098,
+  "rows_with_run_utc": 15657
+}

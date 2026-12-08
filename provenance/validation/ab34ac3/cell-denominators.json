@@ -1,0 +1,54 @@
+{
+  "G1": {
+    "cells": {
+      "after_donor_filter": 19523,
+      "input": 20000,
+      "output": 19193
+    },
+    "genes": {
+      "after_detection": 35488,
+      "input": 61806,
+      "output": 19267
+    },
+    "groups": {
+      "output": 71
+    }
+  },
+  "G1_decoded_matrix_digests": {
+    "counts": "634263b64b6ca289c258012924ea1c22ec795577a17723f121ae6297a4c83341",
+    "logcounts": "006a99fae4512d3188161ed19f9e2cd38cfbe97a5144e113dd3750c954d518fb"
+  },
+  "atlas_donors": 24,
+  "atlas_files": 28,
+  "cells": {
+    "droplet": 1093048,
+    "eligible": 970711,
+    "high_mito": 122337,
+    "input": 1136218,
+    "other_assay": 43170,
+    "zero_library": 0
+  },
+  "cube_donors": 23,
+  "cube_groups": 2606,
+  "droplets_by_assay": {
+    "10X_3Prime_v3.1": 1025717,
+    "10X_5Prime_v2": 67331,
+    "SS2": 0,
+    "SS3": 0
+  },
+  "metadata_only_donors": [
+    "TSP13"
+  ],
+  "normalization_target": 7716.0,
+  "primary_cells": 954287,
+  "primary_discoveries": {
+    "AD_bellenguez2022": 18,
+    "ALS_vanrheenen2021_EUR": 0,
+    "PD_nalls2019": 0
+  },
+  "primary_gene_count": 14857,
+  "primary_group_loss": 16424,
+  "primary_groups": 147,
+  "specificity_variants_exact": 30,
+  "verified_manifest_files": 37
+}

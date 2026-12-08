@@ -1,0 +1,78 @@
+{
+  "trait": "PD_nalls2019",
+  "status": "gene_analysis_complete",
+  "magma_seed": 325044068,
+  "snps": {
+    "eligible_common": 8286389,
+    "submitted": 8140592,
+    "magma_valid_reference": 8140592
+  },
+  "total_loss_fraction": 0.017594756895916906,
+  "genes": {
+    "with_valid_snps": 18246,
+    "scored": 18246,
+    "snp_gene_pairs": 5485827
+  },
+  "top_genes": [
+    {
+      "GENE": "6622",
+      "ZSTAT": 8.0636,
+      "P": 3.7037e-16,
+      "symbol": "SNCA"
+    },
+    {
+      "GENE": "4905",
+      "ZSTAT": 7.7451,
+      "P": 4.774e-15,
+      "symbol": "NSF"
+    },
+    {
+      "GENE": "2580",
+      "ZSTAT": 7.6827,
+      "P": 7.7901e-15,
+      "symbol": "GAK"
+    },
+    {
+      "GENE": "9884",
+      "ZSTAT": 7.6619,
+      "P": 9.1593e-15,
+      "symbol": "LRRC37A"
+    },
+    {
+      "GENE": "201176",
+      "ZSTAT": 7.5395,
+      "P": 2.3592e-14,
+      "symbol": "ARHGAP27"
+    },
+    {
+      "GENE": "1394",
+      "ZSTAT": 7.5394,
+      "P": 2.3614e-14,
+      "symbol": "CRHR1"
+    },
+    {
+      "GENE": "22915",
+      "ZSTAT": 7.4026,
+      "P": 6.6762e-14,
+      "symbol": "MMRN1"
+    },
+    {
+      "GENE": "284058",
+      "ZSTAT": 7.304,
+      "P": 1.3969e-13,
+      "symbol": "KANSL1"
+    },
+    {
+      "GENE": "1609",
+      "ZSTAT": 7.2901,
+      "P": 1.5482e-13,
+      "symbol": "DGKQ"
+    },
+    {
+      "GENE": "7473",
+      "ZSTAT": 7.2725,
+      "P": 1.7641e-13,
+      "symbol": "WNT3"
+    }
+  ]
+}

@@ -1,5 +1,3 @@
-from pathlib import Path
-
 import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr
@@ -31,5 +29,4 @@ if not result["passed"]:
     raise ValueError("G1 numerical equivalence failed; see logged diagnostics")
 if not correlations:
     raise ValueError("G1 scran sensitivity lacks a finite comparison")
-Path(snakemake.output[0]).parent.mkdir(parents=True, exist_ok=True)
 write_json(snakemake.output[0], result)

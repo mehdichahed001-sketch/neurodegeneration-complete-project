@@ -735,7 +735,7 @@ diffuse microglial provenance and the brief's stated absence
 of microglia require scientific review. Counts describe the
 consortium annotations before cell QC. Production labels,
 sample eligibility and the frozen protocol remain unchanged.
-[Aggregate metadata QC](../results/qc/eye_microglia_annotation.json)
+[Aggregate metadata QC](../results/core/qc/eye_microglia_annotation.json)
 
 The approved follow-up audited 15 uniquely mapped markers in six Eye
 populations. Of 349 ocular microglial droplets, 331 passed the
@@ -750,8 +750,8 @@ P2RY12 in 110 (33.2%) and TMEM119 in 35 (10.6%). Among 131 Eye
 macrophages, the same markers were detected in 124 (94.7%),
 41 (31.3%) and two (1.5%). These descriptive counts show shared
 myeloid expression and heterogeneous detection of canonical markers.
-They leave anatomical provenance unresolved. [Marker results](../results/qc/eye_microglia_markers.tsv) ·
-[Donor/site counts](../results/qc/eye_microglia_donor_site.tsv) ·
+They leave anatomical provenance unresolved. [Marker results](../results/core/qc/eye_microglia_markers.tsv) ·
+[Donor/site counts](../results/core/qc/eye_microglia_donor_site.tsv) ·
 [Protocol clarification](OCULAR_MICROGLIA_PROTOCOL.md)
 
 ## Complete atlas acquisition
@@ -827,7 +827,7 @@ positive subnormal scores, matching R, with identical exact-zero
 locations. The production check passed across 19,267 genes and all 71
 cell types. The minimum Spearman was 0.9999999999999998 and maximum
 absolute difference was `5.55e-16`. The median scran sensitivity
-Spearman was 0.99714. [Production G1 result](../results/qc/g1_passed.json)
+Spearman was 0.99714. [Production G1 result](../results/core/qc/g1_passed.json)
 
 Full specificity applied the frozen group and gene filters after G1.
 Each variant exceeded the separate 10% atlas gene-loss limit.
@@ -884,7 +884,7 @@ for AD, SNCA, NSF and GAK for PD, and MOB3B, SCFD1 and C9orf72 for ALS.
 The symbols are those from the MAGMA gene-location file. These are
 descriptive gene-model checks. The independent run finished in
 26 minutes 52 seconds on the existing pinned Python environment.
-[QC counts](../results/qc/independent_magma.tsv)
+[QC counts](../results/core/qc/independent_magma.tsv)
 
 ### Disease association API and MAGMA gene-property syntax
 
@@ -916,7 +916,7 @@ omissions, the TSP13 no-op, and the chromosome-shift p-value
 resolution were checked. Each MAGMA gene-property run tested the
 147 declared cell types using the 14,857 common genes. MAGMA retained
 its internal Z-score and covariate truncation defaults.
-[Track A–B verification](../results/qc/track_b_equivalence.json)
+[Track A–B verification](../results/core/qc/track_b_equivalence.json)
 
 ## Extension restart at `bacbe4a`
 
@@ -942,7 +942,7 @@ outputs, the primary cell-type and donor axes, the two control inputs, and
 the pinned EUR GRCh37 LD block catalog. The inventory records the file
 schemas, observed block and donor support, and the implementation checks
 pending for each proposed model. No enhancement fits were run.
-[Design asset review](../exploratory/scientific-enhancement/FEASIBILITY.md)
+[Design asset review](../extensions/donor-balance-and-ld-blocks/FEASIBILITY.md)
 
 The primary attrition Parquet contains `entrez` and `variant`. The frozen
 extension crosswalk `data/gwas-extension/atlas/full_map.tsv` supplies the
@@ -959,7 +959,7 @@ conditional matrices have `GENE`, `target_spec`, `comparator_spec`, and
 `mean_log_expr` columns. The audit links these outputs to the 147 frozen
 labels per endpoint and checks the donor crosswalk against cube annotations.
 The two archived Snakemake transcripts supply the job-level gate order.
-[Audit report and field definitions](../results/scientific-enhancement-audit/AUDIT.md)
+[Audit report and field definitions](../results/extensions/donor-balance-and-ld-blocks-audit/AUDIT.md)
 
 ## Central–peripheral design inspection
 
@@ -968,4 +968,41 @@ aggregate brain table, the exact HPA label file and the six frozen MAGMA
 axes. The HPA expression header is `Gene`, `Gene name`, `Cell type`,
 and `nCPM`. The complete HPA grid contains 939,840 rows. The stable
 Ensembl join yields 14,746 jointly scored genes. Intake checked the
-workspace inputs without fitting associations. [Full HPA intake audit](../exploratory/central-peripheral/INSPECTION.md)
+workspace inputs without fitting associations. [Full HPA intake audit](../extensions/brain-vs-body-hpa/INSPECTION.md)
+
+## Research software audit of backed atlas reads
+
+The reference Python environment pins AnnData 0.12.19. In its
+`anndata/_core/sparse_dataset.py`, backed CSR integer row arrays pass
+through `get_compressed_vectors`, which reads each row's HDF5 data and
+index slices. A full-length Boolean row mask goes through
+`subset_by_major_axis_mask`. The library chooses compressed slices for
+sufficiently long contiguous runs and falls back to per-row reads for
+scattered selections.
+
+The `library_sizes` and `tissue_stats` callers pass ascending, unique
+integer positions. The Eye audit and input inspection also draw ordered
+rows. A Boolean mask encodes the same rows in the same order for those
+callers. Other row selections must retain their original indexing behavior.
+Both Pancreas (Figshare 50851329) and Lung (50851323) matched their manifest
+MD5 values before benchmarking. The former is all droplet and the latter
+contains both droplet and other assays.
+
+The saved atlas inspection JSON records all 28 `decontXcounts` layers as
+`csr_matrix` with signed `int32` values. Integer storage guarantees
+integral, finite values before conversion to float64. The reader still
+checks for negative counts and retains the full validation for
+floating-point layers.
+
+G1 preparation writes the count and log-expression matrices with SciPy
+`mmwrite`, precision 17, into Python gzip streams. The package rule
+reads both through `gzfile` and `Matrix::readMM`; gzip member hashes are
+outside its input contract. The original Python wrapper used the
+`gzip.open` default compression level of 9.
+
+The clean Conda replay exposed an import failure in `inspect_inputs.py`
+and `prepare_zenodo_controls.py`. Snakemake 9.27.2 removes inherited
+`PYTHONPATH` for Conda jobs in `snakemake/shell.py`. It applies the
+workflow shell prefix inside the activated Conda command. The root
+workflow can therefore expose its own source directory inside each
+job without disabling the isolation of inherited search paths.

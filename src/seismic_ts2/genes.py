@@ -4,6 +4,7 @@ import pandas as pd
 
 
 def genes_for_universe(specificity, annotations, trait_ids):
+    """Map Ensembl-indexed specificity to Entrez and count each disease overlap."""
     axis = specificity.index
     if axis.has_duplicates or axis.hasnans or annotations["ensembl_id"].duplicated().any():
         raise ValueError("Invalid or duplicate atlas feature identifiers")
@@ -15,14 +16,14 @@ def genes_for_universe(specificity, annotations, trait_ids):
     valid = ids.str.fullmatch(r"[1-9]\d*").fillna(False)
     ambiguous = ids.duplicated(keep=False) & valid
     mapped = coding.loc[valid & ~ambiguous]
-    shared = pd.Index(mapped["entrez"])
+    mapped_ids = shared = pd.Index(mapped["entrez"])
     stages = [
         ("atlas_specificity", len(axis), len(axis)),
         ("protein_coding_autosomal", len(axis), len(coding)),
         ("unique_entrez", len(coding), len(mapped)),
     ]
     for trait, ids in trait_ids.items():
-        stages.append((f"{trait}_overlap", len(mapped), len(pd.Index(mapped["entrez"]).intersection(ids))))
+        stages.append((f"{trait}_overlap", len(mapped), len(mapped_ids.intersection(ids))))
         shared = shared.intersection(ids, sort=False)
     stages.append(("common_disease_universe", len(mapped), len(shared)))
     universe = mapped.loc[mapped["entrez"].isin(shared)].reset_index()[

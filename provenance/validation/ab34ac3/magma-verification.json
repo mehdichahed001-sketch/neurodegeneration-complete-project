@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "traits": {
+    "AD_bellenguez2022": {
+      "arguments_match": true,
+      "outputs": {
+        "genes.out": {
+          "deterministic": true,
+          "frozen": "9cee42237b992baca0db4323c486d412b821e85fba1da6f38be59840ebdd2e2f",
+          "frozen_exact": true,
+          "repeat": "9cee42237b992baca0db4323c486d412b821e85fba1da6f38be59840ebdd2e2f",
+          "replay": "9cee42237b992baca0db4323c486d412b821e85fba1da6f38be59840ebdd2e2f"
+        },
+        "genes.raw": {
+          "deterministic": true,
+          "frozen": "2184ee9966038faf4f035878f1b4dac0acacad72d3a2f7894b4e9ee41cb825c2",
+          "frozen_exact": true,
+          "repeat": "2184ee9966038faf4f035878f1b4dac0acacad72d3a2f7894b4e9ee41cb825c2",
+          "replay": "2184ee9966038faf4f035878f1b4dac0acacad72d3a2f7894b4e9ee41cb825c2"
+        }
+      },
+      "qc_match": true,
+      "seed": 1819860813
+    },
+    "ALS_vanrheenen2021_EUR": {
+      "arguments_match": true,
+      "outputs": {
+        "genes.out": {
+          "deterministic": true,
+          "frozen": "ea293cb6d92ebbbd69313b12ebdeafd17a218485c63fbd8706a6748da1e59511",
+          "frozen_exact": true,
+          "repeat": "ea293cb6d92ebbbd69313b12ebdeafd17a218485c63fbd8706a6748da1e59511",
+          "replay": "ea293cb6d92ebbbd69313b12ebdeafd17a218485c63fbd8706a6748da1e59511"
+        },
+        "genes.raw": {
+          "deterministic": true,
+          "frozen": "8057ccb2dbdcfec95502e29d0ecbacca3d0c7cac153a90d026f9ae4f4cb4ff60",
+          "frozen_exact": true,
+          "repeat": "8057ccb2dbdcfec95502e29d0ecbacca3d0c7cac153a90d026f9ae4f4cb4ff60",
+          "replay": "8057ccb2dbdcfec95502e29d0ecbacca3d0c7cac153a90d026f9ae4f4cb4ff60"
+        }
+      },
+      "qc_match": true,
+      "seed": 587634674
+    },
+    "PD_nalls2019": {
+      "arguments_match": true,
+      "outputs": {
+        "genes.out": {
+          "deterministic": true,
+          "frozen": "20f204601696abbbd495d106bccba7e86a39597138ed4a8dd0f14cefc0abdb80",
+          "frozen_exact": true,
+          "repeat": "20f204601696abbbd495d106bccba7e86a39597138ed4a8dd0f14cefc0abdb80",
+          "replay": "20f204601696abbbd495d106bccba7e86a39597138ed4a8dd0f14cefc0abdb80"
+        },
+        "genes.raw": {
+          "deterministic": true,
+          "frozen": "0339213672088c3072ffc0f67e0058b5bbec0ce906481debdf936e7b12c25360",
+          "frozen_exact": true,
+          "repeat": "0339213672088c3072ffc0f67e0058b5bbec0ce906481debdf936e7b12c25360",
+          "replay": "0339213672088c3072ffc0f67e0058b5bbec0ce906481debdf936e7b12c25360"
+        }
+      },
+      "qc_match": true,
+      "seed": 325044068
+    }
+  }
+}

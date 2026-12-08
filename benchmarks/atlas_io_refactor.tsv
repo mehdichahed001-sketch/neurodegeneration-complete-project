@@ -1,0 +1,13 @@
+tissue	implementation	repeat	qc_seconds	aggregation_seconds	elapsed_seconds	peak_rss_kib
+Pancreas	8877db8	1	2.8194	3.3722	7.42	1664372
+Pancreas	8877db8	2	2.9582	3.1546	7.57	1663808
+Pancreas	8877db8	3	2.6938	3.0759	6.94	1663876
+Pancreas	optimized	1	1.9673	3.1507	6.25	1611984
+Pancreas	optimized	2	1.9262	2.9703	6.08	1616316
+Pancreas	optimized	3	1.7751	3.1902	6.21	1611404
+Lung	8877db8	1	15.7273	19.9347	37.06	5993460
+Lung	8877db8	2	14.0603	16.8961	32.38	5993752
+Lung	8877db8	3	12.5492	15.8281	29.85	5977884
+Lung	optimized	1	7.5837	14.9283	24.05	5715652
+Lung	optimized	2	7.4552	18.1641	27.22	5716180
+Lung	optimized	3	9.2826	17.7153	28.74	5715520

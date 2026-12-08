@@ -12,7 +12,7 @@ from scipy.io import mmwrite
 from scipy.special import ndtr
 
 from seismic_ts2.gates import compare
-from seismic_ts2.io import GROUP_COLUMNS, atlas_metadata
+from seismic_ts2.io import GROUP_COLUMNS, atlas_metadata, count_matrix, count_rows
 from seismic_ts2.specificity import normal_cdf, specificity
 from seismic_ts2.stats_cube import add_chunk, library_sizes, new_stats, tissue_stats
 
@@ -77,6 +77,36 @@ def test_specificity_tail_survives_normalization_and_serialization(tmp_path):
     np.testing.assert_array_equal(pd.read_parquet(tmp_path / "streaming.parquet"), scores)
     reference = pd.read_csv(tmp_path / "reference.tsv", sep="\t", index_col=0, float_precision="round_trip")
     np.testing.assert_array_equal(reference, scores)
+
+
+def test_backed_csr_row_selection_preserves_rows_and_counts(tmp_path):
+    # Store two long runs with selected rows before and after an excluded span.
+    values = np.arange(120).reshape(40, 3)
+    counts = sparse.csr_matrix(values)
+    path = tmp_path / "counts.h5ad"
+    AnnData(counts, layers={"counts": counts}).write_h5ad(path)
+
+    with h5py.File(path) as handle:
+        matrix = count_matrix(handle, "counts")
+        for rows in (np.arange(1, 39), np.r_[1:18, 22:39], np.array([39, 1, 1]), np.array([-1, 2]),
+                     np.array([], dtype=int)):
+            actual = count_rows(matrix, rows)
+            assert sparse.isspmatrix_csr(actual)
+            assert actual.dtype == np.float64
+            np.testing.assert_array_equal(actual.toarray(), values[rows])
+
+
+@pytest.mark.parametrize("invalid_count", [-1, 0.5, np.nan, np.inf])
+def test_backed_counts_reject_invalid_values(tmp_path, invalid_count):
+    counts = sparse.csr_matrix([[1], [invalid_count]])
+    path = tmp_path / "counts.h5ad"
+    AnnData(counts, layers={"counts": counts}).write_h5ad(path)
+
+    with h5py.File(path) as handle:
+        matrix = count_matrix(handle, "counts")
+        np.testing.assert_array_equal(count_rows(matrix, np.array([0])).data, [1])
+        with pytest.raises(ValueError, match="Corrected counts"):
+            count_rows(matrix, np.array([0, 1]))
 
 
 def test_two_pass_atlas(tmp_path):

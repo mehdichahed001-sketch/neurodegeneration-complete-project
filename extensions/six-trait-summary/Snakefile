@@ -1,0 +1,84 @@
+"""Reporting-only workflow. Run from the extracted release root."""
+import sys
+from pathlib import Path
+
+O = "results/integrated-synthesis"
+P = "submission/integrated"
+PYTHON = sys.executable
+FIGURES = ["fig1_endpoint_discoveries", "fig2_ad_myeloid", "fig3_model_sensitivity"]
+
+def ledger_members():
+    return sorted({line.split(maxsplit=1)[1] for ledger in Path("results").glob("*/checksums.sha256")
+                   for line in ledger.read_text().splitlines()})
+
+rule all:
+    input:
+        O + "/synthesis.pdf",
+        O + "/synthesis.md",
+        O + "/numerical_claims.tsv",
+        O + "/family_census.tsv",
+        "results/integrated-synthesis/figures/six_endpoint_primary_ranks.png"
+
+rule primary_figures:
+    input:
+        ranks=P + "/plot_primary_ranks.py",
+        original="results/associations.tsv.gz",
+        extension="results/gwas-extension/associations.tsv.gz"
+    output:
+        "results/integrated-synthesis/figures/six_endpoint_primary_ranks.png"
+    shell:
+        "{PYTHON:q} {input.ranks:q}"
+
+rule extract:
+    input:
+        P + "/evidence.py",
+        "results/associations.tsv.gz",
+        "config/inputs.tsv",
+        "results/qc/control_associations.tsv",
+        "results/qc/g1_passed.json",
+        "results/qc/lodo_stability.tsv",
+        "results/ad-myeloid-plasma/candidate_freeze.json",
+        ledger_members()
+    output:
+        O + "/facts.json",
+        O + "/endpoint_discoveries.tsv",
+        O + "/phenotype_sources.tsv",
+        O + "/family_census.tsv"
+    shell:
+        "{PYTHON:q} {input[0]:q}"
+
+rule verify:
+    input:
+        P + "/verify.py",
+        rules.extract.output,
+        ledger_members(),
+        sorted(str(p) for p in Path("data/central-peripheral/magma/families").glob("*.gsa.out")),
+        "results/ad-myeloid-plasma/candidates.tsv",
+        "results/ad-myeloid-plasma/selection_decisions.tsv"
+    output:
+        O + "/numerical_claims.tsv",
+        O + "/verification.json"
+    shell:
+        "{PYTHON:q} {input[0]:q}"
+
+rule figures:
+    input:
+        P + "/figures.py",
+        O + "/facts.json",
+        O + "/verification.json"
+    output:
+        expand(O + "/figures/{stem}.png", stem=FIGURES)
+    shell:
+        "{PYTHON:q} {input[0]:q}"
+
+rule report:
+    input:
+        P + "/manuscript.py",
+        rules.figures.output,
+        O + "/facts.json",
+        O + "/verification.json"
+    output:
+        O + "/synthesis.pdf",
+        O + "/synthesis.md"
+    shell:
+        "{PYTHON:q} {input[0]:q}"

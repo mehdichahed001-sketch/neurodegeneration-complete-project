@@ -8,6 +8,7 @@ from pathlib import Path
 import h5py
 import numpy as np
 import pandas as pd
+from anndata.abc import CSRDataset
 from anndata.io import read_elem, sparse_dataset
 from scipy import sparse
 
@@ -28,8 +29,30 @@ def count_matrix(handle, layer):
 
 
 def count_rows(matrix, rows):
+    """Read selected count rows as float64 CSR, preserving order and multiplicity."""
+    if (
+        isinstance(matrix, CSRDataset)
+        and isinstance(rows, np.ndarray)
+        and rows.ndim == 1
+        and rows.dtype.kind in "iu"
+        and rows.size
+        and 0 <= rows[0] <= rows[-1] < matrix.shape[0]
+        and np.all(rows[1:] > rows[:-1])
+    ):
+        start, stop = int(rows[0]), int(rows[-1]) + 1
+        if stop - start == rows.size:
+            rows = slice(start, stop)
+        else:
+            # AnnData coalesces consecutive backed CSR rows when indexed by a mask.
+            mask = np.zeros(matrix.shape[0], dtype=bool)
+            mask[rows] = True
+            rows = mask
     x = sparse.csr_matrix(matrix[rows, :], dtype=np.float64)
-    if not np.all(np.isfinite(x.data) & (x.data >= 0) & (x.data == np.rint(x.data))):
+    if matrix.dtype.kind in "iu":
+        invalid = x.data.min(initial=0) < 0
+    else:
+        invalid = not np.all(np.isfinite(x.data) & (x.data >= 0) & (x.data == np.rint(x.data)))
+    if invalid:
         raise ValueError("Corrected counts include non-finite, negative or fractional entries")
     x.sum_duplicates()
     x.eliminate_zeros()

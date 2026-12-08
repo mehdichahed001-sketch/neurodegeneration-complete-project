@@ -8,16 +8,12 @@ import pandas as pd
 from scipy.special import log_ndtr
 
 from .gwas import GWAS_COLUMNS
-from .pd_coverage import RSID, bounds
+from .pd_coverage import RSID
 
 CHROM = {str(i): i for i in range(1, 26)}
 CHROM.update(X=23, Y=24, M=25, MT=25)
 P_LABELS = ["p<5e-8", "5e-8<=p<1e-5", "1e-5<=p<0.05", "p>=0.05", "invalid"]
 AD = "AD_bellenguez2022"
-
-
-def summarize(table, masks):
-    return {column: int(mask.sum()) for column, mask in zip(table, masks)}
 
 
 def read_release(path, key, cohort_size, maf=0.01):
@@ -131,9 +127,10 @@ def read_release(path, key, cohort_size, maf=0.01):
         "input_rows": len(data), "header": header, "rsid_field": id_field,
         "frequency_field": coordinate[-1], "info_fields": info_fields,
         "min_reported_p": min_reported_p,
-        "raw_qc_counts_overlap": summarize(
-            [label for label, _ in failures] + ["missing_rsid", "duplicate_rsid_rows", "zero_p_rows"],
-            [flag for _, flag in failures] + [~has_id, id_repeat, data["zero_p"].to_numpy()]),
+        "raw_qc_counts_overlap": {
+            label: int(mask.sum()) for label, mask in
+            [*failures, ("missing_rsid", ~has_id), ("duplicate_rsid_rows", id_repeat), ("zero_p_rows", data["zero_p"])]
+        },
         "excluded_sequentially": flow,
         "sample_size": {"fields": n_fields,
                         "field_ranges": {k: v if np.isfinite(v[0]) else None for k, v in n_ranges.items()},
@@ -154,23 +151,31 @@ def read_panel(path):
 
 
 def exact_matches(data, panel, id_repeat):
-    named = np.flatnonzero(panel["rsid"] > 0)
-    order = named[np.argsort(panel["rsid"][named])]
+    order = np.flatnonzero(panel["rsid"] > 0)
+    order = order[np.argsort(panel["rsid"][order])]
     ids = panel["rsid"][order]
-    lo, hi = bounds(ids, data["rsid"].to_numpy())
-    unique = (hi - lo == 1) & ~id_repeat
+    query = data["rsid"].to_numpy()
+    first = ids.searchsorted(query)
+    overlap = first < len(ids)
+    overlap[overlap] = ids[first[overlap]] == query[overlap]
+    # A match starts at the first copy, so an equal neighbor means a repeated rsID.
+    panel_repeat = np.empty(len(ids), dtype=bool)
+    np.equal(ids[:-1], ids[1:], out=panel_repeat[:-1])
+    panel_repeat[-1:] = False
+    repeat = overlap.copy()
+    repeat[overlap] = panel_repeat[first[overlap]]
+    unique = overlap & ~repeat & ~id_repeat
     aligned = np.full(len(data), -1, dtype=np.int32)
-    candidate = order[lo[unique]]
+    candidate = order[first[unique]]
     aligned[unique] = candidate
     same = np.zeros(len(data), dtype=bool)
     same[unique] = panel["chr"][candidate] == data["chrom"].to_numpy()[unique]
     aligned[~same] = -1
-    overlap = hi > lo
     reasons = [
         ("missing_rsid", data["rsid"].eq(0).to_numpy()),
         ("repeated_release_rsid", id_repeat),
         ("no_exact_reference_rsid", ~overlap),
-        ("repeated_reference_rsid", hi - lo > 1),
+        ("repeated_reference_rsid", repeat),
         ("chromosome_disagreement", unique & ~same),
     ]
     return aligned, reasons

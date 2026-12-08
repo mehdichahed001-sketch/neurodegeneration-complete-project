@@ -9,6 +9,10 @@ from scipy.stats import false_discovery_control
 def test_results_schema():
     path = Path("results/associations.tsv")
     if not path.exists():
+        path = Path("results/associations.tsv.gz")
+    if not path.exists():
+        path = Path("results/core/associations.tsv.gz")
+    if not path.exists():
         pytest.skip("Production association table has not been generated")
     data = pd.read_csv(path, sep="\t")
     expected = (
@@ -17,6 +21,16 @@ def test_results_schema():
         "inputs_digest utc"
     ).split()
     assert list(data.columns) == expected
+    primary = data.loc[data.label.eq("primary")]
+    for _, family in primary.groupby("trait"):
+        targets = family.loc[family.fdr.lt(.05)]
+        if targets.empty:
+            targets = family.nsmallest(3, "p")
+        assert set(family.dropna(subset=["n_influential"]).cell_type) == set(targets.cell_type)
+        for row in targets.itertuples():
+            count = int(row.n_influential)
+            assert count >= 0
+            assert (len(str(row.top_influential).split("|")) if count else 0) == min(5, count)
     assert data.label.isin(["primary", "sensitivity", "diagnostic"]).all()
     assert data.loc[data.label.eq("primary"), "spec_variant"].eq("primary").all()
     assert data.loc[data.label.eq("primary"), "analysis"].eq("primary").all()

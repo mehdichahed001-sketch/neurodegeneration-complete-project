@@ -138,4 +138,4 @@ GWAS-only MAGMA model to run on each trait that passes its own checks.
 The original atlas QC results and G1 pass remain the production record.
 Specificity production, G2 and enrichment still follow their existing
 gates. The variant audits use the frozen cell and expression filters and
-produce counts for review of the [proposed gene-loss denominators](GENE_ATTRITION.md).
+produce counts for review of the [approved gene-loss denominators](GENE_LOSS_AMENDMENT.md).

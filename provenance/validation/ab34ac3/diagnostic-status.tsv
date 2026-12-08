@@ -1,0 +1,15 @@
+check	exit_code
+comparison_diagnostics	0
+atlas_and_gates	0
+additional_exact_outputs	0
+cube_check	0
+report.pdf_text	0
+report.pdf_pixels_1.ppm	0
+report.pdf_pixels_2.ppm	0
+report.pdf_pixels_3.ppm	0
+report.pdf_pixels_4.ppm	0
+F1_rulegraph.pdf_text	0
+F1_rulegraph.pdf_pixels_1.ppm	0
+git_fsck	0
+refs_preserved	0
+previous_windows_checksums	0

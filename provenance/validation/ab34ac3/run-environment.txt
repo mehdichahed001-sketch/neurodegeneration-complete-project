@@ -1,0 +1,12 @@
+ab34ac32a40e5a4261c20794e6a7876408299720
+Linux 6.18.58.1-microsoft-standard-WSL2 x86_64 GNU/Linux
+9.27.2
+Python 3.11.18 (Snakemake host interpreter from the run header)
+Conda frontend interpreter: Python 3.14.10
+R version 4.5.3 (2026-03-11)
+seismicGWAS 1.0.0
+1.11.9
+cd606493fbdce8c6c9e7374725b7d72d  ref/bin/magma
+77fa456229963c9fb99e9f55bff61b68302f2f989d588ffd11cdd101fc6edab4  ref/bin/magma
+OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 ZARR_ASYNC__CONCURRENCY=4 ZARR_THREADING__MAX_WORKERS=4
+snakemake --use-conda --conda-prefix /tmp/research-optimization.1YesDjoR/snakemake-envs --forceall --cores 6 --resources mem_mb=18000 --scheduler greedy -- all verify_inputs

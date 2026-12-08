@@ -1,9 +1,9 @@
 from pathlib import Path
 import csv
-import os
 
 configfile: "config/analysis.yaml"
-os.environ["PYTHONPATH"] = os.pathsep.join(filter(None, [str(Path("src").resolve()), os.environ.get("PYTHONPATH")]))
+source_dir = str(Path("src").resolve())
+shell.prefix("set -euo pipefail; export PYTHONPATH={source_dir:q}${{PYTHONPATH:+:$PYTHONPATH}}; ")
 
 with open("config/inputs.tsv") as manifest:
     manifest_rows = list(csv.DictReader(manifest, delimiter="\t"))
@@ -36,7 +36,7 @@ rule all:
         "results/associations.tsv",
         "results/associations.tsv.gz",
         "report/report.pdf",
-        "results/figures/F1_rulegraph.pdf",
+        "results/figures/F1_rulegraph.png",
         "results/qc/lodo_stability.tsv",
         "results/qc/risk_genes.tsv",
         "results/influential/go.tsv",
@@ -64,6 +64,7 @@ rule verify_atlas_inputs:
         manifest="config/inputs.tsv",
         configuration="config/analysis.yaml",
         verifier="workflow/scripts/inspect_inputs.py",
+        reader="src/seismic_ts2/io.py",
         review="docs/M2_REVIEW.md",
     output:
         stamp=touch("data/raw/metadata/atlas_verified.flag"),
@@ -172,6 +173,8 @@ rule audit_common_coverage:
         original_pd_audit=lambda wc: ["results/qc/PD_nalls2019.original_coverage.json"]
                                      if wc.trait == "PD_nalls2019" else [],
         implementation="src/seismic_ts2/common_coverage.py",
+        release_fields="src/seismic_ts2/gwas.py",
+        rsid_parser="src/seismic_ts2/pd_coverage.py",
     output:
         qc="data/gwas/common_coverage/{trait}.json",
         genes="data/gwas/common_coverage/{trait}.genes.tsv",
@@ -230,12 +233,15 @@ rule magma_gene:
         locations=path_for("NCBI37.3_gene_loc"),
         reference=rules.verify_ld_inputs.output,
         binary="ref/bin/magma",
+        seed_code="src/seismic_ts2/stats_cube.py",
     output:
         genes="data/magma/{trait}.genes.out",
         raw="data/magma/{trait}.genes.raw",
         magma_log="data/magma/{trait}.log",
     conda:
         "envs/py-atlas.yaml"
+    params:
+        project_seed=config["project"]["seed"],
     log:
         "logs/magma_gene/{trait}.qc.json",
     resources:
@@ -257,6 +263,7 @@ rule cell_qc:
     input:
         atlas=lambda wc: tissues[wc.tissue],
         verified=rules.verify_atlas_inputs.output.stamp,
+        code=["src/seismic_ts2/io.py", "src/seismic_ts2/stats_cube.py"],
     output:
         cells="data/stats/qc/{tissue}.cells.parquet",
     conda:
@@ -294,6 +301,7 @@ rule tissue_stats:
         target=rules.global_target.output.target,
         sample=rules.global_target.output.sample,
         genes=rules.verify_atlas_inputs.output.genes,
+        code=["src/seismic_ts2/io.py", "src/seismic_ts2/stats_cube.py"],
     output:
         stats="data/stats/{tissue}.npz",
         sample_counts="data/stats/g1/{tissue}.counts.npz",
@@ -327,6 +335,7 @@ rule merge_cube:
 rule g1_prepare:
     input:
         implementation="src/seismic_ts2/specificity.py",
+        stats_code="src/seismic_ts2/stats_cube.py",
         stats=expand("data/stats/{tissue}.npz", tissue=tissues),
         cells=expand("data/stats/g1/{tissue}.cells.parquet", tissue=tissues),
         counts=expand("data/stats/g1/{tissue}.counts.npz", tissue=tissues),
@@ -342,6 +351,8 @@ rule g1_prepare:
         "envs/py-atlas.yaml"
     log:
         "logs/g1_prepare.qc.json",
+    benchmark:
+        "benchmarks/g1_prepare.tsv"
     resources:
         mem_mb=8000,
     script:
@@ -371,6 +382,7 @@ rule g1_compare:
         streaming=rules.g1_prepare.output.scores,
         package_scores=rules.g1_package.output.package_scores,
         scran_scores=rules.g1_package.output.scran_scores,
+        implementation="src/seismic_ts2/gates.py",
     output:
         "results/qc/g1_passed.json",
     conda:
@@ -384,7 +396,7 @@ rule g1_compare:
 rule specificity:
     input:
         loss_gate="results/qc/gene_loss_passed.json",
-        attrition="results/qc/gene_attrition.tsv",
+        audit="results/qc/gene_attrition.tsv",
         implementation="src/seismic_ts2/specificity.py",
         cube=rules.merge_cube.output.cube,
         gate=rules.g1_compare.output[0],
@@ -398,7 +410,7 @@ rule specificity:
     resources:
         mem_mb=6000,
     script:
-        "workflow/scripts/atlas_specificity.py"
+        "workflow/scripts/robustness_specificity.py"
 
 
 rule audit_gene_attrition:
@@ -490,6 +502,7 @@ rule build_gene_universe:
         annotations=rules.verify_atlas_inputs.output.genes,
         specificity="data/spec/primary.parquet",
         magma=expand("data/magma/{trait}.genes.out", trait=disease_traits),
+        implementation="src/seismic_ts2/genes.py",
     output:
         universe="data/universe.tsv",
         specificity="data/spec/primary.entrez.tsv",
@@ -820,7 +833,7 @@ rule workflow_graph:
     input:
         "Snakefile", "config/analysis.yaml",
     output:
-        "results/figures/F1_rulegraph.pdf",
+        "results/figures/F1_rulegraph.png",
     log:
         "logs/workflow_graph.qc.json",
     script:
@@ -833,6 +846,9 @@ rule enrichment_figures:
         controls=rules.check_positive_controls.output.associations,
         cube=rules.merge_cube.output.cube,
         groups="data/spec/primary.groups.tsv",
+        specificity=rules.build_gene_universe.output.specificity,
+        genes=rules.disease_gene_tables.output.influence,
+        gp="results/gp/AD_bellenguez2022.tsv",
         influences=expand("data/associations/influence/{trait}.primary.tsv", trait=disease_traits),
     output:
         atlas="results/figures/F2_atlas_qc.png",
@@ -841,6 +857,7 @@ rule enrichment_figures:
         ranked="results/figures/F5_ranked_primary.png",
         forest="results/figures/F6_sensitivity.png",
         influence="results/figures/F7_influential_genes.png",
+        specificity="results/figures/F8_gene_specificity.png",
     conda:
         "envs/py-atlas.yaml"
     log:
@@ -860,6 +877,7 @@ rule report_tables:
         exclusions=rules.verify_gene_loss.output.exclusions,
         lodo=rules.lodo_stability.output[0],
         risk=rules.disease_gene_tables.output.risk,
+        influence=rules.disease_gene_tables.output.influence,
         gp=expand("results/gp/{trait}.tsv", trait=disease_traits),
     output:
         "report/_results.qmd",

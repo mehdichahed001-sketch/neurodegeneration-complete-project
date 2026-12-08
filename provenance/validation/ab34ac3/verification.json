@@ -1,0 +1,24 @@
+{
+  "association_equivalence": {
+    "association_rows": 16098,
+    "families": 103,
+    "identical_files": 36,
+    "rows_below_fdr_0_05": 878
+  },
+  "commit": "ab34ac32a40e5a4261c20794e6a7876408299720",
+  "cube_manifest_entries": 3942,
+  "elapsed": "1:05:09",
+  "independent_magma_repeats_exact": 3,
+  "passed": true,
+  "pdf_pages_exact": {
+    "original_report": 4,
+    "rule_graph": 1
+  },
+  "pdf_render_dpi": 96,
+  "peak_process_rss_kib": 7373492,
+  "specificity_variants_exact": 30,
+  "tissue_matrix_stats_exact": 28,
+  "verified_manifest_files": 37,
+  "wording_commit_subjects_checked": 14,
+  "workflow_jobs": 147
+}

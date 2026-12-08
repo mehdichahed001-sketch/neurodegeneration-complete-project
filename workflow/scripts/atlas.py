@@ -10,20 +10,12 @@ from scipy import sparse
 import zarr
 
 from seismic_ts2.io import GROUP_COLUMNS, atlas_metadata, write_json
-from seismic_ts2.specificity import specificity
-from seismic_ts2.stats_cube import STAT_NAMES, library_sizes, normalize, task_seed, tissue_stats
+from seismic_ts2.stats_cube import STAT_NAMES, library_sizes, task_seed, tissue_stats
 
 atlas = snakemake.config["atlas"]
-qc = atlas["qc"]
 seed = snakemake.config["project"]["seed"]
 rule = snakemake.rule
 inputs, outputs = snakemake.input, snakemake.output
-
-
-def save_stats(path, groups, genes, stats):
-    n, *arrays = stats
-    np.savez(path, groups=groups.to_numpy(dtype=str), genes=genes.to_numpy(dtype=str),
-             n=n, **dict(zip(STAT_NAMES, arrays)))
 
 
 def merge_cube():
@@ -58,55 +50,6 @@ def merge_cube():
             "cells": {"input": int(groups["n"].sum()), "output": int(groups["n"].sum())}}
 
 
-def variant_specificity():
-    cube = zarr.open_group(inputs.cube, mode="r")
-    genes = pd.read_parquet(Path(inputs.cube, "genes.parquet"))
-    groups = pd.read_parquet(Path(inputs.cube, "groups.parquet"))
-    variant = snakemake.config["variants"][snakemake.wildcards.variant]
-    selected = groups
-    if variant.get("exclude_tissues"):
-        selected = groups.loc[~groups["tissue"].isin(variant["exclude_tissues"])]
-    if variant["assays"] != "droplet":
-        raise ValueError("This M3 rule supports the three pre-registered droplet variants")
-    keys = variant["group_by"]
-    summary = selected.groupby(keys, sort=True).agg(
-        n_cells=("n", "sum"), n_donors=("donor", "nunique"),
-        tissues=("tissue", lambda values: "|".join(sorted(set(values)))))
-    summary = summary.loc[(summary["n_cells"] >= qc["min_cells_per_group"])
-                          & (summary["n_donors"] >= variant["min_donors"])]
-    categories = pd.Index(selected[keys[0]]) if len(keys) == 1 else pd.MultiIndex.from_frame(selected[keys])
-    codes = summary.index.get_indexer(categories)
-    retain = codes >= 0
-    indicator = sparse.csr_matrix((np.ones(int(retain.sum())), (codes[retain], np.flatnonzero(retain))),
-                                  shape=(len(summary), len(selected)))
-    blocks, masks = [], []
-    detected = 0
-    for start in range(0, len(genes), 4096):
-        chunk = slice(start, min(start + 4096, len(genes)))
-        stats = [indicator @ cube[key].oindex[selected.index.to_numpy(), chunk] for key in STAT_NAMES]
-        values, keep, passed = specificity(summary["n_cells"].to_numpy(), *stats,
-                                           qc["gene_min_cells"], qc["gene_min_mean_log"])
-        blocks.append(values)
-        masks.append(keep)
-        detected += passed
-    keep = np.concatenate(masks)
-    matrix = np.concatenate(blocks, axis=0)
-    stats = {"genes": {"input": len(genes), "detected": detected, "specificity": int(keep.sum()),
-                       "genes_with_nonfinite_scores": int((~np.isfinite(matrix)).any(axis=1).sum())},
-             "groups": {"input": int(len(set(categories))), "output": len(summary)},
-             "cells": {"input": int(groups["n"].sum()), "output": int(summary["n_cells"].sum())}}
-    write_json(snakemake.log[0], stats)
-    if keep.sum() < 0.9 * len(genes):
-        raise ValueError("Atlas gene loss exceeds 10%; see specificity QC before proceeding")
-    labels = [" | ".join(label) for label in summary.index] if len(keys) > 1 else summary.index
-    if pd.Index(labels).has_duplicates:
-        raise ValueError("Nonunique group names")
-    table = pd.DataFrame(matrix, index=genes.loc[keep, "ensembl_id"], columns=labels)
-    table.to_parquet(outputs.specificity)
-    summary.assign(group=labels).to_csv(outputs.groups, sep="\t")
-    return stats
-
-
 if rule == "cell_qc":
     with h5py.File(inputs.atlas) as handle:
         _, groups, genes = atlas_metadata(handle, atlas)
@@ -114,19 +57,19 @@ if rule == "cell_qc":
     cells.to_parquet(outputs.cells, index=False)
     report = {"cells": cells_qc, "genes": {"input": len(genes), "output": len(genes)}}
 elif rule == "global_target":
-    paths = list(inputs.cells)
-    frames = [pd.read_parquet(path).query("eligible").assign(tissue_key=tissue)
-              for path, tissue in zip(paths, snakemake.params.tissues)]
+    frames = [pd.read_parquet(path, columns=["row", "total", "eligible"]).query("eligible").assign(tissue_key=tissue)
+              for path, tissue in zip(inputs.cells, snakemake.params.tissues)]
     cells = pd.concat(frames, ignore_index=True)
     target = float(cells["total"].median())
     size = atlas["g1_cells"]
     if len(cells) < size or cells["tissue_key"].nunique() < 5 or not np.isfinite(target) or target <= 0:
         raise ValueError("Insufficient eligible data to freeze target and draw the G1 sample")
     by_tissue = cells.groupby("tissue_key", sort=True)
-    expected = by_tissue.size() * size / len(cells)
-    quota = np.minimum(by_tissue.size(), np.maximum(1, np.floor(expected).astype(int)))
+    available_cells = by_tissue.size()
+    expected = available_cells * size / len(cells)
+    quota = np.minimum(available_cells, np.maximum(1, np.floor(expected).astype(int)))
     while quota.sum() < size:
-        available = quota < by_tissue.size()
+        available = quota < available_cells
         quota.loc[(expected - quota)[available].idxmax()] += 1
     while quota.sum() > size:
         quota.loc[(quota - expected)[quota > 1].idxmax()] -= 1
@@ -139,7 +82,7 @@ elif rule == "global_target":
                                                   for p in (0, .01, .25, .5, .75, .99, 1)}}
     write_json(outputs.target, report)
 elif rule == "tissue_stats":
-    cells = pd.read_parquet(inputs.cells)
+    cells = pd.read_parquet(inputs.cells, columns=["row", "cell_id", "total", "eligible"])
     target = json.loads(Path(inputs.target).read_text())["target_sum"]
     sample = pd.read_parquet(inputs.sample)
     rows = sample.loc[sample["tissue_key"].eq(snakemake.wildcards.tissue), "row"].to_numpy()
@@ -150,14 +93,14 @@ elif rule == "tissue_stats":
     sparse.save_npz(outputs.sample_counts, counts)
     obs_groups.iloc[rows].assign(total=cells.loc[rows, "total"].to_numpy()).to_parquet(outputs.sample_cells)
     genes = genes.join(annotation[["gene_type"]], on="ensembl_id")
-    save_stats(outputs.stats, groups, genes.astype("string").fillna(""), stats)
-    report = {"cells": {"input": len(cells), "output": int(stats[0].sum()), "g1_sample": len(rows)},
+    n, *arrays = stats
+    np.savez(outputs.stats, groups=groups.to_numpy(dtype=str),
+             genes=genes.astype("string").fillna("").to_numpy(dtype=str), n=n, **dict(zip(STAT_NAMES, arrays)))
+    report = {"cells": {"input": len(cells), "output": int(n.sum()), "g1_sample": len(rows)},
               "genes": {"input": len(genes), "output": len(genes), "unannotated": int(genes["gene_type"].isna().sum())},
               "groups": {"output": len(groups)}}
 elif rule == "merge_cube":
     report = merge_cube()
-elif rule == "specificity":
-    report = variant_specificity()
 else:
     raise ValueError(f"Unknown atlas rule: {rule}")
 write_json(snakemake.log[0], report)
