@@ -66,6 +66,6 @@ The atlas omits the brain and spinal populations most relevant to PD and ALS. Th
 
 All atlas, GWAS, reference and control datasets used for the primary analysis were publicly accessible. The optional Kunkle 2019 and Kim 2024 GWAS were outside the analysis. The PD source release omits restricted cohort contributions. [TS2 files](https://doi.org/10.6084/m9.figshare.27921984) · [GWAS Catalog](https://www.ebi.ac.uk/gwas/) · [Control data](https://zenodo.org/records/15582078)
 
-### Appendix · Three post-hoc endpoints
+### Appendix · Three additional GWAS endpoints
 
 After the three primary results were known, we examined Lewy body dementia susceptibility (Chia, GCST90001390), sporadic frontotemporal dementia susceptibility (Manzoni, UCL 25600692) and a Huntington’s disease progression modifier (GeM-HD, GCST90565350). The HD endpoint was CAG-adjusted age at estimated Total Functional Capacity score 6 among expansion carriers. The extension protocol defined within-endpoint BH as primary and pooled BH as secondary. One type I pneumocyte association passed within HD (q = 0.034). **Zero of 441 tests passed the pooled threshold**, including the HD association (pooled q = 0.101, LD-aware q = 0.585). A scoped plasma-protein follow-up yielded no eligible pairs for colocalisation and no fitted models.

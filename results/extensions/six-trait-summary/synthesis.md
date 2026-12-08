@@ -31,7 +31,7 @@ The primary TS2 analysis regressed MAGMA gene scores on single-cell expression s
 
 Streamed specificity agreed with the seismic package across 71 tested labels (maximum absolute difference 5.55e-16). The expected pancreatic β-cell association for type 2 diabetes (q = 0.00012) and hepatocyte association for LDL cholesterol (q = 1.3e-05) both passed.
 
-Benjamini–Hochberg adjustment was applied within each original test family. The pooled extension check includes all 441 primary cell-type tests across the three post-hoc endpoints. HPA and TS2 aggregate-expression tests were adjusted separately for each atlas, phenotype and expression transformation.
+Benjamini–Hochberg adjustment was applied within each original test family. The pooled extension check includes all 441 primary cell-type tests across the three additional endpoints. HPA and TS2 aggregate-expression tests were adjusted separately for each atlas, phenotype and expression transformation.
 
 ## How stable is the myeloid association?
 
@@ -39,9 +39,9 @@ Intermediate monocytes led the primary TS2 analysis (β = 6.950, SE = 0.805, q =
 
 16 remained significant in all 23 informative donor omissions. TSP13 contributed no eligible cells. For intermediate monocytes, the largest single-block deletion removed 37 chromosome 19 genes outside the APOE region and shifted the slope by 1.03 full-model SEs.
 
-![Figure 2. Discoveries / cell types tested at q < 0.05 within each endpoint and model. The rule divides the original three endpoints from the post-hoc exploration. Test families contain 48 HPA profiles or 147 TS2 labels. For PD, 15 TS2 labels passed in the centered model and zero passed in the rank model. Across the pooled 441 extension tests there were zero discoveries.](figures/fig1_endpoint_discoveries.png)
+![Figure 2. Discoveries / cell types tested at q < 0.05 within each endpoint and model. The rule divides the original three endpoints from the three extension endpoints. Test families contain 48 HPA profiles or 147 TS2 labels. For PD, 15 TS2 labels passed in the centered model and zero passed in the rank model. Across the pooled 441 extension tests there were zero discoveries.](figures/fig1_endpoint_discoveries.png)
 
-Figure 2. Discoveries / cell types tested at q < 0.05 within each endpoint and model. The rule divides the original three endpoints from the post-hoc exploration. Test families contain 48 HPA profiles or 147 TS2 labels. For PD, 15 TS2 labels passed in the centered model and zero passed in the rank model. Across the pooled 441 extension tests there were zero discoveries.
+Figure 2. Discoveries / cell types tested at q < 0.05 within each endpoint and model. The rule divides the original three endpoints from the three extension endpoints. Test families contain 48 HPA profiles or 147 TS2 labels. For PD, 15 TS2 labels passed in the centered model and zero passed in the rank model. Across the pooled 441 extension tests there were zero discoveries.
 
 3 HPA labels and 12 TS2 labels passed under both aggregate expression transformations. In 36 conditional MAGMA contrasts, intermediate monocyte given macrophage had q = 0.0492 (reciprocal q = 0.450). Monocyte given myeloid dendritic cell had q = 0.0045 (reciprocal q = 0.703). These overlapping expression profiles make attribution to a single myeloid cell type uncertain.
 

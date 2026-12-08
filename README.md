@@ -15,7 +15,7 @@ flowchart TD
     Spec --> Check["Check against seismicGWAS and positive controls<br/>Type 2 diabetes in beta cells · LDL in hepatocytes"]
 
     Core["Original GWAS endpoints<br/>Alzheimer’s disease · Parkinson’s disease<br/>Amyotrophic lateral sclerosis"] --> CoreGenes["MAGMA gene scores<br/>14,857 shared genes"]
-    Ext["Post hoc GWAS endpoints<br/>Lewy body dementia · Sporadic frontotemporal dementia<br/>Huntington’s disease progression modifier"] --> ExtGenes["Check eligibility and compute MAGMA scores<br/>Match genes separately for each endpoint"]
+    Ext["Additional GWAS endpoints<br/>Lewy body dementia · Sporadic frontotemporal dementia<br/>Huntington’s disease progression modifier"] --> ExtGenes["Check eligibility and compute MAGMA scores<br/>Match genes separately for each endpoint"]
 
     CoreGenes --> Tests["Test each endpoint across 147 cell types<br/>Adjust for multiple tests within each endpoint"]
     ExtGenes --> Tests
@@ -31,9 +31,9 @@ flowchart TD
 | Alzheimer’s disease | Intermediate monocyte | 5.03 × 10⁻¹⁶ | 18 | — |
 | Parkinson’s disease | Hematopoietic stem cell | 0.455 | 0 | — |
 | Amyotrophic lateral sclerosis | Erythroid progenitor cell | 0.0735 | 0 | — |
-| Lewy body dementia (post hoc) | Myeloid dendritic cell | 0.0532 | 0 | 0 |
-| Sporadic frontotemporal dementia (post hoc) | Hematopoietic stem cell | 0.327 | 0 | 0 |
-| Huntington’s disease progression modifier (post hoc) | Type I pneumocyte | 0.0337 | 1 | 0 |
+| Lewy body dementia | Myeloid dendritic cell | 0.0532 | 0 | 0 |
+| Sporadic frontotemporal dementia | Hematopoietic stem cell | 0.327 | 0 | 0 |
+| Huntington’s disease progression modifier | Type I pneumocyte | 0.0337 | 1 | 0 |
 
 The original three predictions were committed in `adbbca6` before disease processing. The extension protocol defined BH correction within each endpoint as primary and across all 441 extension tests as secondary. No association survived the pooled correction. The HD phenotype measures age at functional decline among expansion carriers. Its leading cell type had pooled q = 0.101 and LD-aware q = 0.585. [Extension protocol](extensions/additional-gwas/PROTOCOL.md) · [Original analysis plan](analysis_plan.md) · [Supporting analyses](extensions/README.md)
 

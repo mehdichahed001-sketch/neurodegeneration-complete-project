@@ -64,7 +64,7 @@ def main():
         "axes.edgecolor": "#87939b", "xtick.color": "#35454e", "ytick.color": "#35454e",
     })
     fig, axes = plt.subplots(3, 2, figsize=(9.6, 8.3), layout="constrained")
-    fig.suptitle("Original GWAS (left) and post-hoc extension (right)",
+    fig.suptitle("Original GWAS (left) and additional GWAS (right)",
                  fontsize=12, fontweight="bold")
     summary = []
     for number, (ax, (title, rows)) in enumerate(zip([*axes[:, 0], *axes[:, 1]], families, strict=True)):

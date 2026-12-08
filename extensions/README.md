@@ -1,6 +1,6 @@
 # Supporting analyses
 
-The [primary report](../report/report.pdf) includes the three post-hoc GWAS in its appendix. The supporting files below give the estimates, diagnostics and methods behind each follow-up.
+The [primary report](../report/report.pdf) includes the three additional GWAS in its appendix. The supporting files below give the estimates, diagnostics and methods behind each follow-up.
 
 | Question | Code | Supporting results |
 | --- | --- | --- |
