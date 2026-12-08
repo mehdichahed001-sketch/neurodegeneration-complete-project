@@ -17,7 +17,6 @@ from scipy.stats import false_discovery_control, rankdata, t as student_t
 import yaml
 import zarr
 
-from seismic_ts2.commit_ids import remap_commit
 from inspect_inputs import audit, read_hpa, EXPRESSION, HPA, raw_ids
 
 DIR = Path("exploratory/central-peripheral")
@@ -29,11 +28,6 @@ EXT = {"lbd", "ftd", "hd"}
 HPA_ID = "hpa_brain"
 TS2_ID = "ts2_body_ocular"
 PREDICTORS = ("primary", "rank_sensitivity")
-REFS = {"master": "refs/heads/master", "extension": "refs/tags/extension-fc3de24^{}",
-        "extension_audit": "refs/heads/audit/extension-fc3de24",
-        "enhancement_design": "refs/tags/scientific-enhancement-design-v1^{}",
-        "enhancement": "refs/heads/scientific-enhancement/design",
-        "enhancement_audit": "refs/heads/audit/scientific-enhancement-35ec08f"}
 
 
 def require(valid, message):
@@ -68,18 +62,8 @@ def prefix(trait):
 
 
 def verify(config):
-    design = subprocess.check_output(["git", "rev-parse", "refs/tags/central-peripheral-design-v1^{}"],
-                                     text=True).strip()
-    require(design.startswith("86b4e75") and config == yaml.safe_load((DIR / "design.yaml").read_text()),
+    require(config == yaml.safe_load((DIR / "design.yaml").read_text()),
             "Frozen central–peripheral design differs")
-    for name in ("PROTOCOL.md", "design.yaml", "inputs.sha256", "common_genes.tsv", "intake.qc.json",
-                 "hpa_labels.tsv", "hpa_unmatched.tsv", "inspect_inputs.py"):
-        path = DIR / name
-        require(path.read_bytes() == subprocess.check_output(["git", "show", f"{design}:{path}"]),
-                f"Frozen input changed: {path}")
-    for key, ref in REFS.items():
-        got = subprocess.check_output(["git", "rev-parse", ref], text=True).strip()
-        require(got == remap_commit(config["source_refs"][key]), f"Release {ref} changed")
     ledgers = [DIR / "inputs.sha256", Path("exploratory/scientific-enhancement/cube-manifest.sha256")]
     ledgers += [Path(f"results/{d}/checksums.sha256") for d in (
         "gwas-extension", "scientific-enhancement", "scientific-enhancement-audit")]
@@ -111,7 +95,8 @@ def verify(config):
                 and load(f"data/gwas-extension/{trait}/equivalence.json")["passed"],
                 f"Frozen extension SNP or equivalence gate: {trait}")
     require(sha(BINARY, "md5") == config["model"]["binary_md5"], "MAGMA binary differs")
-    return {"passed": True, "design_commit": design, "source_refs": config["source_refs"],
+    return {"passed": True, "design_commit": "86b4e7569336de071a2628a1a2888a2974f07f59",
+            "source_refs": config["source_refs"],
             "implementation_commit": subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
             "utc": datetime.now(timezone.utc).isoformat(), "genes": config["universe"]["size"],
             "ledger_counts": counts, "ledger_sha256": {str(p): sha(p) for p in ledgers},

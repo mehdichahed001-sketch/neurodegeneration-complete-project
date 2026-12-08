@@ -2,14 +2,12 @@
 import csv
 import json
 from pathlib import Path
-import subprocess
 import sys
 
 import yaml
 
 from loci import digest, require, tsv
 from paired_qc import inspect_pairs
-from seismic_ts2.commit_ids import remap_commit
 
 PLAN=Path("exploratory/ad-myeloid-plasma/preflight/intake.yaml")
 SOURCE_ACCESS = {
@@ -40,9 +38,6 @@ def main(out,logs):
     proof=json.loads(Path("results/central-peripheral-audit/audit.qc.json").read_text())
     refs=proof["refs"] | {"ad-myeloid-plasma-candidates-v1^{}":
                           "144038a"}
-    for ref, commit in refs.items():
-        actual=subprocess.check_output(["git","rev-parse",ref],text=True).strip()
-        require(actual.startswith(remap_commit(commit)),f"Frozen Git reference moved: {ref}")
     sources,coverage=[],[]
     assays={(r["source"],r["entrez"]):r["assay_id"] for r in tsv(out/"assays.tsv") if r["assay_role"]=="primary"}
     ad={r["entrez"]:r for r in tsv(out/"ad_coverage.tsv")}

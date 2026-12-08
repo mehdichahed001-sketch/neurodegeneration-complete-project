@@ -29,4 +29,4 @@ snakemake -s exploratory/ad-myeloid-plasma/gates/Snakefile --cores 2 --resources
 python -m snakemake -s submission/integrated/Snakefile --cores 2 --forceall
 ```
 
-For a byte-for-byte replay of a historical extension, use its original Git revision and inputs. For example, the donor-balance input checklist records the association file before its influence columns were restored. The [ref inventory](../provenance/FROZEN-REFS.tsv) identifies the revision for each historical analysis.
+For a byte-for-byte replay of a historical extension, use its original inputs and the corresponding protocol. The donor-balance input checklist records the association file before its influence columns were restored.

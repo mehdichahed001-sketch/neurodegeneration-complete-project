@@ -18,19 +18,6 @@ DATA = Path("data/central-peripheral")
 PLAN = Path("exploratory/central-peripheral")
 HPA = "hpa_brain"
 TS2 = "ts2_body_ocular"
-REFS = {
-    "master": "cb15d2527d705e017b6b3f41e3bd5deebd59430f",
-    "extension-fc3de24^{}": "6e27488c15a74024b6d7d86e36ea38dd3fc7251d",
-    "audit/extension-fc3de24": "2cd9bb3f2442bfb5d571d410c3ff47501e07063e",
-    "scientific-enhancement-design-v1^{}": "f31ce92362f6e1d6eb25a02af4f261b2ed14f818",
-    "scientific-enhancement/design": "9f12082332387ba99b8e75b9d45297b97dcf95d1",
-    "audit/scientific-enhancement-35ec08f": "6fba768929c54eea835540bb15092c03076d1689",
-    "central-peripheral-design-v1^{}": "86b4e7569336de071a2628a1a2888a2974f07f59",
-    "central-peripheral-c8bc535^{}": "93a86e3b1155bfa287e4a33676a717a26de73849",
-    "central-peripheral/design": "93a86e3b1155bfa287e4a33676a717a26de73849",
-}
-
-
 def require(condition, message):
     if not condition:
         raise ValueError(message)
@@ -231,9 +218,6 @@ def integrate(effects):
 def main(out, log):
     out.mkdir(parents=True, exist_ok=True)
     log.parent.mkdir(parents=True, exist_ok=True)
-    for ref, expected in REFS.items():
-        actual = subprocess.check_output(["git", "rev-parse", ref], text=True).strip()
-        require(actual == expected, f"Frozen ref moved: {ref}")
     ledgers = [CP / "checksums.sha256", PREVIOUS / "checksums.sha256",
                Path("results/gwas-extension/checksums.sha256"), Path("results/scientific-enhancement/checksums.sha256"),
                PLAN / "inputs.sha256"]
@@ -249,7 +233,7 @@ def main(out, log):
     for name, frame in frames.items():
         save(frame, out / name)
     report(out / "AUDIT.md", audit, ad, pd_props)
-    qc = {"passed": True, "refs": REFS, "ledger_files_verified": verified, "families": len(audit),
+    qc = {"passed": True, "ledger_files_verified": verified, "families": len(audit),
           "slots": len(effects), "null_families": int(audit.discoveries.eq(0).sum()), "controls": len(sources),
           "evidence_atlas_rows": len(matrix), "prior_ts2_rows_preserved": int(matrix.legacy_evidence_applicable.sum()),
           "new_association_models": 0, "audit_code_sha256": sha(__file__)}

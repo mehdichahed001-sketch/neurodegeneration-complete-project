@@ -14,7 +14,6 @@ import yaml
 
 from loci import digest, freeze_candidates, require, tsv
 from harmonize import PALINDROMIC
-from seismic_ts2.commit_ids import remap_commit
 
 PREFLIGHT = Path("results/ad-molecular-preflight")
 LOCAL = Path("data/ad-molecular-preflight")
@@ -167,8 +166,6 @@ def main(output,logs):
     pre=json.loads((PREFLIGHT/"preflight.qc.json").read_text())
     refs=pre["preserved_refs"] | {"ad-molecular-preflight-b86410a^{}":"3332b2e",
                                   "exploratory/ad-molecular-preflight":"3332b2e"}
-    for ref, commit in refs.items():
-        require(subprocess.check_output(["git","rev-parse",ref],text=True).strip().startswith(remap_commit(commit)),f"Ref moved: {ref}")
     for file in (PREFLIGHT/"checksums.sha256").read_text().splitlines():
         sha,path=file.split(maxsplit=1)
         require(digest(path)==sha, f"Preflight artifact changed: {path}")

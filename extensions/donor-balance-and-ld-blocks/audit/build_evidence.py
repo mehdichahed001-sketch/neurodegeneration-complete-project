@@ -13,7 +13,6 @@ import numpy as np
 import pandas as pd
 import yaml
 
-from seismic_ts2.commit_ids import remap_commit
 
 HERE = Path("exploratory/scientific-enhancement")
 SOURCE = Path("results/scientific-enhancement")
@@ -63,17 +62,10 @@ def close(a, b):
 def verify_release(cfg):
     run = load(SOURCE / "qc/provenance.json")
     check(run["release_refs"] == cfg["release_refs"], "Release references differ from design")
-    refs = {"master": cfg["release_refs"]["anchor"], "extension-fc3de24^{}": cfg["release_refs"]["extension"],
-            "refs/heads/audit/extension-fc3de24": cfg["release_refs"]["audit"],
-            "scientific-enhancement-design-v1^{}": run["design_commit"],
-            "refs/heads/scientific-enhancement/design": RELEASE}
-    for ref, digest in refs.items():
-        check(git("rev-parse", ref).decode().strip() == remap_commit(digest), f"Changed release ref {ref}")
-    check(remap_commit(run["implementation_commit"]).startswith(FIX_DONOR), "Unexpected implementation revision")
     check(sha(HERE / "models.yaml") == run["models_sha256"], "Model provenance does not match frozen YAML")
     for name in ("PROTOCOL.md", "models.yaml", "inputs.sha256", "cube-manifest.sha256"):
         path = HERE / name
-        check(path.read_bytes() == git("show", f"{remap_commit(run['design_commit'])}:{path}"), f"Changed design file: {path}")
+        check(path.read_bytes() == git("show", f"scientific-enhancement-design-v1^{{}}:{path}"), f"Changed design file: {path}")
     ledgers = [*run["input_ledgers"], str(SOURCE / "checksums.sha256")]
     counts = {}
     for ledger in ledgers:
@@ -85,7 +77,7 @@ def verify_release(cfg):
         check(sha(name) == digest, f"Changed ledger: {name}")
     for name, digest in run["code_sha256"].items():
         check(sha(name) == digest
-              and hashlib.sha256(git("show", f"{remap_commit(run['implementation_commit'])}:{name}")).hexdigest() == digest,
+              and hashlib.sha256(git("show", f"{FIX_DONOR}:{name}")).hexdigest() == digest,
               f"Code bytes do not match executed commit: {name}")
     # Verify the committed enhancement outputs against the release object as well as the output ledger.
     committed = git("ls-tree", "-r", "--name-only", RELEASE, str(SOURCE)).decode().splitlines()

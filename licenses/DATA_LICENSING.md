@@ -28,4 +28,4 @@ Sources for the terms and attribution include the
 [IGSR usage conditions](https://www.internationalgenome.org/IGSR_disclaimer/),
 and [HGNC license](https://www.genenames.org/about/license/).
 
-The Git checkout preserves the project’s historical branches, tags and author attribution. The [ref inventory](../provenance/FROZEN-REFS.tsv) lists the exact release objects. The access records document provider restrictions and molecular eligibility. [AD gate report](../results/extensions/plasma-coloc-eligibility/GATE_REPORT.md) · [Control provenance](../results/extensions/brain-vs-body-hpa-audit/control_provenance.tsv)
+The access records document provider restrictions and molecular eligibility. [AD gate report](../results/extensions/plasma-coloc-eligibility/GATE_REPORT.md) · [Control provenance](../results/extensions/brain-vs-body-hpa-audit/control_provenance.tsv)

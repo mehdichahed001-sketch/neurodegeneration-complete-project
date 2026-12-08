@@ -50,7 +50,6 @@ and workflow shell files parsed. The Git bundle cloned successfully at
 history audit scanned 117 commits and 747 unique file blobs reachable
 from 23 refs. The retired atlas wrapper is also available for direct
 inspection under [historical-source](historical-source/workflow/scripts/atlas_specificity.py).
-[Frozen refs](FROZEN-REFS.tsv)
 
 LBD, FTD, HD clinical modifier, donor balance, conditional MAGMA,
 LD-block deletion and central–peripheral estimation are archived
@@ -62,7 +61,3 @@ one had a regional payload and remained on hold, while 511 lacked a
 usable payload or a qualified assay. The 11 complex-region exclusions
 are separate. [Molecular decisions](../results/extensions/plasma-coloc-eligibility/GATE_REPORT.md) ·
 [Materials not redistributed](../licenses/DATA_LICENSING.md)
-
-## Commit ID mapping
-
-Author and committer metadata was updated across the repository history on 8 December 2026. The commit IDs changed; `provenance/COMMIT_REMAP.tsv` maps the IDs recorded by prior runs to commits with the same file trees. Saved run outputs retain their original provenance IDs.

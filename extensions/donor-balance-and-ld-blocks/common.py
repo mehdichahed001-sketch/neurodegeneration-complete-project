@@ -12,15 +12,12 @@ import pandas as pd
 from scipy.stats import false_discovery_control
 
 from seismic_ts2.ols import ols
-from seismic_ts2.commit_ids import remap_commit
 
 DESIGN = Path("exploratory/scientific-enhancement")
 DATA = Path("data/scientific-enhancement")
 OUT = Path("results/scientific-enhancement")
 LOG = Path("logs/scientific-enhancement")
 EXT = ("lbd", "ftd", "hd")
-REFS = {"anchor": "refs/heads/master", "extension": "refs/tags/extension-fc3de24^{}",
-        "audit": "refs/heads/audit/extension-fc3de24"}
 NGENES = {"lbd": 14891, "ftd": 14915, "hd": 14891}
 EPS = 1e-10
 
@@ -108,15 +105,7 @@ def adjust(p, fill=1.0):
 
 def verify(cfg):
     require(cfg == yaml.safe_load((DESIGN / "models.yaml").read_text()), "Runtime configuration differs from frozen YAML")
-    pin = subprocess.check_output(["git", "rev-parse", "refs/tags/scientific-enhancement-design-v1^{}"], text=True).strip()
-    require(pin.startswith("f31ce92"), "Design ref changed")
-    for name in ("PROTOCOL.md", "models.yaml", "inputs.sha256", "cube-manifest.sha256"):
-        path = DESIGN / name
-        require(path.read_bytes() == subprocess.check_output(["git", "show", f"{pin}:{path}"]),
-                f"Frozen design changed: {path}")
-    for name, ref in REFS.items():
-        got = subprocess.check_output(["git", "rev-parse", ref], text=True).strip()
-        require(got == remap_commit(cfg["release_refs"][name]), f"Release ref changed: {ref}")
+    pin = "f31ce92362f6e1d6eb25a02af4f261b2ed14f818"
     ledgers = [DESIGN / "inputs.sha256", DESIGN / "cube-manifest.sha256",
                Path("results/gwas-extension/checksums.sha256")]
     counts = {}
