@@ -46,7 +46,7 @@ All 18 primary hits remained significant after removing the APOE region. Sixteen
 
 ![Sensitivity of the 18 primary AD associations. Each column reports a separate analysis. Donor stability counts the 23 omissions that actually removed cells. A missing ocular group after its exclusion cannot be tested.](figures/F6_sensitivity.png){width=93%}
 
-**Linked genes can reinforce the same signal.** The chromosome 11 *MS4A* and chromosome 19q13.4 *LILR* clusters each contribute several influential genes. The ordinary regression treats neighbouring gene scores as independent. Removing the most influential LD block for intermediate monocytes (37 genes on chromosome 19, 54.60–55.73 Mb, GRCh37) lowered the slope by 1.03 of its original standard errors. MAGMA gene-property analysis accounts for correlations between nearby genes and conditions on mean expression. It found 20 AD cell types and again ranked intermediate monocytes first (q = 3.15 × 10⁻⁶). Both methods use the same GWAS.
+**Linked genes can reinforce the same signal.** The chromosome 11 *MS4A* and chromosome 19q13.4 *LILR* clusters each contribute several influential genes. The ordinary regression treats neighbouring gene scores as independent. Removing the most influential LD block for intermediate monocytes (37 genes on chromosome 19, 54.60–55.73 Mb, GRCh37) lowered the slope by 1.03 of its original standard errors. MAGMA gene-property analysis accounts for correlations between nearby genes and conditions on mean expression. Using the same GWAS, MAGMA found 20 AD associations and again ranked intermediate monocytes first (q = 3.15 × 10⁻⁶). **Fifteen of the 18 primary AD associations passed both models.** FDR exceeded 0.05 in the MAGMA model for Langerhans cells (q = 0.109), regulatory T cells (q = 0.094), and CD4-positive, alpha-beta thymocytes (q = 0.262).
 
 {{< pagebreak >}}
 
@@ -60,7 +60,7 @@ All 18 primary hits remained significant after removing the APOE region. Sixteen
 
 The atlas omits the brain and spinal populations most relevant to PD and ALS. The smaller public PD release and the common-variant filter also limit sensitivity. The latter excluded *LRRK2* G2019S (rs34637584, MAF 0.005), removing that variant’s evidence from the gene score. In the European ALS GWAS, liability-scale SNP heritability was approximately 0.028. AD proxy cases introduce a different source of phenotype uncertainty. [LRRK2 variant](https://www.ncbi.nlm.nih.gov/clinvar/variation/1940/) · [ALS study](https://doi.org/10.1038/s41588-021-00973-1)
 
-**One follow-up.** Do the same genes drive AD enrichment in peripheral macrophages and independently sampled human brain microglia? Compare their positive influential genes over a matched gene universe, repeat after APOE exclusion, and compare overlap with expression-matched genes. An independent AD cohort would also test sensitivity to reuse of the discovery GWAS.
+**One follow-up.** Using the same AD GWAS, the Human Protein Atlas comparison found enrichment in brain myeloid profiles, including microglia, and in TS2 peripheral myeloid profiles, including macrophages. Do the same genes drive both associations? Compare the genes with positive influence in brain microglia and peripheral macrophages over a common gene universe, using expression-matched genes as a baseline. Repeat after excluding the APOE region, then test whether the overlap recurs in an independent AD cohort.
 
 ### Access statement
 

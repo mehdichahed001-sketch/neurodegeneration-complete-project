@@ -41,6 +41,12 @@ The original three predictions were committed in `13136cc` before disease proces
 
 To rebuild the five-page PDF from a clean checkout, install Quarto with Typst and run `python workflow/scripts/render_report.py`. The saved report tables and PNGs are included. In the association table, influence summaries are populated for the cell types selected for influence analysis. An empty value means the analysis was not run for that row.
 
+**Quick results check.** From the repository root, run the command below with pytest, NumPy, pandas and SciPy installed (all are included in the [study environment](envs/py-atlas.yaml)). It reads the shipped primary-study association table, checks for duplicate tests, and recalculates the Benjamini–Hochberg adjustment within each trait × variant × analysis family. It needs no raw data.
+
+```bash
+python -m pytest -q tests/test_results_schema.py
+```
+
 The [Snakefile](Snakefile) defines the primary analysis. The [input manifest](config/inputs.tsv) identifies the datasets and the [environment files](envs/) specify package versions. The raw-input workflow uses Linux or WSL2. From the repository root, prepare its recorded paths, then start Snakemake in the study environment.
 
 ```bash
