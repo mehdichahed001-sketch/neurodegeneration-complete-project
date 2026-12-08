@@ -17,6 +17,7 @@ from scipy.stats import false_discovery_control, rankdata, t as student_t
 import yaml
 import zarr
 
+from seismic_ts2.commit_ids import remap_commit
 from inspect_inputs import audit, read_hpa, EXPRESSION, HPA, raw_ids
 
 DIR = Path("exploratory/central-peripheral")
@@ -69,7 +70,7 @@ def prefix(trait):
 def verify(config):
     design = subprocess.check_output(["git", "rev-parse", "refs/tags/central-peripheral-design-v1^{}"],
                                      text=True).strip()
-    require(design.startswith("ebfebba") and config == yaml.safe_load((DIR / "design.yaml").read_text()),
+    require(design.startswith("86b4e75") and config == yaml.safe_load((DIR / "design.yaml").read_text()),
             "Frozen central–peripheral design differs")
     for name in ("PROTOCOL.md", "design.yaml", "inputs.sha256", "common_genes.tsv", "intake.qc.json",
                  "hpa_labels.tsv", "hpa_unmatched.tsv", "inspect_inputs.py"):
@@ -78,7 +79,7 @@ def verify(config):
                 f"Frozen input changed: {path}")
     for key, ref in REFS.items():
         got = subprocess.check_output(["git", "rev-parse", ref], text=True).strip()
-        require(got == config["source_refs"][key], f"Release {ref} changed")
+        require(got == remap_commit(config["source_refs"][key]), f"Release {ref} changed")
     ledgers = [DIR / "inputs.sha256", Path("exploratory/scientific-enhancement/cube-manifest.sha256")]
     ledgers += [Path(f"results/{d}/checksums.sha256") for d in (
         "gwas-extension", "scientific-enhancement", "scientific-enhancement-audit")]

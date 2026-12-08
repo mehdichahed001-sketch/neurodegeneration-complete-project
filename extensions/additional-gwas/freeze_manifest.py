@@ -7,7 +7,7 @@ import subprocess
 
 RUNTIME = Path("data/gwas-extension")
 EXTENSION = Path("exploratory/gwas-extension")
-ANCHOR = "2e882f1f4072cb839326e4d443b41cbbc8999097"
+ANCHOR = "cb15d2527d705e017b6b3f41e3bd5deebd59430f"
 ANCHOR_FILES = [
     "config/analysis.yaml", "results/qc/gates_passed.flag", "results/qc/g1_passed.json",
     "results/qc/g1_production_failure.json", "results/qc/g2_controls.json",

@@ -13,14 +13,16 @@ import numpy as np
 import pandas as pd
 import yaml
 
+from seismic_ts2.commit_ids import remap_commit
+
 HERE = Path("exploratory/scientific-enhancement")
 SOURCE = Path("results/scientific-enhancement")
 RUNLOG = Path("logs/scientific-enhancement")
 DATA = Path("data/scientific-enhancement")
 BUNDLE = Path("data/deliverables/scientific-enhancement-3cc9a8e-results.zip")
-RELEASE = "35ec08f68da4e8ada7117724d454e18ceb3c3d5c"
-FIX_LD = "02f778b"
-FIX_DONOR = "c154ee8"
+RELEASE = "9f12082332387ba99b8e75b9d45297b97dcf95d1"
+FIX_LD = "edf9755"
+FIX_DONOR = "0d5eb8d"
 KEY = ["trait", "cell_type"]
 FEATURES = {"AD_bellenguez2022": "intermediate monocyte", "lbd": "myeloid dendritic cell",
             "hd": "type i pneumocyte"}
@@ -66,12 +68,12 @@ def verify_release(cfg):
             "scientific-enhancement-design-v1^{}": run["design_commit"],
             "refs/heads/scientific-enhancement/design": RELEASE}
     for ref, digest in refs.items():
-        check(git("rev-parse", ref).decode().strip() == digest, f"Changed release ref {ref}")
-    check(run["implementation_commit"].startswith(FIX_DONOR), "Unexpected implementation revision")
+        check(git("rev-parse", ref).decode().strip() == remap_commit(digest), f"Changed release ref {ref}")
+    check(remap_commit(run["implementation_commit"]).startswith(FIX_DONOR), "Unexpected implementation revision")
     check(sha(HERE / "models.yaml") == run["models_sha256"], "Model provenance does not match frozen YAML")
     for name in ("PROTOCOL.md", "models.yaml", "inputs.sha256", "cube-manifest.sha256"):
         path = HERE / name
-        check(path.read_bytes() == git("show", f"{run['design_commit']}:{path}"), f"Changed design file: {path}")
+        check(path.read_bytes() == git("show", f"{remap_commit(run['design_commit'])}:{path}"), f"Changed design file: {path}")
     ledgers = [*run["input_ledgers"], str(SOURCE / "checksums.sha256")]
     counts = {}
     for ledger in ledgers:
@@ -83,7 +85,7 @@ def verify_release(cfg):
         check(sha(name) == digest, f"Changed ledger: {name}")
     for name, digest in run["code_sha256"].items():
         check(sha(name) == digest
-              and hashlib.sha256(git("show", f"{run['implementation_commit']}:{name}")).hexdigest() == digest,
+              and hashlib.sha256(git("show", f"{remap_commit(run['implementation_commit'])}:{name}")).hexdigest() == digest,
               f"Code bytes do not match executed commit: {name}")
     # Verify the committed enhancement outputs against the release object as well as the output ledger.
     committed = git("ls-tree", "-r", "--name-only", RELEASE, str(SOURCE)).decode().splitlines()
@@ -164,7 +166,7 @@ def chronology(run, cfg):
 def donor_crosswalk(run, cfg):
     attrition = pd.read_parquet("data/stats/qc/gene_attrition_mapped.parquet")
     check(list(attrition.columns) == ["entrez", "variant"], "Unexpected frozen attrition schema")
-    initial_code = git("show", f"a1cad55:{HERE}/donor.py").decode()
+    initial_code = git("show", f"f7e6eb5:{HERE}/donor.py").decode()
     check('["ensembl_id", "entrez"]' in initial_code and "ensembl_id" not in attrition.columns,
           "Original Ensembl-column error is no longer explained by the saved data")
     path = "data/gwas-extension/atlas/full_map.tsv"

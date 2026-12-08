@@ -9,8 +9,8 @@ import pandas as pd
 from scipy.stats import t as student_t
 import yaml
 
-ANCHOR = "2e882f1f4072cb839326e4d443b41cbbc8999097"
-EXTENSION = "fc3de2484842da2ec26f2fd350a55c81d98bf9b9"
+ANCHOR = "cb15d2527d705e017b6b3f41e3bd5deebd59430f"
+EXTENSION = "6e27488c15a74024b6d7d86e36ea38dd3fc7251d"
 EXT = Path("exploratory/gwas-extension")
 RESULTS = Path("results/gwas-extension")
 DATA = Path("data/gwas-extension")

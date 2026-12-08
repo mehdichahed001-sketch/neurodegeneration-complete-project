@@ -10,7 +10,7 @@ import sys
 from tempfile import TemporaryDirectory
 
 ROOT = Path("results/ad-myeloid-plasma")
-ANCHOR = "80beae0"
+ANCHOR = "144038a"
 REF = Path("ref/pd-coordinate-audit")
 CHAIN = REF / "hg19ToHg38.over.chain.gz"
 REVERSE = REF / "hg38ToHg19.over.chain.gz"

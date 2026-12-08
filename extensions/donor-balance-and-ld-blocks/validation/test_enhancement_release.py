@@ -9,6 +9,7 @@ import yaml
 from statsmodels.stats.multitest import multipletests
 
 from common import DESIGN, DATA, OUT, load, sha, tsv
+from seismic_ts2.commit_ids import remap_commit
 
 CFG = yaml.safe_load((DESIGN / "models.yaml").read_text())
 ALPHA = CFG["shared"]["alpha"]
@@ -35,7 +36,7 @@ def test_provenance_and_output_checksums(tmp_path):
         current = sha(path)
         if path == (DESIGN / "publication.py").as_posix() and current != digest:
             # The submission redraws these figures. Check both renderer versions.
-            archived = subprocess.check_output(["git", "show", f"{run['implementation_commit']}:{path}"])
+            archived = subprocess.check_output(["git", "show", f"{remap_commit(run['implementation_commit'])}:{path}"])
             assert hashlib.sha256(archived).hexdigest() == digest
             package = {name: value for value, name in
                        (line.split(maxsplit=1) for line in Path("PACKAGE-MANIFEST.sha256").read_text().splitlines())}

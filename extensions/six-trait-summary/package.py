@@ -104,9 +104,9 @@ def verify_zip(path):
 def main():
     assert not git("status", "--porcelain", "--untracked-files=no"), "Commit tracked changes before packaging"
     freeze = git("rev-parse", "ad-molecular-audit-0177000^{commit}")
-    assert freeze.startswith("0177000")
-    assert git("rev-parse", "master").startswith("2e882f1")
-    assert git("rev-parse", "extension-fc3de24^{commit}").startswith("fc3de24")
+    assert freeze.startswith("75cdd32")
+    assert git("rev-parse", "master").startswith("cb15d25")
+    assert git("rev-parse", "extension-fc3de24^{commit}").startswith("6e27488")
     subprocess.run(["git", "merge-base", "--is-ancestor", freeze, "HEAD"], check=True)
     refs = {ref: sha for sha,ref in (line.split() for line in git("show-ref").splitlines())}
     DEST.mkdir(parents=True, exist_ok=True)

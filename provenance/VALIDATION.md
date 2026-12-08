@@ -62,3 +62,7 @@ one had a regional payload and remained on hold, while 511 lacked a
 usable payload or a qualified assay. The 11 complex-region exclusions
 are separate. [Molecular decisions](../results/extensions/plasma-coloc-eligibility/GATE_REPORT.md) ·
 [Materials not redistributed](../licenses/DATA_LICENSING.md)
+
+## Commit ID mapping
+
+Author and committer metadata was updated across the repository history on 8 December 2026. The commit IDs changed; `provenance/COMMIT_REMAP.tsv` maps the IDs recorded by prior runs to commits with the same file trees. Saved run outputs retain their original provenance IDs.

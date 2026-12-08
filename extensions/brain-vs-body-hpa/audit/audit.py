@@ -19,15 +19,15 @@ PLAN = Path("exploratory/central-peripheral")
 HPA = "hpa_brain"
 TS2 = "ts2_body_ocular"
 REFS = {
-    "master": "2e882f1f4072cb839326e4d443b41cbbc8999097",
-    "extension-fc3de24^{}": "fc3de2484842da2ec26f2fd350a55c81d98bf9b9",
-    "audit/extension-fc3de24": "49150fcdc107f3138e5adb33402454e9da6728bd",
-    "scientific-enhancement-design-v1^{}": "3cc9a8e37e00051ed9c53b28326fdaf0ed7452d9",
-    "scientific-enhancement/design": "35ec08f68da4e8ada7117724d454e18ceb3c3d5c",
-    "audit/scientific-enhancement-35ec08f": "2b76f2515b3a696dd9f896352661c2415609e7e2",
-    "central-peripheral-design-v1^{}": "ebfebba8478b5cdc5aa2cddc901002db2282dd65",
-    "central-peripheral-c8bc535^{}": "c8bc535bf951a87730a911376096290dbb508a31",
-    "central-peripheral/design": "c8bc535bf951a87730a911376096290dbb508a31",
+    "master": "cb15d2527d705e017b6b3f41e3bd5deebd59430f",
+    "extension-fc3de24^{}": "6e27488c15a74024b6d7d86e36ea38dd3fc7251d",
+    "audit/extension-fc3de24": "2cd9bb3f2442bfb5d571d410c3ff47501e07063e",
+    "scientific-enhancement-design-v1^{}": "f31ce92362f6e1d6eb25a02af4f261b2ed14f818",
+    "scientific-enhancement/design": "9f12082332387ba99b8e75b9d45297b97dcf95d1",
+    "audit/scientific-enhancement-35ec08f": "6fba768929c54eea835540bb15092c03076d1689",
+    "central-peripheral-design-v1^{}": "86b4e7569336de071a2628a1a2888a2974f07f59",
+    "central-peripheral-c8bc535^{}": "93a86e3b1155bfa287e4a33676a717a26de73849",
+    "central-peripheral/design": "93a86e3b1155bfa287e4a33676a717a26de73849",
 }
 
 

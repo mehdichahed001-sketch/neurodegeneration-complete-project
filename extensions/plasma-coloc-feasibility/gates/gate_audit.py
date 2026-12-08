@@ -14,6 +14,7 @@ import yaml
 
 from loci import digest, freeze_candidates, require, tsv
 from harmonize import PALINDROMIC
+from seismic_ts2.commit_ids import remap_commit
 
 PREFLIGHT = Path("results/ad-molecular-preflight")
 LOCAL = Path("data/ad-molecular-preflight")
@@ -164,15 +165,15 @@ def main(output,logs):
     loci=tsv(PREFLIGHT/"loci.tsv")
     require({r["entrez"] for r in loci}=={r["entrez"] for r in freeze_candidates()} and len(loci)==64,"Scope changed")
     pre=json.loads((PREFLIGHT/"preflight.qc.json").read_text())
-    refs=pre["preserved_refs"] | {"ad-molecular-preflight-b86410a^{}":"b86410a",
-                                  "exploratory/ad-molecular-preflight":"b86410a"}
+    refs=pre["preserved_refs"] | {"ad-molecular-preflight-b86410a^{}":"3332b2e",
+                                  "exploratory/ad-molecular-preflight":"3332b2e"}
     for ref, commit in refs.items():
-        require(subprocess.check_output(["git","rev-parse",ref],text=True).strip().startswith(commit),f"Ref moved: {ref}")
+        require(subprocess.check_output(["git","rev-parse",ref],text=True).strip().startswith(remap_commit(commit)),f"Ref moved: {ref}")
     for file in (PREFLIGHT/"checksums.sha256").read_text().splitlines():
         sha,path=file.split(maxsplit=1)
         require(digest(path)==sha, f"Preflight artifact changed: {path}")
     config=yaml.safe_load(FROZEN_PLAN.read_text())
-    frozen=subprocess.check_output(["git","show",f"b86410a:{FROZEN_PLAN}"])
+    frozen=subprocess.check_output(["git","show",f"3332b2e:{FROZEN_PLAN}"])
     require(frozen==FROZEN_PLAN.read_bytes() and not config["production_fitting_allowed"],"Intake plan changed")
     require(json.loads((PREFLIGHT/"synthetic.qc.json").read_text())["passed"],"Frozen synthetic gate did not pass")
     lead_rows=published_ad_leads(loci)

@@ -17,7 +17,7 @@ def main(out):
     require(qc["production_fits"]==0 and sum(decisions.values())==523,"Unexpected gate report scope")
     text=f"""# AD molecular eligibility follow-up
 
-The branch preserves candidate freeze 80beae0 and preflight b86410a. No candidate, source, or model criterion was amended. Of 512 eligible-gene × source slots, {decisions['held']} had a regional payload but were held by scientific gates and {decisions['unavailable']} lacked a molecular payload or a qualified assay. The 11 complex-region exclusions remained outside retrieval. No colocalization was fitted.
+The branch preserves candidate freeze 144038a and preflight 3332b2e. No candidate, source, or model criterion was amended. Of 512 eligible-gene × source slots, {decisions['held']} had a regional payload but were held by scientific gates and {decisions['unavailable']} lacked a molecular payload or a qualified assay. The 11 complex-region exclusions remained outside retrieval. No colocalization was fitted.
 
 ## ADAM10 decision
 

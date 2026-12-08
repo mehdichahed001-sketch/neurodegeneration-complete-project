@@ -1,5 +1,7 @@
 # Which cell types carry neurodegenerative disease GWAS signal?
 
+**Project lead: Mehdi CHAHED.**
+
 Of 147 cell types in Tabula Sapiens 2.0, 18 showed enrichment for Alzheimer’s disease (AD). Intermediate monocytes led, followed by macrophages and monocytes. Their shared signal includes *CR1*, *MS4A6A* and *TREM2*. The leading association explained 0.50% of variation in gene-level scores. Parkinson’s disease (PD) and amyotrophic lateral sclerosis (ALS) had zero primary discoveries. The atlas covers peripheral and ocular tissues and lacks brain and spinal cord.
 
 **[Read the five-page report](report/report.pdf)** for the GWAS sources, all 18 AD associations, the influential genes, the tests against the prespecified predictions and the follow-up question.
@@ -33,7 +35,7 @@ flowchart TD
 | Sporadic frontotemporal dementia (post hoc) | Hematopoietic stem cell | 0.327 | 0 | 0 |
 | Huntington’s disease progression modifier (post hoc) | Type I pneumocyte | 0.0337 | 1 | 0 |
 
-The original three predictions were committed in `13136cc` before disease processing. The extension protocol defined BH correction within each endpoint as primary and across all 441 extension tests as secondary. No association survived the pooled correction. The HD phenotype measures age at functional decline among expansion carriers. Its leading cell type had pooled q = 0.101 and LD-aware q = 0.585. [Extension protocol](extensions/additional-gwas/PROTOCOL.md) · [Original analysis plan](analysis_plan.md) · [Supporting analyses](extensions/README.md)
+The original three predictions were committed in `adbbca6` before disease processing. The extension protocol defined BH correction within each endpoint as primary and across all 441 extension tests as secondary. No association survived the pooled correction. The HD phenotype measures age at functional decline among expansion carriers. Its leading cell type had pooled q = 0.101 and LD-aware q = 0.585. [Extension protocol](extensions/additional-gwas/PROTOCOL.md) · [Original analysis plan](analysis_plan.md) · [Supporting analyses](extensions/README.md)
 
 ![Robustness of the 18 primary AD associations across sensitivity analyses, donor omissions and the LD-aware model](results/core/figures/F6_sensitivity.png)
 

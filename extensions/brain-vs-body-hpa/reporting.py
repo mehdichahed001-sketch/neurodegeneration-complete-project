@@ -179,7 +179,7 @@ def narrative(summary, effects, motivated, controls, gates):
     complete = int(summary.status.eq("completed").sum())
     ad = gates["magma_baseline"]["row"]
     lines = ["# Central–peripheral aggregated-expression gene-property analysis", "",
-             f"Frozen design ebfebba. Completed {complete} of {len(summary)} families and estimated "
+             f"Frozen design 86b4e75. Completed {complete} of {len(summary)} families and estimated "
              f"{n:,} of {len(effects):,} planned effects on 14,746 shared genes per tested slot.", "",
              "## Inputs and checks", "",
              "HPA v26.0 supplied all 48 brain aggregate profiles. TS2 supplied all 147 frozen body and ocular "
