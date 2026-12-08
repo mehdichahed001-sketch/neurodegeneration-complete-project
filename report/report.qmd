@@ -1,6 +1,6 @@
 ---
-title: "Myeloid cell-type enrichment of Alzheimer’s disease GWAS signal in Tabula Sapiens 2.0"
-subtitle: "A comparison with Parkinson’s disease and amyotrophic lateral sclerosis"
+title: "Cell-type enrichment across six neurodegenerative GWAS endpoints"
+subtitle: "Disease susceptibility and Huntington’s disease progression in Tabula Sapiens 2.0"
 format:
   typst:
     papersize: a4
@@ -10,19 +10,24 @@ format:
       y: 16mm
 ---
 
-Across 147 cell types, genes with stronger Alzheimer’s disease (AD) associations were preferentially expressed in myeloid cells. Eighteen cell types passed the primary test for AD. None passed for Parkinson’s disease (PD) or amyotrophic lateral sclerosis (ALS). Intermediate monocytes ranked first, explaining 0.50% of variation in gene-level AD scores.
+We tested 147 cell types for enrichment across six GWAS endpoints. Alzheimer’s disease showed the strongest signal, led by intermediate monocytes. Four other susceptibility endpoints yielded no discoveries. For Huntington’s disease progression, a type I pneumocyte association passed the within-endpoint threshold but fell below significance when the three additional GWAS were assessed together.
 
 ## 1. GWAS & risk genes
 
 | GWAS and accession | European cohort in the public release | Build |
 |:----------------------------------|:-------------------------------------------------------|:---------|
-| AD · Bellenguez 2022, Stage I · GCST90027158 | 39,106 clinical cases, 46,828 proxy cases, 401,577 controls | GRCh38 |
-| PD · Nalls 2019 · GCST009325 | 15,056 cases, 18,618 proxy cases, 449,056 controls. The public file excludes 23andMe and the Nalls 2014 contribution. | Harmonised GRCh38 |
-| ALS · van Rheenen 2021 · GCST90027164 | 27,205 cases and 110,881 controls in the European-ancestry release | GRCh37 |
+| Alzheimer’s disease (AD) · Bellenguez 2022, Stage I · GCST90027158 | 39,106 clinical cases, 46,828 proxy cases, 401,577 controls | GRCh38 |
+| Parkinson’s disease (PD) · Nalls 2019 · GCST009325 | 15,056 cases, 18,618 proxy cases, 449,056 controls. The public file excludes 23andMe and the Nalls 2014 contribution. | Harmonised GRCh38 |
+| Amyotrophic lateral sclerosis (ALS) · van Rheenen 2021 · GCST90027164 | 27,205 cases and 110,881 controls in the European-ancestry release | GRCh37 |
+| Lewy body dementia (LBD) · Chia · GCST90001390 | 2,591 cases and 4,027 controls | GRCh38 |
+| Sporadic frontotemporal dementia (FTD) · Manzoni · UCL 25600692.v1 | 3,756 discovery cases and 11,233 controls. Known Mendelian cases were excluded. | GRCh37 |
+| Huntington’s disease (HD) modifier · GeM-HD · GCST90565350 | 11,185 expansion carriers. Outcome: age at estimated Total Functional Capacity score 6, adjusted for CAG length and sex. | GRCh38 |
 
-We represented genetic association as a continuous MAGMA z-score for each of **14,857 autosomal protein-coding genes** with measured specificity, an unambiguous HGNC mapping and scores in all three GWAS. No significance cutoff was needed to enter the cell-type test. For descriptive gene lists, Bonferroni p < 0.05/14,857 selected 177 AD, 61 PD and 38 ALS genes. [AD study](https://doi.org/10.1038/s41588-022-01024-z) · [PD public cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC7379325/) · [ALS study](https://doi.org/10.1038/s41588-021-00973-1)
+We represented genetic association as a continuous MAGMA z-score for each of **14,857 autosomal protein-coding genes** with measured specificity, an unambiguous HGNC mapping and scores in AD, PD and ALS. The additional GWAS used endpoint-specific intersections: 14,891 genes for LBD, 14,915 for FTD and 14,891 for HD. No significance cutoff was needed to enter the cell-type test. For descriptive gene lists, Bonferroni p < 0.05/14,857 selected 177 AD, 61 PD and 38 ALS genes. [AD study](https://doi.org/10.1038/s41588-022-01024-z) · [PD public cohort](https://pmc.ncbi.nlm.nih.gov/articles/PMC7379325/) · [ALS study](https://doi.org/10.1038/s41588-021-00973-1)
 
-MAGMA v1.10 combined SNP p-values using a European 1000 Genomes linkage disequilibrium (LD) reference and windows extending 35 kb upstream and 10 kb downstream of each gene. Variants required minor allele frequency above 1% and an exact same-chromosome rsID match. Reference coverage among eligible common variants was 92.82% for AD, 98.24% for PD and 99.05% for ALS. AD and PD used per-variant case-plus-control counts and ALS used its release-specific effective sample sizes.
+MAGMA v1.10 combined SNP p-values using a European 1000 Genomes linkage disequilibrium (LD) reference and windows extending 35 kb upstream and 10 kb downstream of each gene. For the original three endpoints, variants required minor allele frequency above 1% and an exact same-chromosome rsID match. Reference coverage among eligible common variants was 92.82% for AD, 98.24% for PD and 99.05% for ALS. AD and PD used per-variant case-plus-control counts and ALS used its release-specific effective sample sizes.
+
+{{< pagebreak >}}
 
 ## 2. seismic + TS2 setup
 
@@ -30,11 +35,24 @@ Tabula Sapiens 2.0 (TS2) supplied 1,093,048 droplet cells from 28 tissues and 24
 
 For each gene, seismic combines expression relative to the remaining cells with the fraction of cells expressing it, then normalizes across cell types. Streaming per-tissue sums and detection counts let us compute this score without loading the full atlas. Library-size normalization and the two-donor minimum differ from the published defaults. On 20,000 cells, the median per-cell-type Spearman correlation between scran and library-size specificities was 0.997. [seismic method](https://doi.org/10.1038/s41467-025-63753-z)
 
-{{< pagebreak >}}
-
-## 3. Results & significance
+## 3. Results across all six endpoints
 
 For each cell type, we tested a non-positive slope of MAGMA z on specificity against a positive slope using a one-sided analytic t test. Benjamini–Hochberg (BH) controlled the false discovery rate at q < 0.05 within each trait and model. A separate 1,000-shift diagnostic rotated scores within chromosomes and yielded 15 AD hits versus 18 in the primary analysis, with zero PD or ALS hits in either analysis.
+
+| Endpoint | Leading TS2 cell type | Within-endpoint BH q | Hits / 147 |
+|:---|:---|---:|---:|
+| Alzheimer’s disease | Intermediate monocyte | 5.03 × 10⁻¹⁶ | 18 |
+| Parkinson’s disease | Hematopoietic stem cell | 0.455 | 0 |
+| Amyotrophic lateral sclerosis | Erythroid progenitor cell | 0.0735 | 0 |
+| Lewy body dementia | Myeloid dendritic cell | 0.0532 | 0 |
+| Sporadic frontotemporal dementia | Hematopoietic stem cell | 0.327 | 0 |
+| Huntington’s disease progression | Type I pneumocyte | 0.0337 | 1 |
+
+The LBD, FTD and HD analyses followed the original three and had their own protocol, fixed before scoring those endpoints. Its secondary correction pooled all 441 tests. None passed. The HD association had pooled q = 0.101 and LD-aware q = 0.585. These results provide limited support for a role of type I pneumocytes in progression. For LBD the leading myeloid signal was close to the threshold, while the FTD results offered little evidence of cell-type specificity in this atlas.
+
+{{< pagebreak >}}
+
+### Original predictions, controls and AD associations
 
 {{< include _results.qmd >}}
 
@@ -65,7 +83,3 @@ The atlas omits the brain and spinal populations most relevant to PD and ALS. Th
 ### Access statement
 
 All atlas, GWAS, reference and control datasets used for the primary analysis were publicly accessible. The optional Kunkle 2019 and Kim 2024 GWAS were outside the analysis. The PD source release omits restricted cohort contributions. [TS2 files](https://doi.org/10.6084/m9.figshare.27921984) · [GWAS Catalog](https://www.ebi.ac.uk/gwas/) · [Control data](https://zenodo.org/records/15582078)
-
-### Appendix · Three additional GWAS endpoints
-
-After the three primary results were known, we examined Lewy body dementia susceptibility (Chia, GCST90001390), sporadic frontotemporal dementia susceptibility (Manzoni, UCL 25600692) and a Huntington’s disease progression modifier (GeM-HD, GCST90565350). The HD endpoint was CAG-adjusted age at estimated Total Functional Capacity score 6 among expansion carriers. The extension protocol defined within-endpoint BH as primary and pooled BH as secondary. One type I pneumocyte association passed within HD (q = 0.034). **Zero of 441 tests passed the pooled threshold**, including the HD association (pooled q = 0.101, LD-aware q = 0.585). A scoped plasma-protein follow-up yielded no eligible pairs for colocalisation and no fitted models.

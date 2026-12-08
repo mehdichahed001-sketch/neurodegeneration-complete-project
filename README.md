@@ -4,7 +4,7 @@
 
 Of 147 cell types in Tabula Sapiens 2.0, 18 showed enrichment for Alzheimer’s disease (AD). Intermediate monocytes led, followed by macrophages and monocytes. Their shared signal includes *CR1*, *MS4A6A* and *TREM2*. The leading association explained 0.50% of variation in gene-level scores. Parkinson’s disease (PD) and amyotrophic lateral sclerosis (ALS) had zero primary discoveries. The atlas covers peripheral and ocular tissues and lacks brain and spinal cord.
 
-**[Read the five-page report](report/report.pdf)** for the GWAS sources, all 18 AD associations, the influential genes, the tests against the prespecified predictions and the follow-up question.
+**[Read the six-endpoint report](report/report.pdf)** for the GWAS sources, all 18 AD associations, the influential genes, the tests against the prespecified predictions and the follow-up question.
 
 ## How the analysis works
 
@@ -41,7 +41,7 @@ The original three predictions were committed in `adbbca6` before disease proces
 
 ## Reproduce the work
 
-To rebuild the five-page PDF from a clean checkout, install Quarto with Typst and run `python workflow/scripts/render_report.py`. The saved report tables and PNGs are included. In the association table, influence summaries are populated for the cell types selected for influence analysis. An empty value means the analysis was not run for that row.
+To rebuild the six-endpoint PDF from a clean checkout, install Quarto with Typst and run `python workflow/scripts/render_report.py`. The saved report tables and PNGs are included. In the association table, influence summaries are populated for the cell types selected for influence analysis. An empty value means the analysis was not run for that row.
 
 **Quick results check.** From the repository root, run the command below with pytest, NumPy, pandas and SciPy installed (all are included in the [study environment](envs/py-atlas.yaml)). It reads the shipped primary-study association table, checks for duplicate tests, and recalculates the Benjamini–Hochberg adjustment within each trait × variant × analysis family. It needs no raw data.
 
