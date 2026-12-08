@@ -1,8 +1,8 @@
 # Portable extension package · `fc3de24`
 
-1. Read the [six-phenotype summary](review/six_phenotypes.pdf) and the [audit and corrections](exploratory/gwas-extension/freeze/AUDIT.md).
-2. Open the [frozen extension report](results/gwas-extension/extension_report.pdf) and [anchor report](report/report.pdf). The audit corrects the primary donor count and qualifies the HD phenotype and provenance fields in the frozen extension PDF. Both original PDFs are supplied byte for byte.
-3. Use [the six-phenotype TSV](review/tables/six_phenotypes.tsv) for exact values. The review directory includes the full family census, HD locus and donor-omission tables, leading influence diagnostics, and an audit QC record. The original association and MAGMA gene-property tables remain under `results/`. The original inputs manifest, protocol, FTD amendment and analysis workflow are included.
+The original portable archive documented the extension at `fc3de24`. In this checkout, the [five-page primary report](../../../report/report.pdf) includes an extension appendix. The [supporting extension PDF](../../../results/extensions/additional-gwas/extension_report.pdf) gives the endpoint-specific results.
+
+The [six-phenotype summary](../../../provenance/archived-extension-audit/six_phenotypes.pdf), [numerical table](../../../provenance/archived-extension-audit/tables/six_phenotypes.tsv) and [audit notes](AUDIT.md) explain the donor denominator and the HD phenotype. The verification commands below describe the original portable archive. For this checkout, use the [supporting analysis instructions](../../README.md).
 
 ## Verify offline
 

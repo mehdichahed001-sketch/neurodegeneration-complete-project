@@ -34,3 +34,13 @@ snakemake --use-conda --forceall --cores 6 --resources mem_mb=18000 \
 ```
 
 The [release verification](../provenance/validation/ab34ac3/RELEASE-VERIFICATION.md) records the completed raw-input replay. The current submission rebuilds the figures and reports from the resulting fits.
+
+
+## Run the checks
+
+In the study environment, run these commands from `.replay-work/`. The full Python suite uses the original input metadata and intermediate files. These include the donor-specificity matrix and six LD-block Parquet files under [donor balance and LD blocks](../results/extensions/donor-balance-and-ld-blocks/). The R package-example and control checks use the installed seismicGWAS package and the committed fixtures.
+
+```bash
+PYTHONPATH=src:exploratory/ad-myeloid-plasma/preflight:exploratory/scientific-enhancement python -m pytest -q tests exploratory
+Rscript --vanilla -e 'testthat::test_dir("tests/testthat", stop_on_failure = TRUE)'
+```

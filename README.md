@@ -24,16 +24,16 @@ flowchart TD
     L --> M[Figures and report]
 ```
 
-| Endpoint | Leading cell type | Within-endpoint BH q | Discoveries under the reported decision |
-| --- | --- | ---: | ---: |
-| Alzheimer’s disease | Intermediate monocyte | 5.03 × 10⁻¹⁶ | 18 / 147 |
-| Parkinson’s disease | Hematopoietic stem cell | 0.455 | 0 / 147 |
-| Amyotrophic lateral sclerosis | Erythroid progenitor cell | 0.0735 | 0 / 147 |
-| Lewy body dementia (post hoc) | Myeloid dendritic cell | 0.0532 | 0 / 147 |
-| Sporadic frontotemporal dementia (post hoc) | Hematopoietic stem cell | 0.327 | 0 / 147 |
-| Huntington’s disease progression modifier (post hoc) | Type I pneumocyte | 0.0337 | 0 / 147 |
+| Endpoint | Leading cell type | Within-endpoint BH q | Within-endpoint hits / 147 | Hits after pooling the extension |
+| --- | --- | ---: | ---: | ---: |
+| Alzheimer’s disease | Intermediate monocyte | 5.03 × 10⁻¹⁶ | 18 | — |
+| Parkinson’s disease | Hematopoietic stem cell | 0.455 | 0 | — |
+| Amyotrophic lateral sclerosis | Erythroid progenitor cell | 0.0735 | 0 | — |
+| Lewy body dementia (post hoc) | Myeloid dendritic cell | 0.0532 | 0 | 0 |
+| Sporadic frontotemporal dementia (post hoc) | Hematopoietic stem cell | 0.327 | 0 | 0 |
+| Huntington’s disease progression modifier (post hoc) | Type I pneumocyte | 0.0337 | 1 | 0 |
 
-The three original traits used BH correction within each 147-cell-type family. Across the 441 post-hoc tests, zero passed pooled BH q < 0.05. The HD phenotype measures age at functional decline among expansion carriers. Its leading cell type had pooled q = 0.101 and LD-aware q = 0.585. [Original analysis plan](analysis_plan.md) · [Supporting analyses](extensions/README.md)
+The original three predictions were committed in `13136cc` before disease processing. The extension protocol defined BH correction within each endpoint as primary and across all 441 extension tests as secondary. No association survived the pooled correction. The HD phenotype measures age at functional decline among expansion carriers. Its leading cell type had pooled q = 0.101 and LD-aware q = 0.585. [Extension protocol](extensions/additional-gwas/PROTOCOL.md) · [Original analysis plan](analysis_plan.md) · [Supporting analyses](extensions/README.md)
 
 ![Robustness of the 18 primary AD associations across sensitivity analyses, donor omissions and the LD-aware model](results/core/figures/F6_sensitivity.png)
 
