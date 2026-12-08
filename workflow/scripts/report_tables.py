@@ -62,7 +62,7 @@ selected = influence.loc[influence.trait.eq(ad.trait.iloc[0]) & influence.spec_v
 top = selected.sort_values("dfbetas", ascending=False).drop_duplicates("entrez").head(10)
 slopes = selected.pivot(index="entrez", columns="cell_type", values="dfbetas")
 lines.extend([
-    "", "{{< pagebreak >}}", "", "### Which genes contribute to the AD slopes?", "",
+    "", "### Which genes contribute to the AD slopes?", "",
     "A positive DFBETAS measures how much the fitted slope falls when one gene is removed, in standard-error units. "
     "The table ranks ten distinct genes by their largest positive DFBETAS in either of the two leading cell types. "
     "MAGMA z is shared across cells. The influence threshold is $2/\\sqrt{N}$.", "",
@@ -77,10 +77,7 @@ lines.extend([
     "", "Several of these genes lie at established AD loci, including *CR1*, *TREM2*, the *MS4A* cluster and "
     "*SLC24A4*. A high influence value identifies a contributor to this regression. Correlated neighbours can share "
     "the same GWAS signal, so the table alone cannot resolve causal genes. "
-    "[Bellenguez et al.](https://doi.org/10.1038/s41588-022-01024-z)", "",
-    "![Primary TS2 expression specificity for the ten genes above, across the 18 AD-associated groups and three "
-    "non-immune comparisons. The score measures concentration of expression across the primary atlas groups.]"
-    "(figures/F8_gene_specificity.png){width=72%}",
+    "[Bellenguez et al.](https://doi.org/10.1038/s41588-022-01024-z)",
 ])
 Path(snakemake.output[0]).write_text("\n".join(lines) + "\n", encoding="utf-8")
 write_json(snakemake.log[0], {"primary_tests": len(primary), "associations": len(association),

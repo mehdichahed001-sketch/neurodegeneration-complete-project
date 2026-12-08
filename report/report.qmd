@@ -1,18 +1,29 @@
 ---
-title: "Cell-type enrichment across six neurodegenerative GWAS endpoints"
+title: "Cell-type enrichment in six neurodegenerative GWAS"
 subtitle: "Disease susceptibility and Huntington’s disease progression in Tabula Sapiens 2.0"
+author: "Mehdi CHAHED"
 format:
   typst:
     papersize: a4
-    fontsize: 10pt
+    mainfont: "Libertinus Serif"
+    fontsize: 10.5pt
     margin:
       x: 17mm
-      y: 16mm
+      y: 15mm
 ---
 
-We tested 147 cell types for enrichment across six GWAS endpoints. Alzheimer’s disease showed the strongest signal, led by intermediate monocytes. Four other susceptibility endpoints yielded no discoveries. For Huntington’s disease progression, a type I pneumocyte association passed the within-endpoint threshold but fell below significance when the three additional GWAS were assessed together.
+```{=typst}
+#set par(justify: true, leading: 0.62em)
+#show heading: set text(font: "DejaVu Sans", fill: rgb("#23272a"))
+#show heading.where(level: 2): set text(size: 13pt)
+#show heading.where(level: 3): set text(size: 10.5pt)
+#show figure.caption: set text(size: 9pt)
+#show table: set text(size: 9.5pt)
+```
 
-## 1. GWAS & risk genes
+**Abstract.** We tested 147 cell types for enrichment across six GWAS endpoints. `#text(fill: rgb("#902738"), weight: "bold")[Eighteen cell types showed enrichment for Alzheimer’s disease, led by intermediate monocytes.]`{=typst} Four other susceptibility endpoints yielded no discoveries. For Huntington’s disease progression, a type I pneumocyte association passed the within-endpoint threshold but fell below significance when the three additional GWAS were assessed together.
+
+## 1. GWAS cohorts and gene scores
 
 | GWAS and accession | European cohort in the public release | Build |
 |:----------------------------------|:-------------------------------------------------------|:---------|
@@ -27,9 +38,7 @@ We represented genetic association as a continuous MAGMA z-score for each of **1
 
 MAGMA v1.10 combined SNP p-values using a European 1000 Genomes linkage disequilibrium (LD) reference and windows extending 35 kb upstream and 10 kb downstream of each gene. For the original three endpoints, variants required minor allele frequency above 1% and an exact same-chromosome rsID match. Reference coverage among eligible common variants was 92.82% for AD, 98.24% for PD and 99.05% for ALS. AD and PD used per-variant case-plus-control counts and ALS used its release-specific effective sample sizes.
 
-{{< pagebreak >}}
-
-## 2. seismic + TS2 setup
+## 2. Atlas and enrichment methods
 
 Tabula Sapiens 2.0 (TS2) supplied 1,093,048 droplet cells from 28 tissues and 24 donors across both 10x chemistries. We used DecontX-corrected counts, excluded zero libraries and cells above 10% mitochondrial counts, scaled each library to a common median, then applied log₂(1 + x). We pooled tissues by consortium cell-type label and required ≥20 cells from ≥2 donors per group. **23 donors contributed 954,287 cells to 147 groups.** Gene filters required detection in ≥10 cells and a mean across retained group means of ≥0.01. [Atlas release](https://doi.org/10.6084/m9.figshare.27921984)
 
@@ -48,15 +57,15 @@ For each cell type, we tested a non-positive slope of MAGMA z on specificity aga
 | Sporadic frontotemporal dementia | Hematopoietic stem cell | 0.327 | 0 |
 | Huntington’s disease progression | Type I pneumocyte | 0.0337 | 1 |
 
-The LBD, FTD and HD analyses followed the original three and had their own protocol, fixed before scoring those endpoints. Its secondary correction pooled all 441 tests. None passed. The HD association had pooled q = 0.101 and LD-aware q = 0.585. These results provide limited support for a role of type I pneumocytes in progression. For LBD the leading myeloid signal was close to the threshold, while the FTD results offered little evidence of cell-type specificity in this atlas.
-
-{{< pagebreak >}}
+The LBD, FTD and HD analyses followed the original three and had their own protocol, fixed before scoring those endpoints. Its secondary correction pooled all 441 tests. `#text(fill: rgb("#902738"), weight: "bold")[None passed the pooled correction.]`{=typst} The HD association had pooled q = 0.101 and LD-aware q = 0.585. These results provide limited support for a role of type I pneumocytes in progression. For LBD the leading myeloid signal was close to the threshold, while the FTD results offered little evidence of cell-type specificity in this atlas.
 
 ### Original predictions, controls and AD associations
 
 {{< include _results.qmd >}}
 
-{{< pagebreak >}}
+**Linked genes can reinforce the same signal.** The chromosome 11 *MS4A* and chromosome 19q13.4 *LILR* clusters each contribute several influential genes. The ordinary regression treats neighbouring gene scores as independent. Removing the most influential LD block for intermediate monocytes (37 genes on chromosome 19, 54.60–55.73 Mb, GRCh37) lowered the slope by 1.03 of its original standard errors. MAGMA gene-property analysis accounts for correlations between nearby genes and conditions on mean expression. Using the same GWAS, MAGMA found 20 AD associations and again ranked intermediate monocytes first (q = 3.15 × 10⁻⁶). `#text(fill: rgb("#902738"), weight: "bold")[Fifteen of the 18 primary AD associations passed both models.]`{=typst} FDR exceeded 0.05 in the MAGMA model for Langerhans cells (q = 0.109), regulatory T cells (q = 0.094), and CD4-positive, alpha-beta thymocytes (q = 0.262).
+
+![Primary TS2 expression specificity for the ten genes above, across the 18 AD-associated groups and three non-immune comparisons. The score measures concentration of expression across the primary atlas groups.](figures/F8_gene_specificity.png){width=72%}
 
 ### How stable is the AD association?
 
@@ -64,15 +73,11 @@ All 18 primary hits remained significant after removing the APOE region. Sixteen
 
 ![Sensitivity of the 18 primary AD associations. Each column reports a separate analysis. Donor stability counts the 23 omissions that actually removed cells. A missing ocular group after its exclusion cannot be tested.](figures/F6_sensitivity.png){width=93%}
 
-**Linked genes can reinforce the same signal.** The chromosome 11 *MS4A* and chromosome 19q13.4 *LILR* clusters each contribute several influential genes. The ordinary regression treats neighbouring gene scores as independent. Removing the most influential LD block for intermediate monocytes (37 genes on chromosome 19, 54.60–55.73 Mb, GRCh37) lowered the slope by 1.03 of its original standard errors. MAGMA gene-property analysis accounts for correlations between nearby genes and conditions on mean expression. Using the same GWAS, MAGMA found 20 AD associations and again ranked intermediate monocytes first (q = 3.15 × 10⁻⁶). **Fifteen of the 18 primary AD associations passed both models.** FDR exceeded 0.05 in the MAGMA model for Langerhans cells (q = 0.109), regulatory T cells (q = 0.094), and CD4-positive, alpha-beta thymocytes (q = 0.262).
-
-{{< pagebreak >}}
-
-## 4. My reading
+## 4. Discussion
 
 **Predominantly myeloid, with weaker lymphoid associations.** Eleven of the first twelve labels describe myeloid or mononuclear phagocyte populations. The tenth is a hematopoietic precursor whose label leaves its lineage unresolved. The four lymphoid hits ranked 15–18 and each explained less than 0.06% of variation. Even the leading intermediate-monocyte association explained only 0.50%. In that group, a 0.01 increase in specificity corresponds to a 0.0695 increase in predicted MAGMA z. Related myeloid expression profiles can capture shared genes, limiting attribution to any single cell type.
 
-**What to make of rank 4.** The *ocular microglial cell* group (TS2 label `microglial cell`) comprises 331 cells from four donors, all from the Eye input. Of these, 107 had unspecified site and only 21 had the explicit `NeuroretinaEtc` label. TS2 lacks brain and spinal cord. The ocular association is compatible with a shared myeloid program and leaves the brain-microglia question open. Sparse categories such as Langerhans cells (60 cells from three donors) also deserve independent replication.
+**Ocular microglia.** The *ocular microglial cell* group (TS2 label `microglial cell`) comprises 331 cells from four donors, all from the Eye input. Of these, 107 had unspecified site and only 21 had the explicit `NeuroretinaEtc` label. TS2 lacks brain and spinal cord. The ocular association is compatible with a shared myeloid program and leaves the brain-microglia question open. Sparse categories such as Langerhans cells (60 cells from three donors) also deserve independent replication.
 
 **PD and ALS.** Both had zero primary and LD-aware hits. The Spearman analysis yielded 75 PD and 48 ALS hits, but even the leading correlations were about 0.04. Across 14,857 genes, very small correlations can have small p-values, and the rank test leaves LD between neighbouring genes unmodelled. Splitting 147 labels into 499 tissue–cell groups produced 117 AD, two PD and 17 ALS hits. These overlapping populations change the question and cannot count as independent replications.
 

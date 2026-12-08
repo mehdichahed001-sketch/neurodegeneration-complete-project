@@ -31,8 +31,6 @@ The sparse specificity implementation agreed with seismicGWAS across 71 tested c
 | 17 | natural killer cell | 12,838 | 19 | 0.0269 | 0.050 |
 | 18 | CD4-positive, alpha-beta thymocyte | 4,557 | 4 | 0.0296 | 0.049 |
 
-{{< pagebreak >}}
-
 ### Which genes contribute to the AD slopes?
 
 A positive DFBETAS measures how much the fitted slope falls when one gene is removed, in standard-error units. The table ranks ten distinct genes by their largest positive DFBETAS in either of the two leading cell types. MAGMA z is shared across cells. The influence threshold is $2/\sqrt{N}$.
@@ -51,5 +49,3 @@ A positive DFBETAS measures how much the fitted slope falls when one gene is rem
 | MS4A4E | 6.87 | 0.157 | 0.164 |
 
 Several of these genes lie at established AD loci, including *CR1*, *TREM2*, the *MS4A* cluster and *SLC24A4*. A high influence value identifies a contributor to this regression. Correlated neighbours can share the same GWAS signal, so the table alone cannot resolve causal genes. [Bellenguez et al.](https://doi.org/10.1038/s41588-022-01024-z)
-
-![Primary TS2 expression specificity for the ten genes above, across the 18 AD-associated groups and three non-immune comparisons. The score measures concentration of expression across the primary atlas groups.](figures/F8_gene_specificity.png){width=72%}
