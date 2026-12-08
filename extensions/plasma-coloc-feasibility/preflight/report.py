@@ -35,9 +35,6 @@ def main(out,logs):
     loci=tsv(out/"loci.tsv")
     ids={r["entrez"] for r in loci}
     cfg=yaml.safe_load(PLAN.read_text())
-    proof=json.loads(Path("results/central-peripheral-audit/audit.qc.json").read_text())
-    refs=proof["refs"] | {"ad-myeloid-plasma-candidates-v1^{}":
-                          "144038a"}
     sources,coverage=[],[]
     assays={(r["source"],r["entrez"]):r["assay_id"] for r in tsv(out/"assays.tsv") if r["assay_role"]=="primary"}
     ad={r["entrez"]:r for r in tsv(out/"ad_coverage.tsv")}
@@ -85,7 +82,7 @@ def main(out,logs):
     gates={name:json.loads((logs/f"{name}.qc.json").read_text()) for name in ("loci","reference","assays","ad","ld")}
     synthetic=json.loads((out/"synthetic.qc.json").read_text())
     require(synthetic["passed"] and gates["ad"]["passed"],"Completed numeric preflight gate failed")
-    payload={"preserved_refs":refs,"scope_loci":len(ids),"frozen_holds_excluded":11,
+    payload={"scope_loci":len(ids),"frozen_holds_excluded":11,
              "molecular_locus_source_slots":len(coverage)-64,"source_status":source_qc,
              "retrieved_region_checksums_and_qc":eqtl,
              "checks":gates,"synthetic_tests_passed":True,"production_fits":0,

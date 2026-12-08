@@ -56,5 +56,9 @@ Rscript -e 'testthat::test_dir("tests/testthat", stop_on_failure = TRUE)'
 
 The extension's [report](../../results/extensions/additional-gwas/extension_report.pdf),
 [full association table](../../results/extensions/additional-gwas/associations.tsv.gz),
-[gene-level hits](../../results/extensions/additional-gwas/bonferroni_genes.tsv),
-and [restart record](RECOVERY.md) accompany the admission manifest.
+and [gene-level hits](../../results/extensions/additional-gwas/bonferroni_genes.tsv)
+accompany the admission manifest. After a circular-shift diagnostic was interrupted,
+Snakemake resumed the three robustness jobs and aggregation. Checksums matched
+before and after the restart for the admission manifest, MAGMA outputs and gate
+records. The [release checksums](../../results/extensions/additional-gwas/checksums.sha256)
+identify the saved inputs and outputs used for the report.

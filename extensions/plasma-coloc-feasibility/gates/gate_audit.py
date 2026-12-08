@@ -164,8 +164,6 @@ def main(output,logs):
     loci=tsv(PREFLIGHT/"loci.tsv")
     require({r["entrez"] for r in loci}=={r["entrez"] for r in freeze_candidates()} and len(loci)==64,"Scope changed")
     pre=json.loads((PREFLIGHT/"preflight.qc.json").read_text())
-    refs=pre["preserved_refs"] | {"ad-molecular-preflight-b86410a^{}":"3332b2e",
-                                  "exploratory/ad-molecular-preflight":"3332b2e"}
     for file in (PREFLIGHT/"checksums.sha256").read_text().splitlines():
         sha,path=file.split(maxsplit=1)
         require(digest(path)==sha, f"Preflight artifact changed: {path}")
@@ -220,7 +218,6 @@ def main(output,logs):
     table(output/"ancestry.tsv",ancestry_rows)
     table(output/"decisions.tsv",decisions)
     g["retrieval"] = sources
-    g["verified_release_refs"] = refs
     g["source_evidence_sha256"]={name:digest(META/name) for name in ("bellenguez_supp.xlsx","catalogue_supp.xlsx",
                                                                        "ad_frozen_source_variants.json")}
     g["production_fits"]=0

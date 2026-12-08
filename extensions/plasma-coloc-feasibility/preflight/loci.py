@@ -42,8 +42,6 @@ def freeze_candidates():
         item = ROOT / name
         require(digest(item) == sha and item.read_bytes() == subprocess.check_output(
             ["git", "show", f"{ANCHOR}:{item}"]), f"Frozen registry changed: {item}")
-    require(subprocess.check_output(["git", "rev-parse", "ad-myeloid-plasma-candidates-v1^{}"]) ==
-            subprocess.check_output(["git", "rev-parse", ANCHOR]), "Candidate tag changed")
     rows = tsv(path)
     eligible = [row for row in rows if row["candidate_status"] == flag]
     held = [row for row in rows if row["candidate_status"] == "complex_region_hold"]

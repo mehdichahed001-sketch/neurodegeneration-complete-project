@@ -46,7 +46,7 @@ def main(root=ROOT):
     }.items():
         link(f"results/{old}", f"results/extensions/{new}")
     link("submission/integrated", "extensions/six-trait-summary")
-    for name in ("validation", "archived-extension-audit", "historical-source", "PACKAGE-MANIFEST.sha256"):
+    for name in ("validation", "archived-extension-audit", "PACKAGE-MANIFEST.sha256"):
         link(name, f"provenance/{name}")
     print(work)
 

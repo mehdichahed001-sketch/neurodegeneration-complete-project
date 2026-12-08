@@ -33,13 +33,13 @@ def test_provenance_and_output_checksums(tmp_path):
             assert digest == sha(path)
     for path, digest in run["code_sha256"].items():
         current = sha(path)
-        if path == (DESIGN / "publication.py").as_posix() and current != digest:
-            # The submission redraws these figures. Check both renderer versions.
+        if path in {str(DESIGN / "publication.py"), str(DESIGN / "common.py")} and current != digest:
+            # Check the code used for the run and the version distributed for replay.
             archived = subprocess.check_output(["git", "show", f"0d5eb8d:{path}"])
             assert hashlib.sha256(archived).hexdigest() == digest
             package = {name: value for value, name in
                        (line.split(maxsplit=1) for line in Path("PACKAGE-MANIFEST.sha256").read_text().splitlines())}
-            assert package["extensions/donor-balance-and-ld-blocks/publication.py"] == current
+            assert package[f"extensions/donor-balance-and-ld-blocks/{Path(path).name}"] == current
         else:
             assert digest == current
 

@@ -42,14 +42,10 @@ Its expected files are under [archived-extension-audit/tables](archived-extensio
 The release's older [extension entry point](../extensions/additional-gwas/freeze/START_HERE.md)
 describes that release's package layout. This combined submission uses the
 root package manifest and the `archived-extension-audit/` location.
-[Extension verification](validation/submission-archive/extension-verification.json)
+[Extension verification](archived-extension-audit/tables/audit.qc.json)
 
 The eight included Snakemake entry points compiled. The shipped Python
-and workflow shell files parsed. The Git bundle cloned successfully at
-`research-software-v1.0.1` and passed Git object integrity checks. The
-history audit scanned 117 commits and 747 unique file blobs reachable
-from 23 refs. The retired atlas wrapper is also available for direct
-inspection under [historical-source](historical-source/workflow/scripts/atlas_specificity.py).
+and workflow shell files parsed.
 
 LBD, FTD, HD clinical modifier, donor balance, conditional MAGMA,
 LD-block deletion and central–peripheral estimation are archived
