@@ -10,20 +10,20 @@ Of 147 cell types in Tabula Sapiens 2.0, 18 showed enrichment for Alzheimer’s 
 
 ```mermaid
 flowchart TD
-    A[28 TS2 tissue files] --> B[Cell QC and normalization]
-    B --> C[Gene expression specificity for 147 cell types]
-    D[European GWAS summary statistics] --> E[MAGMA gene scores]
-    C --> F[14,857 shared genes]
-    E --> F
-    C --> G[Compare specificity with seismicGWAS]
-    H[T2D scores from seismicGWAS] --> I[Check pancreatic beta cells and hepatocytes]
-    J[LDL scores from Zenodo] --> I
-    C --> I
-    F --> K[AD, PD and ALS associations]
-    G --> K
-    I --> K
-    K --> L[Donor omissions, locus exclusions and LD-aware models]
-    L --> M[Figures and report]
+    Atlas["Tabula Sapiens 2.0 · 28 tissues"] --> QC["Cell QC and normalization"]
+    QC --> Spec["Gene expression specificity<br/>for 147 cell types"]
+    Spec --> Check["Check against seismicGWAS and positive controls<br/>Type 2 diabetes in beta cells · LDL in hepatocytes"]
+
+    Core["Original GWAS endpoints<br/>Alzheimer’s disease · Parkinson’s disease<br/>Amyotrophic lateral sclerosis"] --> CoreGenes["MAGMA gene scores<br/>14,857 shared genes"]
+    Ext["Post hoc GWAS endpoints<br/>Lewy body dementia · Sporadic frontotemporal dementia<br/>Huntington’s disease progression modifier"] --> ExtGenes["Check eligibility and compute MAGMA scores<br/>Match genes separately for each endpoint"]
+
+    CoreGenes --> Tests["Test each endpoint across 147 cell types<br/>Adjust for multiple tests within each endpoint"]
+    ExtGenes --> Tests
+    Check --> Tests
+    Tests --> Robust["Check donor and locus sensitivity<br/>Compare with LD-aware models"]
+    Tests --> Pool["Extension only<br/>Adjust across all 441 tests"]
+    Robust --> Report["Six-endpoint results, figures and report"]
+    Pool --> Report
 ```
 
 | Endpoint | Leading cell type | Within-endpoint BH q | Within-endpoint hits / 147 | Hits after pooling the extension |
