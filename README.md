@@ -58,5 +58,3 @@ snakemake --use-conda --cores 6 --resources mem_mb=18000 --scheduler greedy -- a
 ```
 
 [Setup, dependencies and data access](docs/README.md) · [Primary association table](results/core/associations.tsv.gz) · [Influential genes](results/core/influential/genes.tsv) · [Verification and historical runs](provenance/VALIDATION.md) · [Data licensing](licenses/DATA_LICENSING.md)
-
-AI coding agents assisted with implementation, figures and editing under the [project brief](AGENTS.md).

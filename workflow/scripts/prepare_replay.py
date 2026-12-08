@@ -27,7 +27,7 @@ def main(root=ROOT):
         destination.symlink_to(target, target_is_directory=target.is_dir())
 
     for name in ("Snakefile", "config", "src", "workflow", "report", "docs", "envs", "tests",
-                 "benchmarks", "data", "ref", "logs", "analysis_plan.md", "AGENTS.md"):
+                 "benchmarks", "data", "ref", "logs", "analysis_plan.md"):
         link(name, name)
     # Snakemake unlinks individual outputs before replacing them. Write through
     # this directory link and keep the two historical table names for readers.

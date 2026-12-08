@@ -17,7 +17,7 @@ REVIEW_PREFIXES = (RESULT, "results/ad-molecular-gates/", "results/ad-molecular-
                    DESIGN + "central-peripheral/", DESIGN + "gwas-extension/freeze/",
                    DESIGN + "scientific-enhancement/", "docs/")
 REVIEW_FILES = {
-    SCRIPTS + "INDEX.md", SCRIPTS + "REPRODUCIBILITY.md", "report/report.pdf", "AGENTS.md",
+    SCRIPTS + "INDEX.md", SCRIPTS + "REPRODUCIBILITY.md", "report/report.pdf",
     "config/inputs.tsv", "results/associations.tsv.gz", "results/central-peripheral/effects.tsv",
     "results/central-peripheral/families.tsv", "results/central-peripheral/REPORT.md",
     DESIGN + "gwas-extension/admission_manifest.json",
