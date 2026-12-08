@@ -11,7 +11,7 @@ testthat::test_that("the seismicGWAS README example reproduces the recorded outp
   )
   testthat::expect_identical(status, 0L)
   actual <- data.table::fread(actual_path)
-  expected <- data.table::fread(file.path(root, "results", "qc", "package_example.tsv"))
+  expected <- data.table::fread(file.path(root, "results", "core", "qc", "package_example.tsv"))
   testthat::expect_equal(actual, expected, tolerance = 1e-10)
   testthat::expect_true(file.exists(qc_path))
 })

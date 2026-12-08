@@ -33,8 +33,8 @@ def path_for(key):
 rule all:
     input:
         "results/qc/g1_passed.json",
-        "results/associations.tsv",
-        "results/associations.tsv.gz",
+        "results/core/associations.tsv",
+        "results/core/associations.tsv.gz",
         "report/report.pdf",
         "results/figures/F1_rulegraph.png",
         "results/qc/lodo_stability.tsv",
@@ -804,8 +804,8 @@ rule collect_all_associations:
         expand("data/associations/track_b/{trait}.tsv", trait=disease_traits),
         expand("data/associations/spearman/{trait}.tsv", trait=disease_traits),
     output:
-        "results/associations.tsv",
-        "results/associations.tsv.gz",
+        "results/core/associations.tsv",
+        "results/core/associations.tsv.gz",
     conda:
         "envs/py-atlas.yaml"
     log:

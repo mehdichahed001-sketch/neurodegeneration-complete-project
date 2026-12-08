@@ -11,14 +11,14 @@ EXTENSIONS = {
 }
 
 
-def main():
-    work = ROOT / ".replay-work"
+def main(root=ROOT):
+    work = root / ".replay-work"
     for name in ("data", "ref", "logs"):
-        (ROOT / name).mkdir(exist_ok=True)
+        (root / name).mkdir(exist_ok=True)
 
     def link(name, source):
         destination = work / name
-        target = ROOT / source
+        target = root / source
         destination.parent.mkdir(parents=True, exist_ok=True)
         if destination.is_symlink() and destination.resolve() == target.resolve():
             return
@@ -29,7 +29,10 @@ def main():
     for name in ("Snakefile", "config", "src", "workflow", "report", "docs", "envs", "tests",
                  "benchmarks", "data", "ref", "logs", "analysis_plan.md", "AGENTS.md"):
         link(name, name)
-    for name in ("qc", "figures", "gp", "influential", "associations.tsv.gz"):
+    # Snakemake unlinks individual outputs before replacing them. Write through
+    # this directory link and keep the two historical table names for readers.
+    link("results/core", "results/core")
+    for name in ("qc", "figures", "gp", "influential", "associations.tsv", "associations.tsv.gz"):
         link(f"results/{name}", f"results/core/{name}")
     for old, new in EXTENSIONS.items():
         link(f"exploratory/{old}", f"extensions/{new}")
